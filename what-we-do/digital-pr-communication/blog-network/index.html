@@ -236,12 +236,8 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 @media(max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;}.footer-lower-inner{grid-template-columns:1fr;}}
 @media(max-width:540px){.footer-grid{grid-template-columns:1fr;}.footer-copyright-inner{flex-direction:column;text-align:center;}}
 
-.blog-net-hero{position:relative;overflow:hidden;background:var(--forest-deep);min-height:60vh;display:flex;align-items:center;}
-.blog-net-hero-inner{position:relative;z-index:2;max-width:700px;padding:var(--sp-10) max(var(--sp-6),calc(50vw - 600px + var(--sp-6)));}
-.blog-net-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 80% 50%,rgba(30,180,150,.15),transparent 60%);}
 .audience-badges{display:flex;flex-wrap:wrap;gap:var(--sp-3);margin-top:var(--sp-7);}
 .audience-badge{padding:6px 16px;border:1px solid rgba(255,255,255,.2);border-radius:20px;font-size:var(--ts-sm);color:rgba(255,255,255,.8);}
-@media(max-width:900px){.blog-net-hero-inner{max-width:100%;}}
   </style>
 </head>
 <body>
@@ -271,7 +267,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
     <div class="drawer-head"><a href="/" aria-label="GreaterHeight home"><img src="/assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="140" height="38" class="logo-img"></a><button class="drawer-close" id="drawer-close" aria-label="Close navigation"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div>
     <nav class="drawer-links" aria-label="Mobile navigation">
       <div class="drawer-item"><button onclick="toggleDrawer(this)">Who We Are <span>+</span></button><div class="drawer-sub"><div class="drawer-sub-head">About Us</div><a href="/who-we-are/company-overview">Company Overview</a><a href="/who-we-are/our-team">Our Team</a></div></div>
-      <div class="drawer-item"><button onclick="toggleDrawer(this)">What We Do <span>+</span></button><div class="drawer-sub"><div class="drawer-sub-head">AI &amp; Automation</div><a href="/what-we-do/ai/consulting/">AI Consulting</a><a href="/what-we-do/ai/augmented-development/">AI-Augmented Dev</a><div class="drawer-sub-head">Product Engineering</div><a href="/what-we-do/engineering/custom-software">Custom Software</a><a href="/what-we-do/engineering/mobile-app">Mobile App Dev</a><div class="drawer-sub-head">Digital Marketing</div><a href="/what-we-do/marketing/seo">SEO</a><a href="/what-we-do/marketing/social-media">Social Media</a><div class="drawer-sub-head">Digital PR &amp; Comms</div><a href="/what-we-do/digital-pr-communication/">About e-RP</a><a href="/what-we-do/digital-pr-communication/thought-leadership/">Thought Leadership</a><a href="/what-we-do/digital-pr-communication/media-placement/">Media Placement</a><a href="/what-we-do/digital-pr-communication/bundles/">PR Bundles</a><a href="/what-we-do/digital-pr-communication/blog-network/">Blog Network</a></div></div>
+      <div class="drawer-item"><button onclick="toggleDrawer(this)">What We Do <span>+</span></button><div class="drawer-sub"><div class="drawer-sub-head">AI &amp; Automation</div><a href="/what-we-do/ai/consulting/">AI Consulting</a><a href="/what-we-do/ai/augmented-development/">AI-Augmented Dev</a><div class="drawer-sub-head">Product Engineering</div><a href="/what-we-do/engineering/custom-software">Custom Software</a><a href="/what-we-do/engineering/mobile-app">Mobile App Dev</a><div class="drawer-sub-head">Digital Marketing</div><a href="/what-we-do/marketing/seo">SEO</a><a href="/what-we-do/marketing/social-media">Social Media</a><div class="drawer-sub-head">Digital PR &amp; Comms</div><a href="/what-we-do/digital-pr-communication/">About e-PR</a><a href="/what-we-do/digital-pr-communication/thought-leadership/">Thought Leadership</a><a href="/what-we-do/digital-pr-communication/media-placement/">Media Placement</a><a href="/what-we-do/digital-pr-communication/bundles/">PR Bundles</a><a href="/what-we-do/digital-pr-communication/blog-network/">Blog Network</a></div></div>
       <div class="drawer-item"><a href="/how-we-do-it/">How We Do It</a></div>
       <div class="drawer-item"><a href="/contact/">Where We Are</a></div>
       <div class="drawer-cta"><a href="/contact" class="btn-primary" style="width:100%;">Start a Project</a></div>
@@ -281,16 +277,17 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 <main id="main">
   <div class="breadcrumb"><div class="wrap"><nav aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span> <a href="/what-we-do/">What We Do</a><span class="sep">/</span> <a href="/what-we-do/digital-pr-communication/">Digital PR &amp; Communication</a><span class="sep">/</span> <span>Blog Network</span></nav></div></div>
   
-  <div class="blog-net-hero" aria-labelledby="hero-h1">
-    <div class="blog-net-hero-inner">
+  <div class="hero" aria-labelledby="hero-h1">
+    <div class="hero-content">
       <div class="hero-label reveal">Blog Network</div>
       <h1 id="hero-h1" class="hero-h1 reveal" style="transition-delay:.06s;">Get Published on<br><strong>100+ Sites</strong></h1>
       <p class="hero-desc reveal" style="transition-delay:.12s;">Amplify your message across our curated network of Nigerian, African, and global micro-blog platforms. Every placement includes dofollow backlinks, Google indexing, and delivery in 12–48 hours. We write it for you.</p>
       <div class="hero-btns reveal" style="transition-delay:.18s;">
         <a href="/contact" class="btn-primary">Start Your Campaign</a>
-        <a href="/what-we-do/digital-pr-communication/bundles/" class="btn-outline">View Full Bundles</a>
+        <a href="/what-we-do/digital-pr-communication/bundles/" class="btn-outline">View Package Bundles</a>
       </div>
     </div>
+    <div class="hero-img"><img src="/assets/images/pr/blog-network.jpg" alt="Network of digital publishing platforms across Africa and beyond" loading="eager" onerror="this.style.opacity='0'"></div>
   </div>
 
   <div class="stats-band">
@@ -506,18 +503,18 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
           <li><a href="/what-we-do/marketing/display">Display Advertising Campaigns</a></li>
           <li><a href="/what-we-do/marketing/lead-gen">Lead Gen Campaign</a></li>
           <li><a href="/what-we-do/marketing/cro">Conversion Rate Optimisation</a></li>
-          <li><a href="/what-we-do/marketing/pr">Digital PR</a></li>
+          <li><a href="/what-we-do/marketing/pr">Digital PR &amp; Communication</a></li>
           <li><a href="/what-we-do/marketing/personal-branding">Personal Branding</a></li>
         </ul>
       </div>
       <div>
-        <div class="footer-col-head">e-RP &amp; Communication</div>
+        <div class="footer-col-head">e-PR &amp; Communication</div>
         <ul class="footer-col-list">
-          <li><a href="/what-we-do/digital-pr-communication/">About e-RP</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/">About e-PR</a></li>
           <li><a href="/what-we-do/digital-pr-communication/thought-leadership/">Thought Leadership</a></li>
           <li><a href="/what-we-do/digital-pr-communication/media-placement/">Media Placement &amp; Pricing</a></li>
           <li><a href="/what-we-do/digital-pr-communication/quarterly-retainer/">Quarterly Retainer</a></li>
-          <li><a href="/what-we-do/digital-pr-communication/bundles/">Bundles</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/bundles/">Package Bundles</a></li>
           <li><a href="/what-we-do/digital-pr-communication/blog-network/">Blog Network</a></li>
           <li><a href="/what-we-do/digital-pr-communication/blog/">Blog and Articles</a></li>
         </ul>
