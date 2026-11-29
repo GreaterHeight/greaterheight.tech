@@ -290,6 +290,27 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 /* responsive additions */
 @media(max-width:1024px){.why-grid{grid-template-columns:1fr 1fr;}.pt-grid{grid-template-columns:1fr 1fr;}}
 @media(max-width:640px){.why-grid{grid-template-columns:1fr;}.pt-grid{grid-template-columns:1fr;}}
+/* blog preview */
+.blog-preview-section{background:var(--bg);padding:var(--sp-10) 0;}
+.blog-preview-hd{display:flex;align-items:flex-start;justify-content:space-between;gap:var(--sp-5);margin-bottom:var(--sp-7);}
+.blog-preview-hd-left h2{font-size:clamp(1.5rem,2.8vw,2.2rem);font-weight:700;color:var(--txt);margin-bottom:var(--sp-2);}
+.blog-preview-hd-left p{font-size:var(--ts-sm);color:var(--txt-2);}
+.btn-outline-red{display:inline-flex;align-items:center;gap:6px;padding:10px 22px;border:2px solid var(--cr);color:var(--cr);border-radius:8px;font-size:var(--ts-sm);font-weight:700;white-space:nowrap;transition:background var(--dur-fast),color var(--dur-fast);}
+.btn-outline-red:hover{background:var(--cr);color:var(--white);}
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-5);}
+.blog-card{background:var(--white);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;transition:box-shadow var(--dur-fast),transform var(--dur-fast);display:flex;flex-direction:column;}
+.blog-card:hover{box-shadow:var(--sh-md);transform:translateY(-3px);}
+.blog-card-img{background:var(--cr-pale);height:200px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;}
+.blog-card-img svg{opacity:.18;}
+.blog-card-img-label{position:absolute;top:var(--sp-3);left:var(--sp-3);background:var(--cr);color:var(--white);font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:3px 10px;border-radius:4px;}
+.blog-card-body{padding:var(--sp-5);display:flex;flex-direction:column;flex:1;}
+.blog-card-title{font-size:var(--ts-md);font-weight:700;color:var(--txt);line-height:1.4;margin-bottom:var(--sp-3);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+.blog-card-excerpt{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.65;margin-bottom:var(--sp-5);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;flex:1;}
+.blog-card-meta{font-size:var(--ts-xs);color:var(--txt-3);margin-bottom:var(--sp-4);}
+.blog-card-link{font-size:var(--ts-sm);font-weight:700;color:var(--cr);display:inline-flex;align-items:center;gap:4px;transition:gap var(--dur-fast);}
+.blog-card-link:hover{gap:8px;}
+@media(max-width:900px){.blog-grid{grid-template-columns:1fr 1fr;}.blog-preview-hd{flex-direction:column;}}
+@media(max-width:580px){.blog-grid{grid-template-columns:1fr;}}
   </style>
 </head>
 <body>
@@ -671,6 +692,67 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
             <p>Both options are available. If you have your own content, our editorial team reviews it for clarity, SEO, and outlet fit before submission. If you need writing, our in-house writers produce SEO-optimised press releases and articles as part of the Essential, Authority, and Executive bundles — and as an add-on for individual placements.</p>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Preview -->
+  <section class="blog-preview-section">
+    <div class="wrap">
+      <div class="blog-preview-hd reveal">
+        <div class="blog-preview-hd-left">
+          <h2>PR Insights &amp; Resources</h2>
+          <p>Practical guides on press release strategy, media placement, and building brand authority in Nigeria.</p>
+        </div>
+        <a href="/what-we-do/digital-pr-communication/blog/" class="btn-outline-red">View All Posts</a>
+      </div>
+      <div class="blog-grid">
+
+        <article class="blog-card reveal" style="transition-delay:.06s;">
+          <a href="/what-we-do/digital-pr-communication/blog/how-long-does-it-take-to-get-published/" aria-label="How Long Does It Take to Get Published?">
+            <div class="blog-card-img">
+              <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="var(--cr)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+              <span class="blog-card-img-label">Process Guide</span>
+            </div>
+          </a>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">14 November 2026 &nbsp;·&nbsp; 5 min read</div>
+            <a href="/what-we-do/digital-pr-communication/blog/how-long-does-it-take-to-get-published/" class="blog-card-title">How Long Does It Take to Get Published, and What Happens After You Pay?</a>
+            <p class="blog-card-excerpt">A clear walkthrough of the publishing process, typical timelines, and what we need from you at each stage.</p>
+            <a href="/what-we-do/digital-pr-communication/blog/how-long-does-it-take-to-get-published/" class="blog-card-link">Read More &rarr;</a>
+          </div>
+        </article>
+
+        <article class="blog-card reveal" style="transition-delay:.12s;">
+          <a href="/what-we-do/digital-pr-communication/blog/does-pr-help-google-ranking/" aria-label="Does PR Help Your Google Ranking?">
+            <div class="blog-card-img">
+              <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="var(--cr)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+              <span class="blog-card-img-label">SEO &amp; Visibility</span>
+            </div>
+          </a>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">8 November 2026 &nbsp;·&nbsp; 6 min read</div>
+            <a href="/what-we-do/digital-pr-communication/blog/does-pr-help-google-ranking/" class="blog-card-title">Does PR Help Your Google Ranking? What to Expect and What Not To</a>
+            <p class="blog-card-excerpt">Can press coverage improve how you show up on Google and AI search? An honest explanation of what happens and what does not.</p>
+            <a href="/what-we-do/digital-pr-communication/blog/does-pr-help-google-ranking/" class="blog-card-link">Read More &rarr;</a>
+          </div>
+        </article>
+
+        <article class="blog-card reveal" style="transition-delay:.18s;">
+          <a href="/what-we-do/digital-pr-communication/blog/how-to-get-featured-in-nigerian-news-outlets/" aria-label="How to Get Featured in Nigerian News Outlets">
+            <div class="blog-card-img">
+              <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="var(--cr)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 002-2V4a2 2 0 00-2-2H8a2 2 0 00-2 2v16a2 2 0 01-2 2zm0 0a2 2 0 01-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6z"/></svg>
+              <span class="blog-card-img-label">How-To Guide</span>
+            </div>
+          </a>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">1 November 2026 &nbsp;·&nbsp; 7 min read</div>
+            <a href="/what-we-do/digital-pr-communication/blog/how-to-get-featured-in-nigerian-news-outlets/" class="blog-card-title">How to Get Featured in Nigerian News Outlets (Step by Step)</a>
+            <p class="blog-card-excerpt">A practical step-by-step guide to getting your story or brand featured in Nigerian media, with timelines and tips from our editorial team.</p>
+            <a href="/what-we-do/digital-pr-communication/blog/how-to-get-featured-in-nigerian-news-outlets/" class="blog-card-link">Read More &rarr;</a>
+          </div>
+        </article>
+
       </div>
     </div>
   </section>
