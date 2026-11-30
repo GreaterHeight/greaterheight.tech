@@ -755,7 +755,12 @@
     .story-outcomes { margin:.6rem 0 .8rem; padding-left:1.1rem; }
     .story-outcomes li { font-size:.82rem; color:var(--txt-2); line-height:1.6; margin-bottom:.25rem; }
     .story-outcomes li::marker { color:var(--teal-glow); }
-    @media (max-width:700px) { .stories-grid { grid-template-columns:1fr; } .story-card--featured { grid-row:auto; } }
+    .story-card--wide { grid-column:span 2; flex-direction:row; }
+    .story-card--wide .story-img { width:380px; flex-shrink:0; aspect-ratio:auto; min-height:240px; }
+    .story-card--wide .story-body { padding:2rem 2rem 2rem; }
+    .story-card--wide h3 { font-size:1.25rem; }
+    @media (max-width:900px) { .story-card--wide { flex-direction:column; } .story-card--wide .story-img { width:100%; min-height:0; aspect-ratio:16/9; } }
+    @media (max-width:700px) { .stories-grid { grid-template-columns:1fr; } .story-card--featured { grid-row:auto; } .story-card--wide { grid-column:auto; } }
 
     /* ============================================================
        COOKIE BANNER
@@ -1526,8 +1531,8 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
             </div>
           </div>
 
-          <div class="story-card">
-            <div class="story-img" style="background:linear-gradient(135deg,#090C9B 0%,#3066BE 60%,#1EB496 100%);aspect-ratio:16/9;">
+          <div class="story-card story-card--wide">
+            <div class="story-img" style="background:linear-gradient(135deg,#090C9B 0%,#3066BE 60%,#1EB496 100%);">
               <img src="/assets/images/case-studies/julius-olugbade.jpg" alt="Dr. Julius Olugbade — Personal Brand &amp; Digital Authority Platform" loading="lazy" onerror="this.style.display='none'">
               <div class="story-img-overlay">
                 <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
@@ -1538,12 +1543,12 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
                 <span class="story-tag">Personal Branding</span>
                 <span class="story-tag">Digital Authority</span>
               </div>
-              <h3>Engineering a Professional Legacy into Digital Authority</h3>
-              <p>Dr. Julius Ade Olugbade had three decades of expertise across audit, risk, governance, and financial advisory. The internet barely knew he existed. We changed that.</p>
+              <h3>He Had Three Decades of Expertise. The Internet Didn't Know It.</h3>
+              <p>Dr. Julius Ade Olugbade had built one of the most multidisciplinary careers in Nigerian professional services — spanning audit, risk, governance, taxation, and executive leadership. We transformed that career into a 45-page digital authority platform, complete brand identity, and engineered LinkedIn presence.</p>
               <ul class="story-outcomes">
-                <li>45-page bespoke executive knowledge platform built from scratch</li>
-                <li>Complete professional identity system: narrative, brand, LinkedIn, SEO &amp; AI discoverability</li>
-                <li>7 service domains and 11 industry verticals structured and positioned</li>
+                <li>45-page bespoke executive knowledge platform, built from scratch</li>
+                <li>Complete identity system: narrative, visual brand, LinkedIn engineering, SEO &amp; AI discoverability</li>
+                <li>Professional subject areas — from Economic Issues to Fraud Prevention — structured as knowledge spaces</li>
               </ul>
               <a href="/case-studies/julius-olugbade/" class="story-link">Read Case Study →</a>
             </div>
