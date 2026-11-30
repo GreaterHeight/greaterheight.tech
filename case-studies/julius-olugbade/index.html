@@ -15,7 +15,7 @@
 <link rel="apple-touch-icon" href="/assets/images/logo/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -112,20 +112,46 @@ ul{list-style:none;}
 /* WRAP */
 .wrap{max-width:1200px;margin:0 auto;padding:0 var(--sp-6);}
 .wrap-narrow{max-width:800px;margin:0 auto;padding:0 var(--sp-6);}
-/* HERO */
-.case-hero{background:var(--grad-hero);padding:var(--sp-10) 0 var(--sp-9);position:relative;overflow:hidden;}
-.case-hero::before{content:'';position:absolute;top:-120px;right:-120px;width:600px;height:600px;border-radius:50%;background:rgba(255,255,255,.04);pointer-events:none;}
-.case-hero::after{content:'';position:absolute;bottom:-80px;left:-80px;width:400px;height:400px;border-radius:50%;background:rgba(30,180,150,.08);pointer-events:none;}
-.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--teal-glow);margin-bottom:var(--sp-5);position:relative;z-index:1;}
+/* HERO — SPLIT LAYOUT */
+.case-hero{background:#06082A;position:relative;overflow:hidden;}
+.case-hero::before{content:'';position:absolute;top:0;left:0;right:50%;bottom:0;background:linear-gradient(135deg,#090C9B 0%,#06082A 100%);opacity:.45;pointer-events:none;}
+.case-hero-inner{max-width:1300px;margin:0 auto;padding:var(--sp-9) var(--sp-6);display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-8);align-items:center;min-height:88vh;}
+.case-hero-text{position:relative;z-index:2;}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--teal-glow);margin-bottom:var(--sp-5);}
 .hero-eyebrow::before{content:'';display:block;width:28px;height:2px;background:var(--teal-glow);}
-.case-hero h1{font-size:clamp(2.2rem,4.5vw,3.6rem);font-weight:700;color:#fff;line-height:1.1;letter-spacing:-.02em;margin-bottom:var(--sp-5);max-width:820px;position:relative;z-index:1;}
-.case-hero h1 em{font-style:normal;color:var(--teal-glow);}
-.hero-lead{font-size:var(--ts-md);color:rgba(255,255,255,.75);line-height:1.75;max-width:640px;margin-bottom:var(--sp-7);position:relative;z-index:1;}
-.hero-stats{display:flex;gap:var(--sp-7);flex-wrap:wrap;position:relative;z-index:1;}
-.hero-stat{}
-.hero-stat-num{display:block;font-size:clamp(2rem,3.5vw,2.8rem);font-weight:700;color:#fff;line-height:1;}
+.case-hero h1{font-family:"Playfair Display",Georgia,serif;font-size:clamp(2.4rem,4vw,3.8rem);font-weight:900;color:#fff;line-height:1.08;letter-spacing:-.01em;margin-bottom:var(--sp-5);}
+.case-hero h1 em{font-style:italic;color:var(--teal-glow);}
+.hero-lead{font-size:var(--ts-md);color:rgba(255,255,255,.72);line-height:1.75;margin-bottom:var(--sp-7);}
+.hero-stats{display:flex;gap:var(--sp-6);flex-wrap:wrap;}
+.hero-stat-num{display:block;font-size:clamp(2rem,3vw,2.6rem);font-weight:700;color:#fff;line-height:1;}
 .hero-stat-num em{font-style:normal;color:var(--teal-glow);}
 .hero-stat-label{display:block;font-size:var(--ts-xs);color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:.08em;margin-top:4px;}
+/* HERO VISUAL — BROWSER FRAME */
+.case-hero-visual{position:relative;z-index:2;padding:var(--sp-5) 0;}
+.browser-frame{background:#1a1d3a;border-radius:14px;overflow:hidden;box-shadow:0 48px 120px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.07);transform:perspective(900px) rotateY(-4deg) rotateX(2deg);transition:transform .4s ease;}
+.browser-frame:hover{transform:perspective(900px) rotateY(-2deg) rotateX(1deg);}
+.browser-chrome{background:#2a2d4e;padding:10px 14px;display:flex;align-items:center;gap:6px;border-bottom:1px solid rgba(255,255,255,.06);}
+.b-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0;}
+.b-dot.red{background:#FF5F57;}.b-dot.amber{background:#FEBC2E;}.b-dot.green{background:#28C840;}
+.b-url{margin-left:10px;flex:1;background:rgba(255,255,255,.07);border-radius:6px;padding:5px 14px;font-size:11px;color:rgba(255,255,255,.45);font-family:monospace;letter-spacing:.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.browser-frame img{display:block;width:100%;height:auto;}
+/* TRUST STRIP */
+.trust-strip{background:#06082A;padding:var(--sp-6) 0;border-top:1px solid rgba(255,255,255,.06);border-bottom:1px solid rgba(255,255,255,.06);}
+.trust-strip-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:rgba(255,255,255,.35);text-align:center;margin-bottom:var(--sp-5);}
+.trust-logos{display:flex;align-items:center;justify-content:center;gap:var(--sp-6);flex-wrap:wrap;}
+.trust-logo{font-size:var(--ts-sm);font-weight:700;letter-spacing:.06em;color:rgba(255,255,255,.45);text-transform:uppercase;transition:color .2s;}
+.trust-logo:hover{color:rgba(255,255,255,.7);}
+/* SITE PREVIEW SECTION */
+.site-preview{padding:var(--sp-10) 0;background:var(--bg-alt);}
+.site-preview-inner{max-width:1100px;margin:0 auto;padding:0 var(--sp-6);}
+.site-preview-label{display:flex;align-items:center;gap:var(--sp-4);margin-bottom:var(--sp-5);}
+.site-preview-kicker{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--cr);}
+.site-preview-kicker::before{content:'';display:inline-block;width:20px;height:2px;background:var(--grad-rule);margin-right:8px;vertical-align:middle;}
+.site-preview h3{font-size:clamp(1.5rem,2.5vw,2rem);font-weight:700;color:var(--txt);margin-bottom:var(--sp-3);}
+.site-preview-desc{font-size:var(--ts-md);color:var(--txt-2);line-height:1.75;margin-bottom:var(--sp-7);max-width:680px;}
+.browser-frame-lg{background:#1a1d3a;border-radius:16px;overflow:hidden;box-shadow:0 32px 80px rgba(0,0,0,.18),0 0 0 1px rgba(0,0,0,.06);}
+.browser-chrome-lg{background:#2a2d4e;padding:12px 18px;display:flex;align-items:center;gap:6px;border-bottom:1px solid rgba(255,255,255,.06);}
+.browser-frame-lg img{display:block;width:100%;height:auto;}
 /* PROJECT FACTS */
 .facts-bar{background:#06082A;padding:var(--sp-6) 0;border-bottom:1px solid rgba(255,255,255,.08);}
 .facts-row{display:grid;grid-template-columns:repeat(5,1fr);gap:var(--sp-5);}
@@ -246,8 +272,9 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 .footer-copyright-policy a+a::before{content:"·";color:rgba(255,255,255,.18);}
 /* RESPONSIVE */
 @media(max-width:1024px){.footer-grid{grid-template-columns:1fr 1fr 1fr;}.facts-row{grid-template-columns:repeat(3,1fr);}.pillars-grid{grid-template-columns:repeat(3,1fr);}}
-@media(max-width:900px){.nav-links{display:none;}.ham-btn{display:flex;}.split{grid-template-columns:1fr;}.split.reverse{direction:ltr;}.work-grid{grid-template-columns:1fr;}.work-card--full{grid-column:auto;}.outcome-grid{grid-template-columns:1fr;}.footer-grid{grid-template-columns:1fr 1fr;}.footer-lower-inner{grid-template-columns:1fr;}.deliverables-list{grid-template-columns:1fr;}}
-@media(max-width:600px){.hero-stats{gap:var(--sp-5);}.facts-row{grid-template-columns:1fr 1fr;}.pillars-grid{grid-template-columns:1fr 1fr;}.footer-grid{grid-template-columns:1fr;}.footer-copyright-inner{flex-direction:column;text-align:center;}.palette-row{flex-direction:column;}}
+@media(max-width:1024px){.footer-grid{grid-template-columns:1fr 1fr 1fr;}.facts-row{grid-template-columns:repeat(3,1fr);}.pillars-grid{grid-template-columns:repeat(3,1fr);}.case-hero-inner{min-height:auto;padding:var(--sp-8) var(--sp-6);}}
+@media(max-width:900px){.nav-links{display:none;}.ham-btn{display:flex;}.split{grid-template-columns:1fr;}.split.reverse{direction:ltr;}.work-grid{grid-template-columns:1fr;}.work-card--full{grid-column:auto;}.outcome-grid{grid-template-columns:1fr;}.footer-grid{grid-template-columns:1fr 1fr;}.footer-lower-inner{grid-template-columns:1fr;}.deliverables-list{grid-template-columns:1fr;}.case-hero-inner{grid-template-columns:1fr;gap:var(--sp-7);}.browser-frame{transform:none;}.trust-logos{gap:var(--sp-5);}}
+@media(max-width:600px){.hero-stats{gap:var(--sp-5);}.facts-row{grid-template-columns:1fr 1fr;}.pillars-grid{grid-template-columns:1fr 1fr;}.footer-grid{grid-template-columns:1fr;}.footer-copyright-inner{flex-direction:column;text-align:center;}.palette-row{flex-direction:column;}.trust-logos{gap:var(--sp-4);}.trust-logo{font-size:var(--ts-xs);}}
 </style>
 </head>
 <body>
@@ -291,19 +318,37 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   </div>
 
   <!-- ═══════════════════════════════════════════
-       HERO
+       HERO — SPLIT LAYOUT
   ═══════════════════════════════════════════ -->
   <section class="case-hero">
-    <div class="wrap">
-      <div class="hero-eyebrow reveal">Personal Brand &amp; Digital Authority · Case Study</div>
-      <h1 class="reveal" style="transition-delay:.08s;">He Had Three Decades of Expertise.<br><em>The Internet Didn't Know It.</em></h1>
-      <p class="hero-lead reveal" style="transition-delay:.16s;">Dr. Julius Ade Olugbade had built one of the most multidisciplinary careers in Nigerian professional services — spanning audit, finance, risk, governance, and executive leadership. What he had not built was a digital presence that did it justice. That is where GreaterHeight Technologies came in.</p>
-      <div class="hero-stats reveal" style="transition-delay:.24s;">
-        <div class="hero-stat"><span class="hero-stat-num"><em>45</em></span><span class="hero-stat-label">HTML pages built</span></div>
-        <div class="hero-stat"><span class="hero-stat-num"><em>7</em></span><span class="hero-stat-label">service domains organised</span></div>
-        <div class="hero-stat"><span class="hero-stat-num"><em>11</em></span><span class="hero-stat-label">industry verticals mapped</span></div>
-        <div class="hero-stat"><span class="hero-stat-num"><em>1</em></span><span class="hero-stat-label">coherent professional identity</span></div>
+    <div class="case-hero-inner">
+
+      <!-- LEFT: NARRATIVE -->
+      <div class="case-hero-text">
+        <div class="hero-eyebrow reveal">Personal Brand &amp; Digital Authority · Case Study</div>
+        <h1 class="reveal" style="transition-delay:.08s;">He Had Three Decades of Expertise.<br><em>The Internet Didn't Know It.</em></h1>
+        <p class="hero-lead reveal" style="transition-delay:.16s;">Dr. Julius Ade Olugbade had built one of the most multidisciplinary careers in Nigerian professional services — spanning audit, finance, risk, governance, and executive leadership. What he had not built was a digital presence that did it justice. That is where GreaterHeight Technologies came in.</p>
+        <div class="hero-stats reveal" style="transition-delay:.24s;">
+          <div class="hero-stat"><span class="hero-stat-num"><em>45</em></span><span class="hero-stat-label">Pages built</span></div>
+          <div class="hero-stat"><span class="hero-stat-num"><em>7</em></span><span class="hero-stat-label">Service domains</span></div>
+          <div class="hero-stat"><span class="hero-stat-num"><em>11</em></span><span class="hero-stat-label">Industry verticals</span></div>
+          <div class="hero-stat"><span class="hero-stat-num"><em>1</em></span><span class="hero-stat-label">Unified identity</span></div>
+        </div>
       </div>
+
+      <!-- RIGHT: BROWSER FRAME -->
+      <div class="case-hero-visual reveal" style="transition-delay:.32s;">
+        <div class="browser-frame">
+          <div class="browser-chrome">
+            <span class="b-dot red"></span>
+            <span class="b-dot amber"></span>
+            <span class="b-dot green"></span>
+            <div class="b-url">juliusolugbade.com</div>
+          </div>
+          <img src="/assets/images/case-studies/julius-olugbade-site-preview.jpg" alt="JuliusOlugbade.com — the personal brand platform GreaterHeight Technologies built for Dr. Julius Ade Olugbade" loading="eager">
+        </div>
+      </div>
+
     </div>
   </section>
 
@@ -316,6 +361,22 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         <div class="fact-item"><div class="fact-label">Engagement Type</div><div class="fact-value">Personal Brand &amp; Digital Authority Platform</div></div>
         <div class="fact-item"><div class="fact-label">Industry</div><div class="fact-value">Professional Services · Finance · Advisory</div></div>
         <div class="fact-item"><div class="fact-label">Delivered by</div><div class="fact-value">GreaterHeight Technologies</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TRUST STRIP -->
+  <div class="trust-strip">
+    <div class="wrap">
+      <div class="trust-strip-label">Among the institutions and organisations that have engaged Dr. Olugbade's expertise</div>
+      <div class="trust-logos">
+        <span class="trust-logo">Dangote Group</span>
+        <span class="trust-logo">GTCO</span>
+        <span class="trust-logo">Access Holdings</span>
+        <span class="trust-logo">FirstBank</span>
+        <span class="trust-logo">PwC</span>
+        <span class="trust-logo">KPMG</span>
+        <span class="trust-logo">EY</span>
       </div>
     </div>
   </div>
@@ -333,6 +394,31 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
       <div class="pull-quote reveal" style="transition-delay:.28s;"><p>The mandate was not to inflate a career — it was to build an infrastructure through which a genuinely accomplished career could finally be understood.</p></div>
       <p class="body-p reveal" style="transition-delay:.32s;">This was the situation when Dr. Julius Ade Olugbade engaged GreaterHeight Technologies. A distinguished professional career. A digital presence that had not kept pace with it.</p>
       <p class="body-p reveal" style="transition-delay:.36s;">Our brief was not to build a website. It was to engineer a professional identity platform — one worthy of the depth it had to represent.</p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SEE THE WORK
+  ═══════════════════════════════════════════ -->
+  <section class="site-preview">
+    <div class="site-preview-inner">
+      <div class="reveal">
+        <div class="site-preview-kicker">The Deliverable</div>
+        <h3>See What We Built</h3>
+      </div>
+      <p class="site-preview-desc reveal" style="transition-delay:.08s;">The site that emerged from this engagement is not a biography dressed as a website. It is a full executive presence platform — cinematic photography, authoritative editorial content, and an information architecture that organises three decades of multidisciplinary expertise into a navigable intellectual structure.</p>
+      <div class="browser-frame-lg reveal" style="transition-delay:.16s;">
+        <div class="browser-chrome-lg">
+          <span class="b-dot red"></span>
+          <span class="b-dot amber"></span>
+          <span class="b-dot green"></span>
+          <div class="b-url" style="margin-left:10px;flex:1;background:rgba(255,255,255,.07);border-radius:6px;padding:5px 14px;font-size:11px;color:rgba(255,255,255,.45);font-family:monospace;">juliusolugbade.com</div>
+        </div>
+        <img src="/assets/images/case-studies/julius-olugbade-site-preview.jpg" alt="JuliusOlugbade.com — full preview of the personal authority platform" loading="lazy">
+      </div>
+      <p style="margin-top:var(--sp-5);font-size:var(--ts-sm);color:var(--txt-3);text-align:center;">
+        <a href="https://juliusolugbade.com" target="_blank" rel="noopener" style="color:var(--blue-strong);font-weight:700;">Visit JuliusOlugbade.com &rarr;</a>
+      </p>
     </div>
   </section>
 
