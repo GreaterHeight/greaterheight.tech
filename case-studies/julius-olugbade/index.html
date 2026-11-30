@@ -32,7 +32,7 @@
 }
 </script>
 <style>
-:root{--forest:#0D3D28;--forest-deep:#003020;--teal:#005A3C;--teal-mid:#1A7A5E;--teal-glow:#1EB496;--mint:#97EFC9;--teal-lite:#EAF5F1;--teal-pale:#F4FBF8;--cr:#8C0D0C;--cr-mid:#B41414;--cr-lite:#F5EDED;--cr-pale:#FDF6F6;--wine:#6B0F1A;--cream:#FDFAF4;--white:#FFFFFF;--gold:#C9A84C;--blue-deep:#090C9B;--blue-strong:#3066BE;--blue-powder:#B4C5E3;--grad-hero:linear-gradient(135deg,#090C9B 0%,#3066BE 45%,#005A3C 80%,#1EB496 100%);--grad-rule:linear-gradient(to right,#8C0D0C,#1EB496);--bg:#FDFAF4;--bg-alt:#F7F3EC;--bg-dark:#003020;--bg-card:#FFFFFF;--border:#E8E4DC;--txt:#2E2E2C;--txt-2:#6A6A64;--txt-3:#9A9A94;--font:"Lato",Arial,sans-serif;--r:12px;--sh-sm:0 1px 3px rgba(0,0,0,.06);--sh-md:0 4px 16px rgba(0,0,0,.08);--sh-lg:0 12px 40px rgba(0,0,0,.1);--ease-out:cubic-bezier(.16,1,.3,1);--dur-fast:220ms;--dur-med:380ms;--dur-slow:600ms;--sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-5:24px;--sp-6:32px;--sp-7:48px;--sp-8:64px;--sp-9:96px;--sp-10:128px;--ts-xs:.75rem;--ts-sm:.875rem;--ts-base:1rem;--ts-md:1.125rem;--ts-lg:1.25rem;--ts-xl:1.5rem;--ts-2xl:1.875rem;--ts-3xl:2.25rem;--ts-4xl:3rem;}
+:root{--forest:#0D3D28;--forest-deep:#003020;--teal:#005A3C;--teal-mid:#1A7A5E;--teal-glow:#1EB496;--mint:#97EFC9;--teal-lite:#EAF5F1;--teal-pale:#F4FBF8;--cr:#8C0D0C;--cr-mid:#B41414;--cr-lite:#F5EDED;--cr-pale:#FDF6F6;--wine:#6B0F1A;--cream:#FDFAF4;--white:#FFFFFF;--gold:#C9A84C;--blue-deep:#090C9B;--blue-strong:#3066BE;--blue-powder:#B4C5E3;--grad-hero:linear-gradient(135deg,#090C9B 0%,#1A1FCF 35%,#3066BE 70%,#1EB496 100%);--grad-rule:linear-gradient(to right,#8C0D0C,#1EB496);--bg:#FDFAF4;--bg-alt:#F7F3EC;--bg-dark:#06082A;--bg-card:#FFFFFF;--border:#E8E4DC;--txt:#2E2E2C;--txt-2:#6A6A64;--txt-3:#9A9A94;--font:"Lato",Arial,sans-serif;--r:12px;--sh-sm:0 1px 3px rgba(0,0,0,.06);--sh-md:0 4px 16px rgba(0,0,0,.08);--sh-lg:0 12px 40px rgba(0,0,0,.1);--ease-out:cubic-bezier(.16,1,.3,1);--dur-fast:220ms;--dur-med:380ms;--dur-slow:600ms;--sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-5:24px;--sp-6:32px;--sp-7:48px;--sp-8:64px;--sp-9:96px;--sp-10:128px;--ts-xs:.75rem;--ts-sm:.875rem;--ts-base:1rem;--ts-md:1.125rem;--ts-lg:1.25rem;--ts-xl:1.5rem;--ts-2xl:1.875rem;--ts-3xl:2.25rem;--ts-4xl:3rem;}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
 html{scroll-behavior:smooth;}
 body{font-family:var(--font);background:var(--bg);color:var(--txt);line-height:1.6;-webkit-font-smoothing:antialiased;}
@@ -127,7 +127,7 @@ ul{list-style:none;}
 .hero-stat-num em{font-style:normal;color:var(--teal-glow);}
 .hero-stat-label{display:block;font-size:var(--ts-xs);color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:.08em;margin-top:4px;}
 /* PROJECT FACTS */
-.facts-bar{background:var(--forest-deep);padding:var(--sp-6) 0;border-bottom:1px solid rgba(255,255,255,.08);}
+.facts-bar{background:#06082A;padding:var(--sp-6) 0;border-bottom:1px solid rgba(255,255,255,.08);}
 .facts-row{display:grid;grid-template-columns:repeat(5,1fr);gap:var(--sp-5);}
 .fact-item{padding:var(--sp-4) var(--sp-5);border-right:1px solid rgba(255,255,255,.08);}
 .fact-item:last-child{border-right:none;}
@@ -136,7 +136,7 @@ ul{list-style:none;}
 /* BODY SECTIONS */
 .cs-section{padding:var(--sp-10) 0;}
 .cs-section.alt{background:var(--bg-alt);}
-.cs-section.dark{background:var(--forest-deep);color:#fff;}
+.cs-section.dark{background:#06082A;color:#fff;}
 .section-kicker{display:inline-flex;align-items:center;gap:8px;font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--cr);margin-bottom:var(--sp-4);}
 .section-kicker::before{content:'';display:block;width:20px;height:2px;background:var(--grad-rule);}
 .section-kicker.lt{color:var(--teal-glow);}
@@ -166,6 +166,7 @@ ul{list-style:none;}
 .work-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-5);margin-top:var(--sp-7);}
 .work-card{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:var(--sp-6);transition:box-shadow var(--dur-fast),transform var(--dur-fast),border-color var(--dur-fast);}
 .work-card:hover{box-shadow:var(--sh-md);transform:translateY(-3px);border-color:var(--teal-glow);}
+.work-card--full{grid-column:span 2;}
 .work-card-num{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--cr);margin-bottom:var(--sp-3);}
 .work-card h3{font-size:var(--ts-lg);font-weight:700;color:var(--txt);margin-bottom:var(--sp-3);line-height:1.3;}
 .work-card p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.7;}
@@ -183,7 +184,7 @@ ul{list-style:none;}
 .deliverable-text{font-size:var(--ts-sm);color:rgba(255,255,255,.8);line-height:1.5;}
 .deliverable-text strong{color:#fff;display:block;font-weight:700;margin-bottom:2px;}
 /* OUTCOME BAND */
-.outcome-band{background:linear-gradient(135deg,var(--forest-deep) 0%,var(--teal) 100%);padding:var(--sp-10) 0;}
+.outcome-band{background:linear-gradient(135deg,#06082A 0%,#090C9B 50%,#3066BE 100%);padding:var(--sp-10) 0;}
 .outcome-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-6);margin-top:var(--sp-7);}
 .outcome-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:var(--sp-6);text-align:center;}
 .outcome-num{font-size:clamp(2rem,4vw,3.2rem);font-weight:700;color:#fff;line-height:1;margin-bottom:var(--sp-3);}
@@ -245,7 +246,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 .footer-copyright-policy a+a::before{content:"·";color:rgba(255,255,255,.18);}
 /* RESPONSIVE */
 @media(max-width:1024px){.footer-grid{grid-template-columns:1fr 1fr 1fr;}.facts-row{grid-template-columns:repeat(3,1fr);}.pillars-grid{grid-template-columns:repeat(3,1fr);}}
-@media(max-width:900px){.nav-links{display:none;}.ham-btn{display:flex;}.split{grid-template-columns:1fr;}.split.reverse{direction:ltr;}.work-grid{grid-template-columns:1fr;}.outcome-grid{grid-template-columns:1fr;}.footer-grid{grid-template-columns:1fr 1fr;}.footer-lower-inner{grid-template-columns:1fr;}.deliverables-list{grid-template-columns:1fr;}}
+@media(max-width:900px){.nav-links{display:none;}.ham-btn{display:flex;}.split{grid-template-columns:1fr;}.split.reverse{direction:ltr;}.work-grid{grid-template-columns:1fr;}.work-card--full{grid-column:auto;}.outcome-grid{grid-template-columns:1fr;}.footer-grid{grid-template-columns:1fr 1fr;}.footer-lower-inner{grid-template-columns:1fr;}.deliverables-list{grid-template-columns:1fr;}}
 @media(max-width:600px){.hero-stats{gap:var(--sp-5);}.facts-row{grid-template-columns:1fr 1fr;}.pillars-grid{grid-template-columns:1fr 1fr;}.footer-grid{grid-template-columns:1fr;}.footer-copyright-inner{flex-direction:column;text-align:center;}.palette-row{flex-direction:column;}}
 </style>
 </head>
@@ -362,20 +363,20 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   <section class="cs-section alt">
     <div class="wrap">
       <div class="section-kicker reveal">The Work</div>
-      <h2 class="reveal" style="transition-delay:.06s;">Five layers of work, one coherent outcome.</h2>
-      <p class="lead-p reveal" style="transition-delay:.12s;">What made this engagement unusual was its scope. Most clients expect a website. Dr. Olugbade received a complete professional identity system — from the words in his biography to the metadata that helps AI systems understand who he is.</p>
+      <h2 class="reveal" style="transition-delay:.06s;">Five layers of work — one per strategic dimension.</h2>
+      <p class="lead-p reveal" style="transition-delay:.12s;">What made this engagement unusual was its scope. Most clients expect a website. Dr. Olugbade received a complete professional identity system — from the words in his biography to the metadata that helps AI systems understand who he is. Each layer of work maps directly to one of the five strategic dimensions above.</p>
       <div class="work-grid">
 
         <div class="work-card reveal" style="transition-delay:.08s;">
-          <div class="work-card-num">Layer 01</div>
+          <div class="work-card-num">01 · Professional Identity</div>
           <h3>Reconstructing the Professional Narrative</h3>
-          <p>We did not simply transfer information from an existing CV. We reorganised three decades of professional history into a structured communication system — executive profile, short and extended biographies, career narrative, leadership narrative, qualifications architecture, expertise taxonomy, and professional interest map. The goal: a professional who could communicate his identity appropriately in any context, from a speaking engagement introduction to an investor profile to a journal contributor note.</p>
+          <p>We did not simply transfer information from an existing CV. We reorganised three decades of professional history into a structured communication system — executive profile, short and extended biographies, career narrative, leadership narrative, qualifications architecture, and expertise taxonomy. The goal: a professional who could communicate his identity appropriately in any context, from a speaking engagement introduction to an investor profile to a journal contributor note.</p>
         </div>
 
         <div class="work-card reveal" style="transition-delay:.14s;">
-          <div class="work-card-num">Layer 02</div>
+          <div class="work-card-num">02 · Brand Identity</div>
           <h3>Building a Visual Identity from Scratch</h3>
-          <p>We developed a bespoke colour system designed to communicate authority, intelligence, and institutional credibility — not just look professional. The palette centred on <strong>Deep Royal Blue (#090C9B)</strong> for authority and confidence, paired with Strong Blue, Powder Blue, and Warm Ivory for balance and readability. This became the foundation for typography, editorial hierarchy, spacing, image direction, buttons, and every digital touchpoint — a complete visual language, not a colour scheme.</p>
+          <p>We developed a bespoke colour system designed to communicate authority, intelligence, and institutional credibility — not just look professional. The palette centred on <strong>Deep Royal Blue (#090C9B)</strong> for authority and confidence, paired with Strong Blue, Powder Blue, and Warm Ivory for balance and readability. This became the foundation for typography, editorial hierarchy, spacing, image direction, and every digital touchpoint — a complete visual language, not a colour scheme.</p>
           <div class="palette-row" style="margin-top:var(--sp-4);">
             <div class="swatch"><div class="swatch-colour" style="background:#090C9B;"></div><div class="swatch-info"><span class="swatch-name">Deep Royal Blue</span><span class="swatch-hex">#090C9B</span></div></div>
             <div class="swatch"><div class="swatch-colour" style="background:#3066BE;"></div><div class="swatch-info"><span class="swatch-name">Strong Blue</span><span class="swatch-hex">#3066BE</span></div></div>
@@ -385,27 +386,21 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         </div>
 
         <div class="work-card reveal" style="transition-delay:.20s;">
-          <div class="work-card-num">Layer 03</div>
+          <div class="work-card-num">03 · Executive Presence</div>
           <h3>Engineering the LinkedIn Profile</h3>
           <p>We rebuilt Dr. Olugbade's LinkedIn presence as a professional authority document, not a career listing. The headline was restructured around executive positioning, core disciplines, and discoverability. The About section was written to answer the fundamental questions any senior professional contact would ask. Each career experience was rewritten using a <strong>Problem–Action–Result framework</strong> to communicate professional contribution, not just job responsibilities. We built a keyword architecture spanning audit, risk, compliance, IFRS, governance, and advisory — the terms that surface his profile in meaningful search contexts.</p>
         </div>
 
-        <div class="work-card reveal" style="transition-delay:.26s;">
-          <div class="work-card-num">Layer 04</div>
-          <h3>Building the Digital Headquarters: JuliusOlugbade.com</h3>
-          <p>The website was the centrepiece — but we rejected the idea of another online CV from the start. We designed JuliusOlugbade.com as an <strong>executive knowledge and authority platform</strong>: 45 bespoke HTML pages organised around Professional Identity, Biography, Services, Industries, Discourse (thought leadership), and Engagement. The architecture answered not just "who is this person?" but "what does he understand, what conversations can he lead, and how do I engage with him?" A résumé tells people where you have been. This tells them how you think.</p>
+        <div class="work-card work-card--full reveal" style="transition-delay:.26s;">
+          <div class="work-card-num">04 · Intellectual Authority</div>
+          <h3>Building the Knowledge Platform: JuliusOlugbade.com</h3>
+          <p>The website was the centrepiece — but we rejected the idea of another online CV from the start. We designed JuliusOlugbade.com as an <strong>executive knowledge and authority platform</strong>: bespoke pages organised around Professional Identity, Biography, Services, Industries, Discourse (thought leadership), and Engagement. We extended the site into dedicated knowledge spaces — Economic and Emerging Issues, Accounting and IFRS, Risk and Compliance, Fraud Prevention, Leadership, Research, and Global Business — each structured as a professional subject area, not just a page. The architecture answered not just "who is this person?" but "what does he understand, what conversations can he lead, and how do I engage with him?" A résumé tells people where you have been. A <strong>knowledge platform</strong> tells them how you think.</p>
         </div>
 
-        <div class="work-card reveal" style="transition-delay:.32s;">
-          <div class="work-card-num">Layer 05</div>
-          <h3>Making It Discoverable — by Humans and AI</h3>
-          <p>A sophisticated digital identity must work beyond its appearance. We integrated page-specific SEO metadata, canonical URLs, social-sharing tags, structured data and semantic HTML, sitemap and robots configuration, and accessibility considerations. We also implemented dedicated AI-search knowledge files — <strong>llms.txt and llms-full.txt</strong> — structured to ensure the platform communicates with AI retrieval systems. When someone asks an AI assistant about Dr. Olugbade, the answer draws from a structured source, not a scattered internet trail.</p>
-        </div>
-
-        <div class="work-card reveal" style="transition-delay:.38s;">
-          <div class="work-card-num">Layer 06</div>
-          <h3>Extending the Platform into Intellectual Territory</h3>
-          <p>Perhaps the most distinctive decision: we extended the website beyond professional history into a knowledge and discourse architecture. Subject areas — from Economic and Emerging Issues to Fraud Prevention to Global Business — were structured as dedicated professional knowledge spaces. Research, publications, training, and academic contributions received dedicated environments. The thinking: a résumé communicates where you have been. A <strong>knowledge platform</strong> gives visitors a reason to understand how you think, what you have studied, and what professional conversations you are qualified to lead.</p>
+        <div class="work-card work-card--full reveal" style="transition-delay:.32s;">
+          <div class="work-card-num">05 · Digital Discoverability</div>
+          <h3>Making It Findable — by Humans and by AI</h3>
+          <p>A sophisticated digital identity must work beyond its appearance. We integrated page-specific SEO metadata, canonical URLs, social-sharing tags, structured data and semantic HTML, sitemap and robots configuration, and accessibility considerations throughout the platform. We also implemented dedicated AI-search knowledge files — <strong>llms.txt and llms-full.txt</strong> — structured to ensure the platform communicates with AI retrieval systems. When someone asks an AI assistant about Dr. Olugbade, the answer draws from a structured source, not a scattered internet trail.</p>
         </div>
 
       </div>
