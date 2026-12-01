@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Our Values | GreaterHeight Technologies</title>
-  <meta name="description" content="The values that govern how GreaterHeight Technologies works — not aspirations pinned to a wall, but the behavioural commitments that shape every decision, every delivery, and every client relationship.">
+  <meta name="description" content="GreaterHeight's six core values — eSMIRT: Excellence, Service, Mentoring, Innovation, Respect, and Transformational Leadership. Not aspirations pinned to a wall, but the behavioural commitments that govern every decision, delivery, and client relationship.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://greaterheight.tech/who-we-are/our-values/">
 
@@ -439,6 +439,53 @@
       border-radius: 100px; font-size: var(--ts-xs); font-weight: 700;
       background: var(--teal-pale); color: var(--teal); border: 1px solid var(--teal-lite);
     }
+
+    /* ============================================================
+       VALUE DAILY PRACTICES — "On a Daily Basis" section
+    ============================================================ */
+    .value-daily {
+      margin-top: var(--sp-6); padding-top: var(--sp-5);
+      border-top: 1px solid var(--border);
+    }
+    .value-daily-label {
+      font-size: var(--ts-xs); font-weight: 700; letter-spacing: .09em;
+      text-transform: uppercase; color: var(--txt-3); margin-bottom: var(--sp-3);
+      display: flex; align-items: center; gap: 8px;
+    }
+    .value-daily-label::before {
+      content: ''; display: block; width: 16px; height: 2px; background: var(--grad-rule);
+    }
+    .value-daily-list {
+      list-style: none; display: flex; flex-direction: column; gap: var(--sp-2);
+      padding: 0; margin: 0;
+    }
+    .value-daily-list li {
+      display: flex; gap: var(--sp-3); align-items: flex-start;
+      font-size: var(--ts-sm); color: var(--txt-2); line-height: 1.65;
+    }
+    .value-daily-list li::before {
+      content: ''; flex-shrink: 0; width: 6px; height: 6px;
+      border-radius: 50%; background: var(--cr); margin-top: .45em;
+    }
+    .value-row:nth-child(2) .value-daily-list li::before { background: var(--teal); }
+    .value-row:nth-child(3) .value-daily-list li::before { background: var(--teal); }
+    .value-row:nth-child(4) .value-daily-list li::before { background: var(--wine); }
+    .value-row:nth-child(5) .value-daily-list li::before { background: var(--forest); }
+    .value-row:nth-child(6) .value-daily-list li::before { background: var(--gold); }
+    .value-daily-list li strong { color: var(--txt); font-weight: 700; }
+
+    /* eSMIRT acronym block — used in values-intro */
+    .esmirt-block {
+      margin-top: var(--sp-6); display: flex; flex-direction: column; gap: var(--sp-2);
+      padding: var(--sp-5); background: var(--bg-alt);
+      border-radius: 10px; border: 1px solid var(--border);
+    }
+    .esmirt-row { display: flex; align-items: center; gap: var(--sp-3); }
+    .esmirt-letter {
+      font-size: 1.5rem; font-weight: 800; color: var(--cr);
+      line-height: 1; min-width: 28px; letter-spacing: -.02em;
+    }
+    .esmirt-word { font-size: var(--ts-sm); font-weight: 600; color: var(--txt); }
 
     /* ============================================================
        CONTRAST — what values are not
@@ -1118,17 +1165,25 @@
     <div class="values-intro reveal">
       <div class="values-intro-inner">
         <div class="values-intro-left">
-          <h2>What makes a value <em>real?</em></h2>
+          <h2>Six commitments. <em>One standard.</em></h2>
+          <div class="esmirt-block" aria-label="eSMIRT values acronym">
+            <div class="esmirt-row"><span class="esmirt-letter">E</span><span class="esmirt-word">xcellence</span></div>
+            <div class="esmirt-row"><span class="esmirt-letter">S</span><span class="esmirt-word">ervice</span></div>
+            <div class="esmirt-row"><span class="esmirt-letter">M</span><span class="esmirt-word">entoring</span></div>
+            <div class="esmirt-row"><span class="esmirt-letter">I</span><span class="esmirt-word">nnovation</span></div>
+            <div class="esmirt-row"><span class="esmirt-letter">R</span><span class="esmirt-word">espect</span></div>
+            <div class="esmirt-row"><span class="esmirt-letter">T</span><span class="esmirt-word">ransformational Leadership</span></div>
+          </div>
         </div>
         <div class="values-intro-right">
           <p>
-            A value becomes real the moment it costs something. Any organisation can list words like "integrity" or "excellence" on a website. The question is: <strong>what happens when holding to that value is inconvenient?</strong> When the client is wrong, but pushing back risks the relationship? When the honest technical recommendation is the more expensive one — for the client? When a deadline can only be met by cutting corners on documentation, testing, or code quality?
+            In an enterprise characterised by individual and cultural diversity, a shared system of values is not a formality — it is the operating architecture. At GreaterHeight, we have named ours <strong>eSMIRT</strong>: six commitments that govern how we work, how we treat the people we work with, and how we measure the quality of what we produce.
           </p>
           <p>
-            The values below are the ones GreaterHeight has genuinely paid for over fifteen years of practice. They cost us in the short term. They compound in the long term. They are the reason clients return for second and third engagements, recommend us without being asked, and trust us with work that matters.
+            A value becomes real the moment it costs something. Any organisation can list words like "integrity" or "excellence" on a website. The question is: <strong>what happens when holding to that value is inconvenient?</strong> When the client is wrong, but pushing back risks the relationship? When the honest recommendation is the more expensive one — for the client? When a deadline can only be met by cutting corners?
           </p>
           <p>
-            We describe each value, say what it demands in practice, and name the behaviour it produces — because a value without a behavioural signature is a hope, not a standard.
+            The values below are the ones GreaterHeight has genuinely paid for over fifteen years of practice. They cost us in the short term. They compound in the long term. For each value, we describe what it means, what it demands in daily practice, and the behaviour it produces — because a value without a behavioural signature is a hope, not a standard.
           </p>
         </div>
       </div>
@@ -1136,7 +1191,7 @@
 
     <!-- MAIN VALUES LIST -->
     <section aria-labelledby="values-heading">
-      <h2 id="values-heading" class="sr-only">Our Six Core Values</h2>
+      <h2 id="values-heading" class="sr-only">Our Six eSMIRT Core Values</h2>
       <style>.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;}
 /* ============================================================
    CANONICAL NAV & MEGA MENU (injected for nav consistency)
@@ -1263,164 +1318,169 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
     </style>
       <div class="values-list" role="list">
 
-        <!-- VALUE 01 — RELIABILITY -->
+        <!-- VALUE 01 — EXCELLENCE -->
         <article class="value-row reveal" role="listitem" aria-labelledby="value-title-1">
           <div class="value-side">
             <p class="value-num" aria-hidden="true">01</p>
-            <h3 class="value-name" id="value-title-1">Reliability</h3>
-            <p class="value-tagline">We do what we say we will do, by when we said we would do it.</p>
+            <h3 class="value-name" id="value-title-1">Excellence</h3>
+            <p class="value-tagline">We perform better than our competitors — not just in results, but in how we show up.</p>
           </div>
           <div class="value-body">
-            <h3>The discipline of keeping commitments</h3>
+            <h3>The highest operating standard across everything we do</h3>
             <p>
-              Reliability is the base layer. Without it, every other value is theoretical. It means that when GreaterHeight gives a timeline, that timeline is built from honest capacity planning — not from what the client wants to hear. It means that when a delivery date slips, we say so early enough for the client to adjust, not the day before.
+              We daily leverage our competencies — our abilities and capabilities — to do the best we can and maintain the highest operating standards across people, processes, environment, appearance, infrastructure, suppliers, financial matters, customers, compliance, and risk metrics. We shall perform better than our competitors.
             </p>
             <p>
-              In practice, reliability means we do not overpromise scope to win a project. We do not make verbal commitments we have not calculated. We maintain <strong>transparent progress reporting</strong> so the client never has to chase us for a status update. And when something goes wrong — as it sometimes will in any complex technical engagement — we surface the problem promptly and with a recovery plan, not an excuse.
+              Excellence is not a project output. It is a posture — the standard applied to <strong>every interaction, every decision, and every deliverable,</strong> whether the client is watching or not. The question we ask is not "is this good enough?" but "is this the best we are capable of?" When those two answers diverge, we close the gap.
             </p>
-            <p>
-              Fifteen years of repeat clients is the compound interest of reliability. Trust is built in small moments: the report delivered on time, the call returned, the milestone hit. It erodes in small moments too.
-            </p>
-            <div class="value-markers" aria-label="Behavioural signatures">
-              <span class="value-marker">Honest scope estimates</span>
-              <span class="value-marker">Early risk disclosure</span>
-              <span class="value-marker">Proactive status updates</span>
-              <span class="value-marker">Milestone accountability</span>
+            <div class="value-daily">
+              <p class="value-daily-label">On a Daily Basis, We Demonstrate Excellence By</p>
+              <ul class="value-daily-list">
+                <li>Taking individual responsibility for the quality and outcome of our work, without waiting to be held accountable</li>
+                <li>Continuously improving our own performance — reviewing what we did, identifying the gap, and doing better next time</li>
+                <li>Encouraging a culture of continuous improvement in every team we are part of, not just in our own lane</li>
+                <li>Doing what we decided — following through on commitments, however inconvenient</li>
+                <li>Setting clear objectives and providing honest feedback so that the standard is never ambiguous</li>
+              </ul>
             </div>
           </div>
         </article>
 
-        <!-- VALUE 02 — TECHNICAL DEPTH -->
+        <!-- VALUE 02 — SERVICE -->
         <article class="value-row reveal" role="listitem" aria-labelledby="value-title-2">
           <div class="value-side">
             <p class="value-num" aria-hidden="true">02</p>
-            <h3 class="value-name" id="value-title-2">Technical Depth</h3>
-            <p class="value-tagline">We build things properly, or we explain why the alternative is better.</p>
+            <h3 class="value-name" id="value-title-2">Service</h3>
+            <p class="value-tagline">We use all our available resources to help clients maintain a competitive edge and become successful.</p>
           </div>
           <div class="value-body">
-            <h3>Knowing enough to know what matters</h3>
+            <h3>Stewardship over mere delivery</h3>
             <p>
-              There is a version of a software project where the output looks finished but the foundations are weak — shortcuts taken, edge cases ignored, security overlooked, documentation absent. That version passes the demo. It fails at scale. It accrues technical debt that will cost far more to fix than the time saved cutting corners.
+              As stewards, we use all our available resources to consult for individuals, businesses, and organisations to help them maintain a competitive edge and become successful, thereby making the earth a better place. The solution provider of first choice — with the customer at the centre of every decision we make.
             </p>
             <p>
-              GreaterHeight's commitment to technical depth means we build things <strong>the right way for the context</strong> — which is not always the most sophisticated way, but is always the most sustainable one. Our engineers are expected to understand why an architecture decision was made, not just to implement it. Our code reviews focus on correctness and maintainability, not just style. Our documentation is written for the developers who will inherit the system, not for the record.
+              Service means we are invested in the client's success, not just the success of the project. A vendor delivers what was ordered. A partner thinks about whether what was ordered is <strong>actually what is needed.</strong> We read briefs critically, challenge assumptions when evidence warrants it, and track client outcomes beyond delivery — because we are invested in the result, not just the invoice.
             </p>
-            <p>
-              We invest in continuous learning because technology moves fast, and a firm that stopped learning in 2020 is giving 2020 advice in a 2026 market. Technical depth is a commitment to staying current, staying curious, and staying honest when we have reached the edge of our expertise.
-            </p>
-            <div class="value-markers" aria-label="Behavioural signatures">
-              <span class="value-marker">Proper architecture decisions</span>
-              <span class="value-marker">Honest expertise limits</span>
-              <span class="value-marker">Continuous learning culture</span>
-              <span class="value-marker">Sustainable code quality</span>
+            <div class="value-daily">
+              <p class="value-daily-label">On a Daily Basis, We Demonstrate Service By</p>
+              <ul class="value-daily-list">
+                <li>Researching and understanding our selected markets well enough to give advice that is calibrated to the client's real competitive environment</li>
+                <li>Working with customers to build long-term partnerships — not transactional engagements that end at delivery</li>
+                <li>Understanding the impact on customers of every business decision we make, not just the operational impact on us</li>
+                <li>Providing class-leading solutions that are built to serve, not to impress</li>
+              </ul>
             </div>
           </div>
         </article>
 
-        <!-- VALUE 03 — CLIENT PARTNERSHIP -->
+        <!-- VALUE 03 — MENTORING -->
         <article class="value-row reveal" role="listitem" aria-labelledby="value-title-3">
           <div class="value-side">
             <p class="value-num" aria-hidden="true">03</p>
-            <h3 class="value-name" id="value-title-3">Client Partnership</h3>
-            <p class="value-tagline">We are invested in their success, not just the success of the project.</p>
+            <h3 class="value-name" id="value-title-3">Mentoring</h3>
+            <p class="value-tagline">We teach, advise, counsel, and disciple — building deep understanding, not just competence.</p>
           </div>
           <div class="value-body">
-            <h3>The difference between a vendor and a partner</h3>
+            <h3>Growing people, not just solving problems</h3>
             <p>
-              A vendor delivers what was ordered. A partner thinks about whether what was ordered is actually what is needed. The distinction matters most when the client has made a decision that, in our professional judgement, is not the right one. A vendor executes. A partner says so — clearly, with reasoning, and with an alternative recommendation.
+              We teach, advise, counsel, and disciple people by instructing, explaining, demonstrating, and inspiring them to have a deep understanding of subject matter. This applies within our teams, with our clients, and in every professional relationship we carry.
             </p>
             <p>
-              Client partnership means we read the brief critically. We ask questions before we start building. We challenge assumptions when the evidence warrants it. And when the client's vision and the technical reality are in conflict, we broker that conversation <strong>early enough to matter.</strong>
+              Mentoring is built into how we work, not bolted on as a programme. It means we <strong>explain our reasoning</strong> rather than just announcing decisions, and we share knowledge freely rather than holding it as leverage. The measure of good mentoring is not whether the person can follow instructions — it is whether they understand well enough to teach someone else.
             </p>
-            <p>
-              It also means we celebrate their wins as our wins. When a platform we built contributes to a client's business growth, that outcome is not just their achievement — it is evidence that the partnership delivered on its promise. We track client outcomes beyond delivery because we are invested in the result, not just the invoice.
-            </p>
-            <div class="value-markers" aria-label="Behavioural signatures">
-              <span class="value-marker">Critical brief reading</span>
-              <span class="value-marker">Honest recommendations</span>
-              <span class="value-marker">Post-delivery interest</span>
-              <span class="value-marker">Outcome tracking</span>
+            <div class="value-daily">
+              <p class="value-daily-label">On a Daily Basis, We Demonstrate Mentoring By</p>
+              <ul class="value-daily-list">
+                <li>Investing deliberately in the growth of people around us — allocating time for it, not treating it as a margin activity</li>
+                <li>Explaining the reasoning behind decisions and approaches, not just the conclusion, so understanding is transferred not just instructions</li>
+                <li>Sharing knowledge openly — writing things down, speaking in team sessions, and refusing to hoard expertise as professional protection</li>
+                <li>Identifying and nurturing emerging talent, naming it clearly and creating the conditions for it to develop</li>
+                <li>Demonstrating the standards we expect — leading by visible example, not by directive</li>
+              </ul>
             </div>
           </div>
         </article>
 
-        <!-- VALUE 04 — CONTEXTUAL INTELLIGENCE -->
+        <!-- VALUE 04 — INNOVATION -->
         <article class="value-row reveal" role="listitem" aria-labelledby="value-title-4">
           <div class="value-side">
             <p class="value-num" aria-hidden="true">04</p>
-            <h3 class="value-name" id="value-title-4">Contextual Intelligence</h3>
-            <p class="value-tagline">The best solution is the one that works in the environment it will actually live in.</p>
+            <h3 class="value-name" id="value-title-4">Innovation</h3>
+            <p class="value-tagline">We think differently and apply creative thinking to everything we do.</p>
           </div>
           <div class="value-body">
-            <h3>Building for the real world, not the ideal one</h3>
+            <h3>An innovative culture, not just innovative products</h3>
             <p>
-              Technology does not operate in a vacuum. A data pipeline designed for reliable high-speed internet may perform poorly in a market where connectivity is intermittent. A mobile application built for the latest flagship hardware may be unusable on the mid-range devices that dominate a particular market. An enterprise platform optimised for a team of fifty engineers may be unmaintainable for a team of five.
+              We promote an innovative culture and attitude. We think differently and strive to apply innovative thinking and creativity to everything we do — not only to new products, but to processes, to client relationships, to how we structure teams, and to how we solve problems that have been solved before in ways that no longer serve.
             </p>
             <p>
-              Contextual intelligence means we invest time in understanding the <strong>actual operating environment</strong> before we design a solution. That includes the technical context — infrastructure, connectivity, device profiles, team capacity — and the business context: the regulatory environment, the competitive landscape, the timeline pressures, the risk appetite.
+              Innovation is a posture of <strong>productive dissatisfaction.</strong> It begins with the question "why?" — not to challenge for the sake of it, but to ensure that the status quo has earned its place. When a better path exists, we find it. When one does not exist yet, we build it.
             </p>
-            <p>
-              This is particularly important for African markets, where the gap between imported technology assumptions and local operating reality is often significant. Solutions designed for Silicon Valley conditions do not automatically translate to Lagos, Nairobi, or Accra. Building for context is not a limitation — it is precision engineering applied to the right problem.
-            </p>
-            <div class="value-markers" aria-label="Behavioural signatures">
-              <span class="value-marker">Environment-first design</span>
-              <span class="value-marker">Local market awareness</span>
-              <span class="value-marker">Constraint-aware architecture</span>
-              <span class="value-marker">Regulatory literacy</span>
+            <div class="value-daily">
+              <p class="value-daily-label">On a Daily Basis, We Demonstrate Innovation By</p>
+              <ul class="value-daily-list">
+                <li>Developing innovative solutions to client problems rather than defaulting to what has worked before</li>
+                <li>Differentiating through creative development — building things that reflect thought, not just execution</li>
+                <li>Being proactive in change, anticipating what will need to shift before it becomes a crisis</li>
+                <li>Sharing knowledge through teamwork, so that good ideas compound across the organisation rather than staying in a single mind</li>
+                <li>Continuously asking "why?" — of processes, decisions, tools, and assumptions that have gone unquestioned</li>
+              </ul>
             </div>
           </div>
         </article>
 
-        <!-- VALUE 05 — KNOWLEDGE TRANSFER -->
+        <!-- VALUE 05 — RESPECT -->
         <article class="value-row reveal" role="listitem" aria-labelledby="value-title-5">
           <div class="value-side">
             <p class="value-num" aria-hidden="true">05</p>
-            <h3 class="value-name" id="value-title-5">Knowledge Transfer</h3>
-            <p class="value-tagline">A client who cannot run what we built has not been well served.</p>
+            <h3 class="value-name" id="value-title-5">Respect</h3>
+            <p class="value-tagline">We value the difference in everyone and treat them with dignity and courtesy.</p>
           </div>
           <div class="value-body">
-            <h3>Building capability, not dependency</h3>
+            <h3>Responsibility — to each other, to our clients, to our world</h3>
             <p>
-              The easiest business model in technology consulting is to make yourself indispensable by making the client dependent on you. Opaque systems. Undocumented decisions. Code only your team understands. The client cannot leave because they cannot function without you. Revenue is reliable. The relationship is captive.
+              We value the difference — belief, culture, and thought pattern — in everyone we work with and treat them with dignity and courtesy. Respect is not a soft value. It is structural. It governs how meetings are run, how feedback is given, how disagreements are resolved, and how we show up for one another when the work is hard.
             </p>
             <p>
-              GreaterHeight rejects this model entirely. Our goal is a client who, at the end of an engagement, <strong>owns what we built</strong> — who can operate it, extend it, hand it to another team if needed, and explain to their own stakeholders how it works and why it was built the way it was. That requires documentation that is written for the people who will use it, not the people who wrote the system. It requires structured handover processes. It requires training where training is needed.
+              Respect also means <strong>personal accountability.</strong> We take responsibility for what we commit to. We perform our duties with integrity, even when no one is checking. We express opinions with courage, not with volume — and we listen to the opinions of others with the same seriousness we expect when we speak.
             </p>
-            <p>
-              The paradox is that clients who trust you enough to become capable choose to keep working with you by preference, not necessity. The client relationships we are most proud of are the ones where the client could leave — and stays because the work is good.
-            </p>
-            <div class="value-markers" aria-label="Behavioural signatures">
-              <span class="value-marker">Thorough documentation</span>
-              <span class="value-marker">Structured handover</span>
-              <span class="value-marker">Client team training</span>
-              <span class="value-marker">Transparent architecture</span>
+            <div class="value-daily">
+              <p class="value-daily-label">On a Daily Basis, We Demonstrate Respect By</p>
+              <ul class="value-daily-list">
+                <li>Respecting culture, context, and the rules of the environments we operate in — ours and our clients'</li>
+                <li>Communicating openly: clearly, honestly, and in ways that the other person can actually hear</li>
+                <li>Expressing opinions with courage — saying difficult things when they need to be said, and saying them with care</li>
+                <li>Taking personal responsibility for our commitments, without deflection or excuse</li>
+                <li>Performing our duties with integrity — the same standard whether observed or unobserved</li>
+              </ul>
             </div>
           </div>
         </article>
 
-        <!-- VALUE 06 — AFRICAN EXCELLENCE -->
+        <!-- VALUE 06 — TRANSFORMATIONAL LEADERSHIP -->
         <article class="value-row reveal" role="listitem" aria-labelledby="value-title-6">
           <div class="value-side">
             <p class="value-num" aria-hidden="true">06</p>
-            <h3 class="value-name" id="value-title-6">African Excellence</h3>
-            <p class="value-tagline">Every engagement is a statement about what African technology firms are capable of.</p>
+            <h3 class="value-name" id="value-title-6">Transformational Leadership</h3>
+            <p class="value-tagline">We make our actions inspiring — to dream more, learn more, do more, become more.</p>
           </div>
           <div class="value-body">
-            <h3>The standard we carry on behalf of a continent</h3>
+            <h3>Leadership that changes what people believe is possible</h3>
             <p>
-              GreaterHeight was founded in Lagos. It will always be an African firm, regardless of where its offices expand. That origin is not a qualifier — it is a source of obligation. When we deliver work that is rigorous, well-documented, on time, and technically excellent, we are not only serving a client. We are <strong>building a case</strong> for the credibility of African technology in global markets.
+              We always make our actions inspiring to others to dream more, learn more, do more, and then to become more. Transformational leadership is not a title or a position — it is a standard of influence. It asks: does the way I lead this project, this conversation, or this person leave them more capable than before?
             </p>
             <p>
-              This is not a burden we carry reluctantly. It is a standard we set for ourselves because we believe African technology firms are capable of competing with the best in the world — and we intend to prove it repeatedly, one engagement at a time. We do not accept lower standards because others might expect them. We set the highest standard we know how to set, and we hold ourselves to it.
+              Fifteen years of delivering technology for African organisations has taught us that the most lasting impact is not the system we build — it is the <strong>confidence and capacity</strong> we leave behind. We lead not by carrying people, but by expanding what they carry themselves.
             </p>
-            <p>
-              African excellence also means telling African stories in technology — building solutions to African problems with an understanding of African contexts that no offshore firm can replicate. That knowledge is a competitive advantage and a responsibility.
-            </p>
-            <div class="value-markers" aria-label="Behavioural signatures">
-              <span class="value-marker">Global standard, local context</span>
-              <span class="value-marker">African market expertise</span>
-              <span class="value-marker">Sector credibility building</span>
-              <span class="value-marker">Representation through quality</span>
+            <div class="value-daily">
+              <p class="value-daily-label">On a Daily Basis, We Demonstrate Transformational Leadership By</p>
+              <ul class="value-daily-list">
+                <li><strong>Intellectual Stimulation</strong> — challenging people to think beyond the obvious, question assumptions, and discover better paths</li>
+                <li><strong>Individualised Consideration</strong> — paying attention to each person's development needs and responding to the individual, not just the role</li>
+                <li><strong>Inspirational Motivation</strong> — articulating a vision that connects daily work to something larger than the immediate task</li>
+                <li><strong>Idealised Influence</strong> — modelling the behaviours and standards we expect, so leadership is visible not theoretical</li>
+                <li><strong>Perseverance Through Conflict</strong> — staying steady under pressure, finding the path through difficulty, and emerging with the relationship and the work intact</li>
+              </ul>
             </div>
           </div>
         </article>
@@ -1447,31 +1507,31 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
                 <div class="contrast-icon" aria-hidden="true">
                   <svg viewBox="0 0 12 12" fill="none" stroke-width="2" stroke-linecap="round"><line x1="2" y1="2" x2="10" y2="10"/><line x1="10" y1="2" x2="2" y2="10"/></svg>
                 </div>
-                <p>Telling a client their timeline is achievable when the capacity plan says it is not, because the alternative is an uncomfortable conversation.</p>
+                <p>Measuring excellence by what the market accepts rather than by what we know is possible — letting the competitor's floor become our ceiling.</p>
               </div>
               <div class="contrast-item">
                 <div class="contrast-icon" aria-hidden="true">
                   <svg viewBox="0 0 12 12" fill="none" stroke-width="2" stroke-linecap="round"><line x1="2" y1="2" x2="10" y2="10"/><line x1="10" y1="2" x2="2" y2="10"/></svg>
                 </div>
-                <p>Recommending a technology because it is fashionable or profitable for us, when a simpler solution would serve the client better.</p>
+                <p>Working for clients rather than with them — treating each engagement as a transaction to be completed rather than a commitment to their long-term success.</p>
               </div>
               <div class="contrast-item">
                 <div class="contrast-icon" aria-hidden="true">
                   <svg viewBox="0 0 12 12" fill="none" stroke-width="2" stroke-linecap="round"><line x1="2" y1="2" x2="10" y2="10"/><line x1="10" y1="2" x2="2" y2="10"/></svg>
                 </div>
-                <p>Delivering a system that only our team understands, to protect future revenue through client dependency.</p>
+                <p>Keeping expertise proprietary within our team rather than building the capacity of those we work alongside — hoarding knowledge as protection.</p>
               </div>
               <div class="contrast-item">
                 <div class="contrast-icon" aria-hidden="true">
                   <svg viewBox="0 0 12 12" fill="none" stroke-width="2" stroke-linecap="round"><line x1="2" y1="2" x2="10" y2="10"/><line x1="10" y1="2" x2="2" y2="10"/></svg>
                 </div>
-                <p>Applying a solution designed for a different market to an African context without adapting it to what will actually work here.</p>
+                <p>Defaulting to what has always been done rather than asking why — mistaking familiarity for correctness and comfort for quality.</p>
               </div>
               <div class="contrast-item">
                 <div class="contrast-icon" aria-hidden="true">
                   <svg viewBox="0 0 12 12" fill="none" stroke-width="2" stroke-linecap="round"><line x1="2" y1="2" x2="10" y2="10"/><line x1="10" y1="2" x2="2" y2="10"/></svg>
                 </div>
-                <p>Waiting until a project is in trouble to tell the client, because early disclosure feels like admitting failure.</p>
+                <p>Tolerating disrespect — of people, of time, of difference — when speaking up would be uncomfortable. Silence is not neutrality; it is consent.</p>
               </div>
             </div>
           </div>
@@ -1482,31 +1542,31 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
                 <div class="contrast-icon" aria-hidden="true">
                   <svg viewBox="0 0 12 12" fill="none" stroke-width="2" stroke-linecap="round"><polyline points="1.5 6.5 4.5 9.5 10.5 2.5"/></svg>
                 </div>
-                <p><strong>Honest timeline conversations at scoping</strong> — grounded in actual capacity, with enough buffer to absorb reality, and communicated clearly before the work begins.</p>
+                <p><strong>Excellence measured by our own highest standard</strong> — applied consistently across people, processes, and every deliverable, whether the client is watching or not.</p>
               </div>
               <div class="contrast-item">
                 <div class="contrast-icon" aria-hidden="true">
                   <svg viewBox="0 0 12 12" fill="none" stroke-width="2" stroke-linecap="round"><polyline points="1.5 6.5 4.5 9.5 10.5 2.5"/></svg>
                 </div>
-                <p><strong>Technology recommendations based on the client's situation</strong> — including the recommendation to use less technology, or to wait, or to solve the problem a different way.</p>
+                <p><strong>Service that takes the long view</strong> — understanding a client's market, constraints, and goals well enough to act as an invested partner rather than a contracted executor.</p>
               </div>
               <div class="contrast-item">
                 <div class="contrast-icon" aria-hidden="true">
                   <svg viewBox="0 0 12 12" fill="none" stroke-width="2" stroke-linecap="round"><polyline points="1.5 6.5 4.5 9.5 10.5 2.5"/></svg>
                 </div>
-                <p><strong>Handovers designed for the client team</strong> — documentation that a new engineer can follow, training sessions that build genuine competence, and code that is readable by design.</p>
+                <p><strong>Mentoring built into how we work</strong> — explaining reasoning, sharing knowledge freely, and investing in the growth of the people around us as an operational habit.</p>
               </div>
               <div class="contrast-item">
                 <div class="contrast-icon" aria-hidden="true">
                   <svg viewBox="0 0 12 12" fill="none" stroke-width="2" stroke-linecap="round"><polyline points="1.5 6.5 4.5 9.5 10.5 2.5"/></svg>
                 </div>
-                <p><strong>Solutions calibrated to the actual operating environment</strong> — accounting for infrastructure constraints, team maturity, connectivity, and regulatory context before a line of code is written.</p>
+                <p><strong>Innovation applied to problems, not just products</strong> — continuously questioning, experimenting, and building solutions that did not exist before we looked carefully at the problem.</p>
               </div>
               <div class="contrast-item">
                 <div class="contrast-icon" aria-hidden="true">
                   <svg viewBox="0 0 12 12" fill="none" stroke-width="2" stroke-linecap="round"><polyline points="1.5 6.5 4.5 9.5 10.5 2.5"/></svg>
                 </div>
-                <p><strong>Early disclosure of risks and blockers</strong> — with a proposed path forward already drafted, so the conversation is about choosing an option rather than absorbing a shock.</p>
+                <p><strong>Respect as a practice</strong> — expressed in how we communicate, how we listen, how we receive disagreement, and how we show up for one another when the work is hard.</p>
               </div>
             </div>
           </div>
@@ -1528,39 +1588,39 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
         <div class="practice-grid">
           <div class="practice-card reveal">
             <p class="practice-scenario">Scenario</p>
-            <h3 class="practice-title">A discovery engagement reveals that the brief is based on a flawed assumption</h3>
-            <p class="practice-desc">We say so — in writing, with our reasoning, and with a recommended redirect. The client may not want to hear it. We would rather have that conversation at discovery than at delivery.</p>
-            <p class="practice-value-tag">Client Partnership · Reliability</p>
+            <h3 class="practice-title">A team member produces work that meets the minimum requirement but not the GreaterHeight standard</h3>
+            <p class="practice-desc">We name it clearly and without harshness — explaining what the gap is, what the standard requires, and offering what is needed to close it. Excellence is non-negotiable; the route to it is a conversation.</p>
+            <p class="practice-value-tag">Excellence · Mentoring</p>
           </div>
           <div class="practice-card reveal">
             <p class="practice-scenario">Scenario</p>
-            <h3 class="practice-title">A client requests a technology stack that is not the right fit for their team's capability</h3>
-            <p class="practice-desc">We recommend the stack their team can actually own and operate — and explain the cost, in time and money, of maintaining a system built on technology they cannot support internally.</p>
-            <p class="practice-value-tag">Technical Depth · Knowledge Transfer</p>
+            <h3 class="practice-title">A client asks for a solution, but their real problem lies elsewhere</h3>
+            <p class="practice-desc">We say so — in writing, with our reasoning, and with a recommended redirect. We would rather have that conversation at discovery than deliver the wrong answer well. Service means caring about outcomes, not just outputs.</p>
+            <p class="practice-value-tag">Service · Excellence</p>
           </div>
           <div class="practice-card reveal">
             <p class="practice-scenario">Scenario</p>
-            <h3 class="practice-title">An external dependency delays a milestone and the client has not been told</h3>
-            <p class="practice-desc">We notify the client the day we identify the risk — not the day the milestone is missed. We bring a revised schedule and a mitigation plan to that conversation, not just a problem.</p>
-            <p class="practice-value-tag">Reliability · Client Partnership</p>
+            <h3 class="practice-title">A junior engineer is uncertain about an architectural decision and says nothing</h3>
+            <p class="practice-desc">We create the conditions where uncertainty is surfaced, not hidden. Good mentoring means the team member knows that asking is strength, not weakness — and that the explanation they receive will make them more capable next time.</p>
+            <p class="practice-value-tag">Mentoring · Respect</p>
           </div>
           <div class="practice-card reveal">
             <p class="practice-scenario">Scenario</p>
-            <h3 class="practice-title">A solution designed for the EU market is proposed for deployment in West Africa</h3>
-            <p class="practice-desc">We assess the operating environment first. Infrastructure assumptions, connectivity realities, device profiles, and regulatory requirements are reviewed before a line of code is written.</p>
-            <p class="practice-value-tag">Contextual Intelligence · African Excellence</p>
+            <h3 class="practice-title">A technology approach becomes outdated during a long engagement</h3>
+            <p class="practice-desc">We flag it, assess the options, and recommend the path that serves the client's future — not the one that protects our past investment. Innovation means staying honest about what has changed and acting on it.</p>
+            <p class="practice-value-tag">Innovation · Service</p>
           </div>
           <div class="practice-card reveal">
             <p class="practice-scenario">Scenario</p>
-            <h3 class="practice-title">The handover documentation is minimal and the client team is not confident with the system</h3>
-            <p class="practice-desc">We do not consider the engagement complete until the client team can operate the system independently. Documentation and training are delivery requirements, not optional extras.</p>
-            <p class="practice-value-tag">Knowledge Transfer · Client Partnership</p>
+            <h3 class="practice-title">A client's internal team disagrees with a technical recommendation</h3>
+            <p class="practice-desc">We listen first, explain our reasoning clearly, and remain open to being wrong. If we still believe we are right, we say so — once, with evidence. Then we respect the client's decision as theirs to make.</p>
+            <p class="practice-value-tag">Respect · Service</p>
           </div>
           <div class="practice-card reveal">
             <p class="practice-scenario">Scenario</p>
-            <h3 class="practice-title">An international client questions whether an African firm can meet their standards</h3>
-            <p class="practice-desc">We answer with the quality of the work, the rigour of our process, and the track record of fifteen years of delivered projects. Then we get on with proving it.</p>
-            <p class="practice-value-tag">African Excellence · Technical Depth</p>
+            <h3 class="practice-title">A project is delivered successfully and the team moves immediately to the next</h3>
+            <p class="practice-desc">We pause. We debrief — what worked, what did not, and what each person learned. Transformational leadership means every project leaves the team more capable than it arrived. Delivery is not the finish line; growth is.</p>
+            <p class="practice-value-tag">Transformational Leadership · Mentoring</p>
           </div>
         </div>
       </div>
