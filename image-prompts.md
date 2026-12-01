@@ -67,13 +67,23 @@ Placement: analytics-bi page — Industries We Serve grid, Media & Entertainment
 
 ---
 
+## [analytics/analytics-bi-hero.jpg]
+Page Name: /what-we-do/data/analytics-bi/
+Prompt: A team of three Black African professionals in a modern Lagos office reviewing a large wall-mounted monitor that displays a colourful business intelligence dashboard — bar charts, a line trend, and KPI tiles. Two women and one man, mid-30s to early 40s, dressed in business-casual attire. One woman is pointing at a specific chart on the screen; the others are looking at it with focused attention. The room is bright with natural light from large windows on the right side. The office has light wood furniture, a few green potted plants, and an accent wall in deep forest green. No dramatic lighting rigs — just the kind of real conference room lighting you would see in a well-run corporate office. Shot from a slight angle, eye-level with the team, showing the monitor and their faces. No heavy colour grading. Colour accents: forest green (#0D3D28) wall or furniture, teal (#1EB496) glow from the monitor screen.
+
+Path: /assets/images/analytics/analytics-bi-hero.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: analytics-bi page — full-bleed hero background image; gradient overlay covers the left ~65% of the frame, so the right side of the image (monitor and team) should be well-lit and clearly visible
+
+---
+
 ## [hero/analytics-hero.jpg]
 Page Name: /what-we-do/data/analytics-bi/
 Prompt: A top-down overhead shot of a large conference table in a modern corporate meeting room. Several laptops are open showing data dashboards and analytics charts. Physical printed reports, sticky notes, and coffee cups scattered. Colour palette: forest green (#0D3D28) and teal glow (#1EB496) screen tones. Shot with shallow depth of field — sharp centre, soft edges. Mood: collaborative business intelligence session. No visible faces.
 
 Path: /assets/images/hero/analytics-hero.jpg
 Dimensions: 1920 × 1080 px minimum, 16:9 landscape
-Placement: Optional full-bleed hero background for analytics-bi page
+Placement: Superseded by analytics/analytics-bi-hero.jpg — no longer in active use
 
 ---
 
