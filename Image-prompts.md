@@ -2028,3 +2028,13 @@ Prompt: Editorial photograph of two Black African colleagues from different gene
 Path: /assets/images/who-we-are/our-values/value-respect.jpg
 Dimensions: 900 × 240 px minimum, approximately 15:4 wide landscape
 Placement: Our Values page — contextual image inside the Respect (05) value card body; CSS clips it to 240px height with object-fit: cover
+
+---
+
+## [hero/company-overview-story.jpg]
+Page Name: /who-we-are/company-overview/
+Prompt: Editorial photograph of a team of Black African technology professionals engaged in a collaborative planning session in a modern Lagos office. Three to five people — a mix of men and women across their 30s and 40s, in smart business-casual attire — are gathered around a large table covered with printed documents, laptops, and a whiteboard or screen showing a project diagram. The atmosphere is focused and purposeful: some are speaking, others are listening or making notes. The setting is a well-appointed open-plan office — large windows, a teal accent wall or plant detail visible in the background, natural daylight supplemented by warm overhead lighting. Shot from a slightly elevated angle, wide enough to show the full group and the working table, with enough depth to convey a real company in motion. The image should feel grounded and documentary — not staged corporate photography. No colour overlays or artificial bokeh.
+
+Path: /assets/images/hero/company-overview-story.jpg
+Dimensions: 800 × 600 px minimum, 4:3 portrait-landscape
+Placement: Company Overview page — Our Story section; displayed as the left column of a two-column grid alongside the company history text; a "2010 / Year founded, Lagos" badge is overlaid on the bottom-left corner of the image by CSS
