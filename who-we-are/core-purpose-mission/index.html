@@ -1682,7 +1682,6 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
     </div>
   </div>
 </div>
-  </div>
 
   <!-- ============================================================
        SCRIPTS
@@ -1800,15 +1799,15 @@ btt.classList.toggle('visible', scrolled > 400);
     if(ghSettings)ghSettings.addEventListener('click',function(){closeCookie();window.location.href='/legal/cookies';});
 
 /* ---- MEGA MENU (canonical) ---- */
-var navItems = document.querySelectorAll('.nav-item[id]');
+var canonNavItems = document.querySelectorAll('.nav-item[id]');
 function closeAllPanels(){
-  navItems.forEach(function(ni){
+  canonNavItems.forEach(function(ni){
     ni.setAttribute('aria-expanded','false');
     var b=ni.querySelector('button'); if(b) b.setAttribute('aria-expanded','false');
     var p=ni.querySelector('.mega-panel'); if(p) p.style.transform='';
   });
 }
-navItems.forEach(function(item){
+canonNavItems.forEach(function(item){
   var btn = item.querySelector('button');
   var panel = item.querySelector('.mega-panel');
   if(!btn || !panel) return;
