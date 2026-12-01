@@ -1832,3 +1832,135 @@ Prompt: An overhead flat-lay of a monitoring review session. A printed AI system
 Path: /assets/images/ai/production-assurance/monitoring.jpg
 Dimensions: 1200 × 800 px minimum, 3:2
 Placement: Left image panel in the "Monitoring Stack" section alongside the 2x2 capability cards
+
+---
+
+# Data & Cloud Service Pages — Premium Rebuild
+
+The following prompts were added as part of the premium rebuild of the six Data & Cloud service pages.
+
+## [data-engineering/hero-bg.jpg]
+Page Name: /what-we-do/data/engineering/
+Prompt: Two Black African software engineers seated side by side at a large curved monitor in a modern Lagos tech office. The monitor shows a data pipeline dashboard with green and teal charts, table counts, and job status indicators. Both engineers are in their 30s, dressed in smart-casual dark shirts. One is pointing at the screen while the other has their hands on the keyboard. Natural daylight from large windows on the right. The room has a clean, functional feel — exposed concrete ceiling, standing desks, green potted plants. The image should feel like a candid working moment, not a staged shoot. Colour accents: teal screen glow, forest green walls or plants in background.
+
+Path: /assets/images/data-engineering/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Data Engineering page — full-bleed hero background image. The gradient overlay covers the left 65% of the frame; keep the right side (the engineers and monitor) well-lit and clearly visible.
+
+---
+
+## [data-engineering/team-review.jpg]
+Page Name: /what-we-do/data/engineering/
+Prompt: Three Black African data professionals in a bright open-plan office, gathered around a laptop and printed schema diagrams spread on a desk. One woman and two men, late 20s to early 40s, business-casual attire. The woman is writing notes on a whiteboard in the background while the men study the diagram. Natural light from a window to the left. Real working environment — coffee cups, notebooks, cables on the desk. No dramatic colour grading. Shot from a 45-degree angle at standing height.
+
+Path: /assets/images/data-engineering/team-review.jpg
+Dimensions: 800 × 600 px minimum, 4:3 landscape
+Placement: Data Engineering page — "Who This Is For" section, left column beside the bullet list
+
+---
+
+## [data-warehouse/hero-bg.jpg]
+Page Name: /what-we-do/data/warehouse/
+Prompt: A Black African woman in her late 30s seated at a large widescreen monitor in a quiet, well-lit office. The monitor shows a database schema diagram with tables and relationships, alongside a Looker or Power BI dashboard. She is leaning slightly forward, studying the screen with focused attention. Business formal attire, natural light from the window behind and to the left. The desk is organised: a notebook, a pen, water glass. The background is softly out of focus — open-plan office with green plants and forest green wall. Shot from slightly to the right at eye level. No dramatic lighting. Colour accents: forest green (#0D3D28) in background, teal glow (#1EB496) from the monitor.
+
+Path: /assets/images/data-warehouse/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Data Warehouse page — full-bleed hero background. Gradient overlay covers the left 60%; right side (analyst and monitor) must be clearly visible.
+
+---
+
+## [data-warehouse/analyst-at-work.jpg]
+Page Name: /what-we-do/data/warehouse/
+Prompt: A Black African man in his early 40s, dressed in a smart dark blazer, reviewing printed reports and an open laptop in a modern boardroom. He is seated at a long table with charts visible on the laptop screen. Two colleagues, one man one woman both Black African, are partially visible in the background in conversation. Natural window light. Shot from a 3/4 angle. Real corporate setting — not a photostudio. Colour accents: teal screen glow, forest green furniture or plants.
+
+Path: /assets/images/data-warehouse/analyst-at-work.jpg
+Dimensions: 800 × 640 px minimum, 5:4 landscape
+Placement: Data Warehouse page — "Who This Is For" section, right column
+
+---
+
+# Image Prompts: Cloud Migration & Cloud DevOps Pages
+
+**Usage notes:**
+- All images should feature Black African people, diverse in age and gender
+- Natural, available light only — no dramatic studio or cinematic lighting descriptions
+- Realistic professional environments, not stock-photo sterile
+- Output dimensions: 1600 x 900 px minimum, landscape orientation
+- File format: JPEG, quality 90+
+
+---
+
+## 1. Cloud Migration Hero
+**Path:** `/assets/images/cloud-migration/cloud-migration-hero.jpg`
+
+A team of three Black African professionals gathered around a large curved monitor in a modern open-plan office. The central screen displays a network topology diagram showing on-premises servers connected by animated arrows to cloud resource icons. One woman in her 30s points at the diagram while a man in his 40s and a younger man lean in slightly, all in relaxed business attire. The office has floor-to-ceiling windows behind them letting in soft afternoon daylight. The background shows other workstations and a glass-walled meeting room. The overall mood is purposeful and collaborative. No text overlays, no watermarks, no graphic elements added to the photograph.
+
+---
+
+## 2. Cloud Migration Mid-CTA / Unlock-Band Image
+**Path:** `/assets/images/cloud-migration/cloud-migration-team.jpg`
+
+A Black African man in his 50s, wearing a dark fitted shirt and glasses, sits across a wide table from two colleagues — a younger Black African woman with natural hair and a Black African man in his late 30s — in a bright conference room with large windows overlooking a city skyline. Printed migration-planning documents and a laptop are spread on the table. The man is speaking while the others listen attentively, one taking handwritten notes. Natural daylight comes through the windows. The atmosphere is a working session, not a posed meeting. No text overlays, no watermarks.
+
+---
+
+## 3. Cloud & DevOps Hero
+**Path:** `/assets/images/cloud-devops/cloud-devops-hero.jpg`
+
+A Black African software engineer in her late 20s sits at a wide standing desk with two monitors. The left monitor shows a CI/CD pipeline dashboard with green build-status indicators and a deployment timeline. The right monitor displays a code editor with YAML configuration files open. She wears headphones resting around her neck and a casual long-sleeve top. The desk faces a wall of windows in a co-working-style office, daylight falling across the workspace. A second engineer, a Black African man, is visible slightly out of focus in the background at his own workstation. No text overlays, no watermarks, no graphic elements added to the photograph.
+
+---
+
+## 4. Cloud & DevOps Mid-CTA / Unlock-Band Image
+**Path:** `/assets/images/cloud-devops/cloud-devops-team.jpg`
+
+A small DevOps team of four Black African professionals in a casual stand-up around a wall-mounted monitor showing a Kanban board and a monitoring dashboard with green metrics. The team includes two women and two men ranging from mid-20s to mid-40s, dressed in everyday tech-company attire — jeans, plain shirts, one person in a hoodie. One person holds a coffee mug; another points at the board. Warm natural light streams through a nearby window. The room is a typical informal team area with exposed-brick or painted-concrete walls and a whiteboard visible at the edge of frame. The scene reads as a real daily standup, not a posed photograph. No text overlays, no watermarks.
+
+---
+
+# Image Prompts — DevOps Solutions & Cloud Solutions Pages
+## GreaterHeight Technologies
+
+---
+
+## [assets/images/devops-solutions/hero-bg.jpg]
+
+**Page:** DevOps Solutions (`/what-we-do/data/devops-solutions/`)
+**Placement:** Full-bleed hero background, 1400 x 700 px minimum, subject should sit left-of-centre so right portion of image can sit under a dark gradient without losing key detail
+**Dimensions:** 1400 x 700 px (landscape, 2:1)
+
+**Prompt:**
+Documentary-style photograph, professional editorial photography. A busy open-plan DevOps engineering floor inside a real African tech company office -- Nairobi, Lagos or Johannesburg. Mid-afternoon natural light pouring through large windows behind the team. Four Black African software engineers working at adjacent standing desks covered in multiple monitors showing terminal windows, Kubernetes dashboards and pipeline graphs. The engineers are in their late 20s and 30s, dressed in smart-casual -- one woman in a printed blouse, two men in collared shirts, one man in a plain t-shirt. Desks show real workday clutter: coffee mugs, notebooks with handwritten notes, laptop bags. Monitors show real CLI output and green build-pass indicators. Background has exposed concrete pillars, acoustic panel boards and a glass-walled conference room with a whiteboard covered in flow diagrams. Warm ambient office light mixed with the blue glow from screens. Taken with a 35 mm lens, f/2.8, slight depth of field on the background. Colour-accurate, no filters, no colour grading, no dramatic lighting or lens flares. Editorial look, not advertising.
+
+---
+
+## [assets/images/devops-solutions/engineer-at-work.jpg]
+
+**Page:** DevOps Solutions (`/what-we-do/data/devops-solutions/`)
+**Placement:** Inline section photo in the "Developer Experience" band -- portrait orientation, displayed in a 400 x 500 px column
+**Dimensions:** 800 x 1000 px (portrait, 4:5)
+
+**Prompt:**
+Candid portrait photograph, natural editorial light. A Black African male software engineer in his early 30s seated at a single workstation, deeply focused on a terminal session. Taken from a 45-degree side angle, slightly over the shoulder so the monitor is partially visible -- showing dark-themed IDE with a CI/CD pipeline YAML file open and green test-run status in a panel. He wears a plain dark long-sleeve shirt. His desk has a mechanical keyboard, a printed checklist with pencil marks, a half-drunk glass of water and a small succulent plant. Background is softly out of focus -- open plan office with other engineers visible as blurred shapes. Window to his left side creates soft natural side-light across his face and forearms. No dramatic shadows, no flash, no studio lighting. Taken with a 50 mm lens, f/2.2. Colour accurate, natural skin tones, no post-processing filters.
+
+---
+
+## [assets/images/cloud-solutions/hero-bg.jpg]
+
+**Page:** Cloud Solutions (`/what-we-do/data/cloud-solutions/`)
+**Placement:** Full-bleed hero background, subject should sit centre-left so a dark-to-transparent gradient on the left does not obscure key faces
+**Dimensions:** 1400 x 700 px (landscape, 2:1)
+
+**Prompt:**
+Documentary-style editorial photograph. A cloud strategy review meeting inside a modern African business office -- Lagos or Cape Town. Three Black African professionals -- two women and one man, all in their 30s -- gathered around a large conference table covered in printed architecture diagrams and laptops. One woman is standing and pointing at a large monitor mounted on the wall showing an AWS or Azure cost dashboard with real-looking bar charts. The seated man has a notebook open and is writing. The other woman is leaning forward looking at her laptop. Everyone is dressed in professional business-casual: blazers, smart tops, nothing formal or stiff. The room has floor-to-ceiling windows behind them letting in soft overcast daylight. A glass wall with the company name frosted in the background. The table has bottled water, printed documents and a central power strip. Realistic office environment. Taken with a 28 mm wide lens from a low angle inside the room, f/3.5. No dramatic lighting effects, no lens flares, no colour grading. Photojournalism style, not advertising.
+
+---
+
+## [assets/images/cloud-solutions/architect-review.jpg]
+
+**Page:** Cloud Solutions (`/what-we-do/data/cloud-solutions/`)
+**Placement:** Left-half panel of the "Platform Expertise" full-bleed band -- portrait orientation, sits flush, image has a right-to-transparent gradient overlay applied in CSS so the right edge can fade into the tab content area
+**Dimensions:** 700 x 840 px (portrait, 5:6)
+
+**Prompt:**
+Candid documentary photograph, natural window light. A Black African woman cloud architect in her mid-30s, seated at a desk reviewing a printed cloud architecture diagram. She holds a pen and is annotating the page -- her expression is focused and calm. She is wearing a dark blazer over a white top. The diagram on the desk shows interconnected cloud service boxes, real-looking but generic (not any specific vendor logo in legible detail). To her side is an open laptop with a browser showing a cost breakdown table. Her desk has a notepad, printed SLA documents and a coffee cup with a logo obscured. The room is a small private office with a window to her left providing soft, slightly overcast natural light. Bookshelves with folders in the background, out of focus. No dramatic shadows, no fill light, no professional studio setup. Shot from directly across the desk at eye level, 85 mm lens equivalent, f/2.8. Warm and accurate colour, no filters, no cinematic look.
