@@ -1976,3 +1976,55 @@ Prompt: A client delivery review session inside a modern Lagos office. Four Blac
 Path: /assets/images/case-studies/hero-bg.jpg
 Dimensions: 1920 × 1080 px minimum, 16:9 landscape
 Placement: Case Studies page -- full-bleed hero background image. The gradient overlay covers the left 65% of the frame heavily; keep the right half (the people and table) well-lit and clearly visible so the right column fact-cards sit over a visible scene.
+
+---
+
+# Image Prompts: Our Values Page
+
+## [who-we-are/our-values/hero-bg.jpg]
+Page Name: /who-we-are/our-values/
+Prompt: Wide editorial photograph of a professional meeting in a modern Lagos office. A team of five Black African professionals — three women and two men, ages late 20s to mid-40s — gathered around a glass conference table in relaxed but focused discussion. The table has open laptops, printed documents, and water glasses. Floor-to-ceiling windows behind the group let in soft natural daylight. One person is leaning forward with intent, speaking while others listen. The office has clean, contemporary furnishings — a deep forest green accent wall or large potted plant visible in the background. Shot from across the room at a slight elevation, wide angle, capturing the group and the light coming through the windows. No dramatic colour grading. The right third of the image has lighter, more open space and exposure for the text overlay. Real people, real meeting — no stock-photo stiffness.
+
+Path: /assets/images/who-we-are/our-values/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Our Values page — full-bleed hero background image with dark gradient overlay; keeps the left and centre of the frame darker so the headline text reads clearly; the right edge should be better lit and visible
+
+---
+
+## [who-we-are/our-values/team-at-work.jpg]
+Page Name: /who-we-are/our-values/
+Prompt: Wide editorial photograph of a diverse GreaterHeight team at work across a modern open-plan office. Five or six Black African professionals — a mix of men and women, ages 20s to early 50s — are visible in natural working positions: two people at desks focused on monitors, one standing at a whiteboard with marker in hand, two others in a standing discussion near a window. No staged group pose — this is captured candid, showing a cross-section of a real working day. Floor-to-ceiling windows provide soft daylight from the right side. Contemporary office environment: timber desks, teal accent plant, a forest green upholstered panel visible mid-distance. Shot at mid-height, wide-angle lens, f/4. No colour filters, no cinematic grading. The image should feel like a documentary photograph from a business magazine feature on Nigerian technology firms.
+
+Path: /assets/images/who-we-are/our-values/team-at-work.jpg
+Dimensions: 1600 × 480 px minimum, approximately 10:3 wide landscape
+Placement: Our Values page — editorial full-bleed image band between the intro section and the values grid; the CSS clips it to 480px height with object-fit: cover and positions it at object-position: center 30%
+
+---
+
+## [who-we-are/our-values/value-excellence.jpg]
+Page Name: /who-we-are/our-values/
+Prompt: Editorial close-up photograph of two Black African professionals reviewing technical output together at a workstation. A man in his 30s and a woman in her late 20s sit side by side, both looking at a large monitor showing a data dashboard or technical document. The man is gesturing toward a specific section of the screen with a pen. They are dressed in business-casual attire — no ties, but smart. The workspace is tidy and professional: a printed report and coffee mug visible. Natural office lighting from a window to the left; screen glow adds warmth. Shot from a 45-degree front angle, eye level, mid-close distance. The image should convey precision, careful attention, and professional rigour — two people genuinely focused on the quality of their work.
+
+Path: /assets/images/who-we-are/our-values/value-excellence.jpg
+Dimensions: 900 × 240 px minimum, approximately 15:4 wide landscape
+Placement: Our Values page — contextual image inside the Excellence (01) value card body; CSS clips it to 240px height with object-fit: cover
+
+---
+
+## [who-we-are/our-values/value-mentoring.jpg]
+Page Name: /who-we-are/our-values/
+Prompt: Editorial photograph of a senior Black African professional mentoring a younger colleague in a modern office setting. The mentor — a woman in her mid-40s, in a dark blazer — sits beside a younger man in his mid-20s at a shared desk. The mentor leans slightly toward him, explaining something on a laptop screen with a relaxed, engaged gesture. The mentee is listening attentively, nodding, with a notepad open in front of him. The laptop screen shows a document or diagram. Shot from a slight angle at conversational height — capturing both faces and the laptop. Natural office light from the left. Warm, approachable atmosphere. No staged or posed feeling — this looks like a real teaching moment in a real workspace.
+
+Path: /assets/images/who-we-are/our-values/value-mentoring.jpg
+Dimensions: 900 × 240 px minimum, approximately 15:4 wide landscape
+Placement: Our Values page — contextual image inside the Mentoring (03) value card body; CSS clips it to 240px height with object-fit: cover
+
+---
+
+## [who-we-are/our-values/value-respect.jpg]
+Page Name: /who-we-are/our-values/
+Prompt: Editorial photograph of two Black African colleagues from different generations having a respectful conversation across a table in a modern office. A woman in her 50s, in a formal blazer, listens attentively while a younger man in his late 20s, in smart casual attire, is speaking — his expression open and direct. A printed document or notebook sits on the table between them. The office setting is clean and contemporary — a teal plant or forest green wall detail visible in the background. Natural window light from the side. Shot from a slight angle at a conversational distance, mid-close, so both faces and body language are visible. The image should feel grounded and human — two people genuinely listening to each other. No performative smiles or stock-photo dynamics.
+
+Path: /assets/images/who-we-are/our-values/value-respect.jpg
+Dimensions: 900 × 240 px minimum, approximately 15:4 wide landscape
+Placement: Our Values page — contextual image inside the Respect (05) value card body; CSS clips it to 240px height with object-fit: cover
