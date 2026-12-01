@@ -412,6 +412,26 @@
     .purpose-body p:last-child { margin-bottom: 0; }
     .purpose-body strong { color: var(--txt); font-weight: 700; }
 
+    /* Official one-line purpose declaration */
+    .purpose-declaration {
+      font-size: clamp(2rem, 4.5vw, 3.6rem); font-weight: 800;
+      color: var(--txt); line-height: 1.1; letter-spacing: -.03em;
+      margin-bottom: var(--sp-7); padding-bottom: var(--sp-7);
+      border-bottom: 1px solid var(--border);
+    }
+    .purpose-declaration span {
+      background: var(--grad-rule);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* Official mission sub-statement (below the canonical h2) */
+    .mv-card-sub {
+      font-size: var(--ts-sm); line-height: 1.65;
+      opacity: .75; margin-bottom: var(--sp-4);
+      font-style: italic;
+    }
+
     /* ============================================================
        MISSION / VISION — paired cards
     ============================================================ */
@@ -1284,6 +1304,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
             </p>
           </div>
           <div class="purpose-content reveal">
+            <p class="purpose-declaration">To help people and organisations <span>succeed.</span></p>
             <blockquote class="purpose-statement">
               To be the technology partner that helps <strong>individuals, businesses, organisations, and nations</strong> reach heights they could not reach without us.
             </blockquote>
@@ -1320,7 +1341,8 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
         <div class="mv-grid reveal">
           <div class="mv-card mission" role="article" aria-labelledby="mission-card-title">
             <span class="mv-card-tag">Mission</span>
-            <h2 id="mission-card-title">To deliver technology solutions that create measurable, lasting value for the clients we serve — at every level of society.</h2>
+            <h2 id="mission-card-title">To help make Individuals, Organizations and Businesses throughout the World Experience Success through the use of our Resources, Services and Solutions.</h2>
+            <p class="mv-card-sub">To deliver technology solutions that create measurable, lasting value for the clients we serve — at every level of society.</p>
             <p>
               We design, build, and operate software, cloud, data, AI, and digital systems that help individuals grow their professional authority, businesses scale with confidence, organisations govern technology well, and nations build digital infrastructure fit for their ambitions.
             </p>
