@@ -1964,3 +1964,15 @@ Documentary-style editorial photograph. A cloud strategy review meeting inside a
 
 **Prompt:**
 Candid documentary photograph, natural window light. A Black African woman cloud architect in her mid-30s, seated at a desk reviewing a printed cloud architecture diagram. She holds a pen and is annotating the page -- her expression is focused and calm. She is wearing a dark blazer over a white top. The diagram on the desk shows interconnected cloud service boxes, real-looking but generic (not any specific vendor logo in legible detail). To her side is an open laptop with a browser showing a cost breakdown table. Her desk has a notepad, printed SLA documents and a coffee cup with a logo obscured. The room is a small private office with a window to her left providing soft, slightly overcast natural light. Bookshelves with folders in the background, out of focus. No dramatic shadows, no fill light, no professional studio setup. Shot from directly across the desk at eye level, 85 mm lens equivalent, f/2.8. Warm and accurate colour, no filters, no cinematic look.
+
+---
+
+# Image Prompts: Case Studies Page
+
+## [case-studies/hero-bg.jpg]
+Page Name: /case-studies/
+Prompt: A client delivery review session inside a modern Lagos office. Four Black African professionals gathered around a large rectangular table covered in printed project reports, laptops and annotated wireframes. Two women and two men, ranging from late 20s to late 40s, in smart business-casual attire. The person at the head of the table, a Black African man in his 40s wearing a dark fitted shirt, is presenting a printed summary document while the others listen and take notes. One woman on the far side is pointing at a laptop screen. The room has floor-to-ceiling windows behind the group letting in soft midday daylight that falls evenly across the table. The background shows a glass-walled meeting room with a whiteboard and sticky notes visible inside. Real office environment: bottles of water on the table, a projector cable, a whiteboard marker. Shot from the side of the room at a slight elevation, 28 mm wide lens, f/3.5. No dramatic lighting, no colour grading, no filters. Editorial documentary style, looks like a corporate photographer's candid shot.
+
+Path: /assets/images/case-studies/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Case Studies page -- full-bleed hero background image. The gradient overlay covers the left 65% of the frame heavily; keep the right half (the people and table) well-lit and clearly visible so the right column fact-cards sit over a visible scene.
