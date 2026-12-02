@@ -393,6 +393,25 @@ ul{list-style:none;}
 .credibility-note-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--femi-royal);margin-bottom:var(--sp-3);}
 .credibility-note p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.75;margin:0;}
 
+/* PLATFORM SCREENS */
+.platform-screens-section{background:var(--bg-2,#f7f8fa);}
+.screens-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-6);margin-top:var(--sp-9);}
+.screen-item--full{grid-column:1 / -1;}
+.screen-frame{border-radius:var(--r);overflow:hidden;border:1px solid var(--border);background:#1e1e2e;box-shadow:0 8px 32px rgba(0,0,0,.12);}
+.screen-bar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:#2a2a3a;border-bottom:1px solid rgba(255,255,255,.08);}
+.screen-bar span{display:block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.2);}
+.screen-bar span:first-child{background:#ff5f57;}
+.screen-bar span:nth-child(2){background:#febc2e;}
+.screen-bar span:nth-child(3){background:#28c840;}
+.screen-url{margin-left:var(--sp-3);flex:1;background:rgba(255,255,255,.08);border-radius:4px;padding:3px 10px;font-size:11px;color:rgba(255,255,255,.45);font-family:var(--font-body);letter-spacing:.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.screen-frame img{width:100%;height:auto;display:block;}
+.screen-caption{margin-top:var(--sp-4);font-size:var(--ts-sm);color:var(--txt-2);line-height:1.6;}
+.screen-caption strong{color:var(--txt);font-weight:600;}
+@media(max-width:800px){
+  .screens-grid{grid-template-columns:1fr;}
+  .screen-item--full{grid-column:auto;}
+}
+
 /* CONTENT PILLARS */
 .pillars-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:var(--sp-7);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);overflow:hidden;}
 .pillar{padding:var(--sp-6) var(--sp-4);border-right:1px solid rgba(255,255,255,.1);transition:background var(--dur-fast);}
@@ -791,6 +810,63 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 
   <!-- ═══════════════════════════════════════════
        THE FIVE CONTENT PILLARS
+  ═══════════════════════════════════════════ -->
+  <!-- ═══════════════════════════════════════════
+       INSIDE THE PLATFORM — SCREENSHOTS
+  ═══════════════════════════════════════════ -->
+  <section class="cs-section platform-screens-section">
+    <div class="wrap">
+      <div class="section-kicker reveal">Inside the Digital Authority Platform</div>
+      <h2 class="reveal" style="transition-delay:.06s;">What the platform actually looks like.</h2>
+      <p class="lead-p reveal" style="transition-delay:.12s;">The strategy is only worth something when it is built. These are live screens from FemiOrimoloye.com — the digital headquarters designed, engineered and delivered by GreaterHeight Technologies.</p>
+      <div class="screens-grid">
+
+        <div class="screen-item screen-item--full reveal" style="transition-delay:.08s;">
+          <div class="screen-frame">
+            <div class="screen-bar"><span></span><span></span><span></span><div class="screen-url">femiorimoloye.com</div></div>
+            <img src="/assets/images/case-studies/femi-orimoloye/screenshots/screen-homepage-hero.jpg" alt="FemiOrimoloye.com homepage — cinematic hero with People Strategy tagline" loading="lazy">
+          </div>
+          <div class="screen-caption"><strong>Homepage — Cinematic Hero</strong> · "People strategy. Organisational performance. Lasting impact." The opening statement of the brand, set against a cinematic video background.</div>
+        </div>
+
+        <div class="screen-item reveal" style="transition-delay:.12s;">
+          <div class="screen-frame">
+            <div class="screen-bar"><span></span><span></span><span></span><div class="screen-url">femiorimoloye.com/about</div></div>
+            <img src="/assets/images/case-studies/femi-orimoloye/screenshots/screen-about.jpg" alt="FemiOrimoloye.com About page — professional portrait and narrative" loading="lazy">
+          </div>
+          <div class="screen-caption"><strong>About — Professional Profile</strong> · Portrait and professional conviction. "People are not a line item in the operating model."</div>
+        </div>
+
+        <div class="screen-item reveal" style="transition-delay:.18s;">
+          <div class="screen-frame">
+            <div class="screen-bar"><span></span><span></span><span></span><div class="screen-url">femiorimoloye.com/insights</div></div>
+            <img src="/assets/images/case-studies/femi-orimoloye/screenshots/screen-insights.jpg" alt="FemiOrimoloye.com Insights archive with categorised articles" loading="lazy">
+          </div>
+          <div class="screen-caption"><strong>Insights Archive</strong> · "Ideas worth your time." Nine insight cards, filterable by pillar: People Strategy, Rewards, Experience, Leadership, Technology.</div>
+        </div>
+
+        <div class="screen-item reveal" style="transition-delay:.24s;">
+          <div class="screen-frame">
+            <div class="screen-bar"><span></span><span></span><span></span><div class="screen-url">femiorimoloye.com/insights/people-strategy-is-a-business-design-problem</div></div>
+            <img src="/assets/images/case-studies/femi-orimoloye/screenshots/screen-article.jpg" alt="FemiOrimoloye.com article detail page — People Strategy Is a Business Design Problem" loading="lazy">
+          </div>
+          <div class="screen-caption"><strong>Article Detail</strong> · Each insight has its own cinematic page. "People Strategy Is a Business Design Problem" — Original editorial perspective, 3-min read.</div>
+        </div>
+
+        <div class="screen-item reveal" style="transition-delay:.30s;">
+          <div class="screen-frame">
+            <div class="screen-bar"><span></span><span></span><span></span><div class="screen-url">femiorimoloye.com/contact</div></div>
+            <img src="/assets/images/case-studies/femi-orimoloye/screenshots/screen-contact.jpg" alt="FemiOrimoloye.com Contact page — executive portrait and enquiry form" loading="lazy">
+          </div>
+          <div class="screen-caption"><strong>Contact — Professional Enquiry</strong> · "A useful conversation starts with context." Executive portrait hero with a structured enquiry experience.</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FIVE CONTENT PILLARS
   ═══════════════════════════════════════════ -->
   <section class="cs-section dark">
     <div class="wrap">
