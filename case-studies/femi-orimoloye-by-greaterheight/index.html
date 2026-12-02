@@ -365,6 +365,11 @@ ul{list-style:none;}
 .work-card h3{font-size:var(--ts-lg);font-weight:700;color:var(--txt);margin-bottom:var(--sp-3);line-height:1.3;}
 .work-card p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.7;}
 
+/* CREDIBILITY NOTE */
+.credibility-note{margin-top:var(--sp-9);padding:var(--sp-6) var(--sp-7);background:rgba(23,73,184,.08);border:1px solid rgba(23,73,184,.2);border-left:4px solid var(--femi-royal);border-radius:var(--r);}
+.credibility-note-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--femi-royal);margin-bottom:var(--sp-3);}
+.credibility-note p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.75;margin:0;}
+
 /* CONTENT PILLARS */
 .pillars-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:var(--sp-7);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);overflow:hidden;}
 .pillar{padding:var(--sp-6) var(--sp-4);border-right:1px solid rgba(255,255,255,.1);transition:background var(--dur-fast);}
@@ -735,7 +740,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         <div class="work-card reveal" style="transition-delay:.14s;">
           <div class="work-card-num">02 · Site Architecture</div>
           <h3>Multi-page authority platform, built from scratch</h3>
-          <p>Twenty-six HTML documents, covering home and executive introduction, professional biography, expertise and authority areas, experience and career narrative, leadership, speaking, media, publications, professional services, an insights archive with individual article experiences, resources, and contact pathways — all built responsive and mobile-first. A résumé tells people where you have been. A platform tells them how you think.</p>
+          <p>Twenty-six HTML documents, covering home and executive introduction, professional biography, expertise and authority areas, experience and career narrative, leadership, speaking, media, publications, professional services, an insights archive with nine insight cards linked to dedicated article-detail pages, resources, and contact pathways — all built responsive and mobile-first. A résumé tells people where you have been. A platform tells them how you think.</p>
         </div>
 
         <div class="work-card reveal" style="transition-delay:.20s;">
@@ -751,6 +756,13 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         </div>
 
       </div>
+
+      <!-- Credibility note -->
+      <div class="credibility-note reveal" style="transition-delay:.32s;">
+        <div class="credibility-note-label">A GreaterHeight Transparency Standard</div>
+        <p>We distinguish what was designed and structurally prepared from what has been deployed, integrated and tested in production. This case study documents the full scope of what was designed, engineered and delivered as a system: strategy, identity, content architecture, editorial framework and digital platform. Deployment timelines and production integration are managed in agreement with the client.</p>
+      </div>
+
     </div>
   </section>
 
@@ -881,9 +893,10 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   ═══════════════════════════════════════════ -->
   <section class="cta-band">
     <div class="wrap">
-      <div class="cta-band-eyebrow">Your Name Is an Asset</div>
-      <h2>The next opportunity may not come<br>from someone who already knows you.</h2>
-      <p>It may come from someone who discovers you. Someone who searches a name, visits a website, reads a biography, and decides — in the space of a few minutes — whether this is a person worth knowing. That process happens whether the professional has designed it or not. The question is whether the experience communicates the value they have spent years building.</p>
+      <div class="cta-band-eyebrow">Not just a website. Not just a logo. A digital authority platform.</div>
+      <h2>Your name is an asset.<br>The question is what it communicates.</h2>
+      <p>The next opportunity may not come from someone who already knows you. It may come from someone who discovers you — someone who searches a name, visits a website, reads a biography, and decides in the space of a few minutes whether this is a person worth knowing. That process happens whether the professional has designed it or not.</p>
+      <p style="font-size:var(--ts-sm);color:rgba(255,255,255,.85);margin-top:calc(var(--sp-5) * -1);margin-bottom:var(--sp-7);font-style:italic;">Your expertise is your foundation. Your brand is how the world encounters it.</p>
       <p style="font-size:var(--ts-sm);color:rgba(255,255,255,.65);margin-top:calc(var(--sp-5) * -1);margin-bottom:var(--sp-7);">GreaterHeight Technologies designs and engineers premium Personal Brand &amp; Digital Authority Platforms for executives, founders, consultants, thought leaders and business leaders.</p>
       <div class="cta-band-btns">
         <a href="/contact/" class="btn-primary-white">Start Your Personal Brand Project</a>
