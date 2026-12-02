@@ -365,6 +365,29 @@ ul{list-style:none;}
 .work-card h3{font-size:var(--ts-lg);font-weight:700;color:var(--txt);margin-bottom:var(--sp-3);line-height:1.3;}
 .work-card p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.7;}
 
+/* OUTCOMES SECTION */
+.outcomes-section{background:var(--bg);}
+.outcomes-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:var(--sp-8);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;}
+.outcome-card{padding:var(--sp-6) var(--sp-5);border-right:1px solid var(--border);transition:background var(--dur-fast);}
+.outcome-card:last-child{border-right:none;}
+.outcome-card:hover{background:rgba(23,73,184,.04);}
+.outcome-num{font-size:var(--ts-xs);font-weight:700;letter-spacing:.12em;color:var(--femi-royal);margin-bottom:var(--sp-3);}
+.outcome-title{font-size:var(--ts-md);font-family:var(--font-display);font-weight:700;color:var(--txt);margin-bottom:var(--sp-3);line-height:1.2;}
+.outcome-body{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.75;}
+@media(max-width:900px){
+  .outcomes-grid{grid-template-columns:1fr 1fr;}
+  .outcome-card:nth-child(2){border-right:none;}
+  .outcome-card:nth-child(3){border-top:1px solid var(--border);}
+  .outcome-card:nth-child(4){border-top:1px solid var(--border);border-right:none;}
+  .outcome-card:nth-child(5){grid-column:span 2;border-top:1px solid var(--border);border-right:none;}
+}
+@media(max-width:600px){
+  .outcomes-grid{grid-template-columns:1fr;}
+  .outcome-card{border-right:none;border-top:1px solid var(--border);}
+  .outcome-card:first-child{border-top:none;}
+  .outcome-card:nth-child(5){grid-column:auto;}
+}
+
 /* CREDIBILITY NOTE */
 .credibility-note{margin-top:var(--sp-9);padding:var(--sp-6) var(--sp-7);background:rgba(23,73,184,.08);border:1px solid rgba(23,73,184,.2);border-left:4px solid var(--femi-royal);border-radius:var(--r);}
 .credibility-note-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--femi-royal);margin-bottom:var(--sp-3);}
@@ -602,7 +625,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         <div class="hero-stats reveal" style="transition-delay:.24s;">
           <div class="hero-stat"><span class="hero-stat-num"><em>26</em></span><span class="hero-stat-label">Pages built</span></div>
           <div class="hero-stat"><span class="hero-stat-num"><em>5</em></span><span class="hero-stat-label">Content pillars</span></div>
-          <div class="hero-stat"><span class="hero-stat-num"><em>6</em></span><span class="hero-stat-label">Brand dimensions</span></div>
+          <div class="hero-stat"><span class="hero-stat-num"><em>6</em></span><span class="hero-stat-label">Integrated disciplines</span></div>
           <div class="hero-stat"><span class="hero-stat-num"><em>1</em></span><span class="hero-stat-label">Strategic idea</span></div>
         </div>
       </div>
@@ -843,6 +866,44 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   </section>
 
   <!-- ═══════════════════════════════════════════
+       WHAT CHANGED
+  ═══════════════════════════════════════════ -->
+  <section class="cs-section outcomes-section">
+    <div class="wrap">
+      <div class="section-kicker reveal">From Qualified to Discoverable</div>
+      <h2 class="reveal" style="transition-delay:.06s;">What the engagement changed.</h2>
+      <p class="lead-p reveal" style="transition-delay:.12s;">Building a digital authority platform does not change a professional's experience, credentials or expertise. What it changes is the ability of the right people to find that expertise, understand it, and decide to engage with it. These are the five shifts the engagement produced.</p>
+      <div class="outcomes-grid">
+        <div class="outcome-card reveal" style="transition-delay:.08s;">
+          <div class="outcome-num">01</div>
+          <div class="outcome-title">Clarity</div>
+          <div class="outcome-body">A single, coherent professional proposition — People-to-Performance — that makes Femi's expertise legible to any audience, in any context, without requiring them to already understand HR strategy to appreciate its relevance.</div>
+        </div>
+        <div class="outcome-card reveal" style="transition-delay:.14s;">
+          <div class="outcome-num">02</div>
+          <div class="outcome-title">Identity</div>
+          <div class="outcome-body">A consistent visual and verbal language — colour, typography, voice and photography direction — that communicates the same professional identity across every touchpoint, from a LinkedIn profile to a speaking introduction.</div>
+        </div>
+        <div class="outcome-card reveal" style="transition-delay:.20s;">
+          <div class="outcome-num">03</div>
+          <div class="outcome-title">Structure</div>
+          <div class="outcome-body">A dedicated digital headquarters designed not as an online profile but as a platform for professional authority — built for discovery, built for credibility, and built to do the work of positioning even when Femi is not in the room.</div>
+        </div>
+        <div class="outcome-card reveal" style="transition-delay:.26s;">
+          <div class="outcome-num">04</div>
+          <div class="outcome-title">Communication</div>
+          <div class="outcome-body">A five-pillar editorial architecture that gives every insight, article and professional contribution a home and a strategic purpose. Not occasional publication — a framework for communicating expertise consistently over time.</div>
+        </div>
+        <div class="outcome-card reveal" style="transition-delay:.32s;">
+          <div class="outcome-num">05</div>
+          <div class="outcome-title">Continuity</div>
+          <div class="outcome-body">A foundation that does not become dormant after launch. The brand system, editorial structure and platform architecture are designed to compound — each article, each engagement, each professional appearance reinforcing the same central positioning.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
        THE GREATERHEIGHT DIFFERENCE
   ═══════════════════════════════════════════ -->
   <section class="cs-section dark">
@@ -894,10 +955,10 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   <section class="cta-band">
     <div class="wrap">
       <div class="cta-band-eyebrow">Not just a website. Not just a logo. A digital authority platform.</div>
-      <h2>Your name is an asset.<br>The question is what it communicates.</h2>
-      <p>The next opportunity may not come from someone who already knows you. It may come from someone who discovers you — someone who searches a name, visits a website, reads a biography, and decides in the space of a few minutes whether this is a person worth knowing. That process happens whether the professional has designed it or not.</p>
+      <h2>Your expertise deserves more<br>than a LinkedIn profile.</h2>
+      <p>You have spent years building knowledge, experience and professional credibility. But can the right people discover it, understand it and recognise its value? The professionals who get the right opportunities are not always the most qualified — they are the ones whose expertise is most clearly communicated, most consistently visible and most strategically positioned.</p>
       <p style="font-size:var(--ts-sm);color:rgba(255,255,255,.85);margin-top:calc(var(--sp-5) * -1);margin-bottom:var(--sp-7);font-style:italic;">Your expertise is your foundation. Your brand is how the world encounters it.</p>
-      <p style="font-size:var(--ts-sm);color:rgba(255,255,255,.65);margin-top:calc(var(--sp-5) * -1);margin-bottom:var(--sp-7);">GreaterHeight Technologies designs and engineers premium Personal Brand &amp; Digital Authority Platforms for executives, founders, consultants, thought leaders and business leaders.</p>
+      <p style="font-size:var(--ts-sm);color:rgba(255,255,255,.65);margin-top:calc(var(--sp-5) * -1);margin-bottom:var(--sp-7);">GreaterHeight Technologies helps executives, founders, consultants and thought leaders transform their expertise into distinctive personal brands and digital authority platforms. Let us build the platform your expertise deserves.</p>
       <div class="cta-band-btns">
         <a href="/contact/" class="btn-primary-white">Start Your Personal Brand Project</a>
         <a href="/case-studies/" class="btn-outline-white">View More Case Studies</a>
