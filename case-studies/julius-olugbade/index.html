@@ -428,13 +428,13 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 /* WHAT CHANGED */
 .what-changed-section{padding:var(--sp-10) 0;}
 .change-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-5);margin-top:var(--sp-7);}
-.change-card{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:var(--sp-5) var(--sp-5);position:relative;overflow:hidden;}
+.change-card{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:var(--sp-5);position:relative;overflow:hidden;}
 .change-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--grad-rule);}
 .change-card-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--cr);margin-bottom:var(--sp-3);}
 .change-card-before{font-size:var(--ts-sm);color:var(--txt-3);line-height:1.6;padding-bottom:var(--sp-3);border-bottom:1px solid var(--border);margin-bottom:var(--sp-3);}
-.change-card-before::before{content:'Before  ';font-weight:700;color:var(--txt-3);font-size:var(--ts-xs);text-transform:uppercase;letter-spacing:.08em;}
+.change-card-before::before{content:'Before';display:block;font-weight:700;color:var(--txt-3);font-size:var(--ts-xs);text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px;}
 .change-card-after{font-size:var(--ts-sm);color:var(--txt);font-weight:600;line-height:1.6;}
-.change-card-after::before{content:'After  ';font-weight:700;color:var(--blue-deep);font-size:var(--ts-xs);text-transform:uppercase;letter-spacing:.08em;}
+.change-card-after::before{content:'After';display:block;font-weight:700;color:var(--blue-deep);font-size:var(--ts-xs);text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px;}
 @media(max-width:900px){.change-grid{grid-template-columns:repeat(2,1fr);}}
 @media(max-width:600px){.change-grid{grid-template-columns:1fr;}}
 /* TRANSFORMATION TABLE */
@@ -444,7 +444,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 .transform-table thead th{padding:var(--sp-4) var(--sp-5);font-size:var(--ts-sm);font-weight:700;text-align:left;letter-spacing:.03em;}
 .transform-table tbody tr{border-bottom:1px solid var(--border);}
 .transform-table tbody tr:nth-child(even){background:#F0F4FF;}
-.transform-table tbody tr:hover{background:var(--cr-pale);}
+.transform-table tbody tr:hover{background:#E8F0FE;}
 .transform-table td{padding:var(--sp-4) var(--sp-5);font-size:var(--ts-sm);line-height:1.6;vertical-align:top;}
 .transform-table td:first-child{color:var(--txt-2);border-right:1px solid var(--border);}
 .transform-table td:last-child{color:var(--txt);font-weight:600;}
@@ -581,6 +581,15 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         <span class="trust-logo">Afe Babalola University</span>
         <span class="trust-logo">FibreOne Broadband</span>
         <span class="trust-logo">International Alpha Group</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- CREDIBILITY NOTE -->
+  <div style="background:var(--bg);padding:var(--sp-4) 0 0;">
+    <div class="wrap">
+      <div class="credibility-note">
+        <strong>GreaterHeight Transparency Standard —</strong> The organisations listed above represent institutions and companies where Dr. Julius Ade Olugbade has held professional roles across his career. They are documented from the engagement's source materials. This case study presents GreaterHeight Technologies' own work: the strategies, decisions, and deliverables of the engagement. It does not claim endorsement by any institution listed.
       </div>
     </div>
   </div>
