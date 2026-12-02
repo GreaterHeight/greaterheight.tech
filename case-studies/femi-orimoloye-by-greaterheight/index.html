@@ -25,10 +25,20 @@
   "url": "https://greaterheight.tech/case-studies/femi-orimoloye-by-greaterheight/",
   "datePublished": "2026-12-01",
   "dateModified": "2026-12-02",
+  "image": "https://greaterheight.tech/assets/images/case-studies/femi-orimoloye/portrait-hero.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "GreaterHeight Technologies",
+    "url": "https://greaterheight.tech"
+  },
   "publisher": {
     "@type": "Organization",
     "name": "GreaterHeight Technologies",
-    "logo": "https://greaterheight.tech/assets/images/logo/greaterheight-logo.png"
+    "url": "https://greaterheight.tech",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://greaterheight.tech/assets/images/logo/greaterheight-logo.png"
+    }
   },
   "about": {
     "@type": "Person",
@@ -275,13 +285,15 @@ ul{list-style:none;}
 .hero-stat-label{display:block;font-size:var(--ts-xs);color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:.08em;margin-top:4px;}
 
 /* PORTRAIT FRAME */
-.portrait-frame{position:relative;z-index:2;border-radius:20px;overflow:hidden;box-shadow:0 48px 120px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08);}
-.portrait-frame img{display:block;width:100%;height:auto;object-fit:cover;}
+.portrait-frame{position:relative;z-index:2;border-radius:20px;overflow:hidden;box-shadow:0 48px 120px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08);max-height:620px;}
+.portrait-frame img{display:block;width:100%;height:620px;object-fit:cover;object-position:top center;}
 .portrait-brand-bar{position:absolute;bottom:0;left:0;right:0;padding:var(--sp-5) var(--sp-6);background:linear-gradient(to top,rgba(27,34,48,.96) 0%,rgba(27,34,48,.7) 60%,transparent 100%);}
 .portrait-brand-statement{font-family:var(--font-display);font-size:.95rem;font-weight:600;letter-spacing:.04em;color:rgba(255,255,255,.9);line-height:1.6;}
 .portrait-brand-statement em{font-style:normal;color:var(--teal-glow);}
 .portrait-brand-name{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:rgba(255,255,255,.45);margin-bottom:var(--sp-2);}
 
+/* HERO STATS */
+.hero-stat{display:flex;flex-direction:column;}
 /* FACTS BAR */
 .facts-bar{background:var(--femi-navy);padding:var(--sp-6) 0;border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08);}
 .facts-row{display:grid;grid-template-columns:repeat(5,1fr);gap:var(--sp-5);}
@@ -466,6 +478,8 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   .nav-links{display:none;}
   .ham-btn{display:flex;}
   .case-hero-inner{grid-template-columns:1fr;min-height:auto;gap:var(--sp-7);}
+  .portrait-frame{max-height:420px;}
+  .portrait-frame img{height:420px;}
   .split{grid-template-columns:1fr;}
   .split.reverse{direction:ltr;}
   .work-grid{grid-template-columns:1fr;}
@@ -545,6 +559,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         <li class="nav-item" id="nav-who-we-serve"><button aria-haspopup="true" aria-expanded="false" aria-controls="panel-who-we-serve">Who We Serve<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button><div class="mega-panel" id="panel-who-we-serve"><div class="mega-cols"><ul class="mega-links"><li><a href="/who-we-serve/individuals">Individuals</a></li><li><a href="/who-we-serve/businesses">Businesses</a></li><li><a href="/who-we-serve/organisations">Organisations</a></li><li><a href="/who-we-serve/nations">Nations</a></li></ul></div></div></li>
         <li class="nav-item"><a href="/contact/">Where We Are</a></li>
         <li class="nav-item nav-cta"><a href="/contact" class="btn-primary">Start a Project</a></li>
+        <li class="nav-item nav-search-trigger"><button id="search-btn" aria-label="Search site" title="Search (/ or Ctrl+K)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button></li>
       </ul>
     </nav>
     <button class="ham-btn" id="ham-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav"><svg viewBox="0 0 24 24" width="24" height="24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
@@ -565,7 +580,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 <main id="main">
 
   <div class="breadcrumb">
-    <div class="wrap"><nav aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/case-studies/">Case Studies</a><span class="sep">/</span><span>Femi Orimoloye — Personal Brand &amp; Digital Authority</span></nav></div>
+    <div class="wrap"><nav aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/case-studies/">Case Studies</a><span class="sep">/</span><span aria-current="page">Femi Orimoloye — Personal Brand &amp; Digital Authority</span></nav></div>
   </div>
 
   <!-- ═══════════════════════════════════════════
@@ -622,7 +637,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
       <p class="lead-p reveal" style="transition-delay:.12s;">There is a professional trap that catches accomplished people more often than it should. You build real expertise. You solve real problems. You accumulate years of hard-won understanding about how organisations work, why people perform and what actually drives results. And then you realise that the world's ability to find you, understand you and engage with you has not kept pace with what you have built.</p>
       <p class="body-p reveal" style="transition-delay:.18s;">This is not a story about being unknown. It is a story about being misread. About a career that speaks volumes to anyone who takes the time to look — but whose digital presence makes it too easy for people not to look.</p>
       <p class="body-p reveal" style="transition-delay:.22s;">Femi Orimoloye's professional territory spans strategic human resources, people and workforce strategy, total rewards and compensation, talent management, employee experience, organisational effectiveness and HR transformation. His challenge was not a shortage of expertise. It was something subtler — and far more common among senior professionals: how do you communicate a broad, deeply interconnected capability without being reduced to a job title?</p>
-      <div class="pull-quote reveal" style="transition-delay:.28s;"><p>"Professional excellence and professional visibility are not the same thing. Being qualified is not the same as being strategically positioned."</p></div>
+      <div class="pull-quote reveal" style="transition-delay:.28s;"><p>Professional excellence and professional visibility are not the same thing. Being qualified is not the same as being strategically positioned.</p><p style="font-size:var(--ts-sm);font-style:normal;font-family:var(--font);color:var(--femi-navy);opacity:.6;margin-top:var(--sp-3);font-weight:600;letter-spacing:.04em;">— The GreaterHeight Positioning Principle</p></div>
       <p class="body-p reveal" style="transition-delay:.32s;">When Femi engaged GreaterHeight Technologies, we did not begin with a homepage design or a colour palette. We began with a question that changes everything: <strong>How do we make the professional value of Femi Orimoloye unmistakable?</strong></p>
       <p class="body-p reveal" style="transition-delay:.36s;">The answer required three transformations — from professional experience to strategic positioning, from scattered information to a coherent brand identity, and from a conventional online presence to an integrated digital authority platform.</p>
     </div>
