@@ -410,6 +410,50 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 @media(max-width:900px){.nav-links{display:none;}.ham-btn{display:flex;}.split{grid-template-columns:1fr;}.split.reverse{direction:ltr;}.work-grid{grid-template-columns:1fr;}.work-card--full{grid-column:auto;}.outcome-grid{grid-template-columns:1fr;}.footer-grid{grid-template-columns:1fr 1fr;}.footer-lower-inner{grid-template-columns:1fr;}.deliverables-list{grid-template-columns:1fr;}.case-hero-inner{grid-template-columns:1fr;gap:var(--sp-7);}.browser-frame{transform:none;}.trust-logos{gap:var(--sp-5);}}
 @media(max-width:600px){.hero-stats{gap:var(--sp-5);}.facts-row{grid-template-columns:1fr 1fr;}.pillars-grid{grid-template-columns:1fr 1fr;}.footer-grid{grid-template-columns:1fr;}.footer-copyright-inner{flex-direction:column;text-align:center;}.palette-row{flex-direction:column;}.trust-logos{gap:var(--sp-4);}.trust-logo{font-size:var(--ts-xs);}}
 
+/* PLATFORM SCREENSHOTS */
+.platform-screens-section{background:var(--bg-alt);padding:var(--sp-10) 0;}
+.screens-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-6);margin-top:var(--sp-7);}
+.screen-item--full{grid-column:1 / -1;}
+.screen-frame{border-radius:var(--r);overflow:hidden;border:1px solid rgba(0,0,0,.1);background:#1a1d3a;box-shadow:0 8px 32px rgba(0,0,0,.14);}
+.screen-bar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:#2a2d4a;border-bottom:1px solid rgba(255,255,255,.08);}
+.screen-bar span{display:block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.18);}
+.screen-bar span:first-child{background:#ff5f57;}
+.screen-bar span:nth-child(2){background:#febc2e;}
+.screen-bar span:nth-child(3){background:#28c840;}
+.screen-url{margin-left:var(--sp-3);flex:1;background:rgba(255,255,255,.08);border-radius:4px;padding:3px 10px;font-size:11px;color:rgba(255,255,255,.45);font-family:monospace;letter-spacing:.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.screen-frame img{width:100%;height:auto;display:block;}
+.screen-caption{margin-top:var(--sp-4);font-size:var(--ts-sm);color:var(--txt-2);line-height:1.6;}
+.screen-caption strong{color:var(--txt);font-weight:600;}
+@media(max-width:800px){.screens-grid{grid-template-columns:1fr;}.screen-item--full{grid-column:auto;}}
+/* WHAT CHANGED */
+.what-changed-section{padding:var(--sp-10) 0;}
+.change-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-5);margin-top:var(--sp-7);}
+.change-card{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:var(--sp-5) var(--sp-5);position:relative;overflow:hidden;}
+.change-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--grad-rule);}
+.change-card-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--cr);margin-bottom:var(--sp-3);}
+.change-card-before{font-size:var(--ts-sm);color:var(--txt-3);line-height:1.6;padding-bottom:var(--sp-3);border-bottom:1px solid var(--border);margin-bottom:var(--sp-3);}
+.change-card-before::before{content:'Before  ';font-weight:700;color:var(--txt-3);font-size:var(--ts-xs);text-transform:uppercase;letter-spacing:.08em;}
+.change-card-after{font-size:var(--ts-sm);color:var(--txt);font-weight:600;line-height:1.6;}
+.change-card-after::before{content:'After  ';font-weight:700;color:var(--blue-deep);font-size:var(--ts-xs);text-transform:uppercase;letter-spacing:.08em;}
+@media(max-width:900px){.change-grid{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:600px){.change-grid{grid-template-columns:1fr;}}
+/* TRANSFORMATION TABLE */
+.transform-section{background:var(--bg-alt);padding:var(--sp-10) 0;}
+.transform-table{width:100%;border-collapse:collapse;margin-top:var(--sp-6);}
+.transform-table thead tr{background:var(--blue-deep);color:#fff;}
+.transform-table thead th{padding:var(--sp-4) var(--sp-5);font-size:var(--ts-sm);font-weight:700;text-align:left;letter-spacing:.03em;}
+.transform-table tbody tr{border-bottom:1px solid var(--border);}
+.transform-table tbody tr:nth-child(even){background:#F0F4FF;}
+.transform-table tbody tr:hover{background:var(--cr-pale);}
+.transform-table td{padding:var(--sp-4) var(--sp-5);font-size:var(--ts-sm);line-height:1.6;vertical-align:top;}
+.transform-table td:first-child{color:var(--txt-2);border-right:1px solid var(--border);}
+.transform-table td:last-child{color:var(--txt);font-weight:600;}
+.transform-arrow{display:inline-block;color:var(--blue-strong);font-size:var(--ts-lg);margin:0 var(--sp-3);}
+@media(max-width:700px){.transform-table thead{display:none;}.transform-table tbody tr{display:block;padding:var(--sp-4);margin-bottom:var(--sp-3);border:1px solid var(--border);border-radius:var(--r);background:#fff;}.transform-table td{display:block;padding:var(--sp-2) 0;border:none;}.transform-table td:first-child::before{content:"Before: ";font-weight:700;color:var(--txt-3);text-transform:uppercase;font-size:var(--ts-xs);}.transform-table td:last-child::before{content:"After: ";font-weight:700;color:var(--blue-deep);text-transform:uppercase;font-size:var(--ts-xs);}}
+/* CREDIBILITY NOTE */
+.credibility-note{background:var(--cr-pale);border:1px solid rgba(140,13,12,.12);border-radius:var(--r);padding:var(--sp-5);margin-top:var(--sp-6);font-size:var(--ts-sm);color:var(--txt-2);line-height:1.7;}
+.credibility-note strong{color:var(--cr);font-weight:700;}
+
 /* Search overlay */
 #search-overlay{position:fixed;inset:0;z-index:8000;background:rgba(10,20,40,.88);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:flex;align-items:flex-start;justify-content:center;padding-top:8vh;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s;}
 #search-overlay.open{opacity:1;visibility:visible;}
@@ -504,7 +548,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
             <span class="b-dot green"></span>
             <div class="b-url">juliusolugbade.com</div>
           </div>
-          <img src="/assets/images/case-studies/julius-olugbade-site-preview.jpg" alt="JuliusOlugbade.com — the personal brand platform GreaterHeight Technologies built for Dr. Julius Ade Olugbade" loading="eager">
+          <img src="/assets/images/case-studies/julius-olugbade/screenshots/screen-homepage-hero.jpg" alt="JuliusOlugbade.com homepage — Accounting. Audit. Risk. Compliance. — the personal brand platform built by GreaterHeight Technologies for Dr. Julius Ade Olugbade" loading="eager">
         </div>
       </div>
 
@@ -527,15 +571,16 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   <!-- TRUST STRIP -->
   <div class="trust-strip">
     <div class="wrap">
-      <div class="trust-strip-label">Among the institutions and organisations that have engaged Dr. Olugbade's expertise</div>
+      <div class="trust-strip-label">A career spanning institutions and organisations including</div>
       <div class="trust-logos">
-        <span class="trust-logo">Dangote Group</span>
-        <span class="trust-logo">GTCO</span>
-        <span class="trust-logo">Access Holdings</span>
-        <span class="trust-logo">FirstBank</span>
-        <span class="trust-logo">PwC</span>
-        <span class="trust-logo">KPMG</span>
-        <span class="trust-logo">EY</span>
+        <span class="trust-logo">United Bank for Africa</span>
+        <span class="trust-logo">Oceanic Bank International</span>
+        <span class="trust-logo">Bank PHB</span>
+        <span class="trust-logo">Keystone Bank</span>
+        <span class="trust-logo">Adron Homes &amp; Properties</span>
+        <span class="trust-logo">Afe Babalola University</span>
+        <span class="trust-logo">FibreOne Broadband</span>
+        <span class="trust-logo">International Alpha Group</span>
       </div>
     </div>
   </div>
@@ -573,10 +618,87 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
           <span class="b-dot green"></span>
           <div class="b-url" style="margin-left:10px;flex:1;background:rgba(255,255,255,.07);border-radius:6px;padding:5px 14px;font-size:11px;color:rgba(255,255,255,.45);font-family:monospace;">juliusolugbade.com</div>
         </div>
-        <img src="/assets/images/case-studies/julius-olugbade-site-preview.jpg" alt="JuliusOlugbade.com — full preview of the personal authority platform" loading="lazy">
+        <img src="/assets/images/case-studies/julius-olugbade/screenshots/screen-homepage-hero.jpg" alt="JuliusOlugbade.com homepage — the digital authority platform built by GreaterHeight Technologies" loading="lazy">
       </div>
       <p style="margin-top:var(--sp-5);font-size:var(--ts-sm);color:var(--txt-3);text-align:center;">
         <a href="https://juliusolugbade.com" target="_blank" rel="noopener" style="color:var(--blue-strong);font-weight:700;">Visit JuliusOlugbade.com &rarr;</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       INSIDE THE DIGITAL AUTHORITY PLATFORM
+  ═══════════════════════════════════════════ -->
+  <section class="platform-screens-section">
+    <div class="wrap">
+      <div class="section-kicker reveal">Inside the Platform</div>
+      <h2 class="reveal" style="transition-delay:.06s;font-size:clamp(1.75rem,3.5vw,2.6rem);font-weight:700;color:var(--txt);line-height:1.2;margin-bottom:var(--sp-5);">Every page built for authority, not just presence.</h2>
+      <p class="lead-p reveal" style="transition-delay:.12s;">What you see below are live pages from JuliusOlugbade.com — not mockups, not design concepts. Each was built from scratch to communicate a specific dimension of Dr. Olugbade's professional identity: who he is, what he understands, what he offers, and how to engage with him.</p>
+
+      <div class="screens-grid">
+
+        <!-- Homepage - full width -->
+        <div class="screen-item screen-item--full reveal" style="transition-delay:.08s;">
+          <div class="screen-frame">
+            <div class="screen-bar">
+              <span></span><span></span><span></span>
+              <div class="screen-url">juliusolugbade.com</div>
+            </div>
+            <img src="/assets/images/case-studies/julius-olugbade/screenshots/screen-homepage-hero.jpg" alt="JuliusOlugbade.com homepage — cinematic hero with the professional identity headline" loading="lazy">
+          </div>
+          <div class="screen-caption"><strong>Homepage</strong> — The opening statement: "Accounting. Audit. Risk. Compliance." The homepage frames the professional identity in a single visual moment — cinematic photography, an authority-led headline, and immediate clarity on who this professional is and what he stands for.</div>
+        </div>
+
+        <!-- About + Discourse - two column -->
+        <div class="screen-item reveal" style="transition-delay:.12s;">
+          <div class="screen-frame">
+            <div class="screen-bar">
+              <span></span><span></span><span></span>
+              <div class="screen-url">juliusolugbade.com/about/</div>
+            </div>
+            <img src="/assets/images/case-studies/julius-olugbade/screenshots/screen-about.jpg" alt="JuliusOlugbade.com About page — The professional record behind the platform" loading="lazy">
+          </div>
+          <div class="screen-caption"><strong>About</strong> — "The professional record behind the platform." The biography section moves beyond a career summary into a structured professional narrative — the credentials, the career arc, and the intellectual commitments that define three decades of expertise.</div>
+        </div>
+
+        <div class="screen-item reveal" style="transition-delay:.16s;">
+          <div class="screen-frame">
+            <div class="screen-bar">
+              <span></span><span></span><span></span>
+              <div class="screen-url">juliusolugbade.com/discourse/</div>
+            </div>
+            <img src="/assets/images/case-studies/julius-olugbade/screenshots/screen-discourse.jpg" alt="JuliusOlugbade.com Discourse page — Professional thinking, evidence and inquiry" loading="lazy">
+          </div>
+          <div class="screen-caption"><strong>Discourse</strong> — "Professional thinking, evidence and inquiry." The knowledge and thought leadership platform — dedicated subject areas in audit, IFRS, risk, governance, fraud prevention, and global business — built not as a blog but as a structured intellectual framework.</div>
+        </div>
+
+        <!-- Services + Contact - two column -->
+        <div class="screen-item reveal" style="transition-delay:.20s;">
+          <div class="screen-frame">
+            <div class="screen-bar">
+              <span></span><span></span><span></span>
+              <div class="screen-url">juliusolugbade.com/services/</div>
+            </div>
+            <img src="/assets/images/case-studies/julius-olugbade/screenshots/screen-services.jpg" alt="JuliusOlugbade.com Services page — Professional capabilities organized around real needs" loading="lazy">
+          </div>
+          <div class="screen-caption"><strong>Services</strong> — "Professional capabilities organised around real needs." Seven professional service domains — audit, finance, risk, compliance, governance, taxation, and advisory — each presented with the precision of a service architecture, not a list of things offered.</div>
+        </div>
+
+        <div class="screen-item reveal" style="transition-delay:.24s;">
+          <div class="screen-frame">
+            <div class="screen-bar">
+              <span></span><span></span><span></span>
+              <div class="screen-url">juliusolugbade.com/contact/</div>
+            </div>
+            <img src="/assets/images/case-studies/julius-olugbade/screenshots/screen-contact.jpg" alt="JuliusOlugbade.com Contact page — Start a Professional Conversation" loading="lazy">
+          </div>
+          <div class="screen-caption"><strong>Contact</strong> — "Start a Professional Conversation." The engagement page frames the act of contact as a professional exchange — not a sales form, but an invitation to bring a question into focus.</div>
+        </div>
+
+      </div>
+
+      <p style="margin-top:var(--sp-7);text-align:center;">
+        <a href="https://juliusolugbade.com" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;padding:14px 32px;background:var(--blue-deep);color:#fff;border-radius:8px;font-size:var(--ts-sm);font-weight:700;text-decoration:none;transition:transform .22s,box-shadow .22s;" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 6px 24px rgba(9,12,155,.3)'" onmouseout="this.style.transform='';this.style.boxShadow=''">Explore JuliusOlugbade.com &rarr;</a>
       </p>
     </div>
   </section>
@@ -702,6 +824,105 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   </section>
 
   <!-- ═══════════════════════════════════════════
+       WHAT CHANGED
+  ═══════════════════════════════════════════ -->
+  <section class="what-changed-section">
+    <div class="wrap">
+      <div class="section-kicker reveal">What Changed</div>
+      <h2 class="reveal" style="transition-delay:.06s;font-size:clamp(1.75rem,3.5vw,2.6rem);font-weight:700;color:var(--txt);line-height:1.2;margin-bottom:var(--sp-5);">Six named shifts. One integrated transformation.</h2>
+      <p class="lead-p reveal" style="transition-delay:.12s;">The Julius Olugbade engagement did not produce a better-looking CV. It produced a structural change in how a professional identity is communicated — across every digital touchpoint, simultaneously. These are the six dimensions of that transformation.</p>
+
+      <div class="change-grid">
+
+        <div class="change-card reveal" style="transition-delay:.08s;">
+          <div class="change-card-label">01 · Coherence</div>
+          <div class="change-card-before">A multidisciplinary career that was difficult to summarise — each domain understood separately, rarely seen as a whole</div>
+          <div class="change-card-after">A coherent authority architecture spanning disciplines, industries, and roles — communicated as a unified professional identity</div>
+        </div>
+
+        <div class="change-card reveal" style="transition-delay:.12s;">
+          <div class="change-card-label">02 · Messaging</div>
+          <div class="change-card-before">Professional information distributed across separate CV documents and biography drafts with no unified hierarchy</div>
+          <div class="change-card-after">A connected messaging hierarchy for website, LinkedIn, and CV — the same professional story told consistently across every channel</div>
+        </div>
+
+        <div class="change-card reveal" style="transition-delay:.16s;">
+          <div class="change-card-label">03 · Identity</div>
+          <div class="change-card-before">A visual presence with no defined rules — no colour system, no typography architecture, no image direction</div>
+          <div class="change-card-after">A defined identity system with colour hierarchy, typography, and photography direction — built to communicate authority, not just professionalism</div>
+        </div>
+
+        <div class="change-card reveal" style="transition-delay:.20s;">
+          <div class="change-card-label">04 · Platform</div>
+          <div class="change-card-before">A website concept that could have remained a digital résumé — static, biographical, and limited in depth</div>
+          <div class="change-card-after">A multi-page digital headquarters with services, industries, discourse, and research — a living professional knowledge platform</div>
+        </div>
+
+        <div class="change-card reveal" style="transition-delay:.24s;">
+          <div class="change-card-label">05 · Continuity</div>
+          <div class="change-card-before">Expertise that needed a structured way to remain visible as a career continued to develop and deepen</div>
+          <div class="change-card-after">An editorial and knowledge architecture designed to support ongoing discourse — structured to grow, not to date</div>
+        </div>
+
+        <div class="change-card reveal" style="transition-delay:.28s;">
+          <div class="change-card-label">06 · Integration</div>
+          <div class="change-card-before">A collection of separate digital assets — LinkedIn, photography, website, documents — each doing its own thing</div>
+          <div class="change-card-after">An integrated system linking brand identity, photography, LinkedIn, website, content, and search — one ecosystem, not five separate tools</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       TRANSFORMATION TABLE
+  ═══════════════════════════════════════════ -->
+  <section class="transform-section">
+    <div class="wrap">
+      <div class="section-kicker reveal">The Transformation</div>
+      <h2 class="reveal" style="transition-delay:.06s;font-size:clamp(1.75rem,3.5vw,2.6rem);font-weight:700;color:var(--txt);line-height:1.2;margin-bottom:var(--sp-5);">Challenge to resolution — in every dimension.</h2>
+      <p class="lead-p reveal" style="transition-delay:.12s;">The table below maps the specific challenges Dr. Olugbade brought to the engagement against the structural transformations GreaterHeight Technologies delivered.</p>
+
+      <div class="reveal" style="transition-delay:.16s;overflow-x:auto;">
+        <table class="transform-table">
+          <thead>
+            <tr>
+              <th style="width:48%;">The Challenge</th>
+              <th style="width:52%;">The Transformation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>A multidisciplinary career spanning audit, finance, risk, governance, and education — difficult to summarise into a coherent professional identity</td>
+              <td>Coherent authority architecture spanning disciplines, industries, and roles — communicated as a unified platform, not a list of credentials</td>
+            </tr>
+            <tr>
+              <td>Professional information distributed across CV documents and biography drafts with no connected hierarchy</td>
+              <td>Connected messaging hierarchy for website, LinkedIn, and CV — consistent professional story across every channel</td>
+            </tr>
+            <tr>
+              <td>Visual presence with no defined rules — no colour system, no typography architecture, no image direction</td>
+              <td>Defined identity system with colour hierarchy, typography, and photography direction — built for authority and institutional credibility</td>
+            </tr>
+            <tr>
+              <td>Website concept that could have remained a static digital résumé — biographical and limited in depth</td>
+              <td>Multi-page digital headquarters with services, industries, discourse, and research — a knowledge platform structured to communicate, not just inform</td>
+            </tr>
+            <tr>
+              <td>Expertise without a structured way to remain visible and credible as a career continued to develop</td>
+              <td>Editorial and knowledge architecture designed to support ongoing professional discourse — built to grow, not to date</td>
+            </tr>
+            <tr>
+              <td>Collection of separate digital assets — LinkedIn, photography, website, documents — operating independently</td>
+              <td>Integrated system linking brand identity, photography, LinkedIn, website, content, and search — one ecosystem, working as one</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
        THE GREATERHEIGHT DIFFERENCE
   ═══════════════════════════════════════════ -->
   <section class="cs-section">
@@ -711,8 +932,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
       <p class="lead-p reveal" style="transition-delay:.12s;">The Julius Olugbade project demonstrates a belief we hold at GreaterHeight Technologies: accomplished professionals often possess far more value than their existing digital presence communicates.</p>
       <p class="body-p reveal" style="transition-delay:.18s;">Years of experience, qualifications, leadership, and achievement can become fragmented across CVs, social profiles, documents, and disconnected online platforms. No single piece tells the whole story. No single destination gives the full picture. The professional is left defined by whatever anyone happens to find first — which is rarely their best work.</p>
       <p class="body-p reveal" style="transition-delay:.22s;">Our role is to change that. We identify the underlying professional identity — the coherent, defensible thing that all the experience actually adds up to — and build the digital infrastructure that communicates it. We combine strategy, positioning, branding, design, technology, content, and discoverability into one integrated engagement.</p>
-      <p class="lead-p reveal" style="transition-delay:.28s;">Years of experience, qualifications, and leadership can become fragmented across CVs, social profiles, and disconnected online platforms. No single piece tells the whole story. We identify the coherent professional identity that all the experience adds up to — and build the digital infrastructure that communicates it.</p>
-      <p class="body-p reveal" style="transition-delay:.34s;">Your experience is an asset. Your knowledge is an asset. Your reputation is an asset. Your digital presence should be an asset too.</p>
+      <p class="body-p reveal" style="transition-delay:.28s;">Your experience is an asset. Your knowledge is an asset. Your reputation is an asset. Your digital presence should be an asset too.</p>
     </div>
   </section>
 
@@ -720,8 +940,8 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
        CTA
   ═══════════════════════════════════════════ -->
   <div class="cta-band">
-    <h2 class="reveal">Ready to build your Personal Brand &amp; Digital Authority Platform?</h2>
-    <p class="reveal" style="transition-delay:.08s;">We work with accomplished professionals — executives, advisers, founders, and thought leaders — who are ready to build a digital identity that reflects the depth of what they have achieved.</p>
+    <h2 class="reveal">Your career has depth. Your digital presence should too.</h2>
+    <p class="reveal" style="transition-delay:.08s;">We work with accomplished professionals — executives, advisers, founders, and thought leaders — who are ready to build a digital identity that reflects the full depth of what they have achieved. The Julius Olugbade platform is what that looks like.</p>
     <div class="cta-band-btns reveal" style="transition-delay:.16s;">
       <a href="/contact/" class="btn-primary-white">Start the Conversation</a>
       <a href="/what-we-do/marketing/personal-branding/" class="btn-outline-white">Explore Personal Branding</a>
