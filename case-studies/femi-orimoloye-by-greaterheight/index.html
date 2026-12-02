@@ -407,9 +407,14 @@ ul{list-style:none;}
 .screen-frame img{width:100%;height:auto;display:block;}
 .screen-caption{margin-top:var(--sp-4);font-size:var(--ts-sm);color:var(--txt-2);line-height:1.6;}
 .screen-caption strong{color:var(--txt);font-weight:600;}
+.screen-item--mobile{display:flex;flex-direction:column;align-items:center;}
+.screen-item--mobile .screen-caption{text-align:center;max-width:380px;}
+.screen-frame--mobile{max-width:280px;border-radius:28px;border:6px solid #1e1e2e;box-shadow:0 12px 40px rgba(0,0,0,.18);}
+.screen-frame--mobile img{border-radius:22px;}
 @media(max-width:800px){
   .screens-grid{grid-template-columns:1fr;}
   .screen-item--full{grid-column:auto;}
+  .screen-item--mobile .screen-caption{max-width:100%;text-align:left;}
 }
 
 /* CONTENT PILLARS */
@@ -859,6 +864,13 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
             <img src="/assets/images/case-studies/femi-orimoloye/screenshots/screen-contact.jpg" alt="FemiOrimoloye.com Contact page — executive portrait and enquiry form" loading="lazy">
           </div>
           <div class="screen-caption"><strong>Contact — Professional Enquiry</strong> · "A useful conversation starts with context." Executive portrait hero with a structured enquiry experience.</div>
+        </div>
+
+        <div class="screen-item screen-item--mobile reveal" style="transition-delay:.36s;">
+          <div class="screen-frame screen-frame--mobile">
+            <img src="/assets/images/case-studies/femi-orimoloye/screenshots/screen-mobile-hero.jpg" alt="FemiOrimoloye.com homepage on mobile — responsive hero at 390px" loading="lazy">
+          </div>
+          <div class="screen-caption"><strong>Mobile — Homepage Hero</strong> · The platform is fully responsive. Cinematic headline, clear navigation, and two prominent CTAs — optimised for how most people will first encounter the brand.</div>
         </div>
 
       </div>
