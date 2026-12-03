@@ -410,6 +410,66 @@
     .honest-right strong { color: var(--txt); font-weight: 700; }
 
     /* ============================================================
+       11 REASONS — primary section
+    ============================================================ */
+    .reasons-section { background: var(--bg); padding: var(--sp-9) 0; }
+    .reason-grid {
+      display: grid; grid-template-columns: repeat(3,1fr); gap: var(--sp-5);
+      margin-top: var(--sp-7);
+    }
+    .reason-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 18px; padding: var(--sp-6); position: relative;
+      overflow: hidden;
+      transition: box-shadow var(--dur-med), transform var(--dur-med);
+    }
+    .reason-card:hover { box-shadow: var(--sh-lg); transform: translateY(-3px); }
+    .reason-card::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 4px;
+      background: var(--grad-rule);
+      border-radius: 18px 18px 0 0;
+    }
+    .reason-card--featured {
+      background: var(--teal-pale);
+      border-color: rgba(30,180,150,.2);
+    }
+    .reason-card--featured::before {
+      background: linear-gradient(to right, var(--teal), var(--teal-glow));
+    }
+    .reason-num {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 36px; height: 36px; border-radius: 50%;
+      background: var(--cr-lite); color: var(--cr);
+      font-size: var(--ts-sm); font-weight: 700;
+      margin-bottom: var(--sp-4);
+    }
+    .reason-card--featured .reason-num {
+      background: var(--teal-lite); color: var(--teal);
+    }
+    .reason-title {
+      font-size: var(--ts-lg); font-weight: 700; color: var(--txt);
+      margin-bottom: var(--sp-3); line-height: 1.3;
+    }
+    .reason-card--featured .reason-title { color: var(--teal); }
+    .reason-bullets {
+      list-style: none; display: flex; flex-direction: column; gap: var(--sp-2);
+    }
+    .reason-bullets li {
+      font-size: var(--ts-sm); color: var(--txt-2); line-height: 1.6;
+      padding-left: var(--sp-4); position: relative;
+    }
+    .reason-bullets li::before {
+      content: '';
+      position: absolute; left: 0; top: 8px;
+      width: 6px; height: 6px; border-radius: 50%;
+      background: var(--cr);
+    }
+    .reason-card--featured .reason-bullets li::before {
+      background: var(--teal-glow);
+    }
+
+    /* ============================================================
        DIFFERENTIATORS — main section
     ============================================================ */
     .diff-grid {
@@ -814,6 +874,7 @@
        RESPONSIVE
     ============================================================ */
     @media (max-width: 1100px) {
+      .reason-grid { grid-template-columns: repeat(2,1fr); }
       .track-grid { grid-template-columns: repeat(2,1fr); }
       .voice-grid { grid-template-columns: repeat(2,1fr); }
       .ibonk-levels { grid-template-columns: repeat(2,1fr); }
@@ -834,6 +895,7 @@
     @media (max-width: 768px) {
       .primary-nav, .header-actions .btn-cta { display: none; }
       .mobile-toggle { display: flex; }
+      .reason-grid { grid-template-columns: 1fr; }
       .voice-grid { grid-template-columns: 1fr; }
       .track-grid { grid-template-columns: repeat(2,1fr); }
       .footer-grid { grid-template-columns: 1fr; }
@@ -992,7 +1054,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
   ============================================================ -->
   <nav id="main-nav" role="navigation" aria-label="Main navigation">
   <div class="wrap nav-inner">
-    <a href="/" class="logo" aria-label="GreaterHeight Technologies — home">
+    <a href="/" class="logo" aria-label="GreaterHeight Technologies home">
       <img src="../../assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="160" height="40" class="logo-img">
     </a>
 
@@ -1359,7 +1421,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
             Because the<br><strong><em>work says so.</em></strong>
           </h1>
           <p class="page-hero-lead">
-            Fifteen years. Clients across four continents. Engagements that range from a solo professional's personal brand to a national digital infrastructure project. The case for GreaterHeight is not made in marketing language. It is made in the track record, the philosophy, and the discipline we apply to every engagement regardless of size.
+            Fifteen years. Clients across four continents. Engagements that range from a solo professional's personal brand to a national digital infrastructure project. The case for GreaterHeight is not made in marketing language. Below, we set out eleven specific reasons, and the evidence behind each one.
           </p>
         </div>
         <div class="hero-right">
@@ -1370,15 +1432,15 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
             </div>
             <div class="hero-stat">
               <p class="stat-number">4</p>
-              <p class="stat-label">Continents served — Africa, Europe, Americas, Middle East</p>
+              <p class="stat-label">Continents served: Africa, Europe, Americas, Middle East</p>
             </div>
             <div class="hero-stat">
               <p class="stat-number">4</p>
-              <p class="stat-label">Levels of client — Individual, Business, Organisation, Nation</p>
+              <p class="stat-label">Levels of client: Individual, Business, Organisation, Nation</p>
             </div>
             <div class="hero-stat">
               <p class="stat-number">100%</p>
-              <p class="stat-label">Knowledge transfer — every client owns what we built</p>
+              <p class="stat-label">Knowledge transfer: every client owns what we built</p>
             </div>
           </div>
         </div>
@@ -1392,22 +1454,138 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
           <div class="rule-line"></div>
           <h2>An honest answer to an honest question</h2>
           <p>
-            Every IT firm will tell you they are experienced, reliable, and client-focused. These words have lost meaning through overuse. Rather than repeating them, we want to give you the specific things that actually distinguish GreaterHeight from other firms — and let you decide.
+            Every IT firm will tell you they are experienced, reliable, and client-focused. These words have lost meaning through overuse. Rather than repeating them, we want to give you the specific things that actually distinguish GreaterHeight from other firms, and let you decide.
           </p>
         </div>
         <div class="honest-right">
           <p>
-            Many technology firms are excellent at building software. Fewer are excellent at <strong>building software for the context it will actually operate in.</strong> Infrastructure constraints, team maturity, budget reality, local regulatory requirements, connectivity patterns — these are not edge cases in African markets. They are the operating environment. A firm that has not been building in this environment for fifteen years will encounter these as surprises. We encounter them as familiar territory.
+            Many technology firms are excellent at building software. Fewer are excellent at <strong>building software for the context it will actually operate in.</strong> Infrastructure constraints, team maturity, budget reality, local regulatory requirements, connectivity patterns: these are not edge cases in African markets. They are the operating environment. A firm that has not been building in this environment for fifteen years will encounter these as surprises. We encounter them as familiar territory.
           </p>
           <p>
-            Many firms deliver projects and move on. We think the engagement is not complete until the client team <strong>can operate what we built independently.</strong> That means documentation written for the people who will use it. It means training sessions designed to build genuine competence. It means we do not write code that only we can maintain. This costs us short-term repeat business. It earns us long-term trust — and clients who return by choice rather than necessity.
+            Many firms deliver projects and move on. We think the engagement is not complete until the client team <strong>can operate what we built independently.</strong> That means documentation written for the people who will use it. It means training sessions designed to build genuine competence. It means we do not write code that only we can maintain. This costs us short-term repeat business. It earns us long-term trust, and clients who return by choice rather than necessity.
           </p>
           <p>
-            Many firms will tell you what you want to hear at scoping to win the work, and manage the disappointment at delivery. We make it a discipline to <strong>say the difficult thing early.</strong> If the budget is insufficient for the scope, we say so before we start. If the proposed architecture is wrong for the team's capacity, we recommend an alternative. If the timeline is unrealistic, we present an honest plan — with enough buffer to absorb reality — rather than the number the client hoped to hear.
+            Many firms will tell you what you want to hear at scoping to win the work, and manage the disappointment at delivery. We make it a discipline to <strong>say the difficult thing early.</strong> If the budget is insufficient for the scope, we say so before we start. If the proposed architecture is wrong for the team's capacity, we recommend an alternative. If the timeline is unrealistic, we present an honest plan, with enough buffer to absorb reality, rather than the number the client hoped to hear.
           </p>
         </div>
       </div>
     </div>
+
+    <!-- 11 REASONS -->
+    <section class="reasons-section" aria-labelledby="reasons-heading">
+      <div class="container">
+        <div class="reveal">
+          <p class="section-label">The 11 Reasons</p>
+          <div class="rule-line"></div>
+          <h2 class="section-title" id="reasons-heading">What actually distinguishes us</h2>
+          <p class="section-lead">
+            Specific, operational reasons. Not marketing language. These are the commitments we make to every client, regardless of project size or sector.
+          </p>
+        </div>
+        <div class="reason-grid">
+
+          <div class="reason-card reveal">
+            <div class="reason-num" aria-hidden="true">01</div>
+            <h3 class="reason-title">Communication</h3>
+            <ul class="reason-bullets">
+              <li>Email, chat, FTP, and conference calls: multiple channels, your preference</li>
+              <li>Weekly status reports so you always know where the project stands</li>
+            </ul>
+          </div>
+
+          <div class="reason-card reveal">
+            <div class="reason-num" aria-hidden="true">02</div>
+            <h3 class="reason-title">Near to the Ground Cost</h3>
+            <ul class="reason-bullets">
+              <li>IT and business project solution costs kept low without cutting corners</li>
+              <li>Transparent pricing with no hidden charges or scope-creep surprises</li>
+            </ul>
+          </div>
+
+          <div class="reason-card reveal">
+            <div class="reason-num" aria-hidden="true">03</div>
+            <h3 class="reason-title">Project Management</h3>
+            <ul class="reason-bullets">
+              <li>Knowledgeable, experienced project managers on every engagement</li>
+              <li>Rigorous management controls that keep scope, schedule, and quality in check</li>
+            </ul>
+          </div>
+
+          <div class="reason-card reveal">
+            <div class="reason-num" aria-hidden="true">04</div>
+            <h3 class="reason-title">Management Expertise</h3>
+            <ul class="reason-bullets">
+              <li>Highly qualified management team with deep business consulting experience</li>
+              <li>Years of combined software development and strategic advisory practice</li>
+            </ul>
+          </div>
+
+          <div class="reason-card reveal">
+            <div class="reason-num" aria-hidden="true">05</div>
+            <h3 class="reason-title">Development Infrastructure</h3>
+            <ul class="reason-bullets">
+              <li>State-of-the-art infrastructure supporting modern development workflows</li>
+              <li>Dedicated servers in the US and UK for redundancy and performance</li>
+            </ul>
+          </div>
+
+          <div class="reason-card reveal">
+            <div class="reason-num" aria-hidden="true">06</div>
+            <h3 class="reason-title">Technical Expertise</h3>
+            <ul class="reason-bullets">
+              <li>Years of expertise aligned to industrial standards across multiple domains</li>
+              <li>Diverse technical skills covering software, data, cloud, AI, and digital marketing</li>
+            </ul>
+          </div>
+
+          <div class="reason-card reveal">
+            <div class="reason-num" aria-hidden="true">07</div>
+            <h3 class="reason-title">Quality Policy</h3>
+            <ul class="reason-bullets">
+              <li>Standard quality policy applied consistently across all processes and projects</li>
+              <li>Long-term focus on excellence, not just delivery-date compliance</li>
+            </ul>
+          </div>
+
+          <div class="reason-card reason-card--featured reveal">
+            <div class="reason-num" aria-hidden="true">08</div>
+            <h3 class="reason-title">Flexible Development</h3>
+            <ul class="reason-bullets">
+              <li>We hand-pick the best development methodology for your specific project context</li>
+              <li>High quality at an affordable cost, with strict deadline adherence</li>
+            </ul>
+          </div>
+
+          <div class="reason-card reveal">
+            <div class="reason-num" aria-hidden="true">09</div>
+            <h3 class="reason-title">Secrecy and Security</h3>
+            <ul class="reason-bullets">
+              <li>Service Level Agreements that protect your data and your business interests</li>
+              <li>Strong security planning with a strict policy: team members cannot share client data</li>
+            </ul>
+          </div>
+
+          <div class="reason-card reveal">
+            <div class="reason-num" aria-hidden="true">10</div>
+            <h3 class="reason-title">Speed</h3>
+            <ul class="reason-bullets">
+              <li>We keep pace with the speed of your thinking, not just the speed of your deadline</li>
+              <li>Quick delivery, strong performance, and measurable return on investment</li>
+            </ul>
+          </div>
+
+          <div class="reason-card reveal">
+            <div class="reason-num" aria-hidden="true">11</div>
+            <h3 class="reason-title">Qualified Technical Resources</h3>
+            <ul class="reason-bullets">
+              <li>Teams that quickly adopt the latest innovations as they emerge</li>
+              <li>Technology consulting and custom solutions built for your actual context</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
 
     <!-- DIFFERENTIATORS -->
     <section class="section section-alt" aria-labelledby="diff-heading">
@@ -1428,7 +1606,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
             </div>
             <h3 class="diff-title">15+ Years of Delivered Projects</h3>
             <p class="diff-body">
-              GreaterHeight was founded in 2010. Every firm claims experience. The question is: experience doing what, for whom, and with what outcome? We have been building software, managing data infrastructure, advising on digital strategy, and running training programmes for over fifteen years — across industries ranging from financial services and healthcare to government and education.
+              GreaterHeight was founded in 2010. Every firm claims experience. The question is: experience doing what, for whom, and with what outcome? We have been building software, managing data infrastructure, advising on digital strategy, and running training programmes for over fifteen years, across industries ranging from financial services and healthcare to government and education.
             </p>
             <p class="diff-body">
               <strong>Why this matters:</strong> A firm that was established three years ago has not yet seen a full technology cycle. It has not navigated a project that went off track mid-delivery. It has not built the institutional knowledge that comes only from repeated engagement with the same class of problems. Fifteen years of practice compounds. We bring that compound to every engagement.
@@ -1462,10 +1640,10 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
             </div>
             <h3 class="diff-title">Knowledge Transfer by Design</h3>
             <p class="diff-body">
-              The easiest way to guarantee ongoing revenue as a technology firm is to make the client dependent on you — undocumented systems, opaque architecture, code only your team can read. We reject this entirely. Our handover process is a formal part of every engagement, and documentation is a delivery requirement, not an afterthought.
+              The easiest way to guarantee ongoing revenue as a technology firm is to make the client dependent on you: undocumented systems, opaque architecture, code only your team can read. We reject this entirely. Our handover process is a formal part of every engagement, and documentation is a delivery requirement, not an afterthought.
             </p>
             <p class="diff-body">
-              <strong>Why this matters:</strong> A client who owns what we built — who can operate it, extend it, or hand it to another team — is a client who trusts us. The clients we are most proud of could have left after the first engagement. They stayed because the work was good and the relationship earned it. We build for ownership, not dependency.
+              <strong>Why this matters:</strong> A client who owns what we built, who can operate it, extend it, or hand it to another team, is a client who trusts us. The clients we are most proud of could have left after the first engagement. They stayed because the work was good and the relationship earned it. We build for ownership, not dependency.
             </p>
             <div class="diff-proof">
               <span class="diff-proof-dot" aria-hidden="true"></span>
@@ -1482,7 +1660,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
               A technology firm that tells clients what they want to hear is a liability. When the wrong architecture is chosen because no one challenged it, the client pays for it at scale. When a timeline is accepted without pushback on the capacity plan, the project fails at delivery. When a brief is executed without questioning its assumptions, the outcome solves the wrong problem.
             </p>
             <p class="diff-body">
-              <strong>Why this matters:</strong> We challenge briefs. We push back on timelines that are unrealistic. We recommend against technologies when a simpler approach would serve better. This is not obstruction — it is the honest engagement that separates a partner from a vendor. Clients who want a firm that will tell them the truth in time to act on it choose GreaterHeight.
+              <strong>Why this matters:</strong> We challenge briefs. We push back on timelines that are unrealistic. We recommend against technologies when a simpler approach would serve better. This is not obstruction: it is the honest engagement that separates a partner from a vendor. Clients who want a firm that will tell them the truth in time to act on it choose GreaterHeight.
             </p>
             <div class="diff-proof">
               <span class="diff-proof-dot" aria-hidden="true"></span>
@@ -1496,7 +1674,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
             </div>
             <h3 class="diff-title">Full Technical Breadth</h3>
             <p class="diff-body">
-              Many boutique firms are specialists in one domain. Clients who need a broader set of capabilities must manage multiple vendors — with all the coordination overhead that entails. GreaterHeight's capability spans software engineering, AI and automation, data and cloud, digital marketing, enterprise advisory, and technology training.
+              Many boutique firms are specialists in one domain. Clients who need a broader set of capabilities must manage multiple vendors, with all the coordination overhead that entails. GreaterHeight's capability spans software engineering, AI and automation, data and cloud, digital marketing, enterprise advisory, and technology training.
             </p>
             <p class="diff-body">
               <strong>Why this matters:</strong> A digital transformation engagement that starts with strategy and ends at delivery does not require the client to brief five different firms. A growing business that needs web development today, data infrastructure next quarter, and SEO the quarter after can work with one trusted partner who understands their context across all three. Breadth without depth is generalism. We offer both.
@@ -1513,7 +1691,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
             </div>
             <h3 class="diff-title">Global Standard, African Origin</h3>
             <p class="diff-body">
-              GreaterHeight is an African firm — founded in Lagos, operating across Africa, rooted in the context of African markets. It is also a firm whose work is held to international standards of engineering, documentation, project management, and client communication. These are not in tension. They are the combination that makes us useful to African clients who need global credibility, and to international clients who need African expertise.
+              GreaterHeight is an African firm: founded in Lagos, operating across Africa, rooted in the context of African markets. It is also a firm whose work is held to international standards of engineering, documentation, project management, and client communication. These are not in tension. They are the combination that makes us useful to African clients who need global credibility, and to international clients who need African expertise.
             </p>
             <p class="diff-body">
               <strong>Why this matters:</strong> A Nigerian startup seeking to expand into international markets, and a European firm seeking to enter West Africa, face different versions of the same problem: navigating the gap between two operating contexts. We sit at that intersection by origin. That is not something you can acquire through a partnership. It is built over fifteen years of operating both sides.
@@ -1675,7 +1853,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
           <div class="voice-card reveal">
             <span class="voice-mark" aria-hidden="true">"</span>
             <div class="voice-bar"></div>
-            <p class="voice-quote">We are a UK company entering West Africa. GreaterHeight gave us something no London firm could — a genuine understanding of what works on the ground and what does not. They did not import their usual playbook. They designed for the actual operating environment. The result worked.</p>
+            <p class="voice-quote">We are a UK company entering West Africa. GreaterHeight gave us something no London firm could: a genuine understanding of what works on the ground and what does not. They did not import their usual playbook. They designed for the actual operating environment. The result worked.</p>
             <p class="voice-name">Managing Director</p>
             <p class="voice-role">Technology company, United Kingdom</p>
           </div>
@@ -1694,7 +1872,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
           </div>
           <div>
             <p style="font-size:var(--ts-base);color:var(--txt-2);line-height:1.8;">
-              Most technology firms serve one level — usually businesses or enterprises. GreaterHeight has structured its capability and thinking around four distinct client types, because technology's obligation does not end at the enterprise gate. An individual's digital presence matters. A government's infrastructure matters. The same quality of thinking and delivery applies regardless of client scale.
+              Most technology firms serve one level, usually businesses or enterprises. GreaterHeight has structured its capability and thinking around four distinct client types, because technology's obligation does not end at the enterprise gate. An individual's digital presence matters. A government's infrastructure matters. The same quality of thinking and delivery applies regardless of client scale.
             </p>
           </div>
         </div>
@@ -1758,7 +1936,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
           <img src="/assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="160" height="44" class="logo-img">
         </a>
         <div class="footer-brand-tagline">...helping you succeed</div>
-        <p class="footer-brand-p">AI-augmented engineering teams that ship production software. Lagos, Nigeria — serving the world.</p>
+        <p class="footer-brand-p">AI-augmented engineering teams that ship production software. Lagos, Nigeria, serving the world.</p>
         <address class="footer-brand-addr">
           17B Debo Aina Street, Omole Phase 1<br>
           Ikeja, Lagos, Nigeria<br>
