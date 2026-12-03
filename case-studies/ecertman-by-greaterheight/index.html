@@ -1,0 +1,1424 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WAEC Certificate on Demand — eCertMan Case Study | GreaterHeight Technologies</title>
+<meta name="description" content="How GreaterHeight Technologies deployed eCertMan for WAEC to eliminate certificate pre-printing and warehousing — certificates are now printed only after a verified, paying candidate requests them.">
+<link rel="canonical" href="https://greaterheight.tech/case-studies/ecertman-by-greaterheight/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://greaterheight.tech/case-studies/ecertman-by-greaterheight/">
+<meta property="og:title" content="WAEC Certificate on Demand — eCertMan Case Study | GreaterHeight Technologies">
+<meta property="og:description" content="How GreaterHeight Technologies deployed eCertMan for WAEC to eliminate certificate pre-printing and warehousing. Certificates are now printed only after a verified, paying candidate requests them.">
+<meta property="og:image" content="https://greaterheight.tech/assets/images/og/case-studies.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../../assets/images/logo/favicon.png">
+<link rel="apple-touch-icon" href="../../assets/images/logo/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "WAEC Certificate on Demand — eCertMan Case Study",
+  "url": "https://greaterheight.tech/case-studies/ecertman-by-greaterheight/",
+  "datePublished": "2024-09-01",
+  "dateModified": "2026-12-01",
+  "publisher": {
+    "@type": "Organization",
+    "name": "GreaterHeight Technologies",
+    "logo": "https://greaterheight.tech/assets/images/logo/greaterheight-logo.png"
+  }
+}
+</script>
+<style>
+
+/* =============================================
+   DESIGN TOKENS
+============================================= */
+:root {
+  --forest:      #0D3D28;
+  --forest-deep: #003020;
+  --teal:        #005A3C;
+  --teal-mid:    #1A7A5E;
+  --teal-glow:   #1EB496;
+  --mint:        #97EFC9;
+  --teal-lite:   #EAF5F1;
+  --teal-pale:   #F4FBF8;
+  --cr:          #8C0D0C;
+  --cr-mid:      #B41414;
+  --cr-lite:     #F5EDED;
+  --cr-pale:     #FDF6F6;
+  --wine:        #6B0F1A;
+  --cream:       #FDFAF4;
+  --light:       #E8E4DC;
+  --white:       #FFFFFF;
+  --gold:        #C9A84C;
+  --grad-hero:   linear-gradient(135deg,#8C0D0C 0%,#B41414 40%,#CC3030 60%,#1EB496 100%);
+  --grad-rule:   linear-gradient(to right,#8C0D0C,#1EB496);
+  --bg:          #FDFAF4;
+  --bg-alt:      #F7F3EC;
+  --bg-dark:     #003020;
+  --bg-card:     #FFFFFF;
+  --border:      #E8E4DC;
+  --txt:         #2E2E2C;
+  --txt-2:       #6A6A64;
+  --txt-3:       #9A9A94;
+  --font:        "Lato", Arial, sans-serif;
+  --r:           12px;
+  --sh-sm:       0 2px 8px rgba(0,0,0,.07);
+  --sh-md:       0 6px 24px rgba(0,0,0,.09);
+  --sh-lg:       0 16px 48px rgba(0,0,0,.12);
+  color-scheme: light;
+}
+
+/* =============================================
+   RESET & BASE
+============================================= */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{font-family:var(--font);background:var(--bg);color:var(--txt);line-height:1.6;overflow-x:hidden;}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
+button{cursor:pointer;border:none;background:none;font-family:var(--font);}
+address{font-style:normal;}
+
+/* =============================================
+   UTILITIES
+============================================= */
+.wrap{max-width:1220px;margin:0 auto;padding:0 24px;}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 28px;border-radius:6px;font-size:.95rem;font-weight:700;letter-spacing:.02em;transition:background .2s,color .2s,box-shadow .2s;white-space:nowrap;}
+.btn-primary{background:var(--cr);color:var(--white);}
+.btn-primary:hover{background:var(--cr-mid);box-shadow:0 4px 20px rgba(140,13,12,.3);}
+.btn-outline{background:transparent;color:var(--teal);border:2px solid var(--teal);}
+.btn-outline:hover{background:var(--teal);color:var(--white);}
+.btn-outline-white{background:transparent;color:var(--white);border:2px solid rgba(255,255,255,.6);}
+.btn-outline-white:hover{background:rgba(255,255,255,.12);border-color:var(--white);}
+
+/* =============================================
+   SCROLL REVEAL
+============================================= */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .55s ease,transform .55s ease;}
+.reveal.visible{opacity:1;transform:none;}
+
+/* =============================================
+   PRELOADER
+============================================= */
+#preloader{position:fixed;inset:0;z-index:9999;background:var(--bg-dark);display:flex;align-items:center;justify-content:center;transition:opacity .4s ease,visibility .4s ease;}
+#preloader.hidden{opacity:0;visibility:hidden;pointer-events:none;}
+.preloader-mark{width:52px;height:52px;background:var(--bg-dark);border-radius:10px;display:flex;align-items:center;justify-content:center;animation:preloaderPulse 1s ease-in-out infinite alternate;}
+.preloader-mark img{width:38px;height:38px;object-fit:contain;display:block;}
+@keyframes preloaderPulse{from{opacity:.5;transform:scale(.9);}to{opacity:1;transform:scale(1);}}
+
+/* =============================================
+   SCROLL PROGRESS
+============================================= */
+#scroll-progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--grad-rule);z-index:9998;transition:width .1s linear;}
+
+/* =============================================
+   NAV & MEGA MENU
+============================================= */
+nav{position:sticky;top:0;z-index:100;background:rgba(253,250,244,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--border);}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;}#main-nav .nav-inner{padding-block:.85rem;}
+.logo{display:inline-flex;align-items:center;text-decoration:none;}
+.logo-img{height:40px;width:auto;display:block;}
+.nav-tagline{font-size:.65rem;color:var(--txt-3);letter-spacing:.06em;font-style:italic;margin-left:.2rem;display:none;}
+@media(min-width:1100px){.nav-tagline{display:block;}}
+.nav-links{display:flex;align-items:center;gap:.2rem;}
+.nav-item{position:relative;}
+.nav-item:not(.nav-cta) > a,.nav-item > button{font-family:var(--font);font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--txt);background:none;border:none;cursor:pointer;padding:.5rem .8rem;border-radius:6px;transition:color .2s,background .2s;display:flex;align-items:center;gap:.3rem;}
+.nav-item:not(.nav-cta) > a:hover,.nav-item > button:hover,.nav-item:not(.nav-cta) > a:focus,.nav-item > button:focus{color:var(--cr);background:var(--cr-lite);outline:none;}
+.nav-item > button svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:2;transition:transform .2s;}
+.nav-item[aria-expanded="true"] > button svg{transform:rotate(180deg);}
+.nav-cta{margin-left:.8rem;}
+.mega-panel{position:absolute;top:calc(100% + 12px);left:50%;transform:translateX(-50%) translateY(6px);background:#fff;border:1px solid var(--border);border-radius:var(--r);box-shadow:0 16px 48px rgba(0,0,0,.12);min-width:280px;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s ease,transform .18s ease,visibility .18s;z-index:200;}
+.mega-panel.wide{min-width:640px;}
+.mega-panel.xwide{min-width:860px;}
+.mega-panel.xxwide{min-width:1060px;}
+.nav-item[aria-expanded="true"] .mega-panel{opacity:1;visibility:visible;pointer-events:auto;transform:translateX(-50%) translateY(0);}
+.mega-inner{padding:1.5rem;}
+.mega-cols{display:grid;gap:1.5rem;}
+.mega-cols.c2{grid-template-columns:1fr 1fr;}
+.mega-cols.c3{grid-template-columns:repeat(3,1fr);}
+.mega-cols.c4{grid-template-columns:repeat(4,1fr);}
+.mega-col-head{font-family:var(--font);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);border-bottom:1px solid var(--border);padding-bottom:.5rem;margin-bottom:.75rem;}
+.mega-col-subhead{font-family:var(--font);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);padding:.7rem 0 .3rem;margin-top:.4rem;border-top:1px solid var(--border);}
+.mega-links{display:flex;flex-direction:column;gap:.2rem;}
+.mega-links a{font-size:.82rem;color:var(--txt);padding:.28rem .5rem;border-radius:6px;transition:background .15s,color .15s;display:flex;align-items:center;gap:.5rem;white-space:nowrap;}
+.mega-links a:hover{background:var(--teal-lite);color:var(--forest);}
+.mega-links a svg{width:14px;height:14px;stroke:var(--teal-mid);fill:none;stroke-width:2;flex-shrink:0;}
+.mega-featured{background:var(--forest);border-radius:8px;padding:1rem 1.2rem;margin-top:.5rem;}
+.mega-featured p{font-size:.78rem;color:rgba(255,255,255,.65);margin-bottom:.7rem;line-height:1.5;}
+.mega-featured a{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mint);}
+.drawer-sub-head{font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);padding:.7rem 0 .2rem;font-weight:700;}
+.ham-btn{display:none;background:none;border:none;cursor:pointer;padding:.4rem;color:var(--txt);}
+.ham-btn svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;}
+@media(max-width:900px){.nav-links{display:none;}.ham-btn{display:flex;align-items:center;}}
+.nav-search-trigger button{padding:.4rem .55rem;}
+#search-overlay{position:fixed;inset:0;z-index:9000;background:rgba(0,0,0,.7);display:flex;align-items:flex-start;justify-content:center;padding-top:80px;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s,visibility .2s;}
+#search-overlay.open{opacity:1;visibility:visible;pointer-events:auto;}
+.search-modal{background:var(--white);border-radius:var(--r);width:100%;max-width:620px;padding:20px;box-shadow:0 24px 64px rgba(0,0,0,.3);}
+.search-input-row{display:flex;align-items:center;gap:12px;border-bottom:2px solid var(--border);padding-bottom:14px;}
+.search-input-row input{flex:1;border:none;outline:none;font-size:1rem;font-family:var(--font);color:var(--txt);background:none;}
+.search-esc-badge{font-size:.75rem;font-weight:700;color:var(--txt-3);border:1px solid var(--border);border-radius:4px;padding:2px 8px;}
+.search-results{min-height:40px;padding-top:10px;}
+#mobile-nav{position:fixed;inset:0;z-index:5000;background:rgba(0,48,32,.92);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s;}
+#mobile-nav.open{opacity:1;visibility:visible;}
+.mobile-drawer{position:absolute;top:0;right:0;width:min(340px,92vw);height:100%;background:var(--bg);overflow-y:auto;transform:translateX(100%);transition:transform .3s ease;}
+#mobile-nav.open .mobile-drawer{transform:none;}
+.drawer-head{display:flex;align-items:center;justify-content:space-between;padding:1rem 1.25rem;border-bottom:1px solid var(--border);}
+.drawer-close{background:none;border:none;cursor:pointer;padding:.3rem;color:var(--txt-2);}
+.drawer-close svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;}
+.drawer-links{padding:1rem 0 2rem;}
+.drawer-item{border-bottom:1px solid var(--border);}
+.drawer-item > a,.drawer-item > button{width:100%;display:flex;align-items:center;justify-content:space-between;padding:.85rem 1.25rem;font-family:var(--font);font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:var(--txt);background:none;border:none;cursor:pointer;}
+.drawer-item > a:hover,.drawer-item > button:hover{color:var(--cr);}
+.drawer-sub{padding:0 1.25rem .5rem 1.5rem;display:none;}
+.drawer-sub.open{display:block;}
+.drawer-sub a{display:block;padding:.4rem 0;font-size:.82rem;color:var(--txt-2);}
+.drawer-sub a:hover{color:var(--cr);}
+.drawer-cta{padding:1.25rem 1.25rem .5rem;}
+.mega-panel-hd{padding:1.25rem 1.5rem .75rem;border-bottom:1px solid var(--border);margin-bottom:.5rem;}
+.mega-panel-eyebrow{font-size:.6rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--cr);margin-bottom:4px;}
+.mega-hdesc{font-size:.82rem;color:var(--txt-2);line-height:1.5;}
+.mega-hdesc span{color:var(--txt-3);}
+.mega-panel-ft{padding:.75rem 1.5rem 1.25rem;border-top:1px solid var(--border);margin-top:.5rem;display:flex;align-items:center;justify-content:flex-end;gap:1rem;flex-wrap:wrap;}
+.mega-panel-ft p{font-size:.78rem;color:var(--txt-2);line-height:1.5;flex:1;min-width:200px;}
+.mega-cta-link{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;background:var(--cr);color:var(--white);border-radius:6px;font-size:.78rem;font-weight:700;white-space:nowrap;transition:background .15s;}
+.mega-cta-link:hover{background:var(--cr-mid);}
+
+/* =============================================
+   BREADCRUMB
+============================================= */
+.breadcrumb{padding:14px 0;border-bottom:1px solid var(--border);background:var(--bg-alt);}
+.breadcrumb-inner{display:flex;align-items:center;gap:6px;font-size:.82rem;color:var(--txt-3);}
+.breadcrumb-inner a{color:var(--txt-2);transition:color .2s;}
+.breadcrumb-inner a:hover{color:var(--cr);}
+.breadcrumb-sep{color:var(--txt-3);}
+.breadcrumb-current{color:var(--cr);font-weight:600;}
+
+/* =============================================
+   CASE STUDY HERO
+============================================= */
+.cs-hero{position:relative;min-height:520px;display:flex;align-items:center;overflow:hidden;background:var(--forest-deep);}
+.cs-hero-bg{position:absolute;inset:0;background:linear-gradient(135deg,#0D3D28 0%,#003020 45%,#5C0808 75%,#8C0D0C 100%);z-index:0;}
+.cs-hero-bg::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 80% at 90% 20%,rgba(30,180,150,.14) 0%,transparent 55%),radial-gradient(ellipse 50% 60% at 10% 90%,rgba(140,13,12,.22) 0%,transparent 55%);pointer-events:none;}
+.cs-hero-img{position:absolute;inset:0;z-index:1;}
+.cs-hero-img img{width:100%;height:100%;object-fit:cover;opacity:.18;display:block;}
+.cs-hero-content{position:relative;z-index:2;padding:5rem 0 4.5rem;}
+.cs-hero-eyebrow{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;margin-bottom:1.25rem;}
+.cs-eyebrow-tag{font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:.3rem .8rem;border-radius:4px;border:1px solid;}
+.cs-eyebrow-tag.sector{color:var(--mint);border-color:rgba(151,239,201,.35);background:rgba(151,239,201,.08);}
+.cs-eyebrow-tag.client{color:rgba(255,255,255,.75);border-color:rgba(255,255,255,.2);background:rgba(255,255,255,.06);}
+.cs-eyebrow-tag.live{color:var(--teal-glow);border-color:rgba(30,180,150,.35);background:rgba(30,180,150,.1);}
+.cs-eyebrow-tag.live::before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--teal-glow);margin-right:.4rem;animation:pulse-dot 1.8s ease-in-out infinite;}
+@keyframes pulse-dot{0%,100%{opacity:1;transform:scale(1);}50%{opacity:.4;transform:scale(.7);}}
+.cs-hero h1{font-size:clamp(1.8rem,3.8vw,3rem);font-weight:700;color:var(--white);line-height:1.15;margin-bottom:1.5rem;max-width:800px;}
+.cs-hero-rule{width:60px;height:4px;background:var(--grad-rule);border-radius:2px;margin-bottom:1.5rem;}
+.cs-hero-lead{font-size:1.05rem;color:rgba(255,255,255,.75);line-height:1.8;max-width:640px;margin-bottom:2rem;}
+.cs-hero-btns{display:flex;gap:1rem;flex-wrap:wrap;}
+.cs-hero-url{display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;color:var(--teal-glow);border:1px solid rgba(30,180,150,.35);background:rgba(30,180,150,.08);padding:.55rem 1.1rem;border-radius:6px;transition:background .2s;}
+.cs-hero-url:hover{background:rgba(30,180,150,.18);}
+.cs-hero-url svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;}
+
+/* =============================================
+   SECTION INTRO
+============================================= */
+.section-intro{text-align:center;max-width:680px;margin:0 auto 52px;}
+.section-kicker{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--cr);margin-bottom:12px;}
+.section-intro h2{font-size:clamp(1.7rem,3vw,2.4rem);font-weight:700;color:var(--txt);line-height:1.2;margin-bottom:14px;}
+.section-intro p{font-size:1rem;color:var(--txt-2);line-height:1.75;}
+.rule{width:56px;height:3px;background:var(--grad-rule);border-radius:2px;margin:14px auto 0;}
+
+/* =============================================
+   NARRATIVE SECTION (CHALLENGE)
+============================================= */
+.narrative-section{padding:5rem 0;}
+.narrative-grid{display:grid;grid-template-columns:1fr 380px;gap:4rem;align-items:start;}
+.narrative-body h2{font-size:clamp(1.5rem,2.8vw,2rem);font-weight:700;color:var(--txt);margin-bottom:1.25rem;line-height:1.2;}
+.narrative-body p{font-size:1rem;color:var(--txt-2);line-height:1.9;margin-bottom:1.25rem;}
+.narrative-body p:last-child{margin-bottom:0;}
+.narrative-sidebar{display:flex;flex-direction:column;gap:1.25rem;}
+.sidebar-stat-box{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:1.5rem;text-align:center;box-shadow:var(--sh-sm);}
+.sidebar-stat-num{font-size:2.4rem;font-weight:700;color:var(--cr);line-height:1;margin-bottom:.3rem;}
+.sidebar-stat-label{font-size:.8rem;color:var(--txt-2);line-height:1.5;}
+.sidebar-engagement{background:var(--forest);border-radius:var(--r);padding:1.5rem;color:#fff;}
+.sidebar-engagement-head{font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mint);margin-bottom:1rem;padding-bottom:.5rem;border-bottom:1px solid rgba(255,255,255,.12);}
+.sidebar-row{display:flex;justify-content:space-between;padding:.45rem 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:.85rem;}
+.sidebar-row:last-child{border-bottom:none;}
+.sidebar-row span:first-child{color:rgba(255,255,255,.58);}
+.sidebar-row span:last-child{font-weight:700;color:rgba(255,255,255,.92);}
+
+@media(max-width:900px){.narrative-grid{grid-template-columns:1fr;}.narrative-sidebar{flex-direction:row;flex-wrap:wrap;}.sidebar-stat-box{flex:1;min-width:140px;}.sidebar-engagement{width:100%;}}
+
+/* =============================================
+   PULL QUOTE
+============================================= */
+.pullquote-section{padding:5rem 0;background:var(--forest-deep);position:relative;overflow:hidden;}
+.pullquote-section::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 80% 50%,rgba(30,180,150,.12) 0%,transparent 55%);pointer-events:none;}
+.pullquote-inner{position:relative;z-index:1;max-width:860px;margin:0 auto;text-align:center;}
+.pullquote-mark{font-size:5rem;line-height:.6;color:var(--cr);font-weight:700;margin-bottom:1.5rem;display:block;}
+.pullquote-text{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:300;color:var(--white);line-height:1.4;margin-bottom:1.75rem;font-style:italic;}
+.pullquote-attr{font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.45);}
+.pullquote-rule{width:48px;height:3px;background:var(--grad-rule);border-radius:2px;margin:1.5rem auto 0;}
+
+/* =============================================
+   BEFORE / AFTER PROCESS
+============================================= */
+.process-section{padding:5rem 0;background:var(--bg-alt);}
+.process-grid{display:grid;grid-template-columns:1fr 60px 1fr;gap:1.5rem;align-items:start;margin-top:3rem;}
+.process-col-head{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:.4rem .8rem;border-radius:4px;margin-bottom:1.25rem;display:inline-block;}
+.process-col-head.before{background:rgba(140,13,12,.1);color:var(--cr);}
+.process-col-head.after{background:rgba(30,180,150,.1);color:var(--teal);}
+.process-steps{display:flex;flex-direction:column;gap:.75rem;}
+.process-step{display:flex;align-items:flex-start;gap:.85rem;background:var(--white);border:1px solid var(--border);border-radius:10px;padding:1rem 1.1rem;}
+.process-step.before-step{border-left:3px solid var(--cr);}
+.process-step.after-step{border-left:3px solid var(--teal-glow);}
+.ps-num{flex-shrink:0;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:700;line-height:1;margin-top:.05rem;}
+.ps-num.before-num{background:var(--cr-lite);color:var(--cr);}
+.ps-num.after-num{background:var(--teal-lite);color:var(--teal);}
+.ps-body{flex:1;}
+.ps-title{font-size:.9rem;font-weight:700;color:var(--txt);margin-bottom:.2rem;}
+.ps-desc{font-size:.8rem;color:var(--txt-2);line-height:1.6;}
+.process-step.strike .ps-body{opacity:.7;}
+.process-step.strike .ps-title{text-decoration:line-through;text-decoration-color:var(--cr);}
+.process-divider{display:flex;align-items:center;justify-content:center;padding-top:2.5rem;}
+.process-divider-icon{width:44px;height:44px;border-radius:50%;background:var(--cr);display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(140,13,12,.3);}
+.process-divider-icon svg{width:20px;height:20px;stroke:var(--white);fill:none;stroke-width:2.5;stroke-linecap:round;}
+.process-insight{background:var(--forest);border-radius:var(--r);padding:1.25rem 1.5rem;margin-top:1.5rem;color:#fff;font-size:.88rem;line-height:1.7;}
+.process-insight strong{color:var(--mint);}
+
+@media(max-width:760px){.process-grid{grid-template-columns:1fr;}.process-divider{padding-top:0;}.process-divider-icon{transform:rotate(90deg);}}
+
+/* =============================================
+   SOLUTION SECTION
+============================================= */
+.solution-section{padding:5rem 0;background:var(--bg);}
+.solution-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start;margin-top:3rem;}
+.solution-text p{font-size:1rem;color:var(--txt-2);line-height:1.9;margin-bottom:1.25rem;}
+.solution-text p:last-child{margin-bottom:0;}
+.solution-caps{display:flex;flex-direction:column;gap:.85rem;}
+.solution-cap{display:flex;align-items:flex-start;gap:.9rem;background:var(--white);border:1px solid var(--border);border-radius:10px;padding:1rem 1.1rem;transition:border-color .2s,box-shadow .2s;}
+.solution-cap:hover{border-color:var(--teal-glow);box-shadow:var(--sh-sm);}
+.solution-cap-icon{flex-shrink:0;width:38px;height:38px;border-radius:9px;background:var(--teal-lite);display:flex;align-items:center;justify-content:center;}
+.solution-cap-icon svg{width:18px;height:18px;stroke:var(--teal);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+.solution-cap-body h4{font-size:.9rem;font-weight:700;color:var(--txt);margin-bottom:.2rem;}
+.solution-cap-body p{font-size:.8rem;color:var(--txt-2);line-height:1.6;margin:0;}
+
+@media(max-width:860px){.solution-grid{grid-template-columns:1fr;}}
+
+/* =============================================
+   STATS BAND
+============================================= */
+.stats-band{padding:4rem 0;background:linear-gradient(135deg,var(--forest-deep) 0%,var(--teal) 60%,var(--teal-mid) 100%);}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;}
+.stat-item{text-align:center;padding:1rem;}
+.stat-num{font-size:clamp(2rem,4vw,3rem);font-weight:700;color:var(--white);line-height:1;margin-bottom:.35rem;}
+.stat-num em{font-style:normal;color:var(--teal-glow);}
+.stat-label{font-size:.8rem;color:rgba(255,255,255,.65);line-height:1.5;}
+
+@media(max-width:700px){.stats-row{grid-template-columns:repeat(2,1fr);}}
+
+/* =============================================
+   PLATFORM IN PRODUCTION
+============================================= */
+.platform-section{padding:5rem 0;background:var(--bg-alt);}
+.platform-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;margin-top:3rem;}
+.platform-info p{font-size:1rem;color:var(--txt-2);line-height:1.9;margin-bottom:1.25rem;}
+.platform-url-block{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:1.5rem;display:flex;align-items:center;gap:1rem;margin-top:1.5rem;}
+.platform-url-icon{width:48px;height:48px;border-radius:12px;background:var(--teal-lite);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.platform-url-icon svg{width:22px;height:22px;stroke:var(--teal);fill:none;stroke-width:1.8;}
+.platform-url-body .platform-url-label{font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--txt-3);margin-bottom:.2rem;}
+.platform-url-body a{font-size:1rem;font-weight:700;color:var(--teal);transition:color .2s;}
+.platform-url-body a:hover{color:var(--cr);}
+.platform-img{position:relative;border-radius:var(--r);overflow:hidden;background:var(--forest-deep);min-height:320px;}
+.platform-img img{width:100%;height:100%;object-fit:cover;display:block;border-radius:var(--r);}
+.platform-badge{position:absolute;top:1rem;right:1rem;background:var(--teal-glow);color:var(--white);font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:.3rem .75rem;border-radius:4px;}
+
+@media(max-width:860px){.platform-grid{grid-template-columns:1fr;}}
+
+/* =============================================
+   OUTCOMES
+============================================= */
+.outcomes-section{padding:5rem 0;background:var(--bg);}
+.outcomes-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem;}
+.outcome-card{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:1.75rem;transition:box-shadow .3s,transform .3s,border-color .3s;}
+.outcome-card:hover{box-shadow:var(--sh-md);transform:translateY(-4px);border-color:var(--teal-glow);}
+.outcome-icon{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:1.1rem;}
+.outcome-icon svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+.outcome-icon.forest-bg{background:rgba(13,61,40,.1);color:var(--forest);}
+.outcome-icon.cr-bg{background:rgba(140,13,12,.1);color:var(--cr);}
+.outcome-icon.teal-bg{background:rgba(0,90,60,.1);color:var(--teal);}
+.outcome-card h4{font-size:1rem;font-weight:700;color:var(--txt);margin-bottom:.5rem;}
+.outcome-card p{font-size:.85rem;color:var(--txt-2);line-height:1.7;margin:0;}
+
+@media(max-width:860px){.outcomes-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:560px){.outcomes-grid{grid-template-columns:1fr;}}
+
+/* =============================================
+   CLOSING CTA
+============================================= */
+.closing-cta{padding:5.5rem 0;position:relative;overflow:hidden;text-align:center;}
+.closing-cta-bg{position:absolute;inset:0;background:linear-gradient(135deg,var(--forest-deep) 0%,var(--teal) 50%,var(--cr) 100%);z-index:0;}
+.closing-cta-bg::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 70% at 50% 50%,rgba(255,255,255,.04) 0%,transparent 65%);pointer-events:none;}
+.closing-cta-img{position:absolute;inset:0;z-index:1;}
+.closing-cta-img img{width:100%;height:100%;object-fit:cover;opacity:.12;display:block;}
+.closing-cta-content{position:relative;z-index:2;}
+.closing-cta-kicker{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mint);margin-bottom:1rem;display:block;}
+.closing-cta h2{font-size:clamp(1.75rem,3.5vw,2.6rem);font-weight:700;color:var(--white);line-height:1.2;margin-bottom:1rem;max-width:700px;margin-left:auto;margin-right:auto;}
+.closing-cta p{font-size:1.05rem;color:rgba(255,255,255,.8);max-width:560px;margin:0 auto 2rem;line-height:1.75;}
+.cta-btn-row{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;}
+
+/* =============================================
+   FOOTER
+============================================= */
+footer{background:var(--wine);color:rgba(255,255,255,.88);}
+.footer-main{padding:3.5rem 0 2.5rem;}
+.footer-grid{display:grid;grid-template-columns:190px 1fr 1.3fr 1.3fr 1fr 1fr;gap:1.5rem;}
+.footer-brand-logo{display:flex;align-items:center;gap:.6rem;text-decoration:none;margin-bottom:1.1rem;}
+.footer-brand-logo .logo-mark{width:26px;height:32px;flex-shrink:0;}
+.footer-brand-wordmark{line-height:1;font-family:var(--font);font-weight:900;font-size:1.1rem;}
+.fbl-greater{color:var(--mint);}
+.fbl-height{color:var(--cr-mid);}
+.footer-brand-tagline{font-style:italic;font-size:.7rem;color:var(--mint);margin-top:.15rem;letter-spacing:.02em;}
+.footer-brand-p{font-size:.8rem;color:rgba(255,255,255,.68);line-height:1.8;margin-bottom:1rem;}
+.footer-brand-addr{font-style:normal;font-size:.76rem;color:rgba(255,255,255,.58);line-height:2;}
+.footer-brand-addr a{color:rgba(255,255,255,.65);text-decoration:none;transition:color .2s;}
+.footer-brand-addr a:hover{color:var(--mint);}
+.footer-col-head{font-size:.58rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:#fff;margin-bottom:.85rem;padding-bottom:.45rem;border-bottom:1px solid rgba(255,255,255,.14);}
+.footer-col-list{list-style:none;padding:0;margin:0 0 .3rem;display:flex;flex-direction:column;gap:.32rem;}
+.footer-col-list li{display:flex;align-items:baseline;gap:.32rem;font-size:.77rem;color:rgba(255,255,255,.75);}
+.footer-col-list li::before{content:"✓";font-size:.6rem;color:var(--mint);flex-shrink:0;}
+.footer-col-list a{color:inherit;text-decoration:none;transition:color .2s;}
+.footer-col-list a:hover{color:var(--mint);}
+.footer-col-subhead{font-size:.58rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:#fff;margin:1rem 0 .65rem;padding-bottom:.38rem;border-bottom:1px solid rgba(255,255,255,.1);}
+.footer-lower{background:rgba(0,0,0,.28);padding:1.3rem 0;}
+.footer-lower-inner{display:grid;grid-template-columns:auto 1fr;gap:3rem;align-items:start;}
+.footer-follow-label,.footer-resources-label{font-size:.58rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:rgba(255,255,255,.65);margin-bottom:.6rem;}
+.footer-social-row{display:flex;gap:.4rem;}
+.footer-social-row a{width:33px;height:33px;border-radius:50%;border:1px solid rgba(255,255,255,.28);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.65);transition:background .2s,border-color .2s,color .2s;text-decoration:none;}
+.footer-social-row a:hover{background:var(--teal);border-color:var(--teal);color:#fff;}
+.footer-social-row svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+.footer-resources-links{display:flex;flex-wrap:wrap;align-items:center;gap:.08rem;font-size:.75rem;line-height:2;}
+.footer-resources-links a{color:rgba(255,255,255,.68);text-decoration:none;transition:color .2s;}
+.footer-resources-links a:hover{color:var(--mint);}
+.footer-resources-links .sep{color:rgba(255,255,255,.17);padding:0 .22rem;user-select:none;}
+.footer-copyright{background:rgba(0,0,0,.4);padding:.85rem 0;}
+.footer-copyright-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.55rem;font-size:.71rem;color:rgba(255,255,255,.52);}
+.footer-copyright-inner a{color:rgba(255,255,255,.65);text-decoration:none;transition:color .2s;}
+.footer-copyright-inner a:hover{color:var(--mint);}
+.footer-copyright-policy{display:flex;flex-wrap:wrap;gap:0;}
+.footer-copyright-policy a{padding:0 .35rem;}
+.footer-copyright-policy a+a::before{content:"·";color:rgba(255,255,255,.18);}
+@media(max-width:1200px){.footer-grid{grid-template-columns:1fr 1fr 1fr;}}
+@media(max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;}.footer-lower-inner{grid-template-columns:1fr;}}
+@media(max-width:540px){.footer-grid{grid-template-columns:1fr;}.footer-copyright-inner{flex-direction:column;text-align:center;}}
+
+/* =============================================
+   COOKIE & WHATSAPP
+============================================= */
+#cookie-overlay{position:fixed;inset:0;z-index:3000;display:flex;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .35s ease;}
+#cookie-overlay.visible{opacity:1;pointer-events:auto;}
+#cookie-banner{background:#fff;color:#1a1a1a;border-radius:12px 12px 0 0;width:100%;max-width:900px;padding:1.75rem 2rem 1.5rem;box-shadow:0 -8px 32px rgba(0,0,0,.18);transform:translateY(24px);transition:transform .35s ease;}
+#cookie-overlay.visible #cookie-banner{transform:none;}
+.cookie-title{font-size:1rem;font-weight:700;color:#002a1e;margin-bottom:.75rem;}
+#cookie-banner>p{font-size:.82rem;line-height:1.7;color:#444;margin-bottom:1.25rem;}
+#cookie-banner>p a{color:#0e8a6c;text-decoration:underline;}
+.cookie-btns{display:flex;gap:.625rem;flex-wrap:wrap;justify-content:flex-end;align-items:center;}
+.cookie-btn{font-size:.78rem;font-weight:600;border-radius:6px;padding:.55rem 1.1rem;cursor:pointer;transition:all .2s;border:1px solid transparent;white-space:nowrap;font-family:inherit;}
+.cookie-btn.accept{background:#003020;color:#fff;border-color:#003020;}
+.cookie-btn.accept:hover{background:#004d33;}
+.cookie-btn.necessary{background:#fff;color:#333;border-color:#ccc;}
+.cookie-btn.necessary:hover{background:#f5f5f5;}
+.cookie-btn.settings{background:transparent;color:#666;border-color:transparent;}
+@media(max-width:520px){.cookie-btns{flex-direction:column-reverse;}.cookie-btn{width:100%;text-align:center;}}
+.wa-float{position:fixed;bottom:28px;right:28px;z-index:7000;width:52px;height:52px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.4);transition:transform .2s,box-shadow .2s;}
+.wa-float:hover{transform:scale(1.08);box-shadow:0 6px 28px rgba(37,211,102,.5);}
+.wa-float svg{width:28px;height:28px;fill:var(--white);}
+#back-top{position:fixed;bottom:88px;right:28px;z-index:7000;width:40px;height:40px;border-radius:50%;background:var(--cr);display:flex;align-items:center;justify-content:center;box-shadow:0 3px 12px rgba(140,13,12,.35);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s,visibility .3s,transform .2s;}
+#back-top.visible{opacity:1;visibility:visible;pointer-events:auto;}
+#back-top:hover{transform:translateY(-3px);}
+#back-top svg{width:18px;height:18px;stroke:var(--white);fill:none;stroke-width:2.5;stroke-linecap:round;}
+
+</style>
+</head>
+<body>
+
+<div id="scroll-progress" aria-hidden="true"></div>
+<div id="preloader" role="status" aria-label="Loading">
+  <div class="preloader-mark">
+    <img src="../../assets/images/logo/favicon.png" alt="" aria-hidden="true" width="38" height="38">
+  </div>
+</div>
+
+<nav id="main-nav" role="navigation" aria-label="Main navigation">
+  <div class="wrap nav-inner">
+    <a href="/" class="logo" aria-label="GreaterHeight Technologies — home">
+      <img src="../../assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="160" height="40" class="logo-img">
+    </a>
+    <ul class="nav-links" role="list">
+      <li class="nav-item" id="nav-who-we-are">
+        <button aria-haspopup="true" aria-expanded="false" aria-controls="panel-who-we-are">
+          Who We Are
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="mega-panel xxwide" id="panel-who-we-are" role="region" aria-label="Who We Are submenu">
+          <div class="mega-panel-hd">
+            <div class="mega-panel-eyebrow">Who We Are</div>
+            <div class="mega-hdesc">Over two decades of IT Consulting and Software Development</div>
+          </div>
+          <div class="mega-inner mega-cols c4">
+            <div>
+              <div class="mega-col-head">About Us</div>
+              <ul class="mega-links">
+                <li><a href="/who-we-are/company-overview/">Company Overview</a></li>
+                <li><a href="/who-we-are/core-purpose-mission/">Core Purpose &amp; Mission</a></li>
+                <li><a href="/who-we-are/our-values/">Our Values</a></li>
+                <li><a href="/who-we-are/why-greaterheight/">Why GreaterHeight</a></li>
+                <li><a href="/who-we-are/our-team/">Our Team</a></li>
+                <li><a href="/who-we-are/our-approach/">Our Approach</a></li>
+              </ul>
+            </div>
+            <div>
+              <div class="mega-col-head">Insights</div>
+              <ul class="mega-links">
+                <li><a href="/insights/brochure/">Brochure</a></li>
+                <li><a href="/insights/webinars/">Webinars</a></li>
+                <li><a href="/case-studies/">Case Studies</a></li>
+                <li><a href="/insights/faq/">FAQ</a></li>
+                <li><a href="/insights/white-papers/">White Papers</a></li>
+                <li><a href="/insights/testimonials/">Client Reviews &amp; Testimonials</a></li>
+                <li><a href="/insights/blog/">Blog &amp; Articles</a></li>
+              </ul>
+            </div>
+            <div>
+              <div class="mega-col-head">Become a Partner</div>
+              <ul class="mega-links">
+                <li><a href="/partners/strategic/">Strategic Partnership</a></li>
+                <li><a href="/partners/affiliate/">Affiliate Partnership</a></li>
+                <li><a href="/partners/referral/">Referral Partnership</a></li>
+              </ul>
+            </div>
+            <div>
+              <div class="mega-col-head">Our Culture</div>
+              <ul class="mega-links">
+                <li><a href="/culture/career-overview/">Career Overview</a></li>
+                <li><a href="/culture/career-opportunities/">Career Opportunities</a></li>
+                <li><a href="/culture/csr/">Corporate Social Responsibility</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="mega-panel-ft">
+            <a href="/contact/" class="mega-cta-link">Talk to Us &#8594;</a>
+          </div>
+        </div>
+      </li>
+      <li class="nav-item" id="nav-what-we-do">
+        <button aria-haspopup="true" aria-expanded="false" aria-controls="panel-what-we-do">
+          What We Do
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="mega-panel xxwide" id="panel-what-we-do" role="region" aria-label="What We Do submenu">
+          <div class="mega-panel-hd">
+            <div class="mega-panel-eyebrow">What We Do</div>
+            <div class="mega-hdesc">Governed delivery in the AI era.</div>
+          </div>
+          <div class="mega-inner mega-cols c4">
+            <div>
+              <div class="mega-col-head">Products &amp; Solutions</div>
+              <ul class="mega-links">
+                <li><a href="/products/digitalsiwes/">DigitalSIWES</a></li>
+                <li><a href="/products/searchartisans/">SearchArtisans</a></li>
+                <li><a href="/products/ecertman/">eCertMan</a></li>
+                <li><a href="/products/matrimonyroll/">MatrimonyRoll</a></li>
+                <li><a href="/products/greaterheight-academy/">GreaterHeight Academy</a></li>
+              </ul>
+              <div class="mega-col-subhead">AI &amp; Automation</div>
+              <ul class="mega-links">
+                <li><a href="/what-we-do/ai/consulting/">AI Consulting</a></li>
+                <li><a href="/what-we-do/ai/augmented-development/">AI-Augmented Development</a></li>
+                <li><a href="/what-we-do/ai/generative-ai-llms/">Generative AI &amp; LLMs</a></li>
+                <li><a href="/what-we-do/ai/agents-automation/">AI Agents &amp; Automation</a></li>
+              </ul>
+            </div>
+            <div>
+              <div class="mega-col-head">Product Engineering</div>
+              <ul class="mega-links">
+                <li><a href="/what-we-do/engineering/custom-software/">Custom Software Development</a></li>
+                <li><a href="/what-we-do/engineering/cross-platform/">Cross Platform App Development</a></li>
+                <li><a href="/what-we-do/engineering/web-application/">Web Application Development</a></li>
+                <li><a href="/what-we-do/engineering/mobile-app/">Mobile App Development</a></li>
+                <li><a href="/what-we-do/engineering/mvp/">MVP Development</a></li>
+                <li><a href="/what-we-do/engineering/saas/">SaaS Development</a></li>
+                <li><a href="/what-we-do/engineering/qa/">Quality Assurance &amp; Testing</a></li>
+              </ul>
+            </div>
+            <div>
+              <div class="mega-col-head">Data &amp; Cloud</div>
+              <ul class="mega-links">
+                <li><a href="/what-we-do/data/engineering/">Data Engineering</a></li>
+                <li><a href="/what-we-do/data/analytics-bi/">Analytics &amp; BI</a></li>
+                <li><a href="/what-we-do/data/warehouse/">Data Warehouse</a></li>
+                <li><a href="/what-we-do/data/cloud-migration/">Cloud Migration</a></li>
+                <li><a href="/what-we-do/data/cloud-solutions/">Cloud Solutions</a></li>
+              </ul>
+              <div class="mega-col-subhead">Enterprise &amp; Advisory</div>
+              <ul class="mega-links">
+                <li><a href="/what-we-do/enterprise/digital-transformation/">Digital Transformation</a></li>
+                <li><a href="/what-we-do/enterprise/consulting/">Business / Technology Consulting</a></li>
+                <li><a href="/what-we-do/enterprise/it-strategy/">IT Strategy &amp; Consulting</a></li>
+              </ul>
+            </div>
+            <div>
+              <div class="mega-col-head">Digital Marketing</div>
+              <ul class="mega-links">
+                <li><a href="/what-we-do/marketing/content/">Content Development Services</a></li>
+                <li><a href="/what-we-do/marketing/social-media/">Social Media Marketing</a></li>
+                <li><a href="/what-we-do/marketing/seo/">Search Engine Optimisation</a></li>
+                <li><a href="/what-we-do/marketing/ppc/">Pay Per Click</a></li>
+                <li><a href="/what-we-do/marketing/personal-branding/">Personal Branding</a></li>
+                <li><a href="/what-we-do/digital-pr-communication/">Digital PR &amp; Communication</a></li>
+              </ul>
+              <div class="mega-col-subhead">Processes</div>
+              <ul class="mega-links">
+                <li><a href="/who-we-are/processes/methodology/">Development Methodology</a></li>
+                <li><a href="/who-we-are/processes/delivery-models/">Delivery Models</a></li>
+                <li><a href="/who-we-are/processes/pricing-models/">Pricing Models</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="mega-panel-ft">
+            <p>Not sure where to start? Project Scoping is a fixed-fee 2&#8211;4 week engagement that de-risks any build.</p>
+            <a href="/contact/" class="mega-cta-link">Scope Your Project &#8594;</a>
+          </div>
+        </div>
+      </li>
+      <li class="nav-item">
+        <a href="/how-we-do-it/">How We Do It</a>
+      </li>
+      <li class="nav-item" id="nav-who-we-serve">
+        <button aria-haspopup="true" aria-expanded="false" aria-controls="panel-who-we-serve">
+          Who We Serve
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="mega-panel" id="panel-who-we-serve" role="region" aria-label="Who We Serve submenu">
+          <div class="mega-inner">
+            <ul class="mega-links">
+              <li><a href="/who-we-serve/individuals">Individuals</a></li>
+              <li><a href="/who-we-serve/businesses">Businesses</a></li>
+              <li><a href="/who-we-serve/organisations">Organisations</a></li>
+              <li><a href="/who-we-serve/nations">Nations</a></li>
+            </ul>
+          </div>
+        </div>
+      </li>
+      <li class="nav-item" id="nav-industries">
+        <button aria-haspopup="true" aria-expanded="false" aria-controls="panel-industries">
+          Industries
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="mega-panel wide" id="panel-industries" role="region" aria-label="Industries submenu">
+          <div class="mega-inner mega-cols c3">
+            <div>
+              <ul class="mega-links">
+                <li><a href="/industries/agriculture">Agriculture</a></li>
+                <li><a href="/industries/media-entertainment">Media &amp; Entertainment</a></li>
+                <li><a href="/industries/education-elearning">Education &amp; eLearning</a></li>
+                <li><a href="/industries/travel-hospitality">Travel &amp; Hospitality</a></li>
+              </ul>
+            </div>
+            <div>
+              <ul class="mega-links">
+                <li><a href="/industries/logistics">Logistics</a></li>
+                <li><a href="/industries/financial-technology">Financial Technology</a></li>
+                <li><a href="/industries/retail-ecommerce">Retail &amp; eCommerce</a></li>
+                <li><a href="/industries/healthcare">HealthCare</a></li>
+              </ul>
+            </div>
+            <div>
+              <ul class="mega-links">
+                <li><a href="/industries/automotive">Automotive</a></li>
+                <li><a href="/industries/isvs-product-companies">ISVs &amp; Product Companies</a></li>
+                <li><a href="/industries/digital-marketing-agencies">Digital &amp; Marketing Agencies</a></li>
+                <li><a href="/industries/real-estate">Real Estate</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </li>
+      <li class="nav-item">
+        <a href="/contact/">Where We Are</a>
+      </li>
+      <li class="nav-item nav-search-trigger">
+        <button id="search-btn" aria-label="Search site" aria-haspopup="dialog" aria-controls="search-overlay">
+          <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        </button>
+      </li>
+      <li class="nav-item nav-cta">
+        <a href="/contact" class="btn btn-primary">Start a Project</a>
+      </li>
+    </ul>
+    <button class="ham-btn" id="ham-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div id="mobile-nav" role="dialog" aria-modal="true" aria-label="Navigation menu">
+  <div class="mobile-drawer">
+    <div class="drawer-head">
+      <a href="/" class="logo" aria-label="GreaterHeight home">
+        <img src="../../assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="140" height="38" class="logo-img">
+      </a>
+      <button class="drawer-close" id="drawer-close" aria-label="Close navigation">
+        <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <nav class="drawer-links" aria-label="Mobile navigation">
+      <div class="drawer-item">
+        <button onclick="toggleDrawer(this)">Who We Are <span>+</span></button>
+        <div class="drawer-sub">
+          <div class="drawer-sub-head">About Us</div>
+          <a href="/who-we-are/company-overview">Company Overview</a>
+          <a href="/who-we-are/core-purpose-mission">Core Purpose &amp; Mission</a>
+          <a href="/who-we-are/our-values">Our Values</a>
+          <a href="/who-we-are/our-team">Our Team</a>
+          <div class="drawer-sub-head">Insights</div>
+          <a href="/case-studies/">Case Studies</a>
+          <a href="/insights/blog">Blog &amp; Articles</a>
+          <a href="/insights/testimonials">Testimonials</a>
+        </div>
+      </div>
+      <div class="drawer-item">
+        <button onclick="toggleDrawer(this)">What We Do <span>+</span></button>
+        <div class="drawer-sub">
+          <div class="drawer-sub-head">Products &amp; Solutions</div>
+          <a href="/products/digitalsiwes">DigitalSIWES</a>
+          <a href="/products/searchartisans">SearchArtisans</a>
+          <a href="/products/ecertman">eCertMan</a>
+          <a href="/products/matrimonyroll">MatrimonyRoll</a>
+          <div class="drawer-sub-head">Engineering</div>
+          <a href="/what-we-do/engineering/custom-software">Custom Software Development</a>
+          <a href="/what-we-do/engineering/web-application">Web Application Development</a>
+          <a href="/what-we-do/engineering/mobile-app">Mobile App Development</a>
+          <div class="drawer-sub-head">Data &amp; Cloud</div>
+          <a href="/what-we-do/data/engineering">Data Engineering</a>
+          <a href="/what-we-do/data/cloud-solutions">Cloud Solutions</a>
+        </div>
+      </div>
+      <div class="drawer-item"><a href="/how-we-do-it/">How We Do It</a></div>
+      <div class="drawer-item">
+        <button onclick="toggleDrawer(this)">Who We Serve <span>+</span></button>
+        <div class="drawer-sub">
+          <a href="/who-we-serve/individuals">Individuals</a>
+          <a href="/who-we-serve/businesses">Businesses</a>
+          <a href="/who-we-serve/organisations">Organisations</a>
+          <a href="/who-we-serve/nations">Nations</a>
+        </div>
+      </div>
+      <div class="drawer-item"><a href="/contact/">Where We Are</a></div>
+      <div class="drawer-cta">
+        <a href="/contact" class="btn btn-primary" style="width:100%;justify-content:center;">Start a Project</a>
+      </div>
+    </nav>
+  </div>
+</div>
+
+<main>
+
+  <!-- ===========================
+       BREADCRUMB
+  =========================== -->
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <div class="wrap breadcrumb-inner">
+      <a href="/">Home</a>
+      <span class="breadcrumb-sep" aria-hidden="true">›</span>
+      <a href="/case-studies/">Case Studies</a>
+      <span class="breadcrumb-sep" aria-hidden="true">›</span>
+      <span class="breadcrumb-current">eCertMan for WAEC</span>
+    </div>
+  </nav>
+
+  <!-- ===========================
+       HERO
+  =========================== -->
+  <section class="cs-hero" aria-labelledby="cs-hero-h1">
+    <div class="cs-hero-bg" aria-hidden="true"></div>
+    <div class="cs-hero-img" aria-hidden="true">
+      <!-- Image-prompt: case-studies/ecertman-by-greaterheight/waec-hero.jpg | 1920x900 | 32:15 | Aerial view of a large Nigerian institution with a crowd of graduating students in gowns in a courtyard, shot from above, warm golden light — cinematic, editorial -->
+      <img src="/assets/images/case-studies/ecertman-by-greaterheight/waec-hero.jpg" alt="" loading="eager">
+    </div>
+    <div class="wrap cs-hero-content">
+      <div class="cs-hero-eyebrow reveal">
+        <span class="cs-eyebrow-tag sector">Education Technology</span>
+        <span class="cs-eyebrow-tag client">Client: WAEC Nigeria</span>
+        <span class="cs-eyebrow-tag live">Live Platform</span>
+      </div>
+      <h1 id="cs-hero-h1" class="reveal">They Were Storing Millions of Certificates Nobody Had Asked For. We Eliminated the Warehouse.</h1>
+      <div class="cs-hero-rule reveal" aria-hidden="true"></div>
+      <p class="cs-hero-lead reveal">WAEC printed every certificate in advance and stored them in physical warehouses for years, hoping candidates would eventually collect them. Most never did. GreaterHeight Technologies replaced that assumption with a system: certificates are now printed only after a verified, paying candidate formally requests one.</p>
+      <div class="cs-hero-btns reveal">
+        <a href="/contact/" class="btn btn-primary">Build Something Like This</a>
+        <a href="https://certrequest.waec.ng/" target="_blank" rel="noopener noreferrer" class="cs-hero-url">
+          certrequest.waec.ng
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================
+       CHALLENGE
+  =========================== -->
+  <section class="narrative-section" aria-labelledby="challenge-h2">
+    <div class="wrap">
+      <div class="narrative-grid">
+        <div class="narrative-body reveal">
+          <h2 id="challenge-h2">The Problem Was Not Uncollected Certificates. It Was an Assumption.</h2>
+          <p>For decades, WAEC followed the same logic that most examination bodies follow: print all certificates for all candidates, then store them until they are collected. The assumption was straightforward: candidates want their certificates and will come for them eventually.</p>
+          <p>What actually happened was something quite different. Warehouses across Nigeria filled with hundreds of thousands of certificates that no one had come for. Some candidates had moved. Some had lost their exam slips. Some had simply moved on with their lives, their results verified digitally through WAEC's other channels. The certificates sat there, stacked, deteriorating, and costing money every day they remained uncollected.</p>
+          <p>The warehousing problem was not unique to WAEC. It is a structural cost that most examination bodies quietly absorb, year on year, as an unavoidable by-product of issuing credentials at scale. No one questioned it because the alternative had never been built.</p>
+          <p>When GreaterHeight Technologies was engaged, the question on the table was not "how do we store these better?" The question we arrived at together was more fundamental: why are we printing certificates before anyone has asked for them?</p>
+        </div>
+        <div class="narrative-sidebar reveal">
+          <div class="sidebar-stat-box">
+            <div class="sidebar-stat-num">0</div>
+            <div class="sidebar-stat-label">Certificates printed without a verified candidate request</div>
+          </div>
+          <div class="sidebar-stat-box">
+            <div class="sidebar-stat-num">48<span style="font-size:1.4rem;">hr</span></div>
+            <div class="sidebar-stat-label">Average turnaround from verified request to dispatch</div>
+          </div>
+          <div class="sidebar-engagement">
+            <div class="sidebar-engagement-head">Engagement Overview</div>
+            <div class="sidebar-row"><span>Client</span><span>WAEC Nigeria</span></div>
+            <div class="sidebar-row"><span>Sector</span><span>Education / Credentialing</span></div>
+            <div class="sidebar-row"><span>Product</span><span>eCertMan</span></div>
+            <div class="sidebar-row"><span>Delivery</span><span>Custom Software</span></div>
+            <div class="sidebar-row"><span>Status</span><span>Live in Production</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================
+       PULL QUOTE
+  =========================== -->
+  <section class="pullquote-section" aria-label="Key insight">
+    <div class="wrap pullquote-inner reveal">
+      <span class="pullquote-mark" aria-hidden="true">"</span>
+      <p class="pullquote-text">The warehouse was not a storage problem. It was an assumption problem.</p>
+      <p class="pullquote-attr">GreaterHeight Technologies — eCertMan Deployment, WAEC Nigeria</p>
+      <div class="pullquote-rule" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- ===========================
+       BEFORE / AFTER
+  =========================== -->
+  <section class="process-section" aria-labelledby="process-h2">
+    <div class="wrap">
+      <div class="section-intro reveal">
+        <span class="section-kicker">Certificate on Demand</span>
+        <h2 id="process-h2">From Pre-Print to Pull-to-Print</h2>
+        <p>Two fundamentally different philosophies, separated by one question: has the candidate actually asked for this yet?</p>
+        <div class="rule" aria-hidden="true"></div>
+      </div>
+      <div class="process-grid">
+        <!-- BEFORE -->
+        <div>
+          <span class="process-col-head before">Before — Speculative Printing</span>
+          <div class="process-steps">
+            <div class="process-step before-step">
+              <div class="ps-num before-num">1</div>
+              <div class="ps-body">
+                <div class="ps-title">Mass Print</div>
+                <div class="ps-desc">All certificates printed in bulk immediately after results are released, regardless of whether any candidate has requested one.</div>
+              </div>
+            </div>
+            <div class="process-step before-step">
+              <div class="ps-num before-num">2</div>
+              <div class="ps-body">
+                <div class="ps-title">Warehouse Storage</div>
+                <div class="ps-desc">Certificates transported to and stored in physical warehouses, categorised by examination year, subject, and state.</div>
+              </div>
+            </div>
+            <div class="process-step before-step">
+              <div class="ps-num before-num">3</div>
+              <div class="ps-body">
+                <div class="ps-title">Wait and Hope</div>
+                <div class="ps-desc">The institution waits for candidates to present identification at a collection centre. No proactive notification. No demand tracking.</div>
+              </div>
+            </div>
+            <div class="process-step before-step strike">
+              <div class="ps-num before-num">4</div>
+              <div class="ps-body">
+                <div class="ps-title">Collect — or Not</div>
+                <div class="ps-desc">A fraction of candidates collect. The majority never do. Certificates accumulate, degrade, and become a permanent warehousing liability.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- DIVIDER -->
+        <div class="process-divider" aria-hidden="true">
+          <div class="process-divider-icon">
+            <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+          </div>
+        </div>
+        <!-- AFTER -->
+        <div>
+          <span class="process-col-head after">After — Certificate on Demand</span>
+          <div class="process-steps">
+            <div class="process-step after-step">
+              <div class="ps-num after-num">1</div>
+              <div class="ps-body">
+                <div class="ps-title">Candidate Requests</div>
+                <div class="ps-desc">The candidate submits a formal request through the eCertMan portal, providing their exam number and personal details.</div>
+              </div>
+            </div>
+            <div class="process-step after-step">
+              <div class="ps-num after-num">2</div>
+              <div class="ps-body">
+                <div class="ps-title">Identity Verified</div>
+                <div class="ps-desc">The system validates candidate identity against the WAEC records database. Proxy collection is handled with chain-of-custody documentation.</div>
+              </div>
+            </div>
+            <div class="process-step after-step">
+              <div class="ps-num after-num">3</div>
+              <div class="ps-body">
+                <div class="ps-title">Payment Confirmed</div>
+                <div class="ps-desc">The candidate completes a secure payment. No payment, no print. The demand signal is real and committed.</div>
+              </div>
+            </div>
+            <div class="process-step after-step">
+              <div class="ps-num after-num">4</div>
+              <div class="ps-body">
+                <div class="ps-title">Print and Dispatch</div>
+                <div class="ps-desc">Only now is the certificate printed. It is dispatched within 48 hours to the candidate's chosen collection centre or delivery address.</div>
+              </div>
+            </div>
+          </div>
+          <div class="process-insight">
+            <strong>The result:</strong> Every certificate in circulation was wanted by someone who paid to receive it. The warehouse no longer exists as a problem because the certificates that would have filled it were never printed.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================
+       SOLUTION
+  =========================== -->
+  <section class="solution-section" aria-labelledby="solution-h2">
+    <div class="wrap">
+      <div class="section-intro reveal">
+        <span class="section-kicker">The Solution</span>
+        <h2 id="solution-h2">eCertMan: Built for the Scale of a National Examination Body</h2>
+        <p>Deploying a demand-driven certificate system for an institution the size of WAEC required more than a simple request form. It required a full platform capable of handling candidate authentication, record verification, payment, logistics, proxy collection, and audit-grade reporting.</p>
+        <div class="rule" aria-hidden="true"></div>
+      </div>
+      <div class="solution-grid">
+        <div class="solution-text reveal">
+          <p>eCertMan was designed from the ground up to serve examination bodies, universities, and professional certification institutions operating at national scale. For WAEC, the deployment addressed every step in the certificate lifecycle: from the moment a candidate submits a request to the moment a signed, verified certificate reaches their hands.</p>
+          <p>The platform integrates with WAEC's existing candidate database, ensuring that every request is matched against authentic examination records before any further step is taken. Fraudulent requests are blocked at source. Legitimate ones move through a structured workflow with full audit trails preserved at every stage.</p>
+          <p>Proxy collection, a significant operational reality for a national body where family members or agents often collect on a candidate's behalf, was given its own dedicated workflow with identity documentation requirements and chain-of-custody records. This alone resolved a major source of disputes and uncollected certificates in the legacy system.</p>
+        </div>
+        <div class="solution-caps reveal">
+          <div class="solution-cap">
+            <div class="solution-cap-icon">
+              <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <div class="solution-cap-body">
+              <h4>Candidate Authentication</h4>
+              <p>Multi-layer identity verification matched against examination records.</p>
+            </div>
+          </div>
+          <div class="solution-cap">
+            <div class="solution-cap-icon">
+              <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><path d="M21 12c0 4.97-4.03 9-9 9S3 16.97 3 12 7.03 3 12 3s9 4.03 9 9z"/></svg>
+            </div>
+            <div class="solution-cap-body">
+              <h4>Record Verification Engine</h4>
+              <p>Real-time cross-check of requests against the WAEC candidate database.</p>
+            </div>
+          </div>
+          <div class="solution-cap">
+            <div class="solution-cap-icon">
+              <svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+            </div>
+            <div class="solution-cap-body">
+              <h4>Payment Integration</h4>
+              <p>Secure payment gateway integration: no confirmed payment, no certificate printed.</p>
+            </div>
+          </div>
+          <div class="solution-cap">
+            <div class="solution-cap-icon">
+              <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+            </div>
+            <div class="solution-cap-body">
+              <h4>Proxy Collection Workflow</h4>
+              <p>Structured chain-of-custody for authorised third-party collections, with documentation requirements.</p>
+            </div>
+          </div>
+          <div class="solution-cap">
+            <div class="solution-cap-icon">
+              <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013 10.72a19.79 19.79 0 01-3.07-8.67A2 2 0 011.72 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l.91-.91a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <div class="solution-cap-body">
+              <h4>SMS &amp; Email Notifications</h4>
+              <p>Automated updates at every stage: request received, verified, printed, and ready for collection.</p>
+            </div>
+          </div>
+          <div class="solution-cap">
+            <div class="solution-cap-icon">
+              <svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <div class="solution-cap-body">
+              <h4>BI Dashboards &amp; Audit Trail</h4>
+              <p>Full operational reporting with fraud detection and an immutable audit log of every transaction.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================
+       STATS BAND
+  =========================== -->
+  <section class="stats-band" aria-label="Key metrics">
+    <div class="wrap">
+      <div class="stats-row">
+        <div class="stat-item reveal">
+          <div class="stat-num">100<em>K+</em></div>
+          <div class="stat-label">Certificate requests processed through the platform</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-num">48<em>hr</em></div>
+          <div class="stat-label">Average turnaround from verified request to dispatch</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-num"><em>0</em></div>
+          <div class="stat-label">Certificates printed speculatively without a confirmed request</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-num">15<em>+</em></div>
+          <div class="stat-label">Collection centres integrated across Nigeria</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================
+       PLATFORM IN PRODUCTION
+  =========================== -->
+  <section class="platform-section" aria-labelledby="platform-h2">
+    <div class="wrap">
+      <div class="section-intro reveal">
+        <span class="section-kicker">Platform in Production</span>
+        <h2 id="platform-h2">Live and Processing Requests Across Nigeria</h2>
+        <p>The eCertMan platform for WAEC is not a proof of concept. It is a live, production system handling real certificate requests from real candidates, every day.</p>
+        <div class="rule" aria-hidden="true"></div>
+      </div>
+      <div class="platform-grid">
+        <div class="platform-info reveal">
+          <p>The platform is publicly accessible and has been in active operation since deployment. Candidates across Nigeria visit the portal to request their WASSCE and GCE certificates, complete identity verification, process payment, and select a collection centre or delivery preference.</p>
+          <p>The system handles request queuing, priority scheduling, collection centre capacity management, and real-time status tracking that keeps candidates informed throughout. What was once a journey that could take months of uncertain waiting has been transformed into a predictable, transparent, 48-hour process.</p>
+          <p>The impact extends beyond logistics. WAEC can now see, in real time, demand patterns across states and examination years, enabling smarter capacity planning for collection centres and printing facilities. The data that the old system never captured, because it never needed to ask, is now a live operational asset.</p>
+          <div class="platform-url-block">
+            <div class="platform-url-icon">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            </div>
+            <div class="platform-url-body">
+              <div class="platform-url-label">Live Platform</div>
+              <a href="https://certrequest.waec.ng/" target="_blank" rel="noopener noreferrer">certrequest.waec.ng &#8599;</a>
+            </div>
+          </div>
+        </div>
+        <div class="reveal">
+          <div class="platform-img">
+            <!-- Image-prompt: case-studies/ecertman-by-greaterheight/waec-platform.jpg | 760x560 | 4:3 | Nigerian candidates or exam officers using a computer terminal at a WAEC collection centre, screen showing a certificate request system interface, professional Nigerian setting, daylight, editorial -->
+            <img src="/assets/images/case-studies/ecertman-by-greaterheight/waec-platform.jpg" alt="eCertMan platform in use at a WAEC collection centre" loading="lazy">
+            <div class="platform-badge">Live</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================
+       OUTCOMES
+  =========================== -->
+  <section class="outcomes-section" aria-labelledby="outcomes-h2">
+    <div class="wrap">
+      <div class="section-intro reveal">
+        <span class="section-kicker">What Changed</span>
+        <h2 id="outcomes-h2">The Outcomes That Followed</h2>
+        <p>When you remove an assumption from a process, the downstream consequences reach further than you expect.</p>
+        <div class="rule" aria-hidden="true"></div>
+      </div>
+      <div class="outcomes-grid">
+        <div class="outcome-card reveal">
+          <div class="outcome-icon forest-bg">
+            <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <h4>Zero Speculative Printing</h4>
+          <p>Not a single certificate is now printed without a verified, paying candidate having formally requested it. The logic of the system makes speculative printing structurally impossible.</p>
+        </div>
+        <div class="outcome-card reveal">
+          <div class="outcome-icon teal-bg">
+            <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h4>Warehousing Eliminated</h4>
+          <p>The warehousing infrastructure required to store uncollected certificates is no longer needed. WAEC's physical storage burden has been lifted entirely from this process.</p>
+        </div>
+        <div class="outcome-card reveal">
+          <div class="outcome-icon cr-bg">
+            <svg viewBox="0 0 24 24"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+          </div>
+          <h4>Revenue at Point of Demand</h4>
+          <p>Payment is collected before the certificate is printed, transforming the certificate issuance process from a cost centre into a self-funded, demand-driven operation.</p>
+        </div>
+        <div class="outcome-card reveal">
+          <div class="outcome-icon teal-bg">
+            <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h4>Complete Audit Trail</h4>
+          <p>Every request, verification, payment, and collection event is recorded in an immutable log, giving WAEC full forensic visibility over its credentialing operations.</p>
+        </div>
+        <div class="outcome-card reveal">
+          <div class="outcome-icon forest-bg">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h4>48-Hour Predictability</h4>
+          <p>Candidates now know exactly when to expect their certificate. A process that was once opaque and indefinite has a clear, guaranteed turnaround window.</p>
+        </div>
+        <div class="outcome-card reveal">
+          <div class="outcome-icon cr-bg">
+            <svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          </div>
+          <h4>Operational Intelligence</h4>
+          <p>Demand data, collection centre performance, and processing metrics are now available in real time, enabling smarter planning across WAEC's nationwide network.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================
+       CLOSING CTA
+  =========================== -->
+  <section class="closing-cta" aria-labelledby="cta-h2">
+    <div class="closing-cta-bg" aria-hidden="true"></div>
+    <div class="closing-cta-img" aria-hidden="true">
+      <!-- Image-prompt: case-studies/ecertman-by-greaterheight/waec-cta-bg.jpg | 1920x900 | 32:15 | Nigerian university graduation ceremony from above, students in academic gowns and mortarboards, vibrant and celebratory, editorial photography -->
+      <img src="/assets/images/case-studies/ecertman-by-greaterheight/waec-cta-bg.jpg" alt="" loading="lazy">
+    </div>
+    <div class="wrap closing-cta-content reveal">
+      <span class="closing-cta-kicker">GreaterHeight Technologies</span>
+      <h2 id="cta-h2">Your Institution Has an Assumption Worth Questioning Too</h2>
+      <p>Every institution has a process that everybody accepts as unavoidable. Sometimes the right question is not "how do we improve it?" but "why does it exist at all?" We help you find those questions and build the systems that answer them.</p>
+      <div class="cta-btn-row">
+        <a href="/contact/" class="btn btn-primary">Start the Conversation</a>
+        <a href="/products/ecertman/" class="btn btn-outline-white">Explore eCertMan</a>
+        <a href="/case-studies/" class="btn btn-outline-white">More Case Studies</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-main">
+    <div class="wrap footer-grid">
+      <div>
+        <a href="/" class="footer-brand-logo" aria-label="GreaterHeight home">
+          <img src="/assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="160" height="44" class="logo-img">
+        </a>
+        <div class="footer-brand-tagline">...helping you succeed</div>
+        <p class="footer-brand-p">AI-augmented engineering teams that ship production software. Lagos, Nigeria — serving the world.</p>
+        <address class="footer-brand-addr">
+          17B Debo Aina Street, Omole Phase 1<br>
+          Ikeja, Lagos, Nigeria<br>
+          <a href="tel:+2349139999700">+234 913 999 9700</a><br>
+          <a href="mailto:info@mail.greaterheight.tech">info@mail.greaterheight.tech</a>
+        </address>
+      </div>
+      <div>
+        <div class="footer-col-head">Company</div>
+        <ul class="footer-col-list">
+          <li><a href="/who-we-are/company-overview/">Who We Are</a></li>
+          <li><a href="/who-we-are/core-purpose-mission/">Purpose &amp; Mission</a></li>
+          <li><a href="/who-we-are/our-team/">Leadership Team</a></li>
+          <li><a href="/case-studies/">Case Studies</a></li>
+          <li><a href="/insights/">Insights</a></li>
+          <li><a href="/culture/career-opportunities/">Careers</a></li>
+          <li><a href="/insights/testimonials/">Clients &amp; Testimonials</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-head">Our Expertise</div>
+        <ul class="footer-col-list">
+          <li><a href="/what-we-do/engineering/custom-software/">Software Product Engineering</a></li>
+          <li><a href="/what-we-do/engineering/mobile-app/">Application Development</a></li>
+          <li><a href="/what-we-do/engineering/web-application/">Web Application Development</a></li>
+          <li><a href="/what-we-do/enterprise/digital-transformation/">Digital Transformation</a></li>
+          <li><a href="/what-we-do/data/engineering/">Data Science &amp; Engineering</a></li>
+          <li><a href="/what-we-do/data/cloud-migration/">Cloud Services</a></li>
+          <li><a href="/what-we-do/ai/agents-automation/">Artificial Intelligence &amp; ML</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-head">Digital Marketing</div>
+        <ul class="footer-col-list">
+          <li><a href="/what-we-do/marketing/content/">Content Development Services</a></li>
+          <li><a href="/what-we-do/marketing/social-media/">Social Media Marketing</a></li>
+          <li><a href="/what-we-do/marketing/seo/">Search Engine Optimisation</a></li>
+          <li><a href="/what-we-do/marketing/ppc/">Pay-Per-Click (PPC)</a></li>
+          <li><a href="/what-we-do/marketing/personal-branding/">Personal Branding</a></li>
+          <li><a href="/what-we-do/marketing/pr/">Digital PR &amp; Communication</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-head">e-PR &amp; Communication</div>
+        <ul class="footer-col-list">
+          <li><a href="/what-we-do/digital-pr-communication/">About e-PR</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/thought-leadership/">Thought Leadership</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/media-placement/">Media Placement &amp; Pricing</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/bundles/">Package Bundles</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/blog/">Blog and Articles</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-head">Clients We Serve</div>
+        <ul class="footer-col-list">
+          <li><a href="/who-we-serve/businesses/">For Startups</a></li>
+          <li><a href="/who-we-serve/businesses/">For Enterprises</a></li>
+        </ul>
+        <div class="footer-col-subhead">Industries</div>
+        <ul class="footer-col-list">
+          <li><a href="/industries/financial-technology/">Fintech</a></li>
+          <li><a href="/industries/healthcare/">Healthcare</a></li>
+          <li><a href="/industries/education-elearning/">Education</a></li>
+          <li><a href="/industries/public-sector/">Public Sector</a></li>
+          <li><a href="/industries/retail-ecommerce/">E-Commerce</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-lower">
+    <div class="wrap footer-lower-inner">
+      <div>
+        <div class="footer-follow-label">Follow Us</div>
+        <div class="footer-social-row">
+          <a href="https://www.facebook.com/greaterheighttech" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="https://twitter.com/greaterheightng" target="_blank" rel="noopener" aria-label="X / Twitter">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/company/greaterheight-tech" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://www.instagram.com/greaterheighttech" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@greaterheighttech" target="_blank" rel="noopener" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-resources-label">Resources &amp; Other Useful Links</div>
+        <div class="footer-resources-links">
+          <a href="/insights/blog/">Blog and Articles</a><span class="sep">|</span>
+          <a href="/insights/events/">Events, News &amp; Technologies</a><span class="sep">|</span>
+          <a href="/insights/white-papers/">White Papers</a><span class="sep">|</span>
+          <a href="/insights/webinars/">Webinar for Learning</a><span class="sep">|</span>
+          <a href="/insights/brochure/">Brochure</a><br>
+          <a href="/partners/">Become a Partner</a><span class="sep">|</span>
+          <a href="/why-nigeria/">Why Nigeria?</a><span class="sep">|</span>
+          <a href="/insights/faq/">FAQs</a><span class="sep">|</span>
+          <a href="/legal/disclaimer/">Disclaimer</a><span class="sep">|</span>
+          <a href="/legal/gdpr/">GDPR Compliance</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-copyright">
+    <div class="wrap footer-copyright-inner">
+      <span>&copy; 2026 GreaterHeight Technologies. All Rights Reserved.</span>
+      <div class="footer-copyright-policy">
+        <a href="/legal/privacy-policy/">Privacy Policy</a>
+        <a href="/legal/terms/">Terms of Use</a>
+        <a href="/legal/disclaimer/">Disclaimer</a>
+        <a href="/legal/cookies/">Cookie Policy</a>
+      </div>
+      <span>Developed by <a href="/">GreaterHeight Technologies</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp float -->
+<a href="https://wa.me/2349139999700" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<button id="back-top" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<!-- Search overlay -->
+<div id="search-overlay" role="dialog" aria-modal="true" aria-label="Site search" aria-hidden="true">
+  <div class="search-modal">
+    <div class="search-input-row">
+      <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      <input type="search" placeholder="Search services, solutions, roles, pages..." autocomplete="off" spellcheck="false" aria-label="Search">
+      <button class="search-esc-badge" aria-label="Close search">esc</button>
+    </div>
+    <div class="search-results" role="listbox" aria-live="polite"></div>
+  </div>
+</div>
+
+<div id="cookie-overlay" role="dialog" aria-modal="true" aria-labelledby="cookie-title">
+  <div id="cookie-banner">
+    <p class="cookie-title" id="cookie-title">Cookie Consent</p>
+    <p>To improve your browsing experience on this website, GreaterHeight Technologies and its partners would like to place cookies and similar technologies on your device. That enables us to analyse website usage and optimise our marketing efforts for the best possible user experience. By clicking &ldquo;Accept All Cookies&rdquo; you agree to Cookie placement and use. More detail is available in our <a href="/legal/cookies">Cookie Policy</a> and <a href="/legal/privacy-policy/">Privacy Policy</a>.</p>
+    <div class="cookie-btns">
+      <button class="cookie-btn settings" id="cookie-settings">Cookie Settings</button>
+      <button class="cookie-btn necessary" id="cookie-necessary">Only Necessary Cookies</button>
+      <button class="cookie-btn accept" id="cookie-accept">Accept All Cookies</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+'use strict';
+var preloader=document.getElementById('preloader');
+function hidePreloader(){if(preloader) preloader.classList.add('hidden');}
+if(sessionStorage.getItem('gh_visited')||window.matchMedia('(prefers-reduced-motion:reduce)').matches){
+  hidePreloader();
+}else{setTimeout(hidePreloader,1100);sessionStorage.setItem('gh_visited','1');}
+
+var prog=document.getElementById('scroll-progress');
+var backTop=document.getElementById('back-top');
+function onScroll(){
+  var total=document.documentElement.scrollHeight-window.innerHeight;
+  var pct=total>0?(window.scrollY/total)*100:0;
+  if(prog) prog.style.width=pct+'%';
+  if(backTop){
+    if(window.scrollY>400) backTop.classList.add('visible');
+    else backTop.classList.remove('visible');
+  }
+}
+window.addEventListener('scroll',onScroll,{passive:true});
+if(backTop) backTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+var cookieOverlay=document.getElementById('cookie-overlay');
+function closeCookie(){if(cookieOverlay)cookieOverlay.classList.remove('visible');}
+function cookieDecision(v){closeCookie();localStorage.setItem('gh_cookies',v);}
+if(!localStorage.getItem('gh_cookies')&&cookieOverlay){setTimeout(function(){cookieOverlay.classList.add('visible');},2500);}
+var ghAccept=document.getElementById('cookie-accept');
+var ghNecessary=document.getElementById('cookie-necessary');
+var ghSettings=document.getElementById('cookie-settings');
+if(ghAccept)ghAccept.addEventListener('click',function(){cookieDecision('accepted');});
+if(ghNecessary)ghNecessary.addEventListener('click',function(){cookieDecision('necessary');});
+if(ghSettings)ghSettings.addEventListener('click',function(){closeCookie();window.location.href='/legal/cookies';});
+
+var navItems=document.querySelectorAll('.nav-item[id]');
+function closeAllPanels(){
+  navItems.forEach(function(ni){
+    ni.setAttribute('aria-expanded','false');
+    var b=ni.querySelector('button');if(b) b.setAttribute('aria-expanded','false');
+    var p=ni.querySelector('.mega-panel');if(p) p.style.transform='';
+  });
+}
+navItems.forEach(function(item){
+  var btn=item.querySelector('button');var panel=item.querySelector('.mega-panel');
+  if(!btn||!panel) return;
+  function clampAndOpen(){
+    var btnRect=btn.getBoundingClientRect();var btnCenter=btnRect.left+btnRect.width/2;
+    var panelMin=parseFloat(getComputedStyle(panel).minWidth)||280;
+    var vw=document.documentElement.clientWidth;var margin=16;
+    var leftEdge=btnCenter-panelMin/2;var rightEdge=btnCenter+panelMin/2;var shift=0;
+    if(leftEdge<margin) shift=margin-leftEdge;
+    else if(rightEdge>vw-margin) shift=(vw-margin)-rightEdge;
+    panel.style.transform=shift?'translateX(calc(-50% + '+Math.round(shift)+'px)) translateY(0)':'';
+    item.setAttribute('aria-expanded','true');btn.setAttribute('aria-expanded','true');
+  }
+  var _closeTimer;
+  function close(){_closeTimer=setTimeout(function(){item.setAttribute('aria-expanded','false');btn.setAttribute('aria-expanded','false');panel.style.transform='';},150);}
+  item.addEventListener('mouseenter',function(){clearTimeout(_closeTimer);clampAndOpen();});
+  item.addEventListener('mouseleave',close);
+  panel.addEventListener('mouseenter',function(){clearTimeout(_closeTimer);});
+  panel.addEventListener('mouseleave',close);
+  btn.addEventListener('click',function(){var expanded=btn.getAttribute('aria-expanded')==='true';closeAllPanels();if(!expanded) clampAndOpen();});
+  btn.addEventListener('keydown',function(e){if(e.key==='Escape'){close();btn.focus();}});
+  panel.addEventListener('keydown',function(e){if(e.key==='Escape'){close();btn.focus();}});
+});
+document.addEventListener('click',function(e){if(!e.target.closest('.nav-item')) closeAllPanels();});
+
+var hamBtn=document.getElementById('ham-btn');var mobileNav=document.getElementById('mobile-nav');var drawerClose=document.getElementById('drawer-close');
+function openMobile(){mobileNav.classList.add('open');hamBtn.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';}
+function closeMobile(){mobileNav.classList.remove('open');hamBtn.setAttribute('aria-expanded','false');document.body.style.overflow='';}
+if(hamBtn) hamBtn.addEventListener('click',openMobile);
+if(drawerClose) drawerClose.addEventListener('click',closeMobile);
+if(mobileNav) mobileNav.addEventListener('click',function(e){if(e.target===mobileNav) closeMobile();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&mobileNav&&mobileNav.classList.contains('open')) closeMobile();});
+window.toggleDrawer=function(btn){
+  var sub=btn.nextElementSibling;var isOpen=sub.classList.contains('open');
+  document.querySelectorAll('.drawer-sub.open').forEach(function(s){s.classList.remove('open');});
+  if(!isOpen) sub.classList.add('open');
+};
+
+if(window.matchMedia('(prefers-reduced-motion:reduce)').matches){
+  document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('visible');});
+}else{
+  var ro=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');ro.unobserve(e.target);}});
+  },{threshold:0.1});
+  document.querySelectorAll('.reveal').forEach(function(el){ro.observe(el);});
+}
+
+var searchOverlay=document.getElementById('search-overlay');
+var searchBtn=document.getElementById('search-btn');
+var searchInput=searchOverlay?searchOverlay.querySelector('input'):null;
+var searchResults=searchOverlay?searchOverlay.querySelector('.search-results'):null;
+var searchEsc=searchOverlay?searchOverlay.querySelector('.search-esc-badge'):null;
+var SEARCH_INDEX=[
+  {title:'eCertMan',url:'/products/ecertman/',desc:'Certificate management platform for institutions'},
+  {title:'Custom Software Development',url:'/what-we-do/engineering/custom-software/',desc:'Bespoke software builds'},
+  {title:'Case Studies',url:'/case-studies/',desc:'Client projects and outcomes'},
+  {title:'Cloud Solutions',url:'/what-we-do/data/cloud-solutions/',desc:'Cloud architecture and managed ops'},
+  {title:'Digital Transformation',url:'/what-we-do/enterprise/digital-transformation/',desc:'Technology transformation programmes'},
+  {title:'Contact Us',url:'/contact/',desc:'Start a project conversation'}
+];
+function openSearch(){if(!searchOverlay) return;searchOverlay.classList.add('open');searchOverlay.setAttribute('aria-hidden','false');if(searchInput){searchInput.value='';searchInput.focus();}if(searchResults) searchResults.innerHTML='';}
+function closeSearch(){if(!searchOverlay) return;searchOverlay.classList.remove('open');searchOverlay.setAttribute('aria-hidden','true');}
+if(searchBtn) searchBtn.addEventListener('click',openSearch);
+if(searchEsc) searchEsc.addEventListener('click',closeSearch);
+if(searchOverlay) searchOverlay.addEventListener('click',function(e){if(e.target===searchOverlay) closeSearch();});
+document.addEventListener('keydown',function(e){
+  if((e.key==='/'||((e.ctrlKey||e.metaKey)&&e.key==='k'))&&searchOverlay&&!searchOverlay.classList.contains('open')){e.preventDefault();openSearch();}
+  if(e.key==='Escape'&&searchOverlay&&searchOverlay.classList.contains('open')) closeSearch();
+});
+if(searchInput){
+  searchInput.addEventListener('input',function(){
+    var q=searchInput.value.trim().toLowerCase();
+    if(!q){if(searchResults) searchResults.innerHTML='';return;}
+    var matches=SEARCH_INDEX.filter(function(item){return item.title.toLowerCase().includes(q)||item.desc.toLowerCase().includes(q);}).slice(0,8);
+    if(searchResults){
+      searchResults.innerHTML=matches.length?matches.map(function(m){
+        return '<a href="'+m.url+'" role="option" style="display:block;padding:10px 12px;border-radius:6px;margin-bottom:2px;color:var(--txt);font-size:.88rem;transition:background .15s;" onmouseover="this.style.background=\'var(--cr-lite)\'" onmouseout="this.style.background=\'\'"><strong>'+m.title+'</strong><br><span style="color:var(--txt-3);font-size:.8rem;">'+m.desc+'</span></a>';
+      }).join(''):'<p style="padding:12px;color:var(--txt-3);font-size:.88rem;">No results found for "'+q+'"</p>';
+    }
+  });
+}
+})();
+</script>
+</body>
+</html>

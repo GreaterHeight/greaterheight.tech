@@ -2086,3 +2086,37 @@ Prompt: A male collection centre officer in smart institutional attire sits behi
 Path: /assets/images/products/ecertman/ecertman-proxy.jpg
 Dimensions: 800 x 600 px minimum, 4:3
 Placement: Proxy Collection section, left column of two-column split layout. Rounded corners applied via CSS.
+
+---
+
+## case-studies/ecertman-by-greaterheight/waec-hero.jpg
+Page Name: /case-studies/ecertman-by-greaterheight/
+Prompt: Aerial view of a large Nigerian institution with a crowd of graduating students in gowns and mortarboards arranged in a courtyard or convocation ground, shot from directly above or at a high angle. Warm golden afternoon light. Cinematic, editorial feel. The scale of the crowd should convey institutional mass and national significance. No visible text or signage that could conflict with page copy. Colour temperature 5800-6200K.
+
+Path: /assets/images/case-studies/ecertman-by-greaterheight/waec-hero.jpg
+Dimensions: 1920 x 900 px minimum, 32:15
+Placement: Case study hero section background image. Overlay at approximately 18% opacity applied via CSS; image provides texture and context, not a focal point.
+
+## case-studies/ecertman-by-greaterheight/waec-platform.jpg
+Page Name: /case-studies/ecertman-by-greaterheight/
+Prompt: Nigerian candidates or exam officers using a computer terminal at a formal certificate collection centre. The screen shows a certificate request system interface with form fields or a status dashboard. The environment is professional and organised — a service counter, printed forms, branded signage. Nigerian professional context, daylight, editorial photography. Shot from a natural three-quarter angle. Colour temperature 5500-6000K. No heavy colour grading.
+
+Path: /assets/images/case-studies/ecertman-by-greaterheight/waec-platform.jpg
+Dimensions: 760 x 560 px minimum, 4:3
+Placement: Platform in Production section, right column image panel. Rounded corners applied via CSS.
+
+## case-studies/ecertman-by-greaterheight/waec-cta-bg.jpg
+Page Name: /case-studies/ecertman-by-greaterheight/
+Prompt: Nigerian university graduation ceremony photographed from above or a wide elevated angle. Students in academic gowns and mortarboards, vibrant and celebratory mood. The scene should feel genuine and human — real people, real ceremony. Colour temperature 5800K. No heavy vignette. Warm, optimistic editorial photography.
+
+Path: /assets/images/case-studies/ecertman-by-greaterheight/waec-cta-bg.jpg
+Dimensions: 1920 x 900 px minimum, 32:15
+Placement: Closing CTA section background image. Overlay at approximately 12% opacity applied via CSS.
+
+## case-studies/waec-card.jpg
+Page Name: /case-studies/ (stories grid card)
+Prompt: Nigerian university graduates in ceremonial gowns collecting certificates or scrolls at a formal convocation ceremony. Official, institutional setting. Editorial photography with warm, natural institutional light. Professional Nigerian context. No text visible that conflicts with page copy. Colour temperature 5800K.
+
+Path: /assets/images/case-studies/waec-card.jpg
+Dimensions: 640 x 420 px minimum, 3:2
+Placement: Story card image on the case-studies index page. Covered by a colour gradient overlay at approximately 80% opacity applied via CSS.
