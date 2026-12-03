@@ -23,8 +23,8 @@
   "@type": "Article",
   "headline": "WAEC Certificate on Demand — eCertMan Case Study",
   "url": "https://greaterheight.tech/case-studies/ecertman-by-greaterheight/",
-  "datePublished": "2024-09-01",
-  "dateModified": "2026-12-01",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
   "publisher": {
     "@type": "Organization",
     "name": "GreaterHeight Technologies",
@@ -243,6 +243,7 @@ nav{position:sticky;top:0;z-index:100;background:rgba(253,250,244,.96);backdrop-
 .narrative-sidebar{display:flex;flex-direction:column;gap:1.25rem;}
 .sidebar-stat-box{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:1.5rem;text-align:center;box-shadow:var(--sh-sm);}
 .sidebar-stat-num{font-size:2.4rem;font-weight:700;color:var(--cr);line-height:1;margin-bottom:.3rem;}
+.sidebar-stat-unit{font-size:1.4rem;color:var(--txt-3);}
 .sidebar-stat-label{font-size:.8rem;color:var(--txt-2);line-height:1.5;}
 .sidebar-engagement{background:var(--forest);border-radius:var(--r);padding:1.5rem;color:#fff;}
 .sidebar-engagement-head{font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mint);margin-bottom:1rem;padding-bottom:.5rem;border-bottom:1px solid rgba(255,255,255,.12);}
@@ -316,7 +317,8 @@ nav{position:sticky;top:0;z-index:100;background:rgba(253,250,244,.96);backdrop-
 .stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;}
 .stat-item{text-align:center;padding:1rem;}
 .stat-num{font-size:clamp(2rem,4vw,3rem);font-weight:700;color:var(--white);line-height:1;margin-bottom:.35rem;}
-.stat-num em{font-style:normal;color:var(--teal-glow);}
+.stat-num .stat-accent{color:var(--teal-glow);}
+.stat-num .stat-unit{font-size:1.4rem;color:rgba(255,255,255,.75);}
 .stat-label{font-size:.8rem;color:rgba(255,255,255,.65);line-height:1.5;}
 
 @media(max-width:700px){.stats-row{grid-template-columns:repeat(2,1fr);}}
@@ -789,8 +791,8 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
             <div class="sidebar-stat-label">Certificates printed without a verified candidate request</div>
           </div>
           <div class="sidebar-stat-box">
-            <div class="sidebar-stat-num">48<span style="font-size:1.4rem;">hr</span></div>
-            <div class="sidebar-stat-label">Average turnaround from verified request to dispatch</div>
+            <div class="sidebar-stat-num">48<span class="sidebar-stat-unit">hr</span></div>
+            <div class="sidebar-stat-label">Target turnaround from verified request to dispatch-ready certificate</div>
           </div>
           <div class="sidebar-engagement">
             <div class="sidebar-engagement-head">Engagement Overview</div>
@@ -994,20 +996,20 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
     <div class="wrap">
       <div class="stats-row">
         <div class="stat-item reveal">
-          <div class="stat-num">100<em>K+</em></div>
-          <div class="stat-label">Certificate requests processed through the platform</div>
+          <div class="stat-num">36<span class="stat-accent">+</span></div>
+          <div class="stat-label">Nigerian states and FCT reached through the nationwide network</div>
         </div>
         <div class="stat-item reveal">
-          <div class="stat-num">48<em>hr</em></div>
-          <div class="stat-label">Average turnaround from verified request to dispatch</div>
+          <div class="stat-num">48<span class="stat-accent">hr</span></div>
+          <div class="stat-label">Target turnaround from verified request to dispatch-ready certificate</div>
         </div>
         <div class="stat-item reveal">
-          <div class="stat-num"><em>0</em></div>
-          <div class="stat-label">Certificates printed speculatively without a confirmed request</div>
+          <div class="stat-num"><span class="stat-accent">0</span></div>
+          <div class="stat-label">Certificates printed speculatively without a confirmed, paying request</div>
         </div>
         <div class="stat-item reveal">
-          <div class="stat-num">15<em>+</em></div>
-          <div class="stat-label">Collection centres integrated across Nigeria</div>
+          <div class="stat-num">1<span class="stat-accent">st</span></div>
+          <div class="stat-label">National examination body in West Africa to operate a Certificate on Demand model</div>
         </div>
       </div>
     </div>
