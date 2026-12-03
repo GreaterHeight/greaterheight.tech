@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MatrimonyRoll | GreaterHeight Technologies</title>
-  <meta name="description" content="MatrimonyRoll™ is GreaterHeight Technologies' Digital Marriage Management Platform — enabling Local Government Authorities, churches, and mosques to manage every step of the marriage lifecycle, from couple registration to permanent official records.">
+  <meta name="description" content="MatrimonyRoll™ is GreaterHeight Technologies' enterprise platform for marriage registration management — digitising every step from pre-registration and ceremony scheduling to certificate issuance and cross-border verification for registries, LGAs, and government ministries.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://greaterheight.tech/products/matrimonyroll/">
 
@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://greaterheight.tech/products/matrimonyroll/">
   <meta property="og:title" content="MatrimonyRoll | GreaterHeight Technologies">
-  <meta property="og:description" content="MatrimonyRoll™ is a comprehensive Digital Marriage Management Platform for religious institutions and government authorities — covering couple registration, ceremony management, certificate issuance, embassy verification, and post-marriage pastoral engagement.">
+  <meta property="og:description" content="MatrimonyRoll™ digitises and governs the full marriage registration lifecycle — application, ceremony, certificate issuance, and cross-border verification — for LGAs, state registries, and government ministries.">
   <meta property="og:image" content="https://greaterheight.tech/assets/images/og/og-matrimonyroll.jpg">
   <meta name="twitter:card" content="summary_large_image">
 
@@ -60,8 +60,19 @@
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://greaterheight.tech/" },
           { "@type": "ListItem", "position": 2, "name": "What We Do", "item": "https://greaterheight.tech/what-we-do/" },
-          { "@type": "ListItem", "position": 3, "name": "MatrimonyRoll", "item": "https://greaterheight.tech/products/matrimonyroll/" }
+          { "@type": "ListItem", "position": 3, "name": "Products & Solutions", "item": "https://greaterheight.tech/products/" },
+          { "@type": "ListItem", "position": 4, "name": "MatrimonyRoll", "item": "https://greaterheight.tech/products/matrimonyroll/" }
         ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "MatrimonyRoll",
+        "applicationCategory": "GovernmentApplication",
+        "operatingSystem": "Web",
+        "description": "Enterprise platform for end-to-end marriage registration management. Governs pre-registration, ceremony scheduling, certificate issuance, and cross-border verification for local government registries, state marriage authorities, and government ministries.",
+        "url": "https://greaterheight.tech/products/matrimonyroll/",
+        "offers": { "@type": "Offer", "priceCurrency": "NGN", "availability": "https://schema.org/InStock" },
+        "provider": { "@id": "https://greaterheight.tech/#organization" }
       }
     ]
   }
@@ -182,133 +193,14 @@
     }
 
     /* ============================================================
-       HEADER & MEGA MENU
-    ============================================================ */
-    .site-header {
-      position: sticky; top: 0; z-index: 900;
-      background: rgba(253,250,244,.97);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border);
-      transition: box-shadow var(--dur-fast);
-    }
-    .site-header.scrolled { box-shadow: var(--sh-md); }
-    .header-inner {
-      max-width: 1400px; margin: 0 auto; padding: 0 var(--sp-6);
-      height: 72px; display: flex; align-items: center; gap: var(--sp-7);
-    }
-    .header-logo { display: flex; align-items: center; flex-shrink: 0; }
-    .logo-img { height: 38px; width: auto; }
-
-    /* Primary nav */
-    .primary-nav { display: flex; align-items: center; gap: 0; margin-left: auto; }
-    .nav-item { position: relative; }
-    .nav-link {
-      display: flex; align-items: center; gap: 5px;
-      padding: 10px 14px; font-size: var(--ts-sm); font-weight: 600;
-      color: var(--txt); letter-spacing: .01em;
-      border-radius: 6px; transition: color var(--dur-fast), background var(--dur-fast);
-      white-space: nowrap; cursor: pointer; background: none; border: none;
-      font-family: var(--font);
-    }
-    .nav-link:hover, .nav-link[aria-expanded="true"] { color: var(--cr); background: var(--cr-pale); }
-    .nav-link[aria-current="page"] { color: var(--cr); }
-    .nav-chevron {
-      width: 14px; height: 14px; transition: transform var(--dur-fast);
-      stroke: currentColor; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;
-    }
-    .nav-link[aria-expanded="true"] .nav-chevron { transform: rotate(180deg); }
-
-    /* Mega panel */
-    .mega-panel {
-      position: absolute; top: calc(100% + 8px); left: 50%;
-      transform: translateX(-50%) translateY(-8px);
-      background: var(--white); border: 1px solid var(--border);
-      border-radius: 16px; box-shadow: var(--sh-lg); padding: var(--sp-6);
-      opacity: 0; visibility: hidden; pointer-events: none;
-      transition: opacity var(--dur-med) var(--ease-out), transform var(--dur-med) var(--ease-out), visibility var(--dur-med);
-      min-width: 520px;
-    }
-    .mega-panel.xxwide { min-width: 880px; }
-    .mega-panel.wide { min-width: 640px; }
-    .mega-panel.open {
-      opacity: 1; visibility: visible; pointer-events: all;
-      transform: translateX(-50%) translateY(0);
-    }
-    .mega-grid { display: grid; gap: var(--sp-4); }
-    .mega-grid.cols-4 { grid-template-columns: repeat(4,1fr); }
-    .mega-grid.cols-3 { grid-template-columns: repeat(3,1fr); }
-    .mega-grid.cols-2 { grid-template-columns: repeat(2,1fr); }
-    .mega-col-head {
-      font-size: var(--ts-xs); font-weight: 700; text-transform: uppercase;
-      letter-spacing: .08em; color: var(--txt-3); margin-bottom: var(--sp-3);
-      padding-bottom: var(--sp-2); border-bottom: 1px solid var(--border);
-    }
-    .mega-link {
-      display: block; padding: 7px 10px; border-radius: 8px;
-      font-size: var(--ts-sm); color: var(--txt-2);
-      transition: color var(--dur-fast), background var(--dur-fast);
-    }
-    .mega-link:hover { color: var(--cr); background: var(--cr-pale); }
-    .mega-link strong { display: block; color: var(--txt); font-weight: 600; font-size: var(--ts-sm); }
-    .mega-link span { font-size: var(--ts-xs); color: var(--txt-3); }
-
-    /* Direct nav links */
-    .nav-direct { text-decoration: none; }
-
-    /* Header actions */
-    .header-actions { display: flex; align-items: center; gap: var(--sp-3); flex-shrink: 0; }
-    .btn-search {
-      width: 36px; height: 36px; display: flex; align-items: center; justify-content: center;
-      border: none; background: none; cursor: pointer; border-radius: 6px;
-      color: var(--txt-2); transition: color var(--dur-fast), background var(--dur-fast);
-    }
-    .btn-search:hover { color: var(--cr); background: var(--cr-pale); }
-    .btn-cta {
-      display: inline-flex; align-items: center; gap: 6px;
-      padding: 10px 22px; background: var(--cr); color: var(--white);
-      border-radius: 8px; font-size: var(--ts-sm); font-weight: 700;
-      transition: background var(--dur-fast), transform var(--dur-fast), box-shadow var(--dur-fast);
-      border: none; cursor: pointer; font-family: var(--font); white-space: nowrap;
-    }
-    .btn-cta:hover { background: var(--cr-mid); transform: translateY(-1px); box-shadow: 0 4px 14px rgba(140,13,12,.3); }
-
-    /* Mobile toggle */
-    .mobile-toggle {
-      display: none; flex-direction: column; gap: 5px;
-      background: none; border: none; cursor: pointer; padding: 6px;
-    }
-    .mobile-toggle span {
-      display: block; width: 24px; height: 2px; background: var(--txt);
-      border-radius: 2px; transition: transform var(--dur-fast), opacity var(--dur-fast);
-    }
-
-    /* Mobile nav overlay */
-    .mobile-nav {
-      display: none; position: fixed; inset: 72px 0 0;
-      background: var(--white); overflow-y: auto; z-index: 850;
-      padding: var(--sp-5) var(--sp-5) var(--sp-8);
-    }
-    .mobile-nav.open { display: block; }
-    .mobile-nav-section { margin-bottom: var(--sp-5); }
-    .mobile-nav-head {
-      font-size: var(--ts-xs); font-weight: 700; letter-spacing: .08em;
-      text-transform: uppercase; color: var(--txt-3); margin-bottom: var(--sp-3);
-    }
-    .mobile-nav-link {
-      display: block; padding: 10px 12px; border-radius: 8px;
-      font-size: var(--ts-sm); color: var(--txt); font-weight: 500;
-      transition: background var(--dur-fast), color var(--dur-fast);
-    }
-    .mobile-nav-link:hover { background: var(--cr-pale); color: var(--cr); }
-
-    /* ============================================================
-       BREADCRUMB
+       BREADCRUMB BAR
     ============================================================ */
     .breadcrumb-bar {
       background: var(--teal-pale); border-bottom: 1px solid var(--teal-lite);
     }
     .breadcrumb-inner {
-      max-width: 1400px; margin: 0 auto; padding: 10px var(--sp-6);
+      max-width: 1240px; margin: 0 auto;
+      padding: 10px max(1.5rem,env(safe-area-inset-left,0px));
       display: flex; align-items: center; gap: 6px;
       font-size: var(--ts-xs); color: var(--txt-3);
     }
@@ -318,88 +210,8 @@
     .breadcrumb-inner span[aria-current] { color: var(--txt-2); }
 
     /* ============================================================
-       PAGE HERO — asymmetric editorial layout
-    ============================================================ */
-    .page-hero {
-      background: var(--bg-dark);
-      padding: var(--sp-10) 0 var(--sp-9);
-      position: relative; overflow: hidden;
-    }
-    .page-hero::before {
-      content: '';
-      position: absolute; inset: 0;
-      background: radial-gradient(ellipse 70% 80% at 80% 50%, rgba(30,180,150,.12) 0%, transparent 60%),
-                  radial-gradient(ellipse 40% 60% at 15% 30%, rgba(140,13,12,.15) 0%, transparent 55%);
-      pointer-events: none;
-    }
-    .page-hero-inner {
-      max-width: 1400px; margin: 0 auto; padding: 0 var(--sp-6);
-      display: grid; grid-template-columns: 1fr 420px; gap: var(--sp-8); align-items: center;
-      position: relative; z-index: 1;
-    }
-    .hero-eyebrow {
-      display: inline-flex; align-items: center; gap: 8px;
-      font-size: var(--ts-xs); font-weight: 700; letter-spacing: .1em;
-      text-transform: uppercase; color: var(--teal-glow); margin-bottom: var(--sp-4);
-    }
-    .hero-eyebrow::before {
-      content: ''; display: block; width: 24px; height: 2px; background: var(--teal-glow);
-    }
-    .page-hero h1 {
-      font-size: clamp(2.4rem, 5vw, 3.5rem); font-weight: 300;
-      color: var(--white); line-height: 1.15; letter-spacing: -.02em;
-      margin-bottom: var(--sp-5);
-    }
-    .page-hero h1 strong { font-weight: 700; color: var(--mint); }
-    .page-hero-lead {
-      font-size: var(--ts-md); color: rgba(255,255,255,.7);
-      line-height: 1.7; max-width: 560px; margin-bottom: var(--sp-6);
-    }
-    .hero-meta {
-      display: flex; gap: var(--sp-6); flex-wrap: wrap;
-    }
-    .hero-meta-item { }
-    .hero-meta-value {
-      display: block; font-size: clamp(1.75rem, 3vw, 2.5rem);
-      font-weight: 700; color: var(--white); line-height: 1;
-    }
-    .hero-meta-value em { font-style: normal; color: var(--teal-glow); }
-    .hero-meta-label {
-      display: block; font-size: var(--ts-xs); color: rgba(255,255,255,.5);
-      text-transform: uppercase; letter-spacing: .08em; margin-top: 4px;
-    }
-    .hero-visual {
-      position: relative;
-    }
-    .hero-card-stack {
-      display: flex; flex-direction: column; gap: var(--sp-4);
-    }
-    .hero-fact-card {
-      background: rgba(255,255,255,.06);
-      border: 1px solid rgba(255,255,255,.1);
-      border-radius: 16px; padding: var(--sp-5);
-      backdrop-filter: blur(8px);
-    }
-    .hero-fact-card .fact-label {
-      font-size: var(--ts-xs); font-weight: 700; letter-spacing: .08em;
-      text-transform: uppercase; color: var(--teal-glow); margin-bottom: var(--sp-2);
-    }
-    .hero-fact-card p {
-      font-size: var(--ts-sm); color: rgba(255,255,255,.75); line-height: 1.6;
-    }
-    .hero-fact-card .fact-year {
-      font-size: 2rem; font-weight: 700; color: var(--white); line-height: 1;
-      margin-bottom: 4px;
-    }
-
-    /* ============================================================
        SECTION UTILITIES
     ============================================================ */
-    .section { padding: var(--sp-9) 0; }
-    .section-alt { background: var(--bg-alt); }
-    .section-dark { background: var(--bg-dark); color: var(--white); }
-    .section-teal { background: var(--teal-pale); }
-    .container { max-width: 1400px; margin: 0 auto; padding: 0 var(--sp-6); }
     .section-label {
       display: inline-flex; align-items: center; gap: 8px;
       font-size: var(--ts-xs); font-weight: 700; letter-spacing: .1em;
@@ -419,281 +231,14 @@
       font-size: var(--ts-md); color: var(--txt-2); line-height: 1.7;
       max-width: 640px; margin-bottom: var(--sp-7);
     }
-    .section-lead.light { color: rgba(255,255,255,.7); }
-    .rule-line {
-      width: 56px; height: 3px; border-radius: 2px;
-      background: var(--grad-rule); margin-bottom: var(--sp-5);
-    }
+    .section-lead.light { color: rgba(255,255,255,.75); }
 
     /* reveal */
     .reveal { opacity: 0; transform: translateY(28px); transition: opacity var(--dur-slow) var(--ease-out), transform var(--dur-slow) var(--ease-out); }
     .reveal.visible { opacity: 1; transform: none; }
     @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; } }
 
-    /* ============================================================
-       STORY — full-width editorial split
-    ============================================================ */
-    .story-grid {
-      display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-9);
-      align-items: center;
-    }
-    .story-image {
-      border-radius: 20px; overflow: hidden;
-      box-shadow: var(--sh-lg);
-      aspect-ratio: 4/3;
-      background: linear-gradient(135deg, var(--forest) 0%, var(--teal-mid) 60%, var(--teal-glow) 100%);
-      position: relative;
-    }
-    .story-image img {
-      width: 100%; height: 100%; object-fit: cover; display: block;
-    }
-    .story-image .img-overlay {
-      position: absolute; inset: 0;
-      background: linear-gradient(135deg, var(--forest-deep) 0%, transparent 60%);
-      opacity: .45;
-    }
-    .story-badge {
-      position: absolute; bottom: 24px; left: 24px;
-      background: rgba(0,48,32,.9); border: 1px solid rgba(30,180,150,.3);
-      border-radius: 12px; padding: 16px 20px;
-      backdrop-filter: blur(8px);
-    }
-    .story-badge .badge-num {
-      font-size: 2rem; font-weight: 700; color: var(--white); line-height: 1;
-    }
-    .story-badge .badge-label {
-      font-size: var(--ts-xs); color: var(--mint); text-transform: uppercase;
-      letter-spacing: .07em; margin-top: 3px;
-    }
-    .story-content { }
-    .story-content p {
-      font-size: var(--ts-base); color: var(--txt-2); line-height: 1.8;
-      margin-bottom: var(--sp-4);
-    }
-    .story-content p:last-of-type { margin-bottom: 0; }
-    .story-content strong { color: var(--txt); font-weight: 700; }
-
-    /* ============================================================
-       MILESTONES TIMELINE
-    ============================================================ */
-    .timeline-section { }
-    .timeline {
-      position: relative; padding-left: 32px; margin-top: var(--sp-7);
-    }
-    .timeline::before {
-      content: ''; position: absolute; left: 6px; top: 8px; bottom: 8px;
-      width: 2px; background: linear-gradient(to bottom, var(--cr), var(--teal-glow));
-      border-radius: 2px;
-    }
-    .timeline-item { position: relative; margin-bottom: var(--sp-7); }
-    .timeline-item:last-child { margin-bottom: 0; }
-    .timeline-dot {
-      position: absolute; left: -32px; top: 6px;
-      width: 14px; height: 14px; border-radius: 50%;
-      background: var(--white); border: 3px solid var(--cr);
-      transition: background var(--dur-fast), border-color var(--dur-fast);
-    }
-    .timeline-item:hover .timeline-dot { background: var(--cr); }
-    .timeline-year {
-      font-size: var(--ts-xs); font-weight: 700; letter-spacing: .1em;
-      text-transform: uppercase; color: var(--cr); margin-bottom: 6px;
-    }
-    .timeline-title {
-      font-size: var(--ts-lg); font-weight: 700; color: var(--txt);
-      margin-bottom: 6px; line-height: 1.3;
-    }
-    .timeline-desc {
-      font-size: var(--ts-sm); color: var(--txt-2); line-height: 1.7;
-    }
-
-    /* ============================================================
-       VALUES STRIP — horizontal scroll at mobile
-    ============================================================ */
-    .values-strip {
-      display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--sp-5);
-    }
-    .value-card {
-      background: var(--bg-card); border: 1px solid var(--border);
-      border-radius: 16px; padding: var(--sp-6);
-      transition: box-shadow var(--dur-med), transform var(--dur-med), border-color var(--dur-med);
-    }
-    .value-card:hover {
-      box-shadow: var(--sh-lg); transform: translateY(-4px);
-      border-color: var(--teal-glow);
-    }
-    .value-icon {
-      width: 48px; height: 48px; border-radius: 12px;
-      background: var(--teal-pale); display: flex; align-items: center;
-      justify-content: center; margin-bottom: var(--sp-4);
-    }
-    .value-icon svg { width: 24px; height: 24px; stroke: var(--teal-mid); fill: none; stroke-width: 1.8; }
-    .value-card h3 {
-      font-size: var(--ts-base); font-weight: 700; color: var(--txt);
-      margin-bottom: var(--sp-2);
-    }
-    .value-card p { font-size: var(--ts-sm); color: var(--txt-2); line-height: 1.6; }
-
-    /* ============================================================
-       REACH — global presence
-    ============================================================ */
-    .reach-grid {
-      display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--sp-5);
-      margin-top: var(--sp-6);
-    }
-    .reach-card {
-      background: rgba(255,255,255,.05);
-      border: 1px solid rgba(255,255,255,.1);
-      border-radius: 16px; padding: var(--sp-6);
-      transition: border-color var(--dur-med), background var(--dur-med);
-    }
-    .reach-card:hover {
-      border-color: rgba(30,180,150,.4);
-      background: rgba(255,255,255,.08);
-    }
-    .reach-card.hq {
-      border-color: rgba(140,13,12,.5);
-      background: rgba(140,13,12,.08);
-    }
-    .reach-flag {
-      font-size: 2rem; margin-bottom: var(--sp-3); line-height: 1;
-    }
-    .reach-country {
-      font-size: var(--ts-sm); font-weight: 700; color: var(--white);
-      margin-bottom: 4px; text-transform: uppercase; letter-spacing: .05em;
-    }
-    .reach-detail {
-      font-size: var(--ts-xs); color: rgba(255,255,255,.55); line-height: 1.6;
-    }
-    .hq-badge {
-      display: inline-block; font-size: 10px; font-weight: 700;
-      letter-spacing: .08em; text-transform: uppercase;
-      background: var(--cr); color: var(--white);
-      padding: 2px 8px; border-radius: 4px; margin-left: 8px; vertical-align: middle;
-    }
-
-    /* ============================================================
-       SECTOR FOCUS
-    ============================================================ */
-    .sector-grid {
-      display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sp-4);
-    }
-    .sector-item {
-      display: flex; align-items: center; gap: var(--sp-3);
-      padding: var(--sp-4); border-radius: 12px;
-      border: 1px solid var(--border); background: var(--bg-card);
-      transition: border-color var(--dur-fast), background var(--dur-fast);
-    }
-    .sector-item:hover { border-color: var(--teal-glow); background: var(--teal-pale); }
-    .sector-dot {
-      width: 8px; height: 8px; border-radius: 50%;
-      background: var(--teal-glow); flex-shrink: 0;
-    }
-    .sector-name { font-size: var(--ts-sm); font-weight: 600; color: var(--txt); }
-
-    /* ============================================================
-       CTA BAND
-    ============================================================ */
-    .cta-band {
-      background: var(--grad-hero); padding: var(--sp-9) 0;
-      position: relative; overflow: hidden;
-    }
-    .cta-band::before {
-      content: '';
-      position: absolute; top: -40%; right: -10%; width: 600px; height: 600px;
-      border-radius: 50%; background: rgba(255,255,255,.05); pointer-events: none;
-    }
-    .cta-band-inner {
-      max-width: 1400px; margin: 0 auto; padding: 0 var(--sp-6);
-      display: flex; justify-content: space-between; align-items: center;
-      gap: var(--sp-6); position: relative; z-index: 1;
-    }
-    .cta-band h2 {
-      font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 700;
-      color: var(--white); max-width: 540px; line-height: 1.25;
-    }
-    .cta-band p { font-size: var(--ts-base); color: rgba(255,255,255,.8); margin-top: var(--sp-2); }
-    .cta-pair { display: flex; gap: var(--sp-3); flex-wrap: wrap; flex-shrink: 0; }
-    .btn-primary {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 14px 28px; background: var(--white); color: var(--cr);
-      border-radius: 8px; font-size: var(--ts-sm); font-weight: 700;
-      transition: transform var(--dur-fast), box-shadow var(--dur-fast);
-      white-space: nowrap;
-    }
-    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,.2); }
-    .btn-outline-white {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 14px 28px; border: 2px solid rgba(255,255,255,.6);
-      color: var(--white); border-radius: 8px;
-      font-size: var(--ts-sm); font-weight: 700;
-      transition: border-color var(--dur-fast), background var(--dur-fast);
-      white-space: nowrap;
-    }
-    .btn-outline-white:hover { border-color: var(--white); background: rgba(255,255,255,.1); }
-
-    /* ============================================================
-       WHO WE SERVE TEASER
-    ============================================================ */
-    .serve-grid {
-      display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--sp-4);
-      margin-top: var(--sp-6);
-    }
-    .serve-card {
-      background: var(--bg-card); border: 1px solid var(--border);
-      border-radius: 16px; padding: var(--sp-6); text-align: center;
-      transition: box-shadow var(--dur-med), transform var(--dur-med), border-color var(--dur-med);
-    }
-    .serve-card:hover {
-      box-shadow: var(--sh-md); transform: translateY(-3px); border-color: var(--cr-mid);
-    }
-    .serve-card svg {
-      width: 40px; height: 40px; stroke: var(--cr); fill: none;
-      stroke-width: 1.6; margin: 0 auto var(--sp-3);
-    }
-    .serve-card h3 {
-      font-size: var(--ts-base); font-weight: 700; color: var(--txt); margin-bottom: var(--sp-2);
-    }
-    .serve-card p { font-size: var(--ts-sm); color: var(--txt-2); line-height: 1.6; }
-    .serve-card-link {
-      display: inline-flex; align-items: center; gap: 4px; margin-top: var(--sp-3);
-      font-size: var(--ts-xs); font-weight: 700; color: var(--cr); text-transform: uppercase;
-      letter-spacing: .05em;
-    }
-    .serve-card-link:hover { text-decoration: underline; }
-
-    /* ============================================================
-       SEARCH MODAL
-    ============================================================ */
-    .search-overlay {
-      position: fixed; inset: 0; background: rgba(0,0,0,.7);
-      display: flex; align-items: flex-start; justify-content: center;
-      padding-top: 120px; z-index: 9000;
-      opacity: 0; visibility: hidden; transition: opacity var(--dur-med), visibility var(--dur-med);
-    }
-    .search-overlay.open { opacity: 1; visibility: visible; }
-    .search-modal {
-      background: var(--white); border-radius: 16px; padding: var(--sp-5);
-      width: 90%; max-width: 600px; box-shadow: var(--sh-lg);
-    }
-    .search-modal input {
-      width: 100%; border: 2px solid var(--border); border-radius: 10px;
-      padding: 14px 16px; font-size: var(--ts-base); font-family: var(--font);
-      color: var(--txt); background: var(--bg); outline: none;
-      transition: border-color var(--dur-fast);
-    }
-    .search-modal input:focus { border-color: var(--teal-glow); }
-    .search-results { margin-top: var(--sp-4); max-height: 300px; overflow-y: auto; }
-    .search-result-item {
-      display: block; padding: 10px 12px; border-radius: 8px;
-      font-size: var(--ts-sm); color: var(--txt);
-      transition: background var(--dur-fast);
-    }
-    .search-result-item:hover { background: var(--bg-alt); }
-    .search-result-item strong { color: var(--cr); display: block; }
-
-    /* ============================================================
-       WHATSAPP FLOAT + BACK TO TOP
-    ============================================================ */
+    /* WhatsApp float + back to top */
     .whatsapp-float {
       position: fixed; bottom: 88px; right: 24px;
       width: 52px; height: 52px; border-radius: 50%;
@@ -715,260 +260,302 @@
     .back-to-top:hover { background: var(--cr-mid); transform: translateY(-2px); }
     .back-to-top svg { width: 18px; height: 18px; stroke: var(--white); fill: none; stroke-width: 2.5; }
 
+    /* Cookie consent */
+    #cookie-overlay{position:fixed;inset:0;z-index:3000;display:flex;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .35s ease;}
+    #cookie-overlay.visible{opacity:1;pointer-events:auto;}
+    #cookie-banner{background:#fff;color:#1a1a1a;border-radius:12px 12px 0 0;width:100%;max-width:900px;padding:1.75rem 2rem 1.5rem;box-shadow:0 -8px 32px rgba(0,0,0,.18);transform:translateY(24px);transition:transform .35s ease;}
+    #cookie-overlay.visible #cookie-banner{transform:none;}
+    .cookie-title{font-size:1rem;font-weight:700;color:#002a1e;margin-bottom:.75rem;}
+    #cookie-banner>p{font-size:.82rem;line-height:1.7;color:#444;margin-bottom:1.25rem;}
+    #cookie-banner>p a{color:#0e8a6c;text-decoration:underline;}
+    #cookie-banner>p a:hover{color:#007557;}
+    .cookie-btns{display:flex;gap:.625rem;flex-wrap:wrap;justify-content:flex-end;align-items:center;}
+    .cookie-btn{font-size:.78rem;font-weight:600;border-radius:6px;padding:.55rem 1.1rem;cursor:pointer;transition:all .2s;border:1px solid transparent;white-space:nowrap;font-family:inherit;}
+    .cookie-btn.accept{background:#003020;color:#fff;border-color:#003020;}
+    .cookie-btn.accept:hover{background:#004d33;}
+    .cookie-btn.necessary{background:#fff;color:#333;border-color:#ccc;}
+    .cookie-btn.necessary:hover{background:#f5f5f5;}
+    .cookie-btn.settings{background:transparent;color:#666;border-color:transparent;}
+    .cookie-btn.settings:hover{color:#222;}
+    @media(max-width:520px){.cookie-btns{flex-direction:column-reverse;}.cookie-btn{width:100%;text-align:center;}}
+
+    /* Mega panel header/footer */
+    .mega-panel-hd{padding:1.25rem 1.5rem .75rem;border-bottom:1px solid var(--border);margin-bottom:.5rem;}
+    .mega-panel-eyebrow{font-size:.6rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--cr);margin-bottom:4px;}
+    .mega-hdesc{font-size:.82rem;color:var(--txt-2);line-height:1.5;}
+    .mega-hdesc span{color:var(--txt-3);}
+    .mega-panel-ft{padding:.75rem 1.5rem 1.25rem;border-top:1px solid var(--border);margin-top:.5rem;display:flex;align-items:center;justify-content:flex-end;gap:1rem;flex-wrap:wrap;}
+    .mega-panel-ft p{font-size:.78rem;color:var(--txt-2);line-height:1.5;flex:1;min-width:200px;}
+    .mega-cta-link{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;background:var(--cr);color:var(--white);border-radius:6px;font-size:.78rem;font-weight:700;white-space:nowrap;transition:background .15s;}
+    .mega-cta-link:hover{background:var(--cr-mid);}
+    .mega-col-subhead{font-family:var(--font);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);padding:.7rem 0 .3rem;margin-top:.4rem;border-top:1px solid var(--border);}
+
     /* ============================================================
-       COOKIE BANNER
+       CANONICAL NAV & MEGA MENU
     ============================================================ */
-    /* ====== COOKIE CONSENT ====== */
-#cookie-overlay{position:fixed;inset:0;z-index:3000;display:flex;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .35s ease;}
-#cookie-overlay.visible{opacity:1;pointer-events:auto;}
-#cookie-banner{background:#fff;color:#1a1a1a;border-radius:12px 12px 0 0;width:100%;max-width:900px;padding:1.75rem 2rem 1.5rem;box-shadow:0 -8px 32px rgba(0,0,0,.18);transform:translateY(24px);transition:transform .35s ease;}
-#cookie-overlay.visible #cookie-banner{transform:none;}
-.cookie-title{font-size:1rem;font-weight:700;color:#002a1e;margin-bottom:.75rem;}
-#cookie-banner>p{font-size:.82rem;line-height:1.7;color:#444;margin-bottom:1.25rem;}
-#cookie-banner>p a{color:#0e8a6c;text-decoration:underline;}
-#cookie-banner>p a:hover{color:#007557;}
-.cookie-btns{display:flex;gap:.625rem;flex-wrap:wrap;justify-content:flex-end;align-items:center;}
-.cookie-btn{font-size:.78rem;font-weight:600;border-radius:6px;padding:.55rem 1.1rem;cursor:pointer;transition:all .2s;border:1px solid transparent;white-space:nowrap;font-family:inherit;}
-.cookie-btn.accept{background:#003020;color:#fff;border-color:#003020;}
-.cookie-btn.accept:hover{background:#004d33;}
-.cookie-btn.necessary{background:#fff;color:#333;border-color:#ccc;}
-.cookie-btn.necessary:hover{background:#f5f5f5;}
-.cookie-btn.settings{background:transparent;color:#666;border-color:transparent;}
-.cookie-btn.settings:hover{color:#222;}
-@media(max-width:520px){.cookie-btns{flex-direction:column-reverse;}.cookie-btn{width:100%;text-align:center;}}
+    .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-area-inset-left,0px));padding-right:max(1.5rem,env(safe-area-inset-right,0px));}
+    #main-nav{position:sticky;top:0;z-index:100;background:rgba(253,250,244,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--border);}
+    .nav-inner{display:flex;align-items:center;justify-content:space-between;}
+    #main-nav .nav-inner{padding-block:.85rem;}
+    .logo{display:inline-flex;align-items:center;text-decoration:none;}
+    .logo-img{height:40px;width:auto;display:block;}
+    .nav-links{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0;}
+    .nav-item{position:relative;}
+    .nav-item:not(.nav-cta) > a,.nav-item > button{font-family:var(--font);font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--txt);background:none;border:none;cursor:pointer;padding:.5rem .8rem;border-radius:6px;transition:color .2s,background .2s;display:flex;align-items:center;gap:.3rem;}
+    .nav-item:not(.nav-cta) > a:hover,.nav-item > button:hover,.nav-item:not(.nav-cta) > a:focus,.nav-item > button:focus{color:var(--cr);background:var(--cr-lite);outline:none;}
+    .nav-item > button svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:2;transition:transform .2s;}
+    .nav-item[aria-expanded="true"] > button svg{transform:rotate(180deg);}
+    .nav-cta{margin-left:.8rem;}
+    .btn.btn-primary{display:inline-flex;align-items:center;gap:.4rem;font-family:var(--font);font-size:.82rem;letter-spacing:.06em;border-radius:6px;padding:.72rem 1.6rem;cursor:pointer;border:none;transition:all .2s;text-transform:uppercase;background:var(--cr);color:#fff;}
+    .btn.btn-primary:hover{background:var(--cr-mid);}
+    .mega-panel{position:absolute;top:calc(100% + 12px);left:50%;transform:translateX(-50%) translateY(6px);background:#fff;border:1px solid var(--border);border-radius:var(--r);box-shadow:0 16px 48px rgba(0,0,0,.12);min-width:280px;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s ease,transform .18s ease,visibility .18s;z-index:200;}
+    .mega-panel.wide{min-width:640px;}
+    .mega-panel.xwide{min-width:860px;}
+    .mega-panel.xxwide{min-width:1060px;}
+    .nav-item[aria-expanded="true"] .mega-panel{opacity:1;visibility:visible;pointer-events:auto;transform:translateX(-50%) translateY(0);}
+    .mega-inner{padding:1.5rem;}
+    .mega-cols{display:grid;gap:1.5rem;}
+    .mega-cols.c2{grid-template-columns:1fr 1fr;}
+    .mega-cols.c3{grid-template-columns:repeat(3,1fr);}
+    .mega-cols.c4{grid-template-columns:repeat(4,1fr);}
+    .mega-col-head{font-family:var(--font);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);border-bottom:1px solid var(--border);padding-bottom:.5rem;margin-bottom:.75rem;}
+    .mega-links{display:flex;flex-direction:column;gap:.2rem;list-style:none;margin:0;padding:0;}
+    .mega-links a{font-size:.82rem;color:var(--txt);padding:.28rem .5rem;border-radius:6px;transition:background .15s,color .15s;display:flex;align-items:center;gap:.5rem;white-space:nowrap;text-decoration:none;}
+    .mega-links a:hover{background:var(--teal-lite);color:var(--forest);}
+    .drawer-sub-head{font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);padding:.7rem 0 .2rem;font-weight:700;}
+    .ham-btn{display:none;background:none;border:none;cursor:pointer;padding:.4rem;color:var(--txt);}
+    .ham-btn svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;}
+    @media(max-width:900px){.nav-links{display:none;}.ham-btn{display:flex;align-items:center;}}
+    .nav-search-trigger button{padding:.4rem .55rem;}
+    #search-overlay{position:fixed;inset:0;z-index:8000;background:rgba(10,20,40,.88);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:flex;align-items:flex-start;justify-content:center;padding-top:8vh;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s;}
+    #search-overlay.open{opacity:1;visibility:visible;}
+    .search-modal{background:#fff;border-radius:14px;width:min(840px,94vw);box-shadow:0 24px 80px rgba(0,0,0,.3);overflow:hidden;max-height:80vh;display:flex;flex-direction:column;}
+    .search-input-row{display:flex;align-items:center;gap:.75rem;padding:1rem 1.25rem;border-bottom:1px solid var(--border);}
+    .search-input-row svg{flex-shrink:0;color:var(--txt-3);}
+    .search-input-row input{flex:1;border:none;outline:none;font-family:var(--font);font-size:1rem;color:var(--txt);background:transparent;}
+    .search-input-row input::placeholder{color:var(--txt-3);}
+    .search-esc-badge{font-family:var(--font);font-size:.72rem;border:1px solid var(--border);border-radius:5px;padding:.2rem .55rem;color:var(--txt-3);cursor:pointer;flex-shrink:0;background:none;}
+    .search-results{overflow-y:auto;flex:1;}
+    .search-results:empty::before{content:"Start typing to search...";display:block;padding:2rem 1.25rem;color:var(--txt-3);font-size:.9rem;}
+    .search-result-item{display:flex;align-items:center;gap:.9rem;padding:.65rem 1.25rem;cursor:pointer;transition:background .12s;text-decoration:none;}
+    .search-result-item:hover,.search-result-item.active{background:#F0F4FF;}
+    .search-result-title{font-size:.9rem;font-weight:600;color:var(--txt);}
+    .search-result-path{font-size:.75rem;color:var(--txt-3);margin-top:.1rem;}
+    .search-kbd-bar{padding:.55rem 1.25rem;border-top:1px solid var(--border);display:flex;gap:1.2rem;font-size:.72rem;color:var(--txt-3);}
+    .search-kbd-bar kbd{font-family:var(--font);border:1px solid var(--border);border-radius:4px;padding:.1rem .35rem;font-size:.68rem;}
+    #mobile-nav{position:fixed;inset:0;z-index:5000;background:rgba(0,48,32,.92);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s;}
+    #mobile-nav.open{opacity:1;visibility:visible;}
+    .mobile-drawer{position:absolute;top:0;right:0;width:min(340px,92vw);height:100%;background:var(--bg);overflow-y:auto;transform:translateX(100%);transition:transform .3s ease;}
+    #mobile-nav.open .mobile-drawer{transform:none;}
+    .drawer-head{display:flex;align-items:center;justify-content:space-between;padding:1rem 1.25rem;border-bottom:1px solid var(--border);}
+    .drawer-close{background:none;border:none;cursor:pointer;padding:.3rem;color:var(--txt-2);}
+    .drawer-close svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;}
+    .drawer-links{padding:1rem 0 2rem;}
+    .drawer-item{border-bottom:1px solid var(--border);}
+    .drawer-item > a,.drawer-item > button{width:100%;display:flex;align-items:center;justify-content:space-between;padding:.85rem 1.25rem;font-family:var(--font);font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:var(--txt);background:none;border:none;cursor:pointer;}
+    .drawer-item > a:hover,.drawer-item > button:hover{color:var(--cr);}
+    .drawer-sub{padding:0 1.25rem .5rem 1.5rem;display:none;}
+    .drawer-sub.open{display:block;}
+    .drawer-sub a{display:block;padding:.4rem 0;font-size:.82rem;color:var(--txt-2);text-decoration:none;}
+    .drawer-sub a:hover{color:var(--cr);}
+    .drawer-cta{padding:1.25rem 1.25rem .5rem;}
 
     /* ============================================================
        FOOTER
     ============================================================ */
-    .footer { background: var(--bg-dark); color: rgba(255,255,255,.75); }
-    .footer-offices {
-      border-bottom: 1px solid rgba(255,255,255,.08);
-      padding: var(--sp-5) 0;
-    }
-    .footer-offices-grid {
-      max-width: 1400px; margin: 0 auto; padding: 0 var(--sp-6);
-      display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--sp-4);
-    }
-    .fo-item { }
-    .fo-country {
-      font-size: var(--ts-xs); font-weight: 700; text-transform: uppercase;
-      letter-spacing: .08em; color: var(--teal-glow); margin-bottom: 4px;
-    }
-    .fo-detail { font-size: var(--ts-xs); color: rgba(255,255,255,.5); line-height: 1.5; }
-    .footer-main { padding: var(--sp-8) 0 var(--sp-6); }
-    .footer-grid {
-      max-width: 1400px; margin: 0 auto; padding: 0 var(--sp-6);
-      display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1.4fr; gap: var(--sp-6);
-    }
-    .footer-brand .logo-img { height: 32px; width: auto; margin-bottom: var(--sp-3); filter: brightness(1); }
-    .footer-tagline { font-size: var(--ts-sm); color: rgba(255,255,255,.5); line-height: 1.6; margin-bottom: var(--sp-4); }
-    .footer-address { font-size: var(--ts-xs); color: rgba(255,255,255,.4); line-height: 1.7; }
-    .footer-col-head {
-      font-size: var(--ts-xs); font-weight: 700; text-transform: uppercase;
-      letter-spacing: .08em; color: rgba(255,255,255,.9); margin-bottom: var(--sp-4);
-    }
-    .footer-links { display: flex; flex-direction: column; gap: 10px; }
-    .footer-links a {
-      font-size: var(--ts-sm); color: rgba(255,255,255,.5);
-      transition: color var(--dur-fast);
-    }
-    .footer-links a:hover { color: var(--mint); }
-    .footer-lower {
-      max-width: 1400px; margin: 0 auto; padding: var(--sp-5) var(--sp-6) 0;
-      border-top: 1px solid rgba(255,255,255,.08);
-      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: var(--sp-4);
-    }
-    .footer-social { display: flex; gap: var(--sp-3); }
-    .social-icon {
-      width: 36px; height: 36px; border-radius: 8px;
-      border: 1px solid rgba(255,255,255,.12); display: flex; align-items: center; justify-content: center;
-      transition: border-color var(--dur-fast), background var(--dur-fast);
-    }
-    .social-icon:hover { border-color: var(--teal-glow); background: rgba(30,180,150,.1); }
-    .social-icon svg { width: 16px; height: 16px; fill: rgba(255,255,255,.6); }
-    .footer-resources {
-      display: flex; gap: var(--sp-4); flex-wrap: wrap; align-items: center;
-    }
-    .footer-resources a {
-      font-size: var(--ts-xs); color: rgba(255,255,255,.4);
-      transition: color var(--dur-fast);
-    }
-    .footer-resources a:hover { color: var(--mint); }
-    .footer-resources span { color: rgba(255,255,255,.2); font-size: var(--ts-xs); }
-    .footer-copyright {
-      max-width: 1400px; margin: 0 auto; padding: var(--sp-4) var(--sp-6);
-      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: var(--sp-3);
-    }
-    .footer-copyright p { font-size: var(--ts-xs); color: rgba(255,255,255,.3); line-height: 1.5; }
-    .footer-copyright a { color: rgba(255,255,255,.4); transition: color var(--dur-fast); }
-    .footer-copyright a:hover { color: var(--mint); }
+    footer{background:var(--wine);color:rgba(255,255,255,.88);}
+    .footer-offices{background:var(--forest);}
+    .footer-offices-inner{display:grid;grid-template-columns:repeat(4,1fr);}
+    .footer-office{padding:.9rem 1.2rem;border-right:1px solid rgba(255,255,255,.1);text-align:center;}
+    .footer-office:last-child{border-right:none;}
+    .footer-office-country{font-size:.58rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:rgba(255,255,255,.72);margin-bottom:.22rem;}
+    .footer-office-phone{font-size:.88rem;font-weight:700;color:#fff;}
+    .footer-office-phone a{color:inherit;text-decoration:none;}
+    .footer-main{padding:3.5rem 0 2.5rem;}
+    .footer-grid{display:grid;grid-template-columns:190px 1fr 1.3fr 1.3fr 1fr 1fr;gap:1.5rem;max-width:none;padding:0;}
+    .footer-brand-logo{display:flex;align-items:center;gap:.6rem;text-decoration:none;margin-bottom:1.1rem;}
+    .footer-brand-tagline{font-style:italic;font-size:.7rem;color:var(--mint);margin-top:.15rem;letter-spacing:.02em;}
+    .footer-brand-p{font-size:.8rem;color:rgba(255,255,255,.68);line-height:1.8;margin-bottom:1rem;}
+    .footer-brand-addr{font-style:normal;font-size:.76rem;color:rgba(255,255,255,.58);line-height:2;}
+    .footer-brand-addr a{color:rgba(255,255,255,.65);text-decoration:none;transition:color .2s;}
+    .footer-brand-addr a:hover{color:var(--mint);}
+    .footer-col-head{font-size:.58rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:#fff;margin-bottom:.85rem;padding-bottom:.45rem;border-bottom:1px solid rgba(255,255,255,.14);}
+    .footer-col-list{list-style:none;padding:0;margin:0 0 .3rem;display:flex;flex-direction:column;gap:.32rem;}
+    .footer-col-list li{display:flex;align-items:baseline;gap:.32rem;font-size:.77rem;color:rgba(255,255,255,.75);}
+    .footer-col-list li::before{content:"\2713";font-size:.6rem;color:var(--mint);flex-shrink:0;}
+    .footer-col-list a{color:inherit;text-decoration:none;transition:color .2s;}
+    .footer-col-list a:hover{color:var(--mint);}
+    .footer-col-subhead{font-size:.58rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:#fff;margin:1rem 0 .65rem;padding-bottom:.38rem;border-bottom:1px solid rgba(255,255,255,.1);}
+    .footer-lower{background:rgba(0,0,0,.28);padding:1.3rem 0;max-width:none;margin:0;border-top:none;display:block;}
+    .footer-lower-inner{display:grid;grid-template-columns:auto 1fr;gap:3rem;align-items:start;}
+    .footer-follow-label,.footer-resources-label{font-size:.58rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:rgba(255,255,255,.65);margin-bottom:.6rem;}
+    .footer-social-row{display:flex;gap:.4rem;}
+    .footer-social-row a{width:33px;height:33px;border-radius:50%;border:1px solid rgba(255,255,255,.28);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.65);transition:background .2s,border-color .2s,color .2s;text-decoration:none;}
+    .footer-social-row a:hover{background:var(--teal);border-color:var(--teal);color:#fff;}
+    .footer-social-row svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+    .footer-resources-links{display:flex;flex-wrap:wrap;align-items:center;gap:.08rem;font-size:.75rem;line-height:2;}
+    .footer-resources-links a{color:rgba(255,255,255,.68);text-decoration:none;transition:color .2s;}
+    .footer-resources-links a:hover{color:var(--mint);}
+    .footer-resources-links .sep{color:rgba(255,255,255,.17);padding:0 .22rem;user-select:none;}
+    .footer-copyright{background:rgba(0,0,0,.4);padding:.85rem 0;max-width:none;margin:0;display:block;}
+    .footer-copyright-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.55rem;font-size:.71rem;color:rgba(255,255,255,.52);}
+    .footer-copyright-inner a{color:rgba(255,255,255,.65);}
+    .footer-copyright-policy{display:flex;flex-wrap:wrap;gap:0;}
+    .footer-copyright-policy a{padding:0 .35rem;}
+    .footer-copyright-policy a+a::before{content:"·";color:rgba(255,255,255,.18);}
+    @media(max-width:1200px){.footer-grid{grid-template-columns:1fr 1fr 1fr;}}
+    @media(max-width:900px){.footer-offices-inner{grid-template-columns:repeat(2,1fr);}.footer-grid{grid-template-columns:1fr 1fr;}.footer-lower-inner{grid-template-columns:1fr;}}
+    @media(max-width:540px){.footer-offices-inner{grid-template-columns:1fr 1fr;}.footer-grid{grid-template-columns:1fr;}.footer-copyright-inner{flex-direction:column;text-align:center;}}
+    footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-area-inset-left,0px));padding-right:max(1.5rem,env(safe-area-inset-right,0px));}
 
     /* ============================================================
-       RESPONSIVE
+       MATRIMONYROLL PAGE — PREMIUM SECTIONS
     ============================================================ */
-    @media (max-width: 1100px) {
-      .page-hero-inner { grid-template-columns: 1fr; }
-      .hero-visual { display: none; }
-      .values-strip { grid-template-columns: repeat(2, 1fr); }
-      .footer-grid { grid-template-columns: 1fr 1fr 1fr; }
-      .footer-grid > *:nth-child(4), .footer-grid > *:nth-child(5) { grid-column: span 1; }
-    }
-    @media (max-width: 900px) {
-      .story-grid { grid-template-columns: 1fr; }
-      .serve-grid { grid-template-columns: repeat(2, 1fr); }
-      .reach-grid { grid-template-columns: 1fr; }
-      .sector-grid { grid-template-columns: repeat(2, 1fr); }
-      .footer-offices-grid { grid-template-columns: repeat(2, 1fr); }
-      .cta-band-inner { flex-direction: column; text-align: center; }
-      .cta-pair { justify-content: center; }
-      .footer-grid { grid-template-columns: 1fr 1fr; }
-    }
-    @media (max-width: 768px) {
-      .primary-nav, .header-actions .btn-cta { display: none; }
-      .mobile-toggle { display: flex; }
-      .header-inner { gap: var(--sp-4); }
-      .values-strip { grid-template-columns: 1fr; }
-      .serve-grid { grid-template-columns: 1fr; }
-      .sector-grid { grid-template-columns: 1fr; }
-      .footer-grid { grid-template-columns: 1fr; }
-      .footer-lower { flex-direction: column; align-items: flex-start; }
-      .footer-copyright { flex-direction: column; }
-    }
-  
-/* ── Mega panel header/footer (all pages) ── */
-.mega-panel-hd{padding:1.25rem 1.5rem .75rem;border-bottom:1px solid var(--border);margin-bottom:.5rem;}
-.mega-panel-eyebrow{font-size:.6rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--cr);margin-bottom:4px;}
-.mega-hdesc{font-size:.82rem;color:var(--txt-2);line-height:1.5;}
-.mega-hdesc span{color:var(--txt-3);}
-.mega-panel-ft{padding:.75rem 1.5rem 1.25rem;border-top:1px solid var(--border);margin-top:.5rem;display:flex;align-items:center;justify-content:flex-end;gap:1rem;flex-wrap:wrap;}
-.mega-panel-ft p{font-size:.78rem;color:var(--txt-2);line-height:1.5;flex:1;min-width:200px;}
-.mega-cta-link{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;background:var(--cr);color:var(--white);border-radius:6px;font-size:.78rem;font-weight:700;white-space:nowrap;transition:background .15s;}
-.mega-cta-link:hover{background:var(--cr-mid);}
-.mega-col-subhead{font-family:var(--font);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);padding:.7rem 0 .3rem;margin-top:.4rem;border-top:1px solid var(--border);}
 
-/* ============================================================
-   CANONICAL NAV & MEGA MENU (injected for nav consistency)
-============================================================ */
-.wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-area-inset-left,0px));padding-right:max(1.5rem,env(safe-area-inset-right,0px));}#main-nav{position:sticky;top:0;z-index:100;background:rgba(253,250,244,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--border);}
-.nav-inner{display:flex;align-items:center;justify-content:space-between;}#main-nav .nav-inner{padding-block:.85rem;}
-.logo{display:inline-flex;align-items:center;text-decoration:none;}
-.logo-img{height:40px;width:auto;display:block;}
-.nav-links{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0;}
-.nav-item{position:relative;}
-.nav-item:not(.nav-cta) > a,.nav-item > button{font-family:var(--font);font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--txt);background:none;border:none;cursor:pointer;padding:.5rem .8rem;border-radius:6px;transition:color .2s,background .2s;display:flex;align-items:center;gap:.3rem;}
-.nav-item:not(.nav-cta) > a:hover,.nav-item > button:hover,.nav-item:not(.nav-cta) > a:focus,.nav-item > button:focus{color:var(--cr);background:var(--cr-lite);outline:none;}
-.nav-item > button svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:2;transition:transform .2s;}
-.nav-item[aria-expanded="true"] > button svg{transform:rotate(180deg);}
-.nav-cta{margin-left:.8rem;}
-.btn.btn-primary{display:inline-flex;align-items:center;gap:.4rem;font-family:var(--font);font-size:.82rem;letter-spacing:.06em;border-radius:6px;padding:.72rem 1.6rem;cursor:pointer;border:none;transition:all .2s;text-transform:uppercase;background:var(--cr);color:#fff;}
-.btn.btn-primary:hover{background:var(--cr-mid);}
-.mega-panel{position:absolute;top:calc(100% + 12px);left:50%;transform:translateX(-50%) translateY(6px);background:#fff;border:1px solid var(--border);border-radius:var(--r);box-shadow:0 16px 48px rgba(0,0,0,.12);min-width:280px;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s ease,transform .18s ease,visibility .18s;z-index:200;}
-.mega-panel.wide{min-width:640px;}
-.mega-panel.xwide{min-width:860px;}
-.mega-panel.xxwide{min-width:1060px;}
-.nav-item[aria-expanded="true"] .mega-panel{opacity:1;visibility:visible;pointer-events:auto;transform:translateX(-50%) translateY(0);}
-.mega-inner{padding:1.5rem;}
-.mega-cols{display:grid;gap:1.5rem;}
-.mega-cols.c2{grid-template-columns:1fr 1fr;}
-.mega-cols.c3{grid-template-columns:repeat(3,1fr);}
-.mega-cols.c4{grid-template-columns:repeat(4,1fr);}
-.mega-col-head{font-family:var(--font);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);border-bottom:1px solid var(--border);padding-bottom:.5rem;margin-bottom:.75rem;}
-.mega-col-subhead{font-family:var(--font);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);padding:.7rem 0 .3rem;margin-top:.4rem;border-top:1px solid var(--border);}
-.mega-links{display:flex;flex-direction:column;gap:.2rem;list-style:none;margin:0;padding:0;}
-.mega-links a{font-size:.82rem;color:var(--txt);padding:.28rem .5rem;border-radius:6px;transition:background .15s,color .15s;display:flex;align-items:center;gap:.5rem;white-space:nowrap;text-decoration:none;}
-.mega-links a:hover{background:var(--teal-lite);color:var(--forest);}
-.mega-panel-hd{padding:1.25rem 1.5rem .75rem;border-bottom:1px solid var(--border);margin-bottom:.5rem;}
-.mega-panel-eyebrow{font-size:.6rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--cr);margin-bottom:4px;}
-.mega-hdesc{font-size:.82rem;color:var(--txt-2);}
-.mega-panel-ft{padding:.75rem 1.5rem 1.25rem;border-top:1px solid var(--border);margin-top:.5rem;display:flex;align-items:center;justify-content:flex-end;gap:1rem;flex-wrap:wrap;}
-.mega-panel-ft p{font-size:.78rem;color:var(--txt-2);line-height:1.5;flex:1;min-width:200px;}
-.mega-cta-link{font-size:.78rem;font-weight:700;color:var(--cr);text-decoration:none;white-space:nowrap;}
-.mega-cta-link:hover{text-decoration:underline;}
-.drawer-sub-head{font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);padding:.7rem 0 .2rem;font-weight:700;}
-.ham-btn{display:none;background:none;border:none;cursor:pointer;padding:.4rem;color:var(--txt);}
-.ham-btn svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;}
-@media(max-width:900px){.nav-links{display:none;}.ham-btn{display:flex;align-items:center;}}
-.nav-search-trigger button{padding:.4rem .55rem;}
-#search-overlay{position:fixed;inset:0;z-index:8000;background:rgba(10,20,40,.88);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:flex;align-items:flex-start;justify-content:center;padding-top:8vh;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s;}
-#search-overlay.open{opacity:1;visibility:visible;}
-.search-modal{background:#fff;border-radius:14px;width:min(840px,94vw);box-shadow:0 24px 80px rgba(0,0,0,.3);overflow:hidden;max-height:80vh;display:flex;flex-direction:column;}
-.search-input-row{display:flex;align-items:center;gap:.75rem;padding:1rem 1.25rem;border-bottom:1px solid var(--border);}
-.search-input-row svg{flex-shrink:0;color:var(--txt-3);}
-.search-input-row input{flex:1;border:none;outline:none;font-family:var(--font);font-size:1rem;color:var(--txt);background:transparent;}
-.search-input-row input::placeholder{color:var(--txt-3);}
-.search-esc-badge{font-family:var(--font);font-size:.72rem;border:1px solid var(--border);border-radius:5px;padding:.2rem .55rem;color:var(--txt-3);cursor:pointer;flex-shrink:0;background:none;}
-.search-results{overflow-y:auto;flex:1;}
-.search-results:empty::before{content:"Start typing to search...";display:block;padding:2rem 1.25rem;color:var(--txt-3);font-size:.9rem;}
-.search-result-group-head{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);padding:.7rem 1.25rem .3rem;background:var(--bg);}
-.search-result-item{display:flex;align-items:center;gap:.9rem;padding:.65rem 1.25rem;cursor:pointer;transition:background .12s;text-decoration:none;}
-.search-result-item:hover,.search-result-item.active{background:#F0F4FF;}
-.search-result-title{font-size:.9rem;font-weight:600;color:var(--txt);}
-.search-result-path{font-size:.75rem;color:var(--txt-3);margin-top:.1rem;}
-.search-kbd-bar{padding:.55rem 1.25rem;border-top:1px solid var(--border);display:flex;gap:1.2rem;font-size:.72rem;color:var(--txt-3);}
-.search-kbd-bar kbd{font-family:var(--font);border:1px solid var(--border);border-radius:4px;padding:.1rem .35rem;font-size:.68rem;}
-#mobile-nav{position:fixed;inset:0;z-index:5000;background:rgba(0,48,32,.92);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s;}
-#mobile-nav.open{opacity:1;visibility:visible;}
-.mobile-drawer{position:absolute;top:0;right:0;width:min(340px,92vw);height:100%;background:var(--bg);overflow-y:auto;transform:translateX(100%);transition:transform .3s ease;}
-#mobile-nav.open .mobile-drawer{transform:none;}
-.drawer-head{display:flex;align-items:center;justify-content:space-between;padding:1rem 1.25rem;border-bottom:1px solid var(--border);}
-.drawer-close{background:none;border:none;cursor:pointer;padding:.3rem;color:var(--txt-2);}
-.drawer-close svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;}
-.drawer-links{padding:1rem 0 2rem;}
-.drawer-item{border-bottom:1px solid var(--border);}
-.drawer-item > a,.drawer-item > button{width:100%;display:flex;align-items:center;justify-content:space-between;padding:.85rem 1.25rem;font-family:var(--font);font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:var(--txt);background:none;border:none;cursor:pointer;}
-.drawer-item > a:hover,.drawer-item > button:hover{color:var(--cr);}
-.drawer-sub{padding:0 1.25rem .5rem 1.5rem;display:none;}
-.drawer-sub.open{display:block;}
-.drawer-sub a{display:block;padding:.4rem 0;font-size:.82rem;color:var(--txt-2);text-decoration:none;}
-.drawer-sub a:hover{color:var(--cr);}
-.drawer-cta{padding:1.25rem 1.25rem .5rem;}
-/* Footer */
-footer{background:var(--wine);color:rgba(255,255,255,.88);}
-.footer-offices{background:var(--forest);}
-.footer-offices-inner{display:grid;grid-template-columns:repeat(4,1fr);}
-.footer-office{padding:.9rem 1.2rem;border-right:1px solid rgba(255,255,255,.1);text-align:center;}
-.footer-office:last-child{border-right:none;}
-.footer-office-country{font-size:.58rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:rgba(255,255,255,.72);margin-bottom:.22rem;}
-.footer-office-phone{font-size:.88rem;font-weight:700;color:#fff;}
-.footer-office-phone a{color:inherit;text-decoration:none;}
-.footer-main{padding:3.5rem 0 2.5rem;}
-.footer-grid{display:grid;grid-template-columns:190px 1fr 1.3fr 1.3fr 1fr 1fr;gap:1.5rem;max-width:none;padding:0;}
-.footer-brand-logo{display:flex;align-items:center;gap:.6rem;text-decoration:none;margin-bottom:1.1rem;}
-.footer-brand-tagline{font-style:italic;font-size:.7rem;color:var(--mint);margin-top:.15rem;letter-spacing:.02em;}
-.footer-brand-p{font-size:.8rem;color:rgba(255,255,255,.68);line-height:1.8;margin-bottom:1rem;}
-.footer-brand-addr{font-style:normal;font-size:.76rem;color:rgba(255,255,255,.58);line-height:2;}
-.footer-brand-addr a{color:rgba(255,255,255,.65);text-decoration:none;transition:color .2s;}
-.footer-brand-addr a:hover{color:var(--mint);}
-.footer-col-head{font-size:.58rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:#fff;margin-bottom:.85rem;padding-bottom:.45rem;border-bottom:1px solid rgba(255,255,255,.14);}
-.footer-col-list{list-style:none;padding:0;margin:0 0 .3rem;display:flex;flex-direction:column;gap:.32rem;}
-.footer-col-list li{display:flex;align-items:baseline;gap:.32rem;font-size:.77rem;color:rgba(255,255,255,.75);}
-.footer-col-list li::before{content:"\2713";font-size:.6rem;color:var(--mint);flex-shrink:0;}
-.footer-col-list a{color:inherit;text-decoration:none;transition:color .2s;}
-.footer-col-list a:hover{color:var(--mint);}
-.footer-col-subhead{font-size:.58rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:#fff;margin:1rem 0 .65rem;padding-bottom:.38rem;border-bottom:1px solid rgba(255,255,255,.1);}
-.footer-lower{background:rgba(0,0,0,.28);padding:1.3rem 0;max-width:none;margin:0;border-top:none;display:block;}
-.footer-lower-inner{display:grid;grid-template-columns:auto 1fr;gap:3rem;align-items:start;}
-.footer-follow-label,.footer-resources-label{font-size:.58rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:rgba(255,255,255,.65);margin-bottom:.6rem;}
-.footer-social-row{display:flex;gap:.4rem;}
-.footer-social-row a{width:33px;height:33px;border-radius:50%;border:1px solid rgba(255,255,255,.28);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.65);transition:background .2s,border-color .2s,color .2s;text-decoration:none;}
-.footer-social-row a:hover{background:var(--teal);border-color:var(--teal);color:#fff;}
-.footer-social-row svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
-.footer-resources-links{display:flex;flex-wrap:wrap;align-items:center;gap:.08rem;font-size:.75rem;line-height:2;}
-.footer-resources-links a{color:rgba(255,255,255,.68);text-decoration:none;transition:color .2s;}
-.footer-resources-links a:hover{color:var(--mint);}
-.footer-resources-links .sep{color:rgba(255,255,255,.17);padding:0 .22rem;user-select:none;}
-.footer-copyright{background:rgba(0,0,0,.4);padding:.85rem 0;max-width:none;margin:0;display:block;}
-.footer-copyright-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.55rem;font-size:.71rem;color:rgba(255,255,255,.52);}
-.footer-copyright-inner a{color:rgba(255,255,255,.65);}
-.footer-copyright-policy{display:flex;flex-wrap:wrap;gap:0;}
-.footer-copyright-policy a{padding:0 .35rem;}
-.footer-copyright-policy a+a::before{content:"·";color:rgba(255,255,255,.18);}
-@media(max-width:1200px){.footer-grid{grid-template-columns:1fr 1fr 1fr;}}
-@media(max-width:900px){.footer-offices-inner{grid-template-columns:repeat(2,1fr);}.footer-grid{grid-template-columns:1fr 1fr;}.footer-lower-inner{grid-template-columns:1fr;}}
-@media(max-width:540px){.footer-offices-inner{grid-template-columns:1fr 1fr;}.footer-grid{grid-template-columns:1fr;}.footer-copyright-inner{flex-direction:column;text-align:center;}}
-footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-area-inset-left,0px));padding-right:max(1.5rem,env(safe-area-inset-right,0px));}
+    /* PRODUCT HERO */
+    .product-hero{position:relative;min-height:580px;display:flex;align-items:center;overflow:hidden;background:var(--forest-deep);}
+    .product-hero-bg{position:absolute;inset:0;z-index:0;}
+    .product-hero-bg img{width:100%;height:100%;object-fit:cover;display:block;}
+    /* Wine/maroon-led gradient — MatrimonyRoll identity, reversed from eCertMan's forest-led */
+    .product-hero-overlay{position:absolute;inset:0;background:linear-gradient(110deg,rgba(107,15,26,.92) 0%,rgba(140,13,12,.82) 45%,rgba(0,48,32,.70) 100%);z-index:1;}
+    .product-hero-content{position:relative;z-index:2;max-width:1240px;margin:0 auto;padding:5rem max(1.5rem,env(safe-area-inset-left,0px));}
+    .hero-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.68rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--mint);margin-bottom:1.5rem;}
+    .hero-eyebrow::before{content:'';display:block;width:24px;height:2px;background:var(--mint);}
+    .product-hero h1{font-size:clamp(2.2rem,5vw,3.75rem);font-weight:700;color:var(--white);line-height:1.1;letter-spacing:-.03em;max-width:760px;margin-bottom:1.5rem;}
+    .product-hero-lead{font-size:1.0625rem;color:rgba(255,255,255,.8);line-height:1.75;max-width:600px;margin-bottom:2.5rem;}
+    .hero-cta-row{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;margin-bottom:3rem;}
+    .btn-hero-primary{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;background:var(--cr);color:var(--white);border-radius:8px;font-size:.875rem;font-weight:700;transition:background .2s,transform .2s,box-shadow .2s;}
+    .btn-hero-primary:hover{background:var(--cr-mid);transform:translateY(-2px);box-shadow:0 8px 24px rgba(140,13,12,.35);}
+    .btn-hero-ghost{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border:2px solid rgba(255,255,255,.45);color:var(--white);border-radius:8px;font-size:.875rem;font-weight:700;transition:border-color .2s,background .2s;}
+    .btn-hero-ghost:hover{border-color:rgba(255,255,255,.8);background:rgba(255,255,255,.08);}
+    .hero-stats-row{display:flex;gap:2.5rem;flex-wrap:wrap;}
+    .hero-stat{border-left:2px solid rgba(151,239,201,.4);padding-left:1rem;}
+    .hero-stat-num{font-size:1.75rem;font-weight:700;color:var(--mint);line-height:1;}
+    .hero-stat-label{font-size:.72rem;color:rgba(255,255,255,.65);text-transform:uppercase;letter-spacing:.07em;margin-top:3px;}
 
-    </style>
+    /* AUDIENCE SECTION */
+    .audience-section{padding:5rem 0;}
+    .audience-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem;}
+    .audience-card{background:var(--white);border:1px solid var(--border);border-radius:16px;padding:2rem;position:relative;overflow:hidden;transition:box-shadow .3s,transform .3s,border-color .3s;}
+    .audience-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--grad-rule);}
+    .audience-card:hover{box-shadow:var(--sh-lg);transform:translateY(-4px);border-color:var(--teal-glow);}
+    .audience-icon{width:52px;height:52px;border-radius:14px;background:var(--teal-pale);display:flex;align-items:center;justify-content:center;margin-bottom:1.25rem;}
+    .audience-icon svg{width:26px;height:26px;stroke:var(--teal);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+    .audience-card h3{font-size:1.0625rem;font-weight:700;color:var(--txt);margin-bottom:.625rem;}
+    .audience-card p{font-size:.875rem;color:var(--txt-2);line-height:1.75;margin-bottom:1rem;}
+    .audience-examples{display:flex;flex-wrap:wrap;gap:.4rem;}
+    .audience-pill{font-size:.68rem;font-weight:700;letter-spacing:.04em;background:var(--cr-pale);color:var(--cr);border-radius:20px;padding:3px 10px;}
+
+    /* SPLIT SECTION */
+    .split-section{padding:5rem 0;}
+    .split-section.bg-alt{background:var(--bg-alt);}
+    .split-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;}
+    .split-image{border-radius:20px;overflow:hidden;box-shadow:var(--sh-lg);aspect-ratio:4/3;background:linear-gradient(135deg,var(--wine) 0%,var(--forest) 100%);position:relative;}
+    .split-image img{width:100%;height:100%;object-fit:cover;display:block;}
+    .split-content p{font-size:1rem;color:var(--txt-2);line-height:1.8;margin-bottom:1rem;}
+    .split-content p strong{color:var(--txt);}
+    .split-content p:last-child{margin-bottom:0;}
+
+    /* VISION SECTION — 5 governing principles */
+    .vision-section{padding:5rem 0;background:var(--teal-pale);}
+    .vision-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:1.25rem;margin-top:3rem;}
+    .vision-card{background:var(--white);border:1px solid var(--border);border-radius:16px;padding:1.75rem;position:relative;overflow:hidden;transition:box-shadow .3s,transform .3s,border-color .3s;}
+    .vision-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(to right,var(--wine),var(--teal-glow));}
+    .vision-card:hover{box-shadow:var(--sh-lg);transform:translateY(-4px);border-color:var(--teal-glow);}
+    .vision-num{font-size:2.5rem;font-weight:700;color:var(--cr-lite);line-height:1;margin-bottom:.75rem;letter-spacing:-.05em;}
+    .vision-card h3{font-size:.9375rem;font-weight:700;color:var(--txt);margin-bottom:.5rem;line-height:1.3;}
+    .vision-card p{font-size:.8125rem;color:var(--txt-2);line-height:1.7;}
+
+    /* HOW IT WORKS */
+    .hiw-section{padding:5rem 0;background:var(--bg-alt);}
+    .hiw-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;margin-top:3rem;}
+    .hiw-steps{display:flex;flex-direction:column;gap:2rem;}
+    .hiw-step{display:flex;gap:1.5rem;align-items:flex-start;}
+    .hiw-step-num{flex-shrink:0;width:44px;height:44px;border-radius:50%;background:var(--wine);color:var(--white);display:flex;align-items:center;justify-content:center;font-size:.875rem;font-weight:700;line-height:1;}
+    .hiw-step-body h3{font-size:1rem;font-weight:700;color:var(--txt);margin-bottom:.4rem;}
+    .hiw-step-body p{font-size:.875rem;color:var(--txt-2);line-height:1.75;}
+    .hiw-image{border-radius:20px;overflow:hidden;box-shadow:var(--sh-lg);aspect-ratio:4/5;background:linear-gradient(135deg,var(--wine) 0%,var(--forest) 100%);position:relative;}
+    .hiw-image img{width:100%;height:100%;object-fit:cover;display:block;}
+
+    /* FEATURES GRID */
+    .features-section{padding:5rem 0;}
+    .features-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem;}
+    .feature-card{background:var(--white);border:1px solid var(--border);border-radius:16px;padding:2rem;transition:box-shadow .3s,transform .3s,border-color .3s;}
+    .feature-card:hover{box-shadow:var(--sh-lg);transform:translateY(-4px);border-color:var(--cr-mid);}
+    .feature-icon{width:52px;height:52px;border-radius:14px;background:var(--cr-pale);display:flex;align-items:center;justify-content:center;margin-bottom:1.25rem;}
+    .feature-icon svg{width:24px;height:24px;stroke:var(--cr);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+    .feature-card h3{font-size:1rem;font-weight:700;color:var(--txt);margin-bottom:.5rem;}
+    .feature-card p{font-size:.875rem;color:var(--txt-2);line-height:1.75;}
+
+    /* STATS BAND */
+    .stats-band{background:var(--forest-deep);padding:4rem 0;}
+    .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;}
+    .stat-item{text-align:center;padding:0 1rem;border-left:1px solid rgba(255,255,255,.08);}
+    .stat-item:first-child{border-left:none;}
+    .stat-num{font-size:clamp(2rem,4vw,3rem);font-weight:700;color:var(--mint);line-height:1;margin-bottom:.5rem;}
+    .stat-label{font-size:.78rem;color:rgba(255,255,255,.65);letter-spacing:.04em;line-height:1.5;}
+
+    /* IMPLEMENTATION SECTION */
+    .impl-section{padding:5rem 0;background:var(--bg-alt);}
+    .impl-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;margin-top:3rem;}
+    .impl-card{background:var(--white);border:1px solid var(--border);border-radius:16px;padding:1.75rem;transition:box-shadow .3s,transform .3s,border-color .3s;position:relative;}
+    .impl-card:hover{box-shadow:var(--sh-md);transform:translateY(-3px);border-color:var(--teal-glow);}
+    .impl-phase-label{font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);font-weight:700;margin-bottom:.35rem;}
+    .impl-phase-num{font-size:1.75rem;font-weight:700;color:var(--cr-lite);line-height:1;margin-bottom:.85rem;letter-spacing:-.04em;}
+    .impl-card h3{font-size:.9375rem;font-weight:700;color:var(--txt);margin-bottom:.5rem;line-height:1.3;}
+    .impl-card p{font-size:.8125rem;color:var(--txt-2);line-height:1.65;}
+
+    /* FAQ */
+    .faq-section{padding:5rem 0;}
+    .faq-list{margin-top:3rem;display:flex;flex-direction:column;gap:.75rem;}
+    .faq-item{background:var(--white);border:1px solid var(--border);border-radius:12px;overflow:hidden;}
+    .faq-q{width:100%;text-align:left;padding:1.25rem 1.5rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:var(--font);font-size:.9375rem;font-weight:600;color:var(--txt);background:none;border:none;cursor:pointer;transition:background .15s;}
+    .faq-q:hover{background:var(--bg-alt);}
+    .faq-q svg{flex-shrink:0;width:18px;height:18px;stroke:var(--cr);fill:none;stroke-width:2.5;stroke-linecap:round;transition:transform .2s;}
+    .faq-item.open .faq-q svg{transform:rotate(45deg);}
+    .faq-a{font-size:.875rem;color:var(--txt-2);line-height:1.8;padding:0 1.5rem 1.25rem;display:none;}
+    .faq-item.open .faq-a{display:block;}
+
+    /* CLOSING CTA */
+    .closing-cta{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--wine) 0%,var(--cr) 45%,var(--forest) 100%);padding:7rem 0;}
+    .closing-cta-bg{position:absolute;inset:0;z-index:0;}
+    .closing-cta-bg img{width:100%;height:100%;object-fit:cover;opacity:.15;}
+    .closing-cta-content{position:relative;z-index:1;text-align:center;max-width:720px;margin:0 auto;padding:0 max(1.5rem,env(safe-area-inset-left,0px));}
+    .closing-cta h2{font-size:clamp(1.75rem,3.5vw,2.75rem);font-weight:700;color:var(--white);line-height:1.2;margin-bottom:1.25rem;}
+    .closing-cta p{font-size:1.0625rem;color:rgba(255,255,255,.75);line-height:1.75;margin-bottom:2.5rem;}
+    .closing-cta-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;}
+    .closing-cta .section-label{justify-content:center;color:var(--mint);}
+    .closing-cta .section-label::before{background:var(--mint);}
+
+    /* RESPONSIVE — MatrimonyRoll */
+    @media(max-width:1200px){
+      .vision-grid{grid-template-columns:repeat(3,1fr);}
+      .impl-grid{grid-template-columns:repeat(2,1fr);}
+    }
+    @media(max-width:1024px){
+      .split-grid{grid-template-columns:1fr;gap:3rem;}
+      .split-grid .split-image{order:-1;}
+      .hiw-grid{grid-template-columns:1fr;gap:3rem;}
+      .audience-grid{grid-template-columns:1fr 1fr;}
+      .features-grid{grid-template-columns:1fr 1fr;}
+      .stats-grid{grid-template-columns:repeat(2,1fr);}
+    }
+    @media(max-width:768px){
+      .vision-grid{grid-template-columns:repeat(2,1fr);}
+    }
+    @media(max-width:640px){
+      .audience-grid,.features-grid,.vision-grid,.impl-grid{grid-template-columns:1fr;}
+      .product-hero{min-height:auto;}
+      .product-hero-content{padding:4rem 1.25rem;}
+      .hero-stats-row{gap:1.25rem;}
+      .hero-stat{padding-left:.75rem;}
+      .hero-cta-row{flex-direction:column;align-items:flex-start;}
+      .closing-cta-btns{flex-direction:column;align-items:center;}
+      .stats-grid{grid-template-columns:1fr 1fr;}
+      .stat-item{border-left:none;border-top:1px solid rgba(255,255,255,.08);padding-top:1.5rem;}
+      .stat-item:first-child,.stat-item:nth-child(2){border-top:none;}
+    }
+  </style>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -982,7 +569,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
   </div>
 
   <!-- ============================================================
-       HEADER
+       NAVIGATION
   ============================================================ -->
   <nav id="main-nav" role="navigation" aria-label="Main navigation">
   <div class="wrap nav-inner">
@@ -1070,7 +657,6 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
                 <li><a href="/products/searchartisans/">SearchArtisans</a></li>
                 <li><a href="/products/ecertman/">eCertMan</a></li>
                 <li><a href="/products/matrimonyroll/">MatrimonyRoll</a></li>
-                <li><a href="/products/matrimonyroll/">MatrimonyRoll</a></li>
                 <li><a href="/products/greaterheight-academy/">GreaterHeight Academy</a></li>
               </ul>
               <div class="mega-col-subhead">AI &amp; Automation</div>
@@ -1137,7 +723,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
             </div>
           </div>
           <div class="mega-panel-ft">
-            <p>Not sure where to start? Project Scoping is a fixed-fee 2&#8211;4 week engagement that de-risks any build &#8212; proof before estimate.</p>
+            <p>Not sure where to start? Project Scoping is a fixed-fee 2&#8211;4 week engagement that de-risks any build: proof of feasibility and cost before commitment.</p>
             <a href="/contact/" class="mega-cta-link">Scope Your Project &#8594;</a>
           </div>
         </div>
@@ -1227,7 +813,6 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
   </div>
 </nav>
 
-  <!-- Mobile nav -->
   <!-- Mobile Nav -->
 <div id="mobile-nav" role="dialog" aria-modal="true" aria-label="Navigation menu">
   <div class="mobile-drawer">
@@ -1324,8 +909,6 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
   </div>
 </div>
 
-
-
   <!-- ============================================================
        BREADCRUMB
   ============================================================ -->
@@ -1346,165 +929,490 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
   ============================================================ -->
   <main id="main-content">
 
-    <!-- ── HERO ─────────────────────────────────────────────────── -->
-    <section class="page-hero" aria-labelledby="hero-heading">
-      <div class="container">
-        <div class="page-hero-inner">
-          <div class="page-hero-content">
-            <span class="page-hero-eyebrow">Products &amp; Solutions</span>
-            <h1 id="hero-heading">MatrimonyRoll&#8482;</h1>
-            <p class="page-hero-lead">Honouring the Covenant. Strengthening the Institution. Serving the Couple. — MatrimonyRoll is a comprehensive Digital Marriage Management Platform for religious institutions and government authorities, bringing rigour, accountability, and care to every step of the marriage lifecycle.</p>
-            <div class="hero-ctas">
-              <a href="/contact/" class="btn btn-primary">Schedule a Demo</a>
-              <a href="#features" class="btn btn-ghost">Explore Features</a>
-            </div>
+    <!-- ── HERO ─────────────────────────────────────────────────────── -->
+    <section class="product-hero" aria-labelledby="hero-heading">
+      <div class="product-hero-bg">
+        <img src="/assets/images/products/matrimonyroll/matrimonyroll-hero.jpg" alt="A couple signing a marriage register at a formal registry ceremony, witnessed by family and an officiating officer" width="1920" height="1080" loading="eager">
+      </div>
+      <div class="product-hero-overlay"></div>
+      <div class="product-hero-content">
+        <div class="hero-eyebrow">Products &amp; Solutions</div>
+        <h1 id="hero-heading" class="reveal">Every marriage your registry records should be one the law can prove.</h1>
+        <p class="product-hero-lead reveal" style="transition-delay:.08s;">MatrimonyRoll is a full-cycle enterprise platform for marriage registration management. From pre-registration and ceremony scheduling to certificate issuance and cross-border verification, it brings legal accountability and digital governance to a process that has historically been prone to fraud, delay, and administrative collapse.</p>
+        <div class="hero-cta-row reveal" style="transition-delay:.16s;">
+          <a href="/contact/" class="btn-hero-primary">Request a Demo</a>
+          <a href="#platform-features" class="btn-hero-ghost">Explore the Platform</a>
+        </div>
+        <div class="hero-stats-row reveal" style="transition-delay:.24s;">
+          <div class="hero-stat">
+            <div class="hero-stat-num">35+</div>
+            <div class="hero-stat-label">Core Platform Modules</div>
           </div>
-          <div class="page-hero-visual">
-            <div class="hero-product-badge">
-              <svg viewBox="0 0 80 80" aria-hidden="true" width="80" height="80">
-                <rect width="80" height="80" rx="20" fill="var(--gold)"/>
-                <text x="40" y="50" text-anchor="middle" fill="var(--forest)" font-size="18" font-weight="700" font-family="sans-serif">MR</text>
-              </svg>
-            </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num">5</div>
+            <div class="hero-stat-label">Governing Principles</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num">8</div>
+            <div class="hero-stat-label">Implementation Phases</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ── TWO EDITIONS ─────────────────────────────────────────── -->
-    <section class="content-section bg-light" aria-labelledby="editions-heading">
-      <div class="container">
-        <h2 id="editions-heading" class="section-heading">Two Editions. One Mission.</h2>
-        <div class="two-col-prose">
-          <div>
-            <h3>Church &amp; Mosque Edition</h3>
-            <p>Purpose-built for religious institutions — from established denominations to independent congregations and central mosque bodies. The Church &amp; Mosque Edition manages couple registration, pre-marital counselling records, appointment scheduling, ceremony administration, and certificate issuance within the institution&#8217;s pastoral framework.</p>
-            <p>Built-in post-marriage pastoral engagement tools help congregations maintain meaningful relationships with couples long after the ceremony.</p>
+    <!-- ── WHO IT SERVES ────────────────────────────────────────────── -->
+    <section class="audience-section" aria-labelledby="audience-heading">
+      <div class="wrap">
+        <div class="section-label reveal">Who It Serves</div>
+        <h2 id="audience-heading" class="section-title reveal" style="transition-delay:.08s;">One platform for every institution in the marriage registration ecosystem.</h2>
+        <p class="section-lead reveal" style="transition-delay:.16s;">MatrimonyRoll coordinates the full chain of stakeholders: from couples submitting pre-registration documents, to registry administrators issuing legally recognised certificates, to embassies confirming authenticity across borders. Every party operates within a single, governed system.</p>
+        <div class="audience-grid">
+
+          <div class="audience-card reveal">
+            <div class="audience-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg>
+            </div>
+            <h3>Marriage Registries &amp; LGAs</h3>
+            <p>Local government registries and state marriage authorities gain a centralised platform for managing applications, assigning licensed officers, scheduling ceremonies, issuing certificates, and maintaining searchable, audit-ready records. No more paper registers. No more missing files.</p>
+            <div class="audience-examples">
+              <span class="audience-pill">LGAs</span>
+              <span class="audience-pill">State Registries</span>
+              <span class="audience-pill">Marriage Councils</span>
+              <span class="audience-pill">Government Ministries</span>
+            </div>
           </div>
-          <div>
-            <h3>LGA Edition</h3>
-            <p>Designed for Local Government Authorities administering civil marriages and statutory registration under Nigerian law. The LGA Edition adds place-of-worship licensing, record reconciliation with state registries, embassy verification portals, and the full workflow engine needed to manage a high-volume civic marriage office.</p>
-            <p>All records meet NDPA compliance requirements and are designed to integrate with state and federal civil registration systems.</p>
+
+          <div class="audience-card reveal" style="transition-delay:.08s;">
+            <div class="audience-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+            </div>
+            <h3>Religious &amp; Traditional Bodies</h3>
+            <p>Churches, mosques, and traditional councils formally register ceremonies within the platform, integrating their records with government registries and enabling co-ordinated verification. Religious and civil records are linked, not siloed.</p>
+            <div class="audience-examples">
+              <span class="audience-pill">Churches</span>
+              <span class="audience-pill">Mosques</span>
+              <span class="audience-pill">Traditional Councils</span>
+            </div>
+          </div>
+
+          <div class="audience-card reveal" style="transition-delay:.16s;">
+            <div class="audience-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+            </div>
+            <h3>Couples, Practitioners &amp; Embassies</h3>
+            <p>Couples track their application from submission to issuance without visiting offices multiple times. Legal practitioners verify marital status for court matters. Embassies authenticate certificates for visa and immigration purposes through a dedicated verification portal.</p>
+            <div class="audience-examples">
+              <span class="audience-pill">Couples</span>
+              <span class="audience-pill">Legal Practitioners</span>
+              <span class="audience-pill">Embassies</span>
+              <span class="audience-pill">Auditors</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PROBLEM — SPLIT (image left, text right) ──────────────────── -->
+    <section class="split-section bg-alt" aria-labelledby="problem-heading">
+      <div class="wrap">
+        <div class="split-grid">
+          <div class="split-image reveal">
+            <img src="/assets/images/products/matrimonyroll/matrimonyroll-registry.jpg" alt="Stacks of worn paper files and ledgers in an overcrowded government registry office, with handwritten labels and no visible digital equipment" width="800" height="600" loading="lazy">
+          </div>
+          <div class="split-content reveal" style="transition-delay:.12s;">
+            <div class="section-label">The Challenge</div>
+            <h2 id="problem-heading" class="section-title">Decades of dysfunction in a system that holds legal consequence for millions.</h2>
+            <p>In most Nigerian states, marriage registration is a manual, paper-based process spread across dozens of offices, with inconsistent standards and no central record. Lost registers, destroyed ledgers, duplicate entries, fraudulent certificates, and backlogs of unprocessed applications are systemic rather than exceptional.</p>
+            <p>Couples who married in religious or traditional settings years ago regularly discover they have no legally recognised documentation. The process for obtaining retrospective civil registration is opaque, slow, and in many jurisdictions effectively inaccessible without personal connections.</p>
+            <p>The consequences are concrete: <strong>visa applications rejected</strong> by embassies unable to verify claims, <strong>inheritance disputes</strong> in probate proceedings, <strong>pension and insurance claims</strong> held up without proof of spousal status, and <strong>child registration complications</strong> tracing back to unregistered unions.</p>
+            <p>MatrimonyRoll was built to resolve these structural failures: a governed, auditable, and legally defensible record of every marriage from the moment of application, in a system that cannot be gamed from outside or corrupted from within.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ── PLATFORM CAPABILITIES ────────────────────────────────── -->
-    <section class="content-section" id="features" aria-labelledby="features-heading">
-      <div class="container">
-        <h2 id="features-heading" class="section-heading">Platform Capabilities</h2>
-        <div class="feature-grid grid-3">
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="40" height="40"><circle cx="24" cy="18" r="8" fill="none" stroke="var(--cr)" stroke-width="2.5"/><path d="M10 38c0-7.7 6.3-14 14-14s14 6.3 14 14" stroke="var(--cr)" stroke-width="2.5" stroke-linecap="round" fill="none"/><path d="M20 22l3 3 6-6" stroke="var(--cr)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </div>
-            <h3>Couple Registration &amp; Onboarding</h3>
-            <p>Capture full biographical, documentary, and consent records for both parties at intake. Identity verification, witness details, and guardian consents are structured and stored from first contact.</p>
-          </article>
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="40" height="40"><rect x="10" y="8" width="28" height="32" rx="3" fill="none" stroke="var(--cr)" stroke-width="2.5"/><path d="M16 20h16M16 26h10M16 32h8" stroke="var(--cr)" stroke-width="2" stroke-linecap="round"/><path d="M10 14h28" stroke="var(--cr)" stroke-width="2.5"/></svg>
-            </div>
-            <h3>Notice &amp; Objection Management</h3>
-            <p>Issue statutory notices, manage the objection period, record and adjudicate any objections received, and generate the clearance certificate that permits the marriage to proceed.</p>
-          </article>
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="40" height="40"><rect x="8" y="12" width="32" height="28" rx="3" fill="none" stroke="var(--cr)" stroke-width="2.5"/><path d="M8 20h32" stroke="var(--cr)" stroke-width="2.5"/><path d="M16 8v8M32 8v8" stroke="var(--cr)" stroke-width="2.5" stroke-linecap="round"/></svg>
-            </div>
-            <h3>Appointment &amp; Ceremony Scheduling</h3>
-            <p>Manage calendars for pre-marital counselling sessions, marriage officer availability, ceremony slots, and venue assignments — with automated reminders to couples via SMS and email.</p>
-          </article>
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="40" height="40"><path d="M14 24h20M14 32h14" stroke="var(--cr)" stroke-width="2.5" stroke-linecap="round"/><rect x="8" y="10" width="32" height="28" rx="3" fill="none" stroke="var(--cr)" stroke-width="2.5"/><path d="M28 10v8l6-4-6-4z" fill="var(--cr)"/></svg>
-            </div>
-            <h3>Certificate Management &amp; Verification</h3>
-            <p>Produce, sign, and store legally valid marriage certificates. Every certificate carries a unique verification code redeemable on the public portal and the embassy-grade verification gateway.</p>
-          </article>
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="40" height="40"><circle cx="24" cy="24" r="14" fill="none" stroke="var(--cr)" stroke-width="2.5"/><path d="M24 16v8l6 4" stroke="var(--cr)" stroke-width="2.5" stroke-linecap="round"/></svg>
-            </div>
-            <h3>Workflow Engine &amp; Task Management</h3>
-            <p>Configurable workflows route applications through the right approval chain. Automated SLA monitoring flags overdue tasks, and a full audit trail records every action taken on every case.</p>
-          </article>
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="40" height="40"><path d="M8 36l10-10 8 8 6-12 8 14" stroke="var(--cr)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="8" y="8" width="32" height="28" rx="2" fill="none" stroke="var(--cr)" stroke-width="2" opacity=".4"/></svg>
-            </div>
-            <h3>Analytics &amp; Leadership Dashboard</h3>
-            <p>Live dashboards give institution heads and LGA executives visibility into application volumes, processing times, revenue, compliance metrics, and demographic trends — with exportable management reports.</p>
-          </article>
-        </div>
-      </div>
-    </section>
+    <!-- ── VISION — 5 GOVERNING PRINCIPLES ───────────────────────────── -->
+    <section class="vision-section" aria-labelledby="vision-heading">
+      <div class="wrap">
+        <div class="section-label reveal">Platform Vision</div>
+        <h2 id="vision-heading" class="section-title reveal" style="transition-delay:.08s;">Five principles that govern everything MatrimonyRoll does.</h2>
+        <p class="section-lead reveal" style="transition-delay:.16s;">MatrimonyRoll is not a digitisation exercise. It is a governance architecture. Every design decision in the platform traces back to one of five foundational principles that together eliminate the conditions under which the current system fails.</p>
+        <div class="vision-grid">
 
-    <!-- ── FIVE PRINCIPLES ──────────────────────────────────────── -->
-    <section class="content-section bg-light" aria-labelledby="principles-heading">
-      <div class="container">
-        <h2 id="principles-heading" class="section-heading">Five Foundational Principles</h2>
-        <div class="grid-4" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
-          <div class="use-case-card">
-            <h3>Pastoral Stewardship</h3>
-            <p>Every couple&#8217;s journey is treated with dignity and care. The platform is designed to serve the people, not merely process transactions.</p>
+          <div class="vision-card reveal">
+            <div class="vision-num" aria-hidden="true">01</div>
+            <h3>One Digital Record</h3>
+            <p>Every party, ceremony, officer, and certificate lives in a single, authoritative system of record. No parallel files. No shadow registers. No offline ledgers that contradict what the platform holds.</p>
           </div>
-          <div class="use-case-card">
-            <h3>Institutional Integrity</h3>
-            <p>Records meet the highest standards of accuracy and authenticity — every entry validated, every change audited, every record tamper-evident.</p>
+
+          <div class="vision-card reveal" style="transition-delay:.06s;">
+            <div class="vision-num" aria-hidden="true">02</div>
+            <h3>One Controlled Workflow</h3>
+            <p>Applications move through a defined sequence of approvals with no gaps, no short-circuits, and no ambiguity about which stage a case is in. Every transition is logged and attributable.</p>
           </div>
-          <div class="use-case-card">
+
+          <div class="vision-card reveal" style="transition-delay:.12s;">
+            <div class="vision-num" aria-hidden="true">03</div>
             <h3>One Source of Truth</h3>
-            <p>A single unified registry eliminates duplicate records and conflicting data across branches, officers, and years of operation.</p>
+            <p>Any query about a marriage, whether from a court, an embassy, or a government auditor, resolves to the same record. There is no version of the truth that exists outside the platform.</p>
           </div>
-          <div class="use-case-card">
+
+          <div class="vision-card reveal" style="transition-delay:.18s;">
+            <div class="vision-num" aria-hidden="true">04</div>
             <h3>Complete Accountability</h3>
-            <p>Every transaction, decision, and document change is logged with user, timestamp, and justification — full accountability at all levels.</p>
+            <p>Every action taken by every user is logged with a timestamp, role assignment, and stated reason. The audit trail is immutable. No record can be altered, deleted, or backdated without a traceable event.</p>
           </div>
-          <div class="use-case-card">
-            <h3>Continuity Beyond the Ceremony</h3>
-            <p>Post-marriage pastoral care tools, long-term record custodianship, and analytics ensure value continues well after the wedding day.</p>
+
+          <div class="vision-card reveal" style="transition-delay:.24s;">
+            <div class="vision-num" aria-hidden="true">05</div>
+            <h3>Service Without Unnecessary Physical Presence</h3>
+            <p>Couples initiate applications, track progress, and receive their certificates without repeated visits to registry offices. Physical attendance is required only where the law demands it at the ceremony itself.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── HOW IT WORKS ──────────────────────────────────────────────── -->
+    <section class="hiw-section" aria-labelledby="hiw-heading">
+      <div class="wrap">
+        <div class="section-label reveal">Process</div>
+        <h2 id="hiw-heading" class="section-title reveal" style="transition-delay:.08s;">From application to legal certificate in a governed sequence.</h2>
+        <p class="section-lead reveal" style="transition-delay:.16s;">MatrimonyRoll governs every handover in the marriage registration journey. Each step is owned by a named role, completed within a tracked timeline, and cannot proceed until the preceding step is verified and approved.</p>
+        <div class="hiw-grid">
+          <div class="hiw-steps">
+
+            <div class="hiw-step reveal">
+              <div class="hiw-step-num" aria-hidden="true">1</div>
+              <div class="hiw-step-body">
+                <h3>Pre-Registration &amp; Application</h3>
+                <p>The couple or their appointed representative submits a structured application with required documentation through the platform. Identity verification runs against existing records to flag prior registrations, duplicates, or conflicting entries before the application advances.</p>
+              </div>
+            </div>
+
+            <div class="hiw-step reveal" style="transition-delay:.08s;">
+              <div class="hiw-step-num" aria-hidden="true">2</div>
+              <div class="hiw-step-body">
+                <h3>Ceremony Scheduling &amp; Venue Assignment</h3>
+                <p>The registry schedules the ceremony date, assigns a licensed marriage officer from the qualified pool, confirms venue availability, and notifies all parties through the platform. Conflicts and double-bookings are prevented automatically.</p>
+              </div>
+            </div>
+
+            <div class="hiw-step reveal" style="transition-delay:.16s;">
+              <div class="hiw-step-num" aria-hidden="true">3</div>
+              <div class="hiw-step-body">
+                <h3>Officer Assignment &amp; On-Site Conduct</h3>
+                <p>The assigned officer accesses the ceremony record on the day, captures witness signatures and photographs digitally, and submits the ceremony report directly in the system. The report cannot be submitted from an unauthorised location or device.</p>
+              </div>
+            </div>
+
+            <div class="hiw-step reveal" style="transition-delay:.24s;">
+              <div class="hiw-step-num" aria-hidden="true">4</div>
+              <div class="hiw-step-body">
+                <h3>Multi-Tier Review &amp; Approval</h3>
+                <p>Registry administrators review the submitted report, resolve any queries or discrepancies, and approve the record through the platform's structured workflow. Certificate generation is not authorised until all required approval tiers are satisfied.</p>
+              </div>
+            </div>
+
+            <div class="hiw-step reveal" style="transition-delay:.32s;">
+              <div class="hiw-step-num" aria-hidden="true">5</div>
+              <div class="hiw-step-body">
+                <h3>Certificate Issuance &amp; Verification</h3>
+                <p>The authorised certificate is generated with tamper-evident features, a unique reference number, and a QR verification code. Any third party, including embassies, courts, and financial institutions, can authenticate it instantly through the public verification portal.</p>
+              </div>
+            </div>
+
+          </div>
+          <div class="hiw-image reveal" style="transition-delay:.1s;">
+            <img src="/assets/images/products/matrimonyroll/matrimonyroll-ceremony.jpg" alt="A marriage officer at a sunlit ceremony venue using a tablet to capture digital records while the couple signs the official register" width="600" height="750" loading="lazy">
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ── SAAS DELIVERY & COMPLIANCE ───────────────────────────── -->
-    <section class="content-section" aria-labelledby="delivery-heading">
-      <div class="container">
-        <div class="two-col-prose">
-          <div>
-            <h2 id="delivery-heading">SaaS Delivery</h2>
-            <p>MatrimonyRoll is delivered as a fully managed cloud service — no servers to procure, no software to install. Institutions subscribe to the edition that fits their scale and go live within weeks.</p>
-            <p>The multi-tenant architecture supports multi-branch institutions and LGAs with multiple registration centres. Role-based access control ensures that each officer sees only what they are authorised to see. Mobile-first design means registration officers, marriage officers, and administrators can work from any device — including in low-connectivity environments.</p>
+    <!-- ── PLATFORM CAPABILITIES ─────────────────────────────────────── -->
+    <section class="features-section" id="platform-features" aria-labelledby="features-heading">
+      <div class="wrap">
+        <div class="section-label reveal">Platform Capabilities</div>
+        <h2 id="features-heading" class="section-title reveal" style="transition-delay:.08s;">35 integrated modules. One authoritative system of record.</h2>
+        <p class="section-lead reveal" style="transition-delay:.16s;">MatrimonyRoll covers every operational dimension of marriage registration, from intake to issuance to long-term archive. Nine core capability areas show what the platform governs. Each is underpinned by multiple purpose-built modules designed around real registry workflows.</p>
+        <div class="features-grid">
+
+          <div class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <h3>Couple &amp; Party Registration</h3>
+            <p>Structured intake of all parties' biographical and documentary information. Identity checks. Witness registration. Next-of-kin records. Applications are linkable across related submissions and cross-searchable by name, date, or reference number.</p>
           </div>
-          <div>
-            <h2>NDPA Compliance &amp; Security</h2>
-            <p>Marriage records are among the most sensitive personal data a government or religious institution holds. MatrimonyRoll is built to meet the requirements of Nigeria&#8217;s Data Protection Act (NDPA), with encrypted storage, consent management, data subject access controls, and regular security assessments built into the platform.</p>
-            <p>The embassy-grade verification portal allows foreign consulates and government agencies to verify marriage certificates directly — eliminating the need for paper apostilles in supported jurisdictions.</p>
+
+          <div class="feature-card reveal" style="transition-delay:.06s;">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 2 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+            </div>
+            <h3>Marriage Officer Management</h3>
+            <p>Profile management, qualification records, territorial assignments, workload allocation, and performance tracking for all licensed marriage officers. Officers are assigned based on availability, qualification level, and geographic jurisdiction.</p>
+          </div>
+
+          <div class="feature-card reveal" style="transition-delay:.12s;">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <h3>Ceremony Scheduling &amp; Venue Coordination</h3>
+            <p>Calendar management for ceremonies with venue availability tracking and conflict detection. Automated notifications to officers, couples, witnesses, and registry staff. Rescheduling and cancellation flows are governed with appropriate audit events.</p>
+          </div>
+
+          <div class="feature-card reveal" style="transition-delay:.06s;">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="12 18 12 12"/><polyline points="9 15 12 12 15 15"/></svg>
+            </div>
+            <h3>Certificate Generation &amp; Security</h3>
+            <p>Automated generation of marriage certificates with registry-grade formatting, unique reference numbers, QR verification codes, and digital signatures. Certificate templates are configurable by registry authority and jurisdiction type.</p>
+          </div>
+
+          <div class="feature-card reveal" style="transition-delay:.12s;">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+            </div>
+            <h3>Multi-Tier Approval Workflow</h3>
+            <p>Configurable review and approval chains across registry administrators, senior officers, and state authorities. No certificate is generated outside the approved workflow. Approvals require two-factor confirmation for irreversible actions.</p>
+          </div>
+
+          <div class="feature-card reveal" style="transition-delay:.18s;">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </div>
+            <h3>Cross-Registry Search &amp; Deduplication</h3>
+            <p>Search across registries to prevent duplicate registrations. Flag existing records. Identify prior applications for the same parties across different jurisdictions. The platform maintains a consolidated, deduplicated national index by design.</p>
+          </div>
+
+          <div class="feature-card reveal" style="transition-delay:.06s;">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+            </div>
+            <h3>Embassy &amp; Third-Party Verification Portal</h3>
+            <p>A public portal enables embassies, courts, employers, and financial institutions to authenticate any certificate using its reference number. No account required. The portal returns the issuing authority, date of registration, and confirmation of record status in real time.</p>
+          </div>
+
+          <div class="feature-card reveal" style="transition-delay:.12s;">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+            </div>
+            <h3>Fee Management &amp; Payment Integration</h3>
+            <p>Structured fee schedules by application type, registry, and jurisdiction. Online payment capture. Waiver and concession management with audit trails. Revenue reporting and reconciliation exports for state treasury and finance units.</p>
+          </div>
+
+          <div class="feature-card reveal" style="transition-delay:.18s;">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Audit Trail &amp; Compliance Reporting</h3>
+            <p>Every action logged. Every approval recorded with actor, timestamp, and reason. Full-timeline view of any application from initial submission to certificate issuance. Exportable reports for oversight bodies, government auditors, and ministerial review.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── EMBASSY / VERIFICATION — SPLIT (text left, image right) ───── -->
+    <section class="split-section" aria-labelledby="embassy-heading">
+      <div class="wrap">
+        <div class="split-grid">
+          <div class="split-content reveal">
+            <div class="section-label">Cross-Border Verification</div>
+            <h2 id="embassy-heading" class="section-title">Built for the moment a certificate must hold up under scrutiny.</h2>
+            <p>Nigerian citizens living and working abroad depend on marriage certificates that are both authentic and verifiable by host-country authorities. With MatrimonyRoll, every certificate carries a unique reference number and a verifiable digital signature that any embassy or consulate can authenticate in seconds through a dedicated portal.</p>
+            <p>The embassy verification portal requires no account and no prior registration. A border official, visa officer, or immigration lawyer enters the certificate reference number and receives an immediate response: the name of the issuing registry, the date of registration, the marriage officer on record, and confirmation of the record's current status.</p>
+            <p>Retrospective registration is fully supported. Where couples have an existing religious or traditional ceremony on record, MatrimonyRoll manages the formal civil registration process and issues a legal certificate that meets embassy documentation standards. The platform tracks the retrospective application through the same governed workflow as a standard new registration.</p>
+            <p><strong>No workarounds. No unverifiable photocopies. No visits to embassies with documents that cannot be confirmed.</strong></p>
+          </div>
+          <div class="split-image reveal" style="transition-delay:.12s;">
+            <img src="/assets/images/products/matrimonyroll/matrimonyroll-embassy.jpg" alt="A professional at a visa application desk examining a marriage certificate on screen, with a laptop showing a government verification portal" width="800" height="600" loading="lazy">
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ── CTA ───────────────────────────────────────────────────────── -->
-    <section class="content-section cta-band" aria-labelledby="cta-heading">
-      <div class="container">
-        <div class="cta-band-inner">
-          <div>
-            <h2 id="cta-heading">Ready to modernise your marriage registry?</h2>
-            <p>Whether you are a Local Government Authority managing civil registrations, a church secretariat overseeing hundreds of ceremonies per year, or a central mosque body seeking to bring rigour to your marriage processes, MatrimonyRoll is designed for you. Talk to our team to arrange a demonstration.</p>
+    <!-- ── STATS BAND ────────────────────────────────────────────────── -->
+    <section class="stats-band" aria-label="Platform statistics">
+      <div class="wrap">
+        <div class="stats-grid">
+          <div class="stat-item reveal">
+            <div class="stat-num">35+</div>
+            <div class="stat-label">Core Platform Modules</div>
           </div>
-          <div class="cta-band-actions">
-            <a href="/contact/" class="btn btn-primary">Schedule a Demo</a>
-            <a href="/contact/" class="btn btn-ghost">Request a Proposal</a>
+          <div class="stat-item reveal" style="transition-delay:.08s;">
+            <div class="stat-num">9+</div>
+            <div class="stat-label">Systemic Challenges Addressed</div>
+          </div>
+          <div class="stat-item reveal" style="transition-delay:.16s;">
+            <div class="stat-num">16</div>
+            <div class="stat-label">Strategic Objectives</div>
+          </div>
+          <div class="stat-item reveal" style="transition-delay:.24s;">
+            <div class="stat-num">8</div>
+            <div class="stat-label">Implementation Phases</div>
           </div>
         </div>
       </div>
     </section>
-  
-  </main>
+
+    <!-- ── IMPLEMENTATION PHASES ─────────────────────────────────────── -->
+    <section class="impl-section" aria-labelledby="impl-heading">
+      <div class="wrap">
+        <div class="section-label reveal">Implementation</div>
+        <h2 id="impl-heading" class="section-title reveal" style="transition-delay:.08s;">A structured eight-phase rollout designed to protect your existing operations.</h2>
+        <p class="section-lead reveal" style="transition-delay:.16s;">MatrimonyRoll is deployed through a phased programme that moves from infrastructure and configuration to full-scale operation without disrupting the registrations already in progress. Each phase has defined exit criteria before the next begins.</p>
+        <div class="impl-grid">
+
+          <div class="impl-card reveal">
+            <div class="impl-phase-label">Phase</div>
+            <div class="impl-phase-num">01</div>
+            <h3>Infrastructure &amp; System Configuration</h3>
+            <p>Cloud environment provisioning, security baseline configuration, database setup, and integration with government identity and payment infrastructure. Governance policies and role definitions are formalised.</p>
+          </div>
+
+          <div class="impl-card reveal" style="transition-delay:.06s;">
+            <div class="impl-phase-label">Phase</div>
+            <div class="impl-phase-num">02</div>
+            <h3>Registry Configuration &amp; Customisation</h3>
+            <p>Certificate templates, fee schedules, approval chains, and jurisdiction boundaries are configured for each participating registry. Workflow rules are validated against existing statutory requirements.</p>
+          </div>
+
+          <div class="impl-card reveal" style="transition-delay:.12s;">
+            <div class="impl-phase-label">Phase</div>
+            <div class="impl-phase-num">03</div>
+            <h3>User Onboarding &amp; Training</h3>
+            <p>Registry administrators, marriage officers, and data entry staff are trained by role. Training is structured around real workflows rather than feature demonstrations. Competency is assessed before go-live access is granted.</p>
+          </div>
+
+          <div class="impl-card reveal" style="transition-delay:.18s;">
+            <div class="impl-phase-label">Phase</div>
+            <div class="impl-phase-num">04</div>
+            <h3>Data Migration &amp; Historical Records</h3>
+            <p>Existing paper-based records are digitised, structured, and imported under a validated data migration protocol. Data quality rules are applied. Conflicts and duplicates are resolved before the records are marked as authoritative.</p>
+          </div>
+
+          <div class="impl-card reveal" style="transition-delay:.06s;">
+            <div class="impl-phase-label">Phase</div>
+            <div class="impl-phase-num">05</div>
+            <h3>Pilot Deployment &amp; Validation</h3>
+            <p>A defined subset of registries goes live under controlled conditions. Real registrations are processed. Edge cases are captured. The pilot exit report determines readiness for full-scale rollout. No assumptions are carried forward from earlier phases without evidence.</p>
+          </div>
+
+          <div class="impl-card reveal" style="transition-delay:.12s;">
+            <div class="impl-phase-label">Phase</div>
+            <div class="impl-phase-num">06</div>
+            <h3>Full-Scale Rollout</h3>
+            <p>All participating registries are brought onto the platform. A parallel-run period ensures continuity for in-progress applications. The public verification portal is activated. Embassies and legal practitioners are notified of the new verification channel.</p>
+          </div>
+
+          <div class="impl-card reveal" style="transition-delay:.18s;">
+            <div class="impl-phase-label">Phase</div>
+            <div class="impl-phase-num">07</div>
+            <h3>Stabilisation &amp; Performance Optimisation</h3>
+            <p>System performance is monitored against agreed SLAs. Registry usage patterns are analysed. Bottlenecks in workflows are identified and resolved. Support escalation paths are tested and refined. No new features are introduced during this phase.</p>
+          </div>
+
+          <div class="impl-card reveal" style="transition-delay:.24s;">
+            <div class="impl-phase-label">Phase</div>
+            <div class="impl-phase-num">08</div>
+            <h3>Advanced Features &amp; Continuous Improvement</h3>
+            <p>Enhanced modules including biometric capture integration, inter-state record linking, and ministerial dashboards are activated based on the roadmap agreed at contract. Quarterly reviews govern the ongoing development backlog and prioritisation.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FAQ ───────────────────────────────────────────────────────── -->
+    <section class="faq-section" aria-labelledby="faq-heading">
+      <div class="wrap">
+        <div class="section-label reveal">Common Questions</div>
+        <h2 id="faq-heading" class="section-title reveal" style="transition-delay:.08s;">Questions we hear from registries, government teams, and development partners.</h2>
+        <div class="faq-list" style="max-width:860px;">
+
+          <div class="faq-item reveal">
+            <button class="faq-q" aria-expanded="false">
+              Can MatrimonyRoll be deployed at a single LGA level, or must it cover an entire state?
+              <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div class="faq-a">
+              MatrimonyRoll is designed to scale from a single local government registry to a full state-wide deployment. The platform supports isolated registry instances that can later be federated into a broader network. A phased geographic rollout is the most common deployment pattern: one or two pilot registries in Phase 5, then full state coverage in Phase 6. Configuration for each registry, including its officer pool, fee schedule, and approval chain, is independent of others on the platform.
+            </div>
+          </div>
+
+          <div class="faq-item reveal" style="transition-delay:.06s;">
+            <button class="faq-q" aria-expanded="false">
+              How does the platform handle the volume of backlogged paper-based records from before digitisation?
+              <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div class="faq-a">
+              Historical records are addressed in Phase 4 of the implementation programme through a structured data migration process. Physical registers are scanned, records are transcribed to a validated data schema, and each historical entry is reviewed against quality rules before being imported. Duplicate records are flagged for resolution before import, not after. The scope and timeline for historical migration is agreed at the project scoping stage based on the volume and condition of the existing records.
+            </div>
+          </div>
+
+          <div class="faq-item reveal" style="transition-delay:.12s;">
+            <button class="faq-q" aria-expanded="false">
+              What are the minimum technical requirements for a registry office to operate the system?
+              <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div class="faq-a">
+              MatrimonyRoll is a web-based SaaS platform. Registry staff require a device with a modern browser, a stable internet connection, and a government-issued identity credential for access. No local software installation is required. Marriage officers in the field can operate on a smartphone or tablet to submit ceremony reports. Where reliable internet connectivity is limited in certain locations, offline capability for ceremony report submission is available as an optional module, with records syncing to the platform when connectivity is restored.
+            </div>
+          </div>
+
+          <div class="faq-item reveal" style="transition-delay:.18s;">
+            <button class="faq-q" aria-expanded="false">
+              Can embassies outside Nigeria use the verification portal without creating an account?
+              <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div class="faq-a">
+              Yes. The public verification portal is designed for anonymous use. No registration, account, or login is required. Any party worldwide, including foreign embassy staff, immigration officers, legal representatives, and financial institutions, can enter a certificate reference number and immediately receive a confirmation of the registry record. The portal response includes the issuing authority, the date of registration, and the current status of the record. It does not display biographical information beyond what the issuing registry makes publicly verifiable.
+            </div>
+          </div>
+
+          <div class="faq-item reveal" style="transition-delay:.24s;">
+            <button class="faq-q" aria-expanded="false">
+              How does the platform handle retrospective registration for existing religious or traditional marriages?
+              <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div class="faq-a">
+              MatrimonyRoll includes a dedicated retrospective registration workflow. Couples who were married in a religious or traditional ceremony and now require civil registration submit their existing documentation through the platform, including evidence of the ceremony date, officiant, and witnesses. The application passes through the standard multi-tier review process. Where the retrospective application is approved, the platform issues a legal certificate marked with the original ceremony date and the civil registration date, in accordance with applicable marriage law. The resulting certificate meets embassy documentation standards.
+            </div>
+          </div>
+
+          <div class="faq-item reveal" style="transition-delay:.30s;">
+            <button class="faq-q" aria-expanded="false">
+              What recourse exists when a couple disputes a declined application or a data error?
+              <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div class="faq-a">
+              MatrimonyRoll includes a formal appeals workflow. When an application is declined, the decline reason is recorded and communicated to the applicant through the platform. The applicant can submit additional documentation and lodge a formal appeal, which is routed to a senior review tier not involved in the original decision. Data correction requests are handled through a separate amendment workflow that requires supervisor approval and creates an audited record of the change. All appeal and amendment actions are time-stamped and attributable. The platform does not support informal or undocumented corrections to any approved record.
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CLOSING CTA ───────────────────────────────────────────────── -->
+    <section class="closing-cta" aria-labelledby="cta-heading">
+      <div class="closing-cta-bg">
+        <img src="/assets/images/products/matrimonyroll/matrimonyroll-closing.jpg" alt="A couple at a formal registry table receiving a freshly issued marriage certificate from a smiling registry official, in a bright, modern office" width="1920" height="800" loading="lazy" aria-hidden="true">
+      </div>
+      <div class="closing-cta-content">
+        <div class="section-label reveal">Get Started</div>
+        <h2 id="cta-heading" class="reveal" style="transition-delay:.08s;">Ready to build a credible, corruption-resistant record of marriage in your jurisdiction?</h2>
+        <p class="reveal" style="transition-delay:.16s;">Whether you are a state government planning a phased rollout, a local government ready to digitise a backlogged registry, or a development partner exploring GovTech solutions for the public sector, we can scope MatrimonyRoll for your specific context. The conversation starts with understanding where your current system breaks down.</p>
+        <div class="closing-cta-btns reveal" style="transition-delay:.24s;">
+          <a href="/contact/" class="btn-hero-primary">Request a Demo</a>
+          <a href="/contact/" class="btn-hero-ghost">Scope a Deployment</a>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <!-- ============================================================
@@ -1512,7 +1420,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
   ============================================================ -->
   <footer>
 
-  <!-- ── Main footer body ───────────────────────── -->
+  <!-- ── Main footer body ───────────────────── -->
   <div class="footer-main">
     <div class="wrap footer-grid">
 
@@ -1693,19 +1601,17 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
   </div>
 </div>
 
+<!-- WhatsApp float -->
+<a href="https://wa.me/2349139999700?text=Hello%20GreaterHeight%20Technologies%2C%20I%20would%20like%20to%20discuss%20a%20project." class="whatsapp-float" aria-label="Chat with us on WhatsApp" target="_blank" rel="noopener noreferrer" id="whatsapp-btn">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
 
+<!-- Back to top -->
+<button class="back-to-top" id="back-to-top" aria-label="Scroll back to top">
+  <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
 
-  <!-- WhatsApp float -->
-  <a href="https://wa.me/2349139999700?text=Hello%20GreaterHeight%20Technologies%2C%20I%20would%20like%20to%20discuss%20a%20project." class="whatsapp-float" aria-label="Chat with us on WhatsApp" target="_blank" rel="noopener noreferrer" id="whatsapp-btn">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-  </a>
-
-  <!-- Back to top -->
-  <button class="back-to-top" id="back-to-top" aria-label="Scroll back to top">
-    <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
-  </button>
-
-  <!-- Cookie Consent -->
+<!-- Cookie Consent -->
 <div id="cookie-overlay" role="dialog" aria-modal="true" aria-labelledby="cookie-title">
   <div id="cookie-banner">
     <p class="cookie-title" id="cookie-title">Cookie Consent</p>
@@ -1717,7 +1623,6 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
     </div>
   </div>
 </div>
-  </div>
 
   <!-- ============================================================
        SCRIPTS
@@ -1742,11 +1647,11 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
 
     /* ------- Scroll progress ------- */
     const progressBar = document.getElementById('scroll-progress');
-function onScroll() {
+    function onScroll() {
       const scrolled = window.scrollY;
       const docH = document.documentElement.scrollHeight - window.innerHeight;
       progressBar.style.width = (docH > 0 ? (scrolled / docH) * 100 : 0) + '%';
-document.getElementById('back-to-top').classList.toggle('visible', scrolled > 400);
+      document.getElementById('back-to-top').classList.toggle('visible', scrolled > 400);
     }
     window.addEventListener('scroll', onScroll, { passive: true });
 
@@ -1754,12 +1659,6 @@ document.getElementById('back-to-top').classList.toggle('visible', scrolled > 40
     document.getElementById('back-to-top').addEventListener('click', function () {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
-
-    
-
-    
-
-    
 
     /* ------- Scroll reveal ------- */
     if ('IntersectionObserver' in window) {
@@ -1777,213 +1676,225 @@ document.getElementById('back-to-top').classList.toggle('visible', scrolled > 40
     }
 
     /* ---- COOKIE BANNER ---- */
-var cookieOverlay=document.getElementById('cookie-overlay');
-function closeCookie(){if(cookieOverlay)cookieOverlay.classList.remove('visible');}
-function cookieDecision(v){closeCookie();localStorage.setItem('gh_cookies',v);if(v==='accepted'&&typeof loadAnalytics==='function')loadAnalytics();}
-if(!localStorage.getItem('gh_cookies')&&cookieOverlay){setTimeout(function(){cookieOverlay.classList.add('visible');},2500);}
-var ghAccept=document.getElementById('cookie-accept');
-var ghNecessary=document.getElementById('cookie-necessary');
-var ghSettings=document.getElementById('cookie-settings');
-if(ghAccept)ghAccept.addEventListener('click',function(){cookieDecision('accepted');});
-if(ghNecessary)ghNecessary.addEventListener('click',function(){cookieDecision('necessary');});
-if(ghSettings)ghSettings.addEventListener('click',function(){closeCookie();window.location.href='/legal/cookies';});
+    var cookieOverlay = document.getElementById('cookie-overlay');
+    function closeCookie() { if (cookieOverlay) cookieOverlay.classList.remove('visible'); }
+    function cookieDecision(v) { closeCookie(); localStorage.setItem('gh_cookies', v); if (v === 'accepted' && typeof loadAnalytics === 'function') loadAnalytics(); }
+    if (!localStorage.getItem('gh_cookies') && cookieOverlay) { setTimeout(function () { cookieOverlay.classList.add('visible'); }, 2500); }
+    var ghAccept = document.getElementById('cookie-accept');
+    var ghNecessary = document.getElementById('cookie-necessary');
+    var ghSettings = document.getElementById('cookie-settings');
+    if (ghAccept) ghAccept.addEventListener('click', function () { cookieDecision('accepted'); });
+    if (ghNecessary) ghNecessary.addEventListener('click', function () { cookieDecision('necessary'); });
+    if (ghSettings) ghSettings.addEventListener('click', function () { closeCookie(); window.location.href = '/legal/cookies'; });
 
+    /* ---- MEGA MENU (canonical) ---- */
+    var navItems = document.querySelectorAll('.nav-item[id]');
+    function closeAllPanels() {
+      navItems.forEach(function (ni) {
+        ni.setAttribute('aria-expanded', 'false');
+        var b = ni.querySelector('button'); if (b) b.setAttribute('aria-expanded', 'false');
+        var p = ni.querySelector('.mega-panel'); if (p) p.style.transform = '';
+      });
+    }
+    navItems.forEach(function (item) {
+      var btn = item.querySelector('button');
+      var panel = item.querySelector('.mega-panel');
+      if (!btn || !panel) return;
+      function clampAndOpen() {
+        var btnRect = btn.getBoundingClientRect();
+        var btnCenter = btnRect.left + btnRect.width / 2;
+        var panelMin = parseFloat(getComputedStyle(panel).minWidth) || 280;
+        var vw = document.documentElement.clientWidth;
+        var margin = 16;
+        var leftEdge = btnCenter - panelMin / 2;
+        var rightEdge = btnCenter + panelMin / 2;
+        var shift = 0;
+        if (leftEdge < margin) shift = margin - leftEdge;
+        else if (rightEdge > vw - margin) shift = (vw - margin) - rightEdge;
+        panel.style.transform = shift
+          ? 'translateX(calc(-50% + ' + Math.round(shift) + 'px)) translateY(0)'
+          : '';
+        item.setAttribute('aria-expanded', 'true');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+      var _closeTimer;
+      function close() {
+        _closeTimer = setTimeout(function () {
+          item.setAttribute('aria-expanded', 'false');
+          btn.setAttribute('aria-expanded', 'false');
+          panel.style.transform = '';
+        }, 150);
+      }
+      item.addEventListener('mouseenter', function () { clearTimeout(_closeTimer); clampAndOpen(); });
+      item.addEventListener('mouseleave', close);
+      panel.addEventListener('mouseenter', function () { clearTimeout(_closeTimer); });
+      panel.addEventListener('mouseleave', close);
+      btn.addEventListener('click', function () {
+        var expanded = btn.getAttribute('aria-expanded') === 'true';
+        closeAllPanels();
+        if (!expanded) { clampAndOpen(); }
+      });
+      btn.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') { close(); btn.focus(); }
+      });
+      panel.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') { close(); btn.focus(); }
+      });
+    });
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest('.nav-item')) { closeAllPanels(); }
+    });
 
-/* ---- MEGA MENU (canonical) ---- */
-var navItems = document.querySelectorAll('.nav-item[id]');
-function closeAllPanels(){
-  navItems.forEach(function(ni){
-    ni.setAttribute('aria-expanded','false');
-    var b=ni.querySelector('button'); if(b) b.setAttribute('aria-expanded','false');
-    var p=ni.querySelector('.mega-panel'); if(p) p.style.transform='';
+    /* ---- MOBILE NAV (canonical) ---- */
+    var hamBtn = document.getElementById('ham-btn');
+    var mobileNav = document.getElementById('mobile-nav');
+    var drawerClose = document.getElementById('drawer-close');
+    function openMobile() {
+      if (mobileNav) mobileNav.classList.add('open');
+      if (hamBtn) hamBtn.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeMobile() {
+      if (mobileNav) mobileNav.classList.remove('open');
+      if (hamBtn) hamBtn.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+    if (hamBtn) hamBtn.addEventListener('click', openMobile);
+    if (drawerClose) drawerClose.addEventListener('click', closeMobile);
+    if (mobileNav) mobileNav.addEventListener('click', function (e) {
+      if (e.target === mobileNav) closeMobile();
+    });
+
+    /* ---- MOBILE DRAWER TOGGLE ---- */
+    window.toggleDrawer = function (btn) {
+      var sub = btn.nextElementSibling;
+      var isOpen = sub.classList.contains('open');
+      document.querySelectorAll('.drawer-sub.open').forEach(function (s) { s.classList.remove('open'); });
+      if (!isOpen) sub.classList.add('open');
+    };
+
+    /* ---- SEARCH (canonical) ---- */
+    var searchOverlay = document.getElementById('search-overlay');
+    var searchInput = searchOverlay ? searchOverlay.querySelector('input[type="search"]') : null;
+    var searchResults = searchOverlay ? searchOverlay.querySelector('.search-results') : null;
+    var searchBtn = document.getElementById('search-btn');
+    var searchEscBtn = searchOverlay ? searchOverlay.querySelector('.search-esc-badge') : null;
+
+    var SEARCH_INDEX = [
+      {title:'Home',url:'/',cat:'Pages'},
+      {title:'Company Overview',url:'/who-we-are/company-overview/',cat:'Who We Are'},
+      {title:'Core Purpose & Mission',url:'/who-we-are/core-purpose-mission/',cat:'Who We Are'},
+      {title:'Our Values',url:'/who-we-are/our-values/',cat:'Who We Are'},
+      {title:'Why GreaterHeight',url:'/who-we-are/why-greaterheight/',cat:'Who We Are'},
+      {title:'Our Team',url:'/who-we-are/our-team/',cat:'Who We Are'},
+      {title:'Our Approach',url:'/who-we-are/our-approach/',cat:'Who We Are'},
+      {title:'AI Consulting',url:'/what-we-do/ai/consulting/',cat:'AI & Automation'},
+      {title:'AI-Augmented Development',url:'/what-we-do/ai/augmented-development/',cat:'AI & Automation'},
+      {title:'Generative AI & LLMs',url:'/what-we-do/ai/generative-ai-llms/',cat:'AI & Automation'},
+      {title:'AI Agents & Automation',url:'/what-we-do/ai/agents-automation/',cat:'AI & Automation'},
+      {title:'Custom Software Development',url:'/what-we-do/engineering/custom-software/',cat:'Product Engineering'},
+      {title:'Cross Platform App Development',url:'/what-we-do/engineering/cross-platform/',cat:'Product Engineering'},
+      {title:'Web Application Development',url:'/what-we-do/engineering/web-application/',cat:'Product Engineering'},
+      {title:'Mobile App Development',url:'/what-we-do/engineering/mobile-app/',cat:'Product Engineering'},
+      {title:'MVP Development',url:'/what-we-do/engineering/mvp/',cat:'Product Engineering'},
+      {title:'SaaS Development',url:'/what-we-do/engineering/saas/',cat:'Product Engineering'},
+      {title:'Quality Assurance & Testing',url:'/what-we-do/engineering/qa/',cat:'Product Engineering'},
+      {title:'Data Engineering',url:'/what-we-do/data/engineering/',cat:'Data & Cloud'},
+      {title:'Analytics & BI',url:'/what-we-do/data/analytics-bi/',cat:'Data & Cloud'},
+      {title:'Cloud Migration',url:'/what-we-do/data/cloud-migration/',cat:'Data & Cloud'},
+      {title:'Cloud Solutions',url:'/what-we-do/data/cloud-solutions/',cat:'Data & Cloud'},
+      {title:'Digital Transformation',url:'/what-we-do/enterprise/digital-transformation/',cat:'Enterprise & Advisory'},
+      {title:'Legacy Modernisation',url:'/what-we-do/enterprise/legacy-modernisation/',cat:'Enterprise & Advisory'},
+      {title:'Content Development Services',url:'/what-we-do/marketing/content/',cat:'Digital Marketing'},
+      {title:'SEO',url:'/what-we-do/marketing/seo/',cat:'Digital Marketing'},
+      {title:'Social Media Marketing',url:'/what-we-do/marketing/social-media/',cat:'Digital Marketing'},
+      {title:'DigitalSIWES',url:'/products/digitalsiwes/',cat:'Products'},
+      {title:'SearchArtisans',url:'/products/searchartisans/',cat:'Products'},
+      {title:'eCertMan',url:'/products/ecertman/',cat:'Products'},
+      {title:'MatrimonyRoll',url:'/products/matrimonyroll/',cat:'Products'},
+      {title:'GreaterHeight Academy',url:'/products/greaterheight-academy/',cat:'Products'},
+      {title:'Financial Technology',url:'/industries/financial-technology/',cat:'Industries'},
+      {title:'Healthcare',url:'/industries/healthcare/',cat:'Industries'},
+      {title:'Education & eLearning',url:'/industries/education-elearning/',cat:'Industries'},
+      {title:'Retail & eCommerce',url:'/industries/retail-ecommerce/',cat:'Industries'},
+      {title:'Logistics',url:'/industries/logistics/',cat:'Industries'},
+      {title:'Automotive',url:'/industries/automotive/',cat:'Industries'},
+      {title:'Agriculture',url:'/industries/agriculture/',cat:'Industries'},
+      {title:'Real Estate',url:'/industries/real-estate/',cat:'Industries'},
+      {title:'How We Do It',url:'/how-we-do-it/',cat:'Pages'},
+      {title:'Individuals',url:'/who-we-serve/individuals/',cat:'Who We Serve'},
+      {title:'Businesses',url:'/who-we-serve/businesses/',cat:'Who We Serve'},
+      {title:'Organisations',url:'/who-we-serve/organisations/',cat:'Who We Serve'},
+      {title:'Nations',url:'/who-we-serve/nations/',cat:'Who We Serve'},
+      {title:'Case Studies',url:'/insights/case-studies/',cat:'Insights'},
+      {title:'Testimonials',url:'/insights/testimonials/',cat:'Insights'},
+      {title:'Blog & Articles',url:'/insights/blog/',cat:'Insights'},
+      {title:'White Papers',url:'/insights/white-papers/',cat:'Insights'},
+      {title:'FAQ',url:'/insights/faq/',cat:'Insights'},
+      {title:'Contact & Offices',url:'/contact/',cat:'Pages'},
+      {title:'Strategic Partnership',url:'/partners/strategic/',cat:'Partners'},
+      {title:'Affiliate Partnership',url:'/partners/affiliate/',cat:'Partners'},
+      {title:'Referral Partnership',url:'/partners/referral/',cat:'Partners'},
+      {title:'Career Overview',url:'/culture/career-overview/',cat:'Culture'},
+      {title:'Career Opportunities',url:'/culture/career-opportunities/',cat:'Culture'},
+    ];
+
+    function openSearch() {
+      if (!searchOverlay) return;
+      searchOverlay.setAttribute('aria-hidden', 'false');
+      searchOverlay.classList.add('open');
+      if (searchInput) { searchInput.value = ''; searchInput.focus(); }
+      if (searchResults) searchResults.innerHTML = '';
+    }
+    function closeSearch() {
+      if (!searchOverlay) return;
+      searchOverlay.setAttribute('aria-hidden', 'true');
+      searchOverlay.classList.remove('open');
+    }
+    if (searchBtn) searchBtn.addEventListener('click', openSearch);
+    if (searchEscBtn) searchEscBtn.addEventListener('click', closeSearch);
+    if (searchOverlay) searchOverlay.addEventListener('click', function (e) {
+      if (e.target === searchOverlay) closeSearch();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && searchOverlay && searchOverlay.classList.contains('open')) closeSearch();
+      if ((e.key === '/' || (e.ctrlKey && e.key === 'k')) && !searchOverlay.classList.contains('open')) {
+        e.preventDefault(); openSearch();
+      }
+    });
+    if (searchInput) searchInput.addEventListener('input', function () {
+      var q = this.value.trim().toLowerCase();
+      if (!searchResults) return;
+      searchResults.innerHTML = '';
+      if (!q) return;
+      var hits = SEARCH_INDEX.filter(function (item) {
+        return item.title.toLowerCase().includes(q) || (item.cat && item.cat.toLowerCase().includes(q));
+      }).slice(0, 8);
+      hits.forEach(function (item) {
+        var a = document.createElement('a');
+        a.href = item.url;
+        a.className = 'search-result-item';
+        a.setAttribute('role', 'option');
+        a.innerHTML = '<div class="search-result-text"><div class="search-result-title">' + item.title + '</div><div class="search-result-path">' + item.url + '</div></div>';
+        searchResults.appendChild(a);
+      });
+    });
+
+  }());
+
+  /* ---- FAQ ACCORDION ---- */
+  document.querySelectorAll('.faq-q').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var item = btn.closest('.faq-item');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function (o) {
+        o.classList.remove('open');
+        o.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) { item.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); }
+    });
   });
-}
-navItems.forEach(function(item){
-  var btn = item.querySelector('button');
-  var panel = item.querySelector('.mega-panel');
-  if(!btn || !panel) return;
-  function clampAndOpen(){
-    var btnRect = btn.getBoundingClientRect();
-    var btnCenter = btnRect.left + btnRect.width / 2;
-    var panelMin = parseFloat(getComputedStyle(panel).minWidth) || 280;
-    var vw = document.documentElement.clientWidth;
-    var margin = 16;
-    var leftEdge = btnCenter - panelMin / 2;
-    var rightEdge = btnCenter + panelMin / 2;
-    var shift = 0;
-    if(leftEdge < margin)            shift = margin - leftEdge;
-    else if(rightEdge > vw - margin) shift = (vw - margin) - rightEdge;
-    panel.style.transform = shift
-      ? 'translateX(calc(-50% + ' + Math.round(shift) + 'px)) translateY(0)'
-      : '';
-    item.setAttribute('aria-expanded','true');
-    btn.setAttribute('aria-expanded','true');
-  }
-  var _closeTimer;
-  function close(){
-    _closeTimer = setTimeout(function(){
-      item.setAttribute('aria-expanded','false');
-      btn.setAttribute('aria-expanded','false');
-      panel.style.transform = '';
-    }, 150);
-  }
-  item.addEventListener('mouseenter', function(){ clearTimeout(_closeTimer); clampAndOpen(); });
-  item.addEventListener('mouseleave', close);
-  panel.addEventListener('mouseenter', function(){ clearTimeout(_closeTimer); });
-  panel.addEventListener('mouseleave', close);
-  btn.addEventListener('click', function(){
-    var expanded = btn.getAttribute('aria-expanded')==='true';
-    closeAllPanels();
-    if(!expanded){ clampAndOpen(); }
-  });
-  btn.addEventListener('keydown', function(e){
-    if(e.key==='Escape'){close();btn.focus();}
-  });
-  panel.addEventListener('keydown', function(e){
-    if(e.key==='Escape'){close();btn.focus();}
-  });
-});
-document.addEventListener('click', function(e){
-  if(!e.target.closest('.nav-item')){ closeAllPanels(); }
-});
 
-/* ---- MOBILE NAV (canonical) ---- */
-var hamBtn = document.getElementById('ham-btn');
-var mobileNav = document.getElementById('mobile-nav');
-var drawerClose = document.getElementById('drawer-close');
-function openMobile(){
-  if(mobileNav) mobileNav.classList.add('open');
-  if(hamBtn) hamBtn.setAttribute('aria-expanded','true');
-  document.body.style.overflow='hidden';
-}
-function closeMobile(){
-  if(mobileNav) mobileNav.classList.remove('open');
-  if(hamBtn) hamBtn.setAttribute('aria-expanded','false');
-  document.body.style.overflow='';
-}
-if(hamBtn) hamBtn.addEventListener('click', openMobile);
-if(drawerClose) drawerClose.addEventListener('click', closeMobile);
-if(mobileNav) mobileNav.addEventListener('click', function(e){
-  if(e.target===mobileNav) closeMobile();
-});
-
-/* ---- MOBILE DRAWER TOGGLE ---- */
-window.toggleDrawer = function(btn){
-  var sub = btn.nextElementSibling;
-  var isOpen = sub.classList.contains('open');
-  document.querySelectorAll('.drawer-sub.open').forEach(function(s){s.classList.remove('open');});
-  if(!isOpen) sub.classList.add('open');
-};
-
-/* ---- SEARCH (canonical) ---- */
-var searchOverlay = document.getElementById('search-overlay');
-var searchInput = searchOverlay ? searchOverlay.querySelector('input[type="search"]') : null;
-var searchResults = searchOverlay ? searchOverlay.querySelector('.search-results') : null;
-var searchBtn = document.getElementById('search-btn');
-var searchEscBtn = searchOverlay ? searchOverlay.querySelector('.search-esc-badge') : null;
-
-var SEARCH_INDEX = [
-  {title:'Home',url:'/',cat:'Pages'},
-  {title:'Company Overview',url:'/who-we-are/company-overview/',cat:'Who We Are'},
-  {title:'Core Purpose & Mission',url:'/who-we-are/core-purpose-mission/',cat:'Who We Are'},
-  {title:'Our Values',url:'/who-we-are/our-values/',cat:'Who We Are'},
-  {title:'Why GreaterHeight',url:'/who-we-are/why-greaterheight/',cat:'Who We Are'},
-  {title:'Our Team',url:'/who-we-are/our-team/',cat:'Who We Are'},
-  {title:'Our Approach',url:'/who-we-are/our-approach/',cat:'Who We Are'},
-  {title:'AI Consulting',url:'/what-we-do/ai/consulting/',cat:'AI & Automation'},
-  {title:'AI-Augmented Development',url:'/what-we-do/ai/augmented-development/',cat:'AI & Automation'},
-  {title:'Generative AI & LLMs',url:'/what-we-do/ai/generative-ai-llms/',cat:'AI & Automation'},
-  {title:'AI Agents & Automation',url:'/what-we-do/ai/agents-automation/',cat:'AI & Automation'},
-  {title:'Custom Software Development',url:'/what-we-do/engineering/custom-software/',cat:'Product Engineering'},
-  {title:'Cross Platform App Development',url:'/what-we-do/engineering/cross-platform/',cat:'Product Engineering'},
-  {title:'Web Application Development',url:'/what-we-do/engineering/web-application/',cat:'Product Engineering'},
-  {title:'Mobile App Development',url:'/what-we-do/engineering/mobile-app/',cat:'Product Engineering'},
-  {title:'MVP Development',url:'/what-we-do/engineering/mvp/',cat:'Product Engineering'},
-  {title:'SaaS Development',url:'/what-we-do/engineering/saas/',cat:'Product Engineering'},
-  {title:'Quality Assurance & Testing',url:'/what-we-do/engineering/qa/',cat:'Product Engineering'},
-  {title:'Data Engineering',url:'/what-we-do/data/engineering/',cat:'Data & Cloud'},
-  {title:'Analytics & BI',url:'/what-we-do/data/analytics-bi/',cat:'Data & Cloud'},
-  {title:'Cloud Migration',url:'/what-we-do/data/cloud-migration/',cat:'Data & Cloud'},
-  {title:'Cloud Solutions',url:'/what-we-do/data/cloud-solutions/',cat:'Data & Cloud'},
-  {title:'Digital Transformation',url:'/what-we-do/enterprise/digital-transformation/',cat:'Enterprise & Advisory'},
-  {title:'Legacy Modernisation',url:'/what-we-do/enterprise/legacy-modernisation/',cat:'Enterprise & Advisory'},
-  {title:'Content Development Services',url:'/what-we-do/marketing/content/',cat:'Digital Marketing'},
-  {title:'SEO',url:'/what-we-do/marketing/seo/',cat:'Digital Marketing'},
-  {title:'Social Media Marketing',url:'/what-we-do/marketing/social-media/',cat:'Digital Marketing'},
-  {title:'DigitalSIWES',url:'/products/digitalsiwes/',cat:'Products'},
-  {title:'SearchArtisans',url:'/products/searchartisans/',cat:'Products'},
-  {title:'eCertMan',url:'/products/ecertman/',cat:'Products'},
-  {title:'MatrimonyRoll',url:'/products/matrimonyroll/',cat:'Products'},
-  {title:'MatrimonyRoll',url:'/products/matrimonyroll/',cat:'Products'},
-  {title:'GreaterHeight Academy',url:'/products/greaterheight-academy/',cat:'Products'},
-  {title:'Financial Technology',url:'/industries/financial-technology/',cat:'Industries'},
-  {title:'Healthcare',url:'/industries/healthcare/',cat:'Industries'},
-  {title:'Education & eLearning',url:'/industries/education-elearning/',cat:'Industries'},
-  {title:'Retail & eCommerce',url:'/industries/retail-ecommerce/',cat:'Industries'},
-  {title:'Logistics',url:'/industries/logistics/',cat:'Industries'},
-  {title:'Automotive',url:'/industries/automotive/',cat:'Industries'},
-  {title:'Agriculture',url:'/industries/agriculture/',cat:'Industries'},
-  {title:'Real Estate',url:'/industries/real-estate/',cat:'Industries'},
-  {title:'How We Do It',url:'/how-we-do-it/',cat:'Pages'},
-  {title:'Individuals',url:'/who-we-serve/individuals/',cat:'Who We Serve'},
-  {title:'Businesses',url:'/who-we-serve/businesses/',cat:'Who We Serve'},
-  {title:'Organisations',url:'/who-we-serve/organisations/',cat:'Who We Serve'},
-  {title:'Nations',url:'/who-we-serve/nations/',cat:'Who We Serve'},
-  {title:'Case Studies',url:'/insights/case-studies/',cat:'Insights'},
-  {title:'Testimonials',url:'/insights/testimonials/',cat:'Insights'},
-  {title:'Blog & Articles',url:'/insights/blog/',cat:'Insights'},
-  {title:'White Papers',url:'/insights/white-papers/',cat:'Insights'},
-  {title:'FAQ',url:'/insights/faq/',cat:'Insights'},
-  {title:'Contact & Offices',url:'/contact/',cat:'Pages'},
-  {title:'Strategic Partnership',url:'/partners/strategic/',cat:'Partners'},
-  {title:'Affiliate Partnership',url:'/partners/affiliate/',cat:'Partners'},
-  {title:'Referral Partnership',url:'/partners/referral/',cat:'Partners'},
-  {title:'Career Overview',url:'/culture/career-overview/',cat:'Culture'},
-  {title:'Career Opportunities',url:'/culture/career-opportunities/',cat:'Culture'},
-];
-
-function openSearch(){
-  if(!searchOverlay) return;
-  searchOverlay.setAttribute('aria-hidden','false');
-  searchOverlay.classList.add('open');
-  if(searchInput){ searchInput.value=''; searchInput.focus(); }
-  if(searchResults) searchResults.innerHTML='';
-}
-function closeSearch(){
-  if(!searchOverlay) return;
-  searchOverlay.setAttribute('aria-hidden','true');
-  searchOverlay.classList.remove('open');
-}
-if(searchBtn) searchBtn.addEventListener('click', openSearch);
-if(searchEscBtn) searchEscBtn.addEventListener('click', closeSearch);
-if(searchOverlay) searchOverlay.addEventListener('click', function(e){
-  if(e.target===searchOverlay) closeSearch();
-});
-document.addEventListener('keydown', function(e){
-  if(e.key==='Escape' && searchOverlay && searchOverlay.classList.contains('open')) closeSearch();
-  if((e.key==='/' || (e.ctrlKey && e.key==='k')) && !searchOverlay.classList.contains('open')){
-    e.preventDefault(); openSearch();
-  }
-});
-if(searchInput) searchInput.addEventListener('input', function(){
-  var q = this.value.trim().toLowerCase();
-  if(!searchResults) return;
-  searchResults.innerHTML = '';
-  if(!q) return;
-  var hits = SEARCH_INDEX.filter(function(item){
-    return item.title.toLowerCase().includes(q) || (item.cat && item.cat.toLowerCase().includes(q));
-  }).slice(0,8);
-  hits.forEach(function(item){
-    var a = document.createElement('a');
-    a.href = item.url;
-    a.className = 'search-result-item';
-    a.setAttribute('role','option');
-    a.innerHTML = '<div class="search-result-text"><div class="search-result-title">'+item.title+'</div><div class="search-result-path">'+item.url+'</div></div>';
-    searchResults.appendChild(a);
-  });
-});
-
-    }());
   </script>
 </body>
 </html>

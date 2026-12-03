@@ -2120,3 +2120,55 @@ Prompt: Nigerian university graduates in ceremonial gowns collecting certificate
 Path: /assets/images/case-studies/waec-card.jpg
 Dimensions: 640 x 420 px minimum, 3:2
 Placement: Story card image on the case-studies index page. Covered by a colour gradient overlay at approximately 80% opacity applied via CSS.
+
+---
+
+## MatrimonyRoll Product Page
+
+## [products/matrimonyroll/matrimonyroll-hero.jpg]
+Page Name: /products/matrimonyroll/
+Prompt: A Nigerian couple in formal attire signing the marriage register at a government registry office during their ceremony. The woman is in a white or cream wedding dress; the man is in a well-tailored dark suit. They are seated at a formal desk, pens in hand, signing official documents. A uniformed marriage officer in professional attire stands or sits nearby, overseeing the registration. Family members or witnesses are visible in the soft background, slightly out of focus. The room is a modern but official-looking registry hall with large windows letting in bright natural daylight. The image has a warm, optimistic tone — real people, real ceremony, not a staged studio shoot. Shot from a medium-wide angle at eye level, showing the couple, the desk, and enough of the room to establish the institutional context. The left two-thirds of the frame should show the couple and officer clearly; the far right can have softer detail. Colour temperature 5800K. No heavy vignette, no cinematic colour grade.
+
+Path: /assets/images/products/matrimonyroll/matrimonyroll-hero.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: MatrimonyRoll product page — full-bleed hero section background image. A wine/maroon-to-forest gradient overlay (left-heavy) covers approximately the left 55% of the frame at high opacity; the right side of the image (couple at desk) must be clearly visible under the lighter portion of the overlay.
+
+---
+
+## [products/matrimonyroll/matrimonyroll-registry.jpg]
+Page Name: /products/matrimonyroll/
+Prompt: The interior of an overwhelmed Nigerian local government registry office. The focus is on the administrative environment, not on a single person: rows of worn cardboard box files and bulging paper ledgers stacked on metal shelving, handwritten labels on dog-eared folders, paper forms spread across a wooden counter, a single outdated desktop computer that is visibly unused. Strips of fluorescent lighting, institutional green or cream painted walls, a small government seal or poster on the wall. The atmosphere conveys bureaucratic overload and systemic neglect. Shot from a natural editorial angle — not artistically posed, not exaggerated. No visible individuals; the disarray itself is the subject. Colour temperature 4800-5200K (slightly warm institutional light). No heavy vignette.
+
+Path: /assets/images/products/matrimonyroll/matrimonyroll-registry.jpg
+Dimensions: 800 × 600 px minimum, 4:3 landscape
+Placement: MatrimonyRoll product page — Problem section, left column of a two-column split layout. Rounded corners and a subtle box shadow applied via CSS.
+
+---
+
+## [products/matrimonyroll/matrimonyroll-ceremony.jpg]
+Page Name: /products/matrimonyroll/
+Prompt: A Nigerian marriage officer at a sunlit formal ceremony venue — outdoor or in a bright hall. The officer is a professional-looking Nigerian man or woman in their 40s wearing a formal blazer with an official name badge or government insignia. They are standing at a small signing table, using a modern Android tablet or iPad to complete digital records while the couple prepares to sign the physical register beside them. The scene shows the moment where traditional ceremony process meets digital governance: paper register on the left side of the table, tablet in the officer's hands. Natural warm sunlight from the right side. Family or witnesses stand respectfully in the background, slightly blurred. Shot at a natural editorial angle — real people, real ceremony environment. No heavy colour grade. Colour temperature 5800K.
+
+Path: /assets/images/products/matrimonyroll/matrimonyroll-ceremony.jpg
+Dimensions: 600 × 750 px minimum, 4:5 portrait
+Placement: MatrimonyRoll product page — How It Works section, right column image alongside the five-step process list. Taller than wide. Rounded corners applied via CSS.
+
+---
+
+## [products/matrimonyroll/matrimonyroll-embassy.jpg]
+Page Name: /products/matrimonyroll/
+Prompt: A professional scene at a visa or consular services desk. A Nigerian or African applicant sits across from a formally dressed visa or consular officer. The officer is looking at a laptop screen that shows a government certificate verification portal — a clean browser interface with form fields and a certificate reference number. Physical marriage certificates or passport documents are on the desk. The setting is a modern government service or embassy reception area: neutral decor, official signage or flags visible in the background, controlled overhead lighting. Both individuals look focused and professional — no dramatic expressions. Shot from a natural three-quarter angle at desk height, showing both the screen content and the people. Colour temperature 5500-6000K. No heavy vignette or colour grade.
+
+Path: /assets/images/products/matrimonyroll/matrimonyroll-embassy.jpg
+Dimensions: 800 × 600 px minimum, 4:3 landscape
+Placement: MatrimonyRoll product page — Cross-Border Verification section, right column of a two-column split layout. Rounded corners and a subtle box shadow applied via CSS.
+
+---
+
+## [products/matrimonyroll/matrimonyroll-closing.jpg]
+Page Name: /products/matrimonyroll/
+Prompt: A Nigerian couple receiving a freshly issued marriage certificate from a smiling registry official across a formal counter or desk in a bright, modern government service office. The couple — a man and woman in smart attire — look at the official document with quiet satisfaction rather than exaggerated celebration. The official is a Nigerian professional in their 40s or 50s wearing a formal blazer, handing over the certificate with a professional courtesy gesture. The office is modern and well-lit: clean desks, government branding on the wall, natural light from windows. Shot from a medium-wide angle showing all three people and enough of the environment to establish the institutional setting. Real people, genuine moment, editorial photography. Colour temperature 5800K. No heavy colour grade or vignette.
+
+Path: /assets/images/products/matrimonyroll/matrimonyroll-closing.jpg
+Dimensions: 1920 × 800 px minimum, 12:5 landscape
+Placement: MatrimonyRoll product page — Closing CTA section background image. A wine/crimson-to-forest gradient overlay applied at approximately 85% opacity; the image provides texture and human context, visible through the overlay at a low opacity level.
