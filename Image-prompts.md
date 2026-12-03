@@ -2078,3 +2078,11 @@ Prompt: Aerial or wide shot of a large university convocation ground. Rows of se
 Path: /assets/images/products/ecertman/ecertman-graduation.jpg
 Dimensions: 1920 x 900 px minimum, 32:15
 Placement: Closing CTA section background image. Overlay at 80% opacity applied via CSS.
+
+## products/ecertman/ecertman-proxy.jpg
+Page Name: /products/ecertman/
+Prompt: A male collection centre officer in smart institutional attire sits behind a service counter, examining identity documents handed to him by a female candidate or proxy collector who stands on the other side. The officer's expression is attentive and professional. The counter has a small verification stamp, printed forms, and a computer monitor visible. Nigerian institutional setting, clean and organised service environment. Natural overhead lighting, no dramatic shadows. Shot from a slight side angle showing both parties and the counter between them. Colour temperature 5500-6000K. No cinematic treatment.
+
+Path: /assets/images/products/ecertman/ecertman-proxy.jpg
+Dimensions: 800 x 600 px minimum, 4:3
+Placement: Proxy Collection section, left column of two-column split layout. Rounded corners applied via CSS.

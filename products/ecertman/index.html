@@ -1095,6 +1095,21 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
 .closing-cta .section-label{justify-content:center;color:var(--mint);}
 .closing-cta .section-label::before{background:var(--mint);}
 
+/* PROXY COLLECTION */
+.proxy-steps{display:flex;flex-direction:column;gap:1.25rem;margin-top:1.5rem;}
+.proxy-step{display:flex;gap:1rem;align-items:flex-start;font-size:.875rem;color:var(--txt-2);line-height:1.75;}
+.proxy-num{flex-shrink:0;width:28px;height:28px;border-radius:50%;background:var(--cr);color:var(--white);display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:700;line-height:1;margin-top:.1rem;}
+.proxy-step strong{color:var(--txt);}
+
+/* SCHEDULER */
+.scheduler-section{padding:5rem 0;background:var(--teal-pale);}
+.scheduler-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;margin-top:3rem;}
+.scheduler-card{background:var(--white);border:1px solid var(--border);border-radius:16px;padding:2rem;transition:box-shadow .3s,transform .3s,border-color .3s;}
+.scheduler-card:hover{box-shadow:var(--sh-lg);transform:translateY(-4px);border-color:var(--teal-glow);}
+.scheduler-icon{width:52px;height:52px;border-radius:14px;background:rgba(0,90,60,.08);display:flex;align-items:center;justify-content:center;margin-bottom:1.25rem;}
+.scheduler-card h3{font-size:1rem;font-weight:700;color:var(--txt);margin-bottom:.5rem;}
+.scheduler-card p{font-size:.875rem;color:var(--txt-2);line-height:1.75;}
+
 /* ECERTMAN RESPONSIVE */
 @media(max-width:1024px){
   .split-grid,.security-grid{grid-template-columns:1fr;gap:3rem;}
@@ -1108,7 +1123,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
   .who-grid{grid-template-columns:1fr;}
 }
 @media(max-width:640px){
-  .audience-grid,.features-grid,.outcomes-grid{grid-template-columns:1fr;}
+  .audience-grid,.features-grid,.outcomes-grid,.scheduler-grid{grid-template-columns:1fr;}
   .product-hero{min-height:auto;}
   .product-hero-content{padding:4rem 1.25rem;}
   .hero-stats-row{gap:1.25rem;}
@@ -1734,6 +1749,101 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
             <h3>Audit Trail &amp; Fraud Detection</h3>
             <p>Every action is logged with user, timestamp, and IP address. Anomaly detection flags unusual request patterns for review before certificates are produced or despatched, maintaining the integrity of every credential your institution issues.</p>
           </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" stroke="var(--cr)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/><path d="M6 15h4M14 15h4"/></svg>
+            </div>
+            <h3>Payment Integration</h3>
+            <p>Online card payments via Visa, Mastercard, and Verve, alongside a configurable offline or branch payment workflow for institutions that require it. Every payment is linked to its candidate, examination record, and certificate request, with full reconciliation tracking for finance teams.</p>
+          </article>
+          <article class="feature-card reveal" style="transition-delay:.08s;">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" stroke="var(--cr)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+            </div>
+            <h3>SMS &amp; Email Notifications</h3>
+            <p>Automated notifications reach candidates at every stage — request confirmation, payment confirmation, certificate readiness, collection reminders, and delivery status updates. Administrators receive operational alerts for suspicious activity, failed processes, and system health events.</p>
+          </article>
+          <article class="feature-card reveal" style="transition-delay:.16s;">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" stroke="var(--cr)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/><path d="M4.93 4.93l14.14 14.14" stroke-width="1.4"/></svg>
+            </div>
+            <h3>Request Status Tracking</h3>
+            <p>Candidates follow their certificate request through every stage — from Request Initiated through Payment Confirmed, Processing, Certificate Allocated, Ready for Collection, Dispatched, and Delivered — without calling or visiting the institution. Exact statuses and terminology are configured to each institution's workflow.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PROXY COLLECTION ──────────────────────────────────────────── -->
+    <section class="split-section bg-alt" aria-labelledby="proxy-heading">
+      <div class="wrap">
+        <div class="split-grid">
+          <div class="split-image reveal">
+            <img src="../../assets/images/products/ecertman/ecertman-proxy.jpg" alt="Collection centre officer verifying a candidate's identity documents before releasing a certificate" width="800" height="600" loading="lazy">
+          </div>
+          <div class="split-content">
+            <div class="section-label reveal">Proxy Collection</div>
+            <h2 id="proxy-heading" class="section-title reveal" style="transition-delay:.08s;">A complete chain of custody for every certificate, whoever collects it.</h2>
+            <p class="reveal" style="transition-delay:.16s;">Proxy collection is where certificate administration is most vulnerable. When someone other than the original candidate collects a certificate, the institution needs a defensible record of exactly who authorized it, who presented what documentation, and which officer confirmed and released it.</p>
+            <p class="reveal" style="transition-delay:.22s;">eCertMan's proxy collection workflow governs every step of the handover process. A certificate cannot be marked as collected without every required verification step being successfully completed and recorded in the system.</p>
+            <div class="proxy-steps reveal" style="transition-delay:.28s;">
+              <div class="proxy-step">
+                <div class="proxy-num">1</div>
+                <div><strong>Candidate authorises proxy collection</strong> within the platform, naming the authorized collector.</div>
+              </div>
+              <div class="proxy-step">
+                <div class="proxy-num">2</div>
+                <div><strong>Proxy presents identity documentation</strong> at the collection centre. The officer captures and verifies the documentation against the authorization record.</div>
+              </div>
+              <div class="proxy-step">
+                <div class="proxy-num">3</div>
+                <div><strong>Photograph or biometric capture</strong> is recorded at the point of collection where the institution requires it, creating a permanent link between the collector and the transaction.</div>
+              </div>
+              <div class="proxy-step">
+                <div class="proxy-num">4</div>
+                <div><strong>Officer confirms and releases</strong> the certificate. The collection timestamp, officer identity, and verification outcome are written to the audit trail. The certificate status updates to Collected.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SCHEDULER ────────────────────────────────────────────────── -->
+    <section class="scheduler-section" aria-labelledby="scheduler-heading">
+      <div class="wrap">
+        <div class="section-label reveal">Automated Processing</div>
+        <h2 id="scheduler-heading" class="section-title reveal" style="transition-delay:.08s;">The platform works while your records office does not have to.</h2>
+        <p class="section-lead reveal" style="transition-delay:.16s;">eCertMan's scheduling engine runs automated jobs at defined intervals, removing the operational workload of chasing candidates, sending reminders, and managing routine housekeeping from your administrative team.</p>
+        <div class="scheduler-grid">
+          <div class="scheduler-card reveal">
+            <div class="scheduler-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true" stroke="var(--teal)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></svg>
+            </div>
+            <h3>Certificate Availability Notification</h3>
+            <p>When a certificate becomes available for request or collection, candidates are automatically notified by SMS and email without any manual intervention from your records office.</p>
+          </div>
+          <div class="scheduler-card reveal" style="transition-delay:.08s;">
+            <div class="scheduler-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true" stroke="var(--teal)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4" stroke="var(--teal)"/></svg>
+            </div>
+            <h3>Abandoned Request Reminder</h3>
+            <p>Candidates who begin a certificate request but do not complete it receive automated reminders at configured intervals. This reduces abandoned transactions and the support queries that follow from them.</p>
+          </div>
+          <div class="scheduler-card reveal" style="transition-delay:.16s;">
+            <div class="scheduler-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true" stroke="var(--teal)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg>
+            </div>
+            <h3>Collection Reminder</h3>
+            <p>Certificates that have been allocated and made ready but not collected after a defined period trigger automatic reminders to the candidate, reducing uncollected certificate backlogs at your centres.</p>
+          </div>
+          <div class="scheduler-card reveal" style="transition-delay:.24s;">
+            <div class="scheduler-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true" stroke="var(--teal)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <h3>System Maintenance</h3>
+            <p>Automated housekeeping runs on a defined schedule to clean up test records, temporary entries, and abandoned data according to the institution's approved retention policies, keeping the platform clean without manual effort.</p>
+          </div>
         </div>
       </div>
     </section>
