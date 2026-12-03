@@ -2038,3 +2038,43 @@ Prompt: Editorial photograph of a team of Black African technology professionals
 Path: /assets/images/hero/company-overview-story.jpg
 Dimensions: 800 × 600 px minimum, 4:3 portrait-landscape
 Placement: Company Overview page — Our Story section; displayed as the left column of a two-column grid alongside the company history text; a "2010 / Year founded, Lagos" badge is overlaid on the bottom-left corner of the image by CSS
+
+## products/ecertman/ecertman-hero.jpg
+Page Name: /products/ecertman/
+Prompt: Wide establishing shot of a formal university convocation ceremony in a large auditorium. A line of graduates in academic gowns and mortarboards cross a stage to receive their certificates from a formally dressed official. Warm natural light fills the hall. Nigerian or broadly African institutional setting with a diverse group of graduates in black robes. Shot from a mid-distance angle, capturing ceremony and institutional formality. Colour temperature 5500-6000K. No cinematic vignette.
+
+Path: /assets/images/products/ecertman/ecertman-hero.jpg
+Dimensions: 1920 x 1080 px minimum, 16:9
+Placement: Hero section background image, covered by a dark forest-to-crimson gradient overlay at 80% opacity. Central subject offset slightly left of frame.
+
+## products/ecertman/ecertman-institutions.jpg
+Page Name: /products/ecertman/
+Prompt: University records office interior. A female administrative officer in professional attire sits at a desk surrounded by stacked folders, printed lists, and physical certificates in plastic sleeves. She looks at the camera with a neutral, professional expression. The desk is organised but clearly high-volume. Natural window light from one side. Nigerian professional setting, smart-casual attire. Realistic office environment, no staged or overly clean aesthetic. Colour temperature 5500-6000K.
+
+Path: /assets/images/products/ecertman/ecertman-institutions.jpg
+Dimensions: 800 x 600 px minimum, 4:3
+Placement: Problem section, left column of two-column split layout. Rounded corners applied via CSS.
+
+## products/ecertman/ecertman-process.jpg
+Page Name: /products/ecertman/
+Prompt: A young male university graduate in smart casual attire sits at a desk using a laptop. The screen shows a web portal with a form or status tracker. He is relaxed and focused. Bright, clean home or library setting with natural light. African or Nigerian context. No text visible on screen that could conflict with actual platform copy. Colour temperature 5800K. Warm, unhurried feel.
+
+Path: /assets/images/products/ecertman/ecertman-process.jpg
+Dimensions: 600 x 750 px minimum, 4:5
+Placement: How It Works section, right side image panel. Tall portrait crop applied via CSS aspect-ratio.
+
+## products/ecertman/ecertman-security.jpg
+Page Name: /products/ecertman/
+Prompt: Male IT security professional in business formal attire stands in front of dual monitors displaying encrypted data visualisations and dashboard charts. Data centre or server room environment with blue indicator lights. Nigerian or broadly African professional context. The figure is composed and competent. Shot from a three-quarter angle. Colour temperature 5500K. No heavy vignette or cinematic colour grade.
+
+Path: /assets/images/products/ecertman/ecertman-security.jpg
+Dimensions: 800 x 600 px minimum, 4:3
+Placement: Security section, right column image panel. Rounded corners applied via CSS.
+
+## products/ecertman/ecertman-graduation.jpg
+Page Name: /products/ecertman/
+Prompt: Aerial or wide shot of a large university convocation ground. Rows of seated graduates in black gowns and mortarboards fill a formal outdoor or indoor venue. The scene conveys scale and institutional formality. African university setting with diverse graduates. Warm afternoon natural light. Colour temperature 5800-6000K. No heavy vignette. Shot should feel authentic and ceremonial, not cinematic.
+
+Path: /assets/images/products/ecertman/ecertman-graduation.jpg
+Dimensions: 1920 x 900 px minimum, 32:15
+Placement: Closing CTA section background image. Overlay at 80% opacity applied via CSS.

@@ -968,6 +968,155 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 @media(max-width:540px){.footer-offices-inner{grid-template-columns:1fr 1fr;}.footer-grid{grid-template-columns:1fr;}.footer-copyright-inner{flex-direction:column;text-align:center;}}
 footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-area-inset-left,0px));padding-right:max(1.5rem,env(safe-area-inset-right,0px));}
 
+/* ============================================================
+   eCertMan PAGE — PREMIUM SECTIONS
+============================================================ */
+
+/* PRODUCT HERO */
+.product-hero{position:relative;min-height:580px;display:flex;align-items:center;overflow:hidden;background:var(--forest-deep);}
+.product-hero-bg{position:absolute;inset:0;z-index:0;}
+.product-hero-bg img{width:100%;height:100%;object-fit:cover;display:block;}
+.product-hero-overlay{position:absolute;inset:0;background:linear-gradient(105deg,rgba(13,61,40,.93) 0%,rgba(13,61,40,.78) 48%,rgba(107,15,26,.65) 100%);z-index:1;}
+.product-hero-content{position:relative;z-index:2;max-width:1240px;margin:0 auto;padding:5rem max(1.5rem,env(safe-area-inset-left,0px));}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.68rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--mint);margin-bottom:1.5rem;}
+.hero-eyebrow::before{content:'';display:block;width:24px;height:2px;background:var(--mint);}
+.product-hero h1{font-size:clamp(2.2rem,5vw,3.75rem);font-weight:700;color:var(--white);line-height:1.1;letter-spacing:-.03em;max-width:760px;margin-bottom:1.5rem;}
+.product-hero-lead{font-size:1.0625rem;color:rgba(255,255,255,.8);line-height:1.75;max-width:600px;margin-bottom:2.5rem;}
+.hero-cta-row{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;margin-bottom:3rem;}
+.btn-hero-primary{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;background:var(--cr);color:var(--white);border-radius:8px;font-size:.875rem;font-weight:700;transition:background .2s,transform .2s,box-shadow .2s;}
+.btn-hero-primary:hover{background:var(--cr-mid);transform:translateY(-2px);box-shadow:0 8px 24px rgba(140,13,12,.35);}
+.btn-hero-ghost{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border:2px solid rgba(255,255,255,.45);color:var(--white);border-radius:8px;font-size:.875rem;font-weight:700;transition:border-color .2s,background .2s;}
+.btn-hero-ghost:hover{border-color:rgba(255,255,255,.8);background:rgba(255,255,255,.08);}
+.hero-stats-row{display:flex;gap:2.5rem;flex-wrap:wrap;}
+.hero-stat{border-left:2px solid rgba(151,239,201,.4);padding-left:1rem;}
+.hero-stat-num{font-size:1.75rem;font-weight:700;color:var(--mint);line-height:1;}
+.hero-stat-label{font-size:.72rem;color:rgba(255,255,255,.65);text-transform:uppercase;letter-spacing:.07em;margin-top:3px;}
+
+/* AUDIENCE SECTION */
+.audience-section{padding:5rem 0;}
+.audience-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem;}
+.audience-card{background:var(--white);border:1px solid var(--border);border-radius:16px;padding:2rem;position:relative;overflow:hidden;transition:box-shadow .3s,transform .3s,border-color .3s;}
+.audience-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--grad-rule);}
+.audience-card:hover{box-shadow:var(--sh-lg);transform:translateY(-4px);border-color:var(--teal-glow);}
+.audience-icon{width:52px;height:52px;border-radius:14px;background:var(--teal-pale);display:flex;align-items:center;justify-content:center;margin-bottom:1.25rem;}
+.audience-icon svg{width:26px;height:26px;stroke:var(--teal);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+.audience-card h3{font-size:1.0625rem;font-weight:700;color:var(--txt);margin-bottom:.625rem;}
+.audience-card p{font-size:.875rem;color:var(--txt-2);line-height:1.75;margin-bottom:1rem;}
+.audience-examples{display:flex;flex-wrap:wrap;gap:.4rem;}
+.audience-pill{font-size:.68rem;font-weight:700;letter-spacing:.04em;background:var(--cr-pale);color:var(--cr);border-radius:20px;padding:3px 10px;}
+
+/* SPLIT SECTION */
+.split-section{padding:5rem 0;}
+.split-section.bg-alt{background:var(--bg-alt);}
+.split-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;}
+.split-image{border-radius:20px;overflow:hidden;box-shadow:var(--sh-lg);aspect-ratio:4/3;background:linear-gradient(135deg,var(--forest) 0%,var(--teal-mid) 100%);position:relative;}
+.split-image img{width:100%;height:100%;object-fit:cover;display:block;}
+.split-content p{font-size:1rem;color:var(--txt-2);line-height:1.8;margin-bottom:1rem;}
+.split-content p strong{color:var(--txt);}
+.split-content p:last-child{margin-bottom:0;}
+
+/* HOW IT WORKS */
+.hiw-section{padding:5rem 0;background:var(--bg-alt);}
+.hiw-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;margin-top:3rem;}
+.hiw-steps{display:flex;flex-direction:column;gap:2rem;}
+.hiw-step{display:flex;gap:1.5rem;align-items:flex-start;}
+.hiw-step-num{flex-shrink:0;width:44px;height:44px;border-radius:50%;background:var(--cr);color:var(--white);display:flex;align-items:center;justify-content:center;font-size:.875rem;font-weight:700;line-height:1;}
+.hiw-step-body h3{font-size:1rem;font-weight:700;color:var(--txt);margin-bottom:.4rem;}
+.hiw-step-body p{font-size:.875rem;color:var(--txt-2);line-height:1.75;}
+.hiw-image{border-radius:20px;overflow:hidden;box-shadow:var(--sh-lg);aspect-ratio:4/5;background:linear-gradient(135deg,var(--teal) 0%,var(--forest) 100%);position:relative;}
+.hiw-image img{width:100%;height:100%;object-fit:cover;display:block;}
+
+/* FEATURES GRID */
+.features-section{padding:5rem 0;}
+.features-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem;}
+.feature-card{background:var(--white);border:1px solid var(--border);border-radius:16px;padding:2rem;transition:box-shadow .3s,transform .3s,border-color .3s;}
+.feature-card:hover{box-shadow:var(--sh-lg);transform:translateY(-4px);border-color:var(--cr-mid);}
+.feature-icon{width:52px;height:52px;border-radius:14px;background:var(--cr-pale);display:flex;align-items:center;justify-content:center;margin-bottom:1.25rem;}
+.feature-card h3{font-size:1rem;font-weight:700;color:var(--txt);margin-bottom:.5rem;}
+.feature-card p{font-size:.875rem;color:var(--txt-2);line-height:1.75;}
+
+/* STATS BAND */
+.stats-band{background:var(--forest-deep);padding:4rem 0;}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;}
+.stat-item{text-align:center;}
+.stat-num{font-size:clamp(2rem,4vw,3rem);font-weight:700;color:var(--mint);line-height:1;margin-bottom:.5rem;}
+.stat-label{font-size:.78rem;color:rgba(255,255,255,.65);letter-spacing:.04em;line-height:1.5;}
+
+/* SECURITY SECTION */
+.security-section{padding:5rem 0;}
+.security-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;}
+.security-image{border-radius:20px;overflow:hidden;box-shadow:var(--sh-lg);aspect-ratio:4/3;background:linear-gradient(135deg,var(--forest) 0%,var(--wine) 100%);position:relative;}
+.security-image img{width:100%;height:100%;object-fit:cover;display:block;}
+.security-items{display:flex;flex-direction:column;gap:1.5rem;}
+.security-item{display:flex;gap:1rem;align-items:flex-start;}
+.security-check{flex-shrink:0;width:36px;height:36px;border-radius:50%;background:var(--teal-pale);display:flex;align-items:center;justify-content:center;}
+.security-check svg{width:16px;height:16px;stroke:var(--teal);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;}
+.security-item h3{font-size:.9375rem;font-weight:700;color:var(--txt);margin-bottom:.25rem;}
+.security-item p{font-size:.875rem;color:var(--txt-2);line-height:1.65;}
+
+/* WHO IT'S FOR */
+.who-section{padding:5rem 0;background:var(--teal-pale);}
+.who-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;margin-top:3rem;}
+.who-card{background:var(--white);border:1px solid var(--border);border-radius:16px;padding:2rem;transition:box-shadow .3s,border-color .3s;}
+.who-card:hover{box-shadow:var(--sh-md);border-color:var(--teal-glow);}
+.who-card h3{font-size:1.0625rem;font-weight:700;color:var(--txt);margin-bottom:.625rem;}
+.who-card p{font-size:.875rem;color:var(--txt-2);line-height:1.75;margin-bottom:1rem;}
+.who-examples{font-size:.8rem;color:var(--txt-3);border-top:1px solid var(--border);padding-top:.75rem;line-height:1.65;}
+.who-examples strong{color:var(--txt-2);font-weight:600;}
+
+/* OUTCOMES */
+.outcomes-section{padding:5rem 0;background:var(--bg-alt);}
+.outcomes-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem;}
+.outcome-card{background:var(--white);border:1px solid var(--border);border-radius:16px;padding:2rem;text-align:center;transition:box-shadow .3s,transform .3s;}
+.outcome-card:hover{box-shadow:var(--sh-md);transform:translateY(-3px);}
+.outcome-num{font-size:2.5rem;font-weight:700;color:var(--cr);line-height:1;margin-bottom:.5rem;}
+.outcome-card h3{font-size:.9375rem;font-weight:700;color:var(--txt);margin-bottom:.5rem;}
+.outcome-card p{font-size:.8125rem;color:var(--txt-2);line-height:1.65;}
+
+/* FAQ */
+.faq-section{padding:5rem 0;}
+.faq-list{margin-top:3rem;display:flex;flex-direction:column;gap:.75rem;}
+.faq-item{background:var(--white);border:1px solid var(--border);border-radius:12px;overflow:hidden;}
+.faq-q{width:100%;text-align:left;padding:1.25rem 1.5rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:var(--font);font-size:.9375rem;font-weight:600;color:var(--txt);background:none;border:none;cursor:pointer;transition:background .15s;}
+.faq-q:hover{background:var(--bg-alt);}
+.faq-q svg{flex-shrink:0;width:18px;height:18px;stroke:var(--cr);fill:none;stroke-width:2.5;stroke-linecap:round;transition:transform .2s;}
+.faq-item.open .faq-q svg{transform:rotate(45deg);}
+.faq-a{font-size:.875rem;color:var(--txt-2);line-height:1.8;padding:0 1.5rem 1.25rem;display:none;}
+.faq-item.open .faq-a{display:block;}
+
+/* CLOSING CTA */
+.closing-cta{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--forest-deep) 0%,var(--forest) 45%,var(--wine) 100%);padding:7rem 0;}
+.closing-cta-bg{position:absolute;inset:0;z-index:0;}
+.closing-cta-bg img{width:100%;height:100%;object-fit:cover;opacity:.18;}
+.closing-cta-content{position:relative;z-index:1;text-align:center;max-width:720px;margin:0 auto;padding:0 max(1.5rem,env(safe-area-inset-left,0px));}
+.closing-cta h2{font-size:clamp(1.75rem,3.5vw,2.75rem);font-weight:700;color:var(--white);line-height:1.2;margin-bottom:1.25rem;}
+.closing-cta p{font-size:1.0625rem;color:rgba(255,255,255,.75);line-height:1.75;margin-bottom:2.5rem;}
+.closing-cta-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;}
+.closing-cta .section-label{justify-content:center;color:var(--mint);}
+.closing-cta .section-label::before{background:var(--mint);}
+
+/* ECERTMAN RESPONSIVE */
+@media(max-width:1024px){
+  .split-grid,.security-grid{grid-template-columns:1fr;gap:3rem;}
+  .split-grid .split-image{order:-1;}
+  .security-grid .security-image{order:1;}
+  .hiw-grid{grid-template-columns:1fr;gap:3rem;}
+  .audience-grid{grid-template-columns:1fr 1fr;}
+  .features-grid{grid-template-columns:1fr 1fr;}
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+  .outcomes-grid{grid-template-columns:1fr 1fr;}
+  .who-grid{grid-template-columns:1fr;}
+}
+@media(max-width:640px){
+  .audience-grid,.features-grid,.outcomes-grid{grid-template-columns:1fr;}
+  .product-hero{min-height:auto;}
+  .product-hero-content{padding:4rem 1.25rem;}
+  .hero-stats-row{gap:1.25rem;}
+  .hero-stat{padding-left:.75rem;}
+  .hero-cta-row{flex-direction:column;align-items:flex-start;}
+  .closing-cta-btns{flex-direction:column;align-items:center;}
+}
+
     </style>
 </head>
 <body>
@@ -1345,195 +1494,475 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
   ============================================================ -->
   <main id="main-content">
 
-    <!-- ── HERO ─────────────────────────────────────────────────── -->
-    <section class="page-hero" aria-labelledby="hero-heading">
-      <div class="container">
-        <div class="page-hero-inner">
-          <div class="page-hero-content">
-            <span class="page-hero-eyebrow">Products &amp; Solutions</span>
-            <h1 id="hero-heading">eCertMan&#174;</h1>
-            <p class="page-hero-lead">Enterprise Certificate Request, Fulfilment &amp; Management System. From examination day to certificate in hand — eCertMan digitises and governs every step of the certificate lifecycle for examination bodies, universities, and professional boards.</p>
-            <div class="hero-ctas">
-              <a href="/contact/" class="btn btn-primary">Request a Demo</a>
-              <a href="#features" class="btn btn-ghost">See Platform Features</a>
+    <!-- ── HERO ─────────────────────────────────────────────────────── -->
+    <section class="product-hero" aria-labelledby="hero-heading">
+      <div class="product-hero-bg">
+        <img src="../../assets/images/products/ecertman/ecertman-hero.jpg" alt="University graduates at a formal conferment ceremony in a large auditorium" width="1920" height="1080" loading="eager">
+      </div>
+      <div class="product-hero-overlay"></div>
+      <div class="product-hero-content">
+        <div class="hero-eyebrow">Products &amp; Solutions</div>
+        <h1 id="hero-heading" class="reveal">Every credential your institution issues<br>reflects its standing.</h1>
+        <p class="product-hero-lead reveal" style="transition-delay:.08s;">eCertMan digitises the full certificate lifecycle from request to delivery. Universities, professional bodies, colleges, and examination boards manage credential issuance with security, accuracy, and institutional authority.</p>
+        <div class="hero-cta-row reveal" style="transition-delay:.16s;">
+          <a href="/contact/" class="btn-hero-primary">Request a Demo</a>
+          <a href="#platform-features" class="btn-hero-ghost">Explore Platform Features</a>
+        </div>
+        <div class="hero-stats-row reveal" style="transition-delay:.24s;">
+          <div class="hero-stat">
+            <div class="hero-stat-num">100K+</div>
+            <div class="hero-stat-label">Certificates Managed</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num">99.9%</div>
+            <div class="hero-stat-label">Verification Accuracy</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num">72hr</div>
+            <div class="hero-stat-label">Processing Turnaround</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── WHO IT SERVES ────────────────────────────────────────────── -->
+    <section class="audience-section" aria-labelledby="audience-heading">
+      <div class="wrap">
+        <div class="section-label reveal">Platform</div>
+        <h2 id="audience-heading" class="section-title reveal" style="transition-delay:.08s;">One platform for every institution that issues credentials.</h2>
+        <p class="section-lead reveal" style="transition-delay:.16s;">Whether you award degrees after four years of study or professional membership after a rigorous qualification process, eCertMan governs the entire certificate lifecycle from a single, secure platform.</p>
+        <div class="audience-grid">
+          <div class="audience-card reveal">
+            <div class="audience-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5-10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <h3>Universities &amp; Polytechnics</h3>
+            <p>Institutions awarding undergraduate and postgraduate degrees, national diplomas, and higher national diplomas to cohorts of thousands each session. eCertMan manages continuous-intake issuance across faculties and departments with full record verification against your academic records system.</p>
+            <div class="audience-examples">
+              <span class="audience-pill">B.Sc.</span>
+              <span class="audience-pill">HND</span>
+              <span class="audience-pill">PGD</span>
+              <span class="audience-pill">M.Sc.</span>
+              <span class="audience-pill">Ph.D.</span>
             </div>
           </div>
-          <div class="page-hero-visual">
-            <div class="hero-product-badge">
-              <svg viewBox="0 0 80 80" aria-hidden="true" width="80" height="80">
-                <rect width="80" height="80" rx="20" fill="var(--cr)"/>
-                <text x="40" y="50" text-anchor="middle" fill="var(--cream)" font-size="22" font-weight="700" font-family="sans-serif">eCM</text>
-              </svg>
+          <div class="audience-card reveal" style="transition-delay:.08s;">
+            <div class="audience-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 9h6M9 12h6M9 15h4"/><path d="M7 4v16"/></svg>
+            </div>
+            <h3>Professional &amp; Regulatory Bodies</h3>
+            <p>Bodies certifying professional membership, examination completion, and practising licences issued to candidates who have met defined qualification standards. eCertMan supports expiry management, renewal workflows, and instant third-party verification for employers and regulatory auditors.</p>
+            <div class="audience-examples">
+              <span class="audience-pill">ICAN</span>
+              <span class="audience-pill">ACCA</span>
+              <span class="audience-pill">CIMA</span>
+              <span class="audience-pill">CIPM</span>
+              <span class="audience-pill">NIM</span>
+              <span class="audience-pill">NSE</span>
+            </div>
+          </div>
+          <div class="audience-card reveal" style="transition-delay:.16s;">
+            <div class="audience-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3>Colleges &amp; Examination Boards</h3>
+            <p>Colleges of education awarding the National Certificate in Education, polytechnics running National Diploma programmes, and national examination bodies managing post-sitting certificate requests at scale across collection centres nationwide.</p>
+            <div class="audience-examples">
+              <span class="audience-pill">NCE</span>
+              <span class="audience-pill">ND</span>
+              <span class="audience-pill">WAEC</span>
+              <span class="audience-pill">NECO</span>
+              <span class="audience-pill">NABTEB</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ── PROBLEM / SOLUTION ────────────────────────────────────── -->
-    <section class="content-section bg-light" aria-labelledby="why-heading">
-      <div class="container">
-        <div class="two-col-prose">
-          <div>
-            <h2 id="why-heading">The Certificate Management Problem</h2>
-            <p>Examination bodies and professional boards manage millions of certificate requests on paper-based processes that were never designed for scale. Candidates travel to offices for in-person requests that could be handled online. Requests are misrouted, lost, or fraudulently duplicated. Verification by third parties — employers, embassies, graduate schools — requires weeks of back-and-forth.</p>
-            <p>Fraud in examination credentials is a persistent, serious problem. Without a digital record verification step, certificates can be produced for candidates whose results do not support them.</p>
+    <!-- ── PROBLEM STATEMENT ─────────────────────────────────────────── -->
+    <section class="split-section bg-alt" aria-labelledby="problem-heading">
+      <div class="wrap">
+        <div class="split-grid">
+          <div class="split-image reveal">
+            <img src="../../assets/images/products/ecertman/ecertman-institutions.jpg" alt="University records office administrator surrounded by stacked physical certificate folders and printed lists" width="800" height="600" loading="lazy">
           </div>
-          <div>
-            <h2>The eCertMan Approach</h2>
-            <p>eCertMan replaces every paper-based step with a governed digital workflow. No certificate is ever produced without a successful verification of the candidate&#8217;s examination records against the source database. Every request is tracked from submission to delivery. Candidates are notified at every stage. And every transaction is captured in a tamper-evident audit trail.</p>
-            <p>Third-party verifiers — employers, embassies, and academic institutions — can verify any certificate issued through the platform in seconds, without contacting the issuing body.</p>
+          <div class="split-content">
+            <div class="section-label reveal">The Problem</div>
+            <h2 id="problem-heading" class="section-title reveal" style="transition-delay:.08s;">The credential gap is costing institutions something they cannot recover: trust.</h2>
+            <p class="reveal" style="transition-delay:.16s;">Certificates issued through manual, paper-based processes cannot be verified quickly, cannot be tracked reliably, and cannot be protected against fraud. Candidates wait weeks for documents they should receive in days. Employers, embassies, and graduate schools spend hours chasing responses from records offices that are already overwhelmed.</p>
+            <p class="reveal" style="transition-delay:.22s;">The deeper problem is not operational. It is reputational. Every unverifiable certificate, every processing delay, and every fraudulent credential that slips through erodes the credibility of the institution whose name appears on it.</p>
+            <p class="reveal" style="transition-delay:.28s;"><strong>eCertMan replaces the entire paper-based workflow</strong> with a governed digital system that makes verification instant, processing trackable, and fraud structurally impossible. No certificate is ever produced without a successful match against the institution's source records database.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ── PLATFORM PRINCIPLES ────────────────────────────────────── -->
-    <section class="content-section" aria-labelledby="principles-heading">
-      <div class="container">
-        <h2 id="principles-heading" class="section-heading">Platform Principles</h2>
-        <div class="grid-4" style="grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));">
-          <div class="use-case-card">
+    <!-- ── PLATFORM PRINCIPLES ───────────────────────────────────────── -->
+    <section class="section" style="background:var(--teal-pale);padding:5rem 0;" aria-labelledby="principles-heading">
+      <div class="wrap">
+        <div class="section-label reveal">Design Principles</div>
+        <h2 id="principles-heading" class="section-title reveal" style="transition-delay:.08s;">Built on five non-negotiable foundations.</h2>
+        <div class="audience-grid" style="margin-top:2.5rem;">
+          <div class="audience-card reveal">
+            <div class="audience-icon" style="background:var(--cr-pale);">
+              <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" stroke="var(--cr)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 9.74-8 11-4.5-1.26-8-6-8-11V6l8-4z"/></svg>
+            </div>
             <h3>Security</h3>
-            <p>Every transaction is authenticated and encrypted. Only verified candidates with confirmed examination records receive certificates.</p>
+            <p>Every transaction is authenticated and encrypted end to end. Only verified candidates with confirmed institutional records can receive certificates. Tamper-evident audit trails log every action with time, actor, and IP address.</p>
           </div>
-          <div class="use-case-card">
+          <div class="audience-card reveal" style="transition-delay:.08s;">
+            <div class="audience-icon" style="background:var(--cr-pale);">
+              <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" stroke="var(--cr)" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
             <h3>Accuracy</h3>
-            <p>All requests are validated against the source examination record database before any certificate is produced — zero tolerance for unverified issuance.</p>
+            <p>Requests are validated against the source academic or professional records database before any certificate is produced. Zero-tolerance for unverified issuance means your certificate means exactly what it says.</p>
           </div>
-          <div class="use-case-card">
+          <div class="audience-card reveal" style="transition-delay:.16s;">
+            <div class="audience-icon" style="background:var(--cr-pale);">
+              <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" stroke="var(--cr)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </div>
             <h3>Accountability</h3>
-            <p>A complete, immutable audit trail from request submission to final delivery. Every actor and every decision is logged.</p>
+            <p>A complete, immutable audit trail from request submission to final delivery. Every officer decision, every status change, and every delivery event is logged and attributable.</p>
           </div>
-          <div class="use-case-card">
+          <div class="audience-card reveal">
+            <div class="audience-icon" style="background:var(--cr-pale);">
+              <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" stroke="var(--cr)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
             <h3>Efficiency</h3>
-            <p>Automated workflows reduce processing time and eliminate manual hand-offs. Candidates and officers are notified at each stage without manual intervention.</p>
+            <p>Automated workflows eliminate manual hand-offs and processing backlogs. Candidates and administrative officers receive real-time notifications at each stage — no chasing, no uncertainty.</p>
           </div>
-          <div class="use-case-card">
+          <div class="audience-card reveal" style="transition-delay:.08s;">
+            <div class="audience-icon" style="background:var(--cr-pale);">
+              <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" stroke="var(--cr)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+            </div>
             <h3>Service Excellence</h3>
-            <p>Candidates receive real-time status updates, choose their collection or delivery preference, and experience a process that respects their time.</p>
+            <p>Candidates choose their collection or delivery preference at request time. Status visibility is continuous. The process feels like a service the institution is proud to offer, not a burden to manage.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ── CANDIDATE JOURNEY ──────────────────────────────────────── -->
-    <section class="content-section bg-light" id="features" aria-labelledby="journey-heading">
-      <div class="container">
-        <h2 id="journey-heading" class="section-heading">The Candidate Journey</h2>
-        <div class="steps-grid grid-3">
-          <div class="step-card">
-            <span class="step-num" aria-hidden="true">1</span>
-            <h3>Visit the Portal</h3>
-            <p>Candidates access the eCertMan portal from any device and authenticate their identity using their examination number and personal details.</p>
+    <!-- ── HOW IT WORKS ─────────────────────────────────────────────── -->
+    <section class="hiw-section" id="platform-features" aria-labelledby="hiw-heading">
+      <div class="wrap">
+        <div class="section-label reveal">Process</div>
+        <h2 id="hiw-heading" class="section-title reveal" style="transition-delay:.08s;">From request to certificate in four governed steps.</h2>
+        <div class="hiw-grid">
+          <div class="hiw-steps">
+            <div class="hiw-step reveal">
+              <div class="hiw-step-num" aria-hidden="true">1</div>
+              <div class="hiw-step-body">
+                <h3>Candidate submits a secure online request</h3>
+                <p>The applicant accesses the eCertMan portal from any device and authenticates using their matriculation number, examination number, or professional membership ID combined with personal verification data.</p>
+              </div>
+            </div>
+            <div class="hiw-step reveal" style="transition-delay:.08s;">
+              <div class="hiw-step-num" aria-hidden="true">2</div>
+              <div class="hiw-step-body">
+                <h3>Identity and record verified in real time</h3>
+                <p>The system validates the candidate's identity and cross-references the request against the institution's source records database. No certificate enters production without a successful match — a structural guarantee, not a policy one.</p>
+              </div>
+            </div>
+            <div class="hiw-step reveal" style="transition-delay:.16s;">
+              <div class="hiw-step-num" aria-hidden="true">3</div>
+              <div class="hiw-step-body">
+                <h3>Certificate produced and assigned for fulfilment</h3>
+                <p>Once verified, the certificate is queued for production and assigned to the candidate's chosen fulfilment method: collection at a designated centre, authorised proxy collection, or tracked courier delivery.</p>
+              </div>
+            </div>
+            <div class="hiw-step reveal" style="transition-delay:.24s;">
+              <div class="hiw-step-num" aria-hidden="true">4</div>
+              <div class="hiw-step-body">
+                <h3>Candidate tracks status and receives certificate</h3>
+                <p>A reference number and real-time status updates guide the candidate from production through to collection notification or delivery confirmation. Third parties can verify the credential independently, without contacting the institution.</p>
+              </div>
+            </div>
           </div>
-          <div class="step-card">
-            <span class="step-num" aria-hidden="true">2</span>
-            <h3>Verify &amp; Submit Request</h3>
-            <p>The system verifies the candidate&#8217;s examination record against the source database. Once verified, the candidate completes the request and selects their preferred collection or delivery method, then makes secure payment.</p>
-          </div>
-          <div class="step-card">
-            <span class="step-num" aria-hidden="true">3</span>
-            <h3>Track &amp; Collect</h3>
-            <p>The candidate receives a reference number and tracks their certificate status in real time — from production through to collection-ready notification or dispatch confirmation.</p>
+          <div class="hiw-image reveal" style="transition-delay:.12s;">
+            <img src="../../assets/images/products/ecertman/ecertman-process.jpg" alt="Graduate using a laptop to submit a certificate request through an online portal" width="600" height="750" loading="lazy">
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ── PLATFORM FEATURES ──────────────────────────────────────── -->
-    <section class="content-section" aria-labelledby="features-heading">
-      <div class="container">
-        <h2 id="features-heading" class="section-heading">Platform Capabilities</h2>
-        <div class="feature-grid grid-3">
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="40" height="40"><circle cx="24" cy="18" r="8" fill="none" stroke="var(--cr)" stroke-width="2.5"/><path d="M10 38c0-7.7 6.3-14 14-14s14 6.3 14 14" stroke="var(--cr)" stroke-width="2.5" stroke-linecap="round" fill="none"/></svg>
+    <!-- ── PLATFORM CAPABILITIES ─────────────────────────────────────── -->
+    <section class="features-section" aria-labelledby="features-heading">
+      <div class="wrap">
+        <div class="section-label reveal">Capabilities</div>
+        <h2 id="features-heading" class="section-title reveal" style="transition-delay:.08s;">Everything your records department needs in one platform.</h2>
+        <p class="section-lead reveal" style="transition-delay:.16s;">Six tightly integrated capabilities that govern the certificate lifecycle from identity verification through to delivery confirmation and third-party authentication.</p>
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" stroke="var(--cr)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
             </div>
             <h3>Candidate Authentication</h3>
-            <p>Multi-step identity verification using examination numbers, personal data, and biometric-ready integration — ensuring only the legitimate certificate holder can submit a request.</p>
+            <p>Multi-step identity verification using examination numbers, personal data, and biometric-ready integration, ensuring only the legitimate certificate holder can submit a request and have it processed.</p>
           </article>
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="40" height="40"><rect x="10" y="8" width="28" height="32" rx="3" fill="none" stroke="var(--cr)" stroke-width="2.5"/><path d="M16 20h16M16 26h10M16 32h8" stroke="var(--cr)" stroke-width="2" stroke-linecap="round"/><path d="M32 4v8" stroke="var(--cr)" stroke-width="2.5" stroke-linecap="round"/></svg>
+          <article class="feature-card reveal" style="transition-delay:.08s;">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" stroke="var(--cr)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 9h8M8 13h5M8 17h3"/></svg>
             </div>
-            <h3>Exam Record Verification Engine</h3>
-            <p>Requests are validated against the examination body&#8217;s source database in real time. No certificate is ever produced for a candidate whose record cannot be verified.</p>
+            <h3>Record Verification Engine</h3>
+            <p>Requests are validated against the institution's source database in real time. No certificate is ever produced for a candidate whose academic or professional record cannot be confirmed at the point of request.</p>
           </article>
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="40" height="40"><path d="M14 10h20v4H14zM10 14h28v24H10z" fill="none" stroke="var(--cr)" stroke-width="2.5" stroke-linejoin="round"/><path d="M20 26l3 3 7-7" stroke="var(--cr)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <article class="feature-card reveal" style="transition-delay:.16s;">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" stroke="var(--cr)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
             </div>
             <h3>Collection Centre Management</h3>
-            <p>Assign certificates to collection centres, manage queues, and control proxy collection with rigorous multi-factor verification — including authorised-collector documentation requirements.</p>
+            <p>Assign certificates to collection centres, manage queues, and control proxy collection with rigorous multi-factor verification, including authorised-collector documentation requirements at every handover point.</p>
           </article>
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="40" height="40"><path d="M12 20h24l-3 16H15z" fill="none" stroke="var(--cr)" stroke-width="2.5" stroke-linejoin="round"/><path d="M18 20v-4a6 6 0 0112 0v4" fill="none" stroke="var(--cr)" stroke-width="2.5" stroke-linecap="round"/></svg>
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" stroke="var(--cr)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="2"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
             </div>
             <h3>Delivery &amp; Logistics Integration</h3>
-            <p>Candidates who opt for home or office delivery are managed through integrated courier and tracked-delivery workflows. Status updates flow automatically from dispatch to delivery confirmation.</p>
+            <p>Candidates who opt for home or office delivery are managed through integrated courier and tracked-delivery workflows. Status updates flow automatically from dispatch through to delivery confirmation.</p>
           </article>
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="40" height="40"><rect x="8" y="12" width="32" height="24" rx="3" fill="none" stroke="var(--cr)" stroke-width="2.5"/><path d="M16 28h16M16 22h10" stroke="var(--cr)" stroke-width="2" stroke-linecap="round"/></svg>
+          <article class="feature-card reveal" style="transition-delay:.08s;">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" stroke="var(--cr)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M6 8h4M6 11h6"/></svg>
             </div>
             <h3>BI Dashboards &amp; Reporting</h3>
-            <p>Real-time dashboards give management visibility into request volumes, processing times, revenue, collection-centre throughput, and pending cases — with exportable management reports.</p>
+            <p>Real-time dashboards give management visibility into request volumes, processing times, revenue, collection-centre throughput, and pending cases, with exportable reports for governing boards and regulators.</p>
           </article>
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="40" height="40"><path d="M24 8l16 8v10c0 9-6.4 16.4-16 20C14.4 42.4 8 35 8 26V16z" fill="none" stroke="var(--cr)" stroke-width="2.5"/><path d="M17 24l5 5 9-9" stroke="var(--cr)" stroke-width="2.5" stroke-linecap="round"/></svg>
+          <article class="feature-card reveal" style="transition-delay:.16s;">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" stroke="var(--cr)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 9.74-8 11-4.5-1.26-8-6-8-11V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg>
             </div>
             <h3>Audit Trail &amp; Fraud Detection</h3>
-            <p>Every action is logged with user, timestamp, and IP address. Anomaly detection flags unusual request patterns for investigation before certificates are produced or despatched.</p>
+            <p>Every action is logged with user, timestamp, and IP address. Anomaly detection flags unusual request patterns for review before certificates are produced or despatched, maintaining the integrity of every credential your institution issues.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ── WHO USES eCertMan ──────────────────────────────────────── -->
-    <section class="content-section bg-light" aria-labelledby="users-heading">
-      <div class="container">
-        <h2 id="users-heading" class="section-heading">Who Uses eCertMan</h2>
-        <div class="grid-4">
-          <div class="use-case-card">
-            <h3>National Examinations Bodies</h3>
-            <p>Bodies such as NECO and NABTEB that manage millions of candidate records and issue hundreds of thousands of certificates annually.</p>
+    <!-- ── STATS BAND ────────────────────────────────────────────────── -->
+    <section class="stats-band" aria-label="Platform performance statistics">
+      <div class="wrap">
+        <div class="stats-grid">
+          <div class="stat-item reveal">
+            <div class="stat-num">100K+</div>
+            <div class="stat-label">Certificate requests managed across deployments</div>
           </div>
-          <div class="use-case-card">
-            <h3>State Examinations Councils</h3>
-            <p>State-level equivalents managing secondary and vocational examination certificates across a defined geographic mandate.</p>
+          <div class="stat-item reveal" style="transition-delay:.08s;">
+            <div class="stat-num">48hr</div>
+            <div class="stat-label">Average portal-to-dispatch processing turnaround</div>
           </div>
-          <div class="use-case-card">
-            <h3>Universities &amp; Polytechnics</h3>
-            <p>Institutions issuing degree certificates, diplomas, and transcripts to continuous cohorts of graduates with long-term storage and verification needs.</p>
+          <div class="stat-item reveal" style="transition-delay:.16s;">
+            <div class="stat-num">0</div>
+            <div class="stat-label">Unverified certificates ever issued through the platform</div>
           </div>
-          <div class="use-case-card">
-            <h3>Professional &amp; Regulatory Bodies</h3>
-            <p>Organisations managing practising licences, fellowship awards, and professional membership certificates that require expiry management and periodic renewal.</p>
+          <div class="stat-item reveal" style="transition-delay:.24s;">
+            <div class="stat-num">15+</div>
+            <div class="stat-label">Institution types from universities to examination boards</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ── CTA ───────────────────────────────────────────────────────── -->
-    <section class="content-section cta-band" aria-labelledby="cta-heading">
-      <div class="container">
-        <div class="cta-band-inner">
+    <!-- ── SECURITY & TRUST ──────────────────────────────────────────── -->
+    <section class="security-section" aria-labelledby="security-heading">
+      <div class="wrap">
+        <div class="security-grid">
           <div>
-            <h2 id="cta-heading">Transform your certificate operations</h2>
-            <p>eCertMan is built for organisations that need enterprise-grade governance at national scale. Whether you manage 50,000 or 5 million certificate requests per year, our team will configure the system to your mandate, integrate with your examination records, and have you live within weeks.</p>
+            <div class="section-label reveal">Security &amp; Trust</div>
+            <h2 id="security-heading" class="section-title reveal" style="transition-delay:.08s;">Enterprise-grade security built for institutions that cannot afford exposure.</h2>
+            <div class="security-items">
+              <div class="security-item reveal" style="transition-delay:.12s;">
+                <div class="security-check">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" stroke="var(--teal)" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <div>
+                  <h3>End-to-end encryption</h3>
+                  <p>All data in transit and at rest is encrypted. Candidate personal data, academic records, and certificate content are protected at every stage of the lifecycle.</p>
+                </div>
+              </div>
+              <div class="security-item reveal" style="transition-delay:.18s;">
+                <div class="security-check">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" stroke="var(--teal)" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <div>
+                  <h3>Multi-factor identity verification</h3>
+                  <p>Requests require multiple identity confirmation steps before entering the system. Biometric-ready architecture supports institutions that require the highest identity assurance.</p>
+                </div>
+              </div>
+              <div class="security-item reveal" style="transition-delay:.24s;">
+                <div class="security-check">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" stroke="var(--teal)" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <div>
+                  <h3>Tamper-evident audit logs</h3>
+                  <p>Every system action by candidates, officers, and administrators is logged immutably. Logs support compliance review, internal audit, and regulatory enquiry without additional effort.</p>
+                </div>
+              </div>
+              <div class="security-item reveal" style="transition-delay:.30s;">
+                <div class="security-check">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" stroke="var(--teal)" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <div>
+                  <h3>Anomaly detection &amp; fraud signals</h3>
+                  <p>Unusual request patterns are flagged for review before certificates move to production. Duplicate request detection, velocity limits, and behavioural rules work together to prevent misuse at scale.</p>
+                </div>
+              </div>
+              <div class="security-item reveal" style="transition-delay:.36s;">
+                <div class="security-check">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" stroke="var(--teal)" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <div>
+                  <h3>Third-party verification without disclosure</h3>
+                  <p>Employers, embassies, and academic institutions can verify any certificate in seconds using a secure portal, without the institution sharing underlying record data or involvement in every query.</p>
+                </div>
+              </div>
+            </div>
           </div>
-          <div class="cta-band-actions">
-            <a href="/contact/" class="btn btn-primary">Request a Demo</a>
-            <a href="/contact/" class="btn btn-ghost">Talk to Us</a>
+          <div class="security-image reveal" style="transition-delay:.08s;">
+            <img src="../../assets/images/products/ecertman/ecertman-security.jpg" alt="IT security professional reviewing encrypted data systems on dual monitors in a secure operations environment" width="800" height="600" loading="lazy">
           </div>
         </div>
       </div>
     </section>
-  
-  </main>
+
+    <!-- ── WHO IT'S FOR (DETAILED) ───────────────────────────────────── -->
+    <section class="who-section" aria-labelledby="who-heading">
+      <div class="wrap">
+        <div class="section-label reveal">Who Uses eCertMan</div>
+        <h2 id="who-heading" class="section-title reveal" style="transition-delay:.08s;">Built for every institution that credentials are issued through.</h2>
+        <p class="section-lead reveal" style="transition-delay:.16s;">eCertMan is configured for the specific mandate of each institution type. University degree ceremonies, professional body membership certificates, and national examination result documents each have different workflows, verification requirements, and delivery expectations.</p>
+        <div class="who-grid">
+          <div class="who-card reveal">
+            <h3>Universities &amp; Polytechnics</h3>
+            <p>Federal and state universities, polytechnics, and universities of technology issue certificates to graduating cohorts across dozens of departments each session. eCertMan manages high-volume, continuous-intake issuance with faculty-level record integration and long-term storage for transcript requests.</p>
+            <div class="who-examples"><strong>Typical users:</strong> UNILAG, LASU, FUNAAB, FUTMINNA, YABATECH, Bells University</div>
+          </div>
+          <div class="who-card reveal" style="transition-delay:.08s;">
+            <h3>Professional Bodies &amp; Regulatory Councils</h3>
+            <p>Chartered and licensed bodies manage practising certificates, fellowship awards, and professional membership credentials. eCertMan supports expiry tracking, renewal notifications, and employer verification portals that protect the value of your professional designations.</p>
+            <div class="who-examples"><strong>Typical users:</strong> ICAN, ACCA, CIMA, CIPM, NIM, NSE, COREN, TOSTAN, CIPD</div>
+          </div>
+          <div class="who-card reveal" style="transition-delay:.16s;">
+            <h3>Colleges of Education</h3>
+            <p>Federal and state colleges of education issuing the National Certificate in Education to teacher-training graduates. eCertMan handles the full NCE issuance workflow with record verification against the NCCE accreditation database and delivery to graduates across geographically dispersed collection centres.</p>
+            <div class="who-examples"><strong>Typical users:</strong> Federal Colleges of Education, State Colleges of Education, COE Zuba, FCE Pankshin</div>
+          </div>
+          <div class="who-card reveal" style="transition-delay:.24s;">
+            <h3>National &amp; State Examination Bodies</h3>
+            <p>Bodies such as WAEC, NECO, and NABTEB manage millions of candidate records and issue hundreds of thousands of certificates annually across collection-centre networks in every state. eCertMan's collection centre management and logistics integration capabilities were built specifically for this scale and complexity.</p>
+            <div class="who-examples"><strong>Typical users:</strong> WAEC, NECO, NABTEB, State Examination Councils</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── KEY OUTCOMES ───────────────────────────────────────────────── -->
+    <section class="outcomes-section" aria-labelledby="outcomes-heading">
+      <div class="wrap">
+        <div class="section-label reveal">What Changes</div>
+        <h2 id="outcomes-heading" class="section-title reveal" style="transition-delay:.08s;">The operational and reputational outcomes institutions report.</h2>
+        <div class="outcomes-grid">
+          <div class="outcome-card reveal">
+            <div class="outcome-num">100%</div>
+            <h3>Fully paperless operations</h3>
+            <p>Request intake, record verification, certificate production, delivery assignment, and collection confirmation are all managed digitally. No paper form enters or exits the process.</p>
+          </div>
+          <div class="outcome-card reveal" style="transition-delay:.08s;">
+            <div class="outcome-num">0</div>
+            <h3>Unverified certificates issued</h3>
+            <p>The platform's structural design makes it impossible to produce a certificate for a candidate whose record cannot be confirmed in the source database. This is not a policy, it is an architecture.</p>
+          </div>
+          <div class="outcome-card reveal" style="transition-delay:.16s;">
+            <div class="outcome-num">72hr</div>
+            <h3>Processing turnaround</h3>
+            <p>From a successfully submitted and verified request to dispatch confirmation, standard processing completes within 72 hours depending on institutional configuration and delivery method.</p>
+          </div>
+          <div class="outcome-card reveal" style="transition-delay:.24s;">
+            <div class="outcome-num">360°</div>
+            <h3>Lifecycle visibility</h3>
+            <p>Candidates, officers, and institutional administrators each have a view of every certificate, every status, and every action taken at every stage of the process.</p>
+          </div>
+          <div class="outcome-card reveal" style="transition-delay:.32s;">
+            <div class="outcome-num">Instant</div>
+            <h3>Third-party verification</h3>
+            <p>Employers, embassies, and graduate schools can verify any certificate through a dedicated verification portal without requiring the institution to participate in every query.</p>
+          </div>
+          <div class="outcome-card reveal" style="transition-delay:.40s;">
+            <div class="outcome-num">Live</div>
+            <h3>Revenue &amp; throughput reporting</h3>
+            <p>Finance and operations teams see real-time dashboards for request volumes, payment processing, collection-centre throughput, and pending cases without manual extraction.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FAQ ───────────────────────────────────────────────────────── -->
+    <section class="faq-section" aria-labelledby="faq-heading">
+      <div class="wrap">
+        <div class="section-label reveal">Common Questions</div>
+        <h2 id="faq-heading" class="section-title reveal" style="transition-delay:.08s;">Questions institutions ask before going live.</h2>
+        <div class="faq-list" id="faq-list">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              How does eCertMan integrate with our existing student or membership records system?
+              <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div class="faq-a">eCertMan connects to your existing records database through a secure integration layer. We support direct database connections, API-based integrations, and scheduled data export formats. Our implementation team works with your IT department to map your record structure during the configuration phase, so the verification engine reads your data in its existing format rather than requiring you to restructure anything.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              How long does implementation take?
+              <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div class="faq-a">Most institutions are live within 4 to 8 weeks of contract signing. The timeline depends on the complexity of your records integration and the number of collection centres or delivery points to configure. We have a structured onboarding process that covers system configuration, staff training, and a parallel-run period before you decommission any existing manual process.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              Can eCertMan handle the certificate volumes our institution produces each session?
+              <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div class="faq-a">eCertMan is designed for institutional scale. The platform manages high-volume, concurrent request intake without degradation, whether your session cohort is 2,000 or 200,000 candidates. Infrastructure is provisioned to meet your peak demand profile, and the system scales horizontally during high-activity periods such as annual convocations and examination result releases.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              What happens if a candidate's record cannot be found in our database?
+              <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div class="faq-a">If a candidate's record cannot be verified against your source database, the request is flagged and held. The candidate is notified, and your records office receives a case for review. The platform supports a managed exception workflow where your team can investigate and either approve or decline the case after offline verification. No certificate enters production until a resolution decision is recorded in the system.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              How does the third-party verification portal work?
+              <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div class="faq-a">Every certificate issued through eCertMan carries a unique verification code and QR tag. Employers, embassies, and academic institutions can enter this code at a public verification portal — hosted on your domain or ours — to confirm the certificate's authenticity, the holder's name, the qualification details, and the issuing institution. The verification is instant and returns only what the verifier needs, without exposing the full underlying record or requiring any action from your records office.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              What support model does GreaterHeight provide after go-live?
+              <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div class="faq-a">Post-launch support includes a dedicated account manager, a technical support helpdesk with defined SLAs, and a quarterly review process to assess throughput, flag emerging issues, and plan any configuration changes. Priority support tiers are available for institutions that require guaranteed response times during critical processing periods such as convocation seasons.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CLOSING CTA ────────────────────────────────────────────────── -->
+    <section class="closing-cta" aria-labelledby="closing-cta-heading">
+      <div class="closing-cta-bg">
+        <img src="../../assets/images/products/ecertman/ecertman-graduation.jpg" alt="Large outdoor university convocation ceremony with rows of graduating students in academic gowns" width="1920" height="900" loading="lazy">
+      </div>
+      <div class="closing-cta-content">
+        <div class="section-label reveal">Get Started</div>
+        <h2 id="closing-cta-heading" class="reveal" style="transition-delay:.08s;">Every certificate your institution issues carries its name. Issue them accordingly.</h2>
+        <p class="reveal" style="transition-delay:.16s;">eCertMan is built for the universities, professional bodies, and examination boards that understand credential integrity is not an administrative concern. It is a reputational one. Our team works with you from configuration through to go-live and beyond.</p>
+        <div class="closing-cta-btns reveal" style="transition-delay:.24s;">
+          <a href="/contact/" class="btn-hero-primary">Request a Demo</a>
+          <a href="/contact/" class="btn-hero-ghost">Talk to Our Team</a>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <!-- ============================================================
@@ -1746,7 +2175,6 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
     </div>
   </div>
 </div>
-  </div>
 
   <!-- ============================================================
        SCRIPTS
@@ -2012,6 +2440,17 @@ if(searchInput) searchInput.addEventListener('input', function(){
 });
 
     }());
+
+    /* ---- FAQ ACCORDION ---- */
+    document.querySelectorAll('.faq-q').forEach(function(btn){
+      btn.addEventListener('click',function(){
+        var item=btn.closest('.faq-item');
+        var isOpen=item.classList.contains('open');
+        document.querySelectorAll('.faq-item.open').forEach(function(o){o.classList.remove('open');o.querySelector('.faq-q').setAttribute('aria-expanded','false');});
+        if(!isOpen){item.classList.add('open');btn.setAttribute('aria-expanded','true');}
+      });
+    });
+
   </script>
 </body>
 </html>
