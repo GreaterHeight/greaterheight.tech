@@ -2212,3 +2212,47 @@ Prompt: A young Nigerian couple (both appear to be in their mid-to-late 20s) sea
 Path: /assets/images/products/matrimonyroll/matrimonyroll-portal.jpg
 Dimensions: 1200 × 1200 px minimum, 1:1 square
 Placement: MatrimonyRoll product page — Platform in Action section, bottom-right card in a 2x2 image grid. Image displays at 16:9 aspect ratio via CSS (object-fit: cover centred). No gradient overlay applied.
+
+---
+
+## Why GreaterHeight Page
+
+## [who-we-are/why-greaterheight/hero-bg.jpg]
+Page Name: /who-we-are/why-greaterheight/
+Prompt: Wide-angle editorial photograph of a modern Lagos office lobby or executive boardroom. A glass-walled meeting room is visible in the background, with African professionals of mixed gender in business formal attire engaged in a standing discussion around a large conference table. Documents, laptops, and printed reports visible on the table surface. Shot from outside the glass wall at a slight angle, floor-to-ceiling glass panels framing the scene. Natural daylight from windows on the right. Left third of the image is an open corridor — slightly darker, allowing space for text overlay. Colour palette in the room: forest green (#0D3D28) accent wall panels, teal (#005A3C) upholstered chairs, warm wood desk surfaces. Confident, credible atmosphere — this is a firm that has been here a long time. No heavy colour grade, no vignette. 5500K daylight temperature. Shot from eye level. No staged expressions.
+
+Path: /assets/images/who-we-are/why-greaterheight/hero-bg.jpg
+Dimensions: 1920 × 900 px minimum, 16:9 or wider landscape
+Placement: Why GreaterHeight page — full-bleed hero background image; gradient overlay covers left-to-right, forest green at left, fading to transparent at right; subject matter should be strongest in the right 50% of the frame
+
+---
+
+## [who-we-are/why-greaterheight/client-consultation.jpg]
+Page Name: /who-we-are/why-greaterheight/
+Prompt: Editorial photograph of a GreaterHeight consultant (Nigerian man, late 30s, neat low-cut hair, wearing a crisp white shirt and dark-framed glasses, no tie) seated across a round table from two clients — a Nigerian woman in her mid-30s in a smart navy blazer, and a younger Nigerian man in a business-casual olive shirt. The scene is a bright modern Lagos office meeting room: white walls, a large window behind letting in natural afternoon light, a potted plant in the corner. The consultant is leaning forward slightly, speaking and gesturing toward a printed project document on the table. The clients are listening attentively, one has a pen resting on a notepad. No laptops open — this is a focused face-to-face conversation. Shot from a slightly elevated angle (45 degrees), eye-level with the seated group, showing all three faces in natural expression — focused, engaged, not smiling for the camera. The table surface shows a branded project brief printout, three coffee cups, and a few sticky notes in teal and gold tones. No cinematic grade. No vignette. Colour accents: forest green (#0D3D28) plant in background, teal (#005A3C) chair details, crimson (#8C0D0C) cover of the printed report.
+
+Path: /assets/images/who-we-are/why-greaterheight/client-consultation.jpg
+Dimensions: 1200 × 900 px minimum, 4:3 landscape
+Placement: Why GreaterHeight page — story-grid left column, beside "The question asked before the proposal" section
+
+---
+
+## [who-we-are/why-greaterheight/team-collaboration.jpg]
+Page Name: /who-we-are/why-greaterheight/
+Prompt: Editorial photograph of a small technical team of three African professionals working together at a large monitor showing a software architecture diagram. Shot from behind and to the left of the group — one man is seated at the keyboard (Nigerian, early 30s, natural low fade, wearing a plain dark navy t-shirt), gesturing at a section of the diagram. Standing to his right: a Nigerian woman in her late 20s wearing a teal-green blazer, holding a tablet with notes. Standing to the left: a taller Nigerian man, early 40s, in a dark grey button-down, arms crossed, studying the diagram carefully. The office environment is modern and functional: exposed-concrete ceiling, overhead task lighting, one large external monitor on a standing desk, natural light coming from behind and to the left through a large window. Three phones, two cups of water, and a notebook on the desk. The monitor screen shows a clean technical architecture diagram — boxes, arrows, database icons — with teal (#1EB496) colour accents. Shot from eye level. Real office lighting. No dramatic colour grade. No vignette. The image should feel like a documentary photograph taken with a standard 35mm or 50mm lens, not a wide-angle or fisheye.
+
+Path: /assets/images/who-we-are/why-greaterheight/team-collaboration.jpg
+Dimensions: 1200 × 900 px minimum, 4:3 landscape
+Placement: Why GreaterHeight page — story-grid right column (image on right, text on left), beside "Breadth without generalism" section
+
+---
+
+## [who-we-are/why-greaterheight/track-record-team.jpg]
+Page Name: /who-we-are/why-greaterheight/
+Prompt: Group editorial photograph of six African professionals gathered in a bright, modern Lagos boardroom for a formal strategy session. Mixed group: three women and three men, ages ranging from late 20s to early 50s. Business formal attire — suits, blazers, one woman in a traditional Ankara-print blazer that works as formal attire. They are seated and standing around a long dark wood conference table, with physical printed reports and laptops open on the table. Some participants are engaged in conversation, others are looking at a wall-mounted screen displaying a slide with key performance metrics. The room has floor-to-ceiling windows behind the group letting in soft natural daylight. No artificial drama. Forest green (#0D3D28) branding panel visible on one wall. Shot from one end of the table, wide enough to show the full group and the room. Colour temperature 5500K. No heavy colour grade, no vignette. The group should look like a real senior leadership team, not models at a photoshoot — natural postures, genuine engagement, mixed expressions.
+
+Path: /assets/images/who-we-are/why-greaterheight/track-record-team.jpg
+Dimensions: 1920 × 600 px minimum, panoramic landscape (3:1 or wider)
+Placement: Why GreaterHeight page — full-width visual banner above the Fifteen Years track record stats grid
+
+---
