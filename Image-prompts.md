@@ -2293,3 +2293,127 @@ Dimensions: 800 × 450 px minimum, 16:9 landscape
 Placement: /about/ page — Leadership Signal section, right column beside the leadership narrative text
 
 ---
+
+---
+
+## Lab Concepts (Home Page + Case Studies Listing)
+
+These three images are shared between two pages: the Home page Lab Cases section and the /case-studies/ listing page. The same image file serves both locations. The case study detail pages (/case-studies/ai-telehealth/, /case-studies/salon-booking/, /case-studies/fintech-platform/) use CSS gradient backgrounds only — no image files needed for them.
+
+---
+
+## [case-studies/ai-telehealth.jpg]
+Page Name: /index.html (Home) and /case-studies/
+Prompt: Editorial photograph of a community health worker (Nigerian woman, early 30s, wearing a white clinical coat over a bright-coloured cotton blouse, natural hair in a bun) seated across a small table from a rural patient (Nigerian man, 60s, in a plain cotton shirt). The health worker holds a tablet showing a simple diagnostic interface on its screen, resting it flat on the table between them so both can see it. The room is a small but clean health post or clinic in a rural community: white-painted walls, a small window on the far wall letting in natural daylight, a blood pressure cuff on a side table, a cloth curtain dividing the room. The health worker is looking attentively at the patient, not at the camera. The patient is pointing at the tablet screen with one finger. Shot from a slight angle at eye level, mid-room. 50mm lens. Warm natural daylight from the window. No colour grade, no vignette, no dramatic lighting setup. The image should feel like a documentary photograph from a public-health publication or healthcare NGO report. No stock-photo smiles, no staged postures.
+
+Path: /assets/images/case-studies/ai-telehealth.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Home page — Lab Cases section card thumbnail; also Case Studies listing page — project card thumbnail for AI Telehealth Platform
+
+---
+
+## [case-studies/salon-booking.jpg]
+Page Name: /index.html (Home) and /case-studies/
+Prompt: Editorial photograph inside a modern Lagos hair and beauty salon during a busy working afternoon. In the foreground, a salon receptionist (Nigerian woman, late 20s, natural afro hair, wearing a branded salon apron over a plain white t-shirt) stands at a reception counter reviewing an appointment screen on a tablet mounted on a stand. She is scrolling or tapping, focused on the screen. In the background, two clients are seated in salon chairs: one is mid-service, her hair in sections while a stylist works on it (Nigerian woman, early 30s, wearing a black apron, using a comb). The salon interior has bright overhead LED panel lighting, large mirrors along the wall, bottles and products on shelves. Through a large front window, a Lagos commercial street is softly visible. Shot from behind and to the side of the receptionist, showing her and the salon floor behind her. 50mm lens, natural salon lighting. No dramatic shadows. No colour grade. The image should feel like it was taken by a business journalist visiting the salon, not a commercial photographer hired by the salon.
+
+Path: /assets/images/case-studies/salon-booking.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Home page — Lab Cases section card thumbnail; also Case Studies listing page — project card thumbnail for Salon Booking & POS Platform
+
+---
+
+## [case-studies/fintech-platform.jpg]
+Page Name: /index.html (Home) and /case-studies/
+Prompt: Editorial photograph of a young urban professional (Nigerian man, late 20s to early 30s, neat low-cut hair, wearing a crisp light-blue button-down shirt with the top button open) seated at a small table inside a modern Lagos café or coworking space. He is holding an Android smartphone in both hands, looking at the screen with focused attention, visibly reviewing a financial dashboard or performing a transfer. A coffee cup sits on the table beside him. Through the window behind him, a soft-focused view of a busy Lagos commercial street is visible. The scene is casual and purposeful: a person completing a real financial task on their phone as part of a normal working day. Shot at a slight angle from his right, 50mm lens. Natural window light from the left, warm afternoon daylight. No dramatic lighting rigs. No glowing phone screen effects. No colour grade. No vignette. The image should feel like street-level documentary photography of everyday fintech adoption in Lagos.
+
+Path: /assets/images/case-studies/fintech-platform.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Home page — Lab Cases section card thumbnail; also Case Studies listing page — project card thumbnail for Next-Generation Fintech Platform
+
+---
+
+## Core Capabilities (Home Page)
+
+These eight images appear in the Core Capabilities section of the Home page. Each sits inside a capability card with an SVG overlay and a card label. Images should work well as card thumbnails: the subject should be clear at small sizes (roughly 300px wide rendered). All eight images should feel like they belong to the same editorial shoot: consistent natural-light treatment, same professional demographic (Nigerian and African professionals), no colour grade.
+
+---
+
+## [capabilities/ai-data-engineering.jpg]
+Page Name: /index.html (Home)
+Prompt: Editorial photograph of two data engineers working at a large monitor in a modern Lagos tech office. The engineer seated at the desk (Nigerian man, early 30s, natural tapered afro, wearing a plain dark navy t-shirt) is studying a data visualisation dashboard on the main screen. The screen shows bar charts, line graphs, and a table of figures in teal and white — no brand logos, generic dashboard. Standing behind him and slightly to the right, a second engineer (Nigerian woman, late 20s, locs pulled back loosely, wearing a simple charcoal blazer over a plain top) points at a section of the dashboard. The office is a clean, functional Lagos tech workspace: exposed concrete ceiling, overhead task lighting supplemented by natural daylight from a large window on the left side. The ambient light is daylight-warm, 5500K, not blue. Two monitors visible: one dashboard, one with Python or SQL code. Shot from behind and to the right of the seated engineer, 35mm to 50mm lens. No colour grade, no vignette. This should look like a documentary photograph taken during a normal engineering sprint, not a commercial shoot.
+
+Path: /assets/images/capabilities/ai-data-engineering.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Home page — Core Capabilities section, AI & Data Engineering card thumbnail
+
+---
+
+## [capabilities/it-consulting.jpg]
+Page Name: /index.html (Home)
+Prompt: Editorial photograph of a senior IT consultant meeting with two clients in a Lagos conference room. The consultant (Nigerian man, mid-40s, neat close-cropped greying hair, wearing a dark charcoal suit jacket over a collarless white shirt) is seated at the near side of a conference table, leaning forward slightly and pointing at a printed project document spread out on the table. Across the table, two clients: a Nigerian man (mid-30s, dark navy blazer, open-collar shirt) and a Nigerian woman (early 30s, smart burgundy blouse). The meeting room has large windows along one wall letting in natural afternoon light. A whiteboard is partially visible in the background with architectural diagrams in black and teal marker. Three closed laptops on the table, three coffee cups, printed documents. Shot from a slight angle showing all three faces in natural expression — focused conversation, not smiling at the camera. 50mm lens. No colour grade, no vignette. The image should feel like an editorial photograph from a business magazine feature.
+
+Path: /assets/images/capabilities/it-consulting.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Home page — Core Capabilities section, IT Consulting card thumbnail
+
+---
+
+## [capabilities/software-development.jpg]
+Page Name: /index.html (Home)
+Prompt: Editorial photograph of two software developers working in a modern open-plan Lagos tech office. The lead developer in the foreground (Nigerian man, early 30s, natural short afro, wearing a plain white t-shirt) is seated at a standing desk, focused on writing code on a large monitor showing a code editor with syntax highlighting in dark theme. Code is real-looking text, not placeholder characters. In the mid-ground, a second developer (Nigerian woman, late 20s, natural kinky hair, wearing a plain teal t-shirt) is seated at her own desk, also coding. Around them: other colleagues visible in the background, blurred by depth of field. The office is bright and functional: open-plan, natural light from large windows along one wall, a few potted plants, printed cards pinned to a corkboard. Shot from behind and to the side of the foreground developer, 35mm lens. Warm natural daylight from the windows. No dramatic overhead studio lighting. No colour grade. No vignette. This should feel like a corporate journalism photograph.
+
+Path: /assets/images/capabilities/software-development.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Home page — Core Capabilities section, Software Development card thumbnail
+
+---
+
+## [capabilities/application-development.jpg]
+Page Name: /index.html (Home)
+Prompt: Editorial photograph of a mobile developer testing an Android application. The developer (Nigerian woman, late 20s, natural afro, wearing a plain light grey t-shirt) is seated at a clean desk, holding an Android phone in both hands and studying the screen carefully. Her laptop is open in front of her showing a Flutter or React Native code editor. The desk has a coffee mug, a notepad with handwritten UI sketches, and a USB cable. A male colleague (Nigerian man, early 30s, plain dark shirt) is visible softly out of focus in the background, working at his own desk. The workspace is a clean modern Lagos studio office, natural daylight from a window to the left of frame. Shot from a low 45-degree angle, eye level with the phone in her hands, so both the phone screen and the laptop screen are visible. 50mm lens. No dramatic overhead lighting. The image should feel like it was taken during a real development and testing session, not a commercial photoshoot.
+
+Path: /assets/images/capabilities/application-development.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Home page — Core Capabilities section, Application Development card thumbnail
+
+---
+
+## [capabilities/cloud-devops.jpg]
+Page Name: /index.html (Home)
+Prompt: Editorial photograph of a DevOps engineer at a standing desk in a Lagos tech office, monitoring infrastructure dashboards. The engineer (Nigerian man, early 30s, neatly groomed, wearing a dark navy polo shirt) stands with one hand resting on the keyboard, studying a central monitor showing a Grafana-style monitoring dashboard with uptime metrics, bar graphs, and system logs. A second monitor to the right shows a terminal window with real command output — green text on dark background. The office is clean and functional: a few other desks visible in the background, natural daylight from a window to the left. The screen light is not exaggerated or dramatically blue — it is simply a monitor in a naturally lit room. Shot from a slight angle, 50mm lens, eye level. No colour grade, no vignette. No dramatic underlighting or blue glow effects. This should look like a corporate IT operations photograph, not a science-fiction set.
+
+Path: /assets/images/capabilities/cloud-devops.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Home page — Core Capabilities section, Cloud & DevOps card thumbnail
+
+---
+
+## [capabilities/enterprise-integration.jpg]
+Page Name: /index.html (Home)
+Prompt: Editorial photograph of a technical architect leading a system integration session in a Lagos conference room. The architect (Nigerian woman, early 40s, natural afro, wearing a dark blazer over a white blouse) stands at a whiteboard, drawing a system integration diagram with a black marker. The whiteboard shows real integration architecture elements: rectangular service boxes, arrows labelled with API endpoints, a database icon, a cloud icon, connector lines. Two colleagues are seated at the conference table watching: a Nigerian man (early 30s, dark blazer) taking notes on a notepad, and a younger Nigerian woman (late 20s) studying a printed architecture document. The room has large windows on one side letting in natural afternoon light, a projector screen (unused) on the wall opposite the whiteboard. Shot from behind the two seated colleagues, looking toward the architect at the whiteboard, 35mm lens, slight elevation. No colour grade. No vignette. The image should feel like an observer walked into a real working architecture review session.
+
+Path: /assets/images/capabilities/enterprise-integration.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Home page — Core Capabilities section, Enterprise Integration & Automation card thumbnail
+
+---
+
+## [capabilities/digital-marketing.jpg]
+Page Name: /index.html (Home)
+Prompt: Editorial photograph of a digital marketing professional reviewing campaign analytics. The professional (Nigerian woman, early 30s, natural afro hair, wearing a smart coral-coloured top) sits at a clean desk in a bright Lagos agency office, looking at a laptop screen showing a social media analytics dashboard. Bar charts and engagement metrics visible on screen. Her expression is focused and attentive, not smiling at the camera. On the desk: a smartphone face-down, a branded coffee mug, and a small notepad with handwritten campaign notes. Natural window light from the left, warm afternoon daylight. The office is open-plan and modern: other colleagues visible in the background. Shot from eye level, slightly to her right, 50mm lens. No dramatic shadows or artificial rim lighting. No colour grade. This should read as an editorial image from a business magazine profile of an African marketing professional at work.
+
+Path: /assets/images/capabilities/digital-marketing.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Home page — Core Capabilities section, Digital Marketing card thumbnail
+
+---
+
+## [capabilities/digital-authority.jpg]
+Page Name: /index.html (Home)
+Prompt: Editorial photograph of a professional executive being filmed for a corporate content piece. The executive (Nigerian man, mid-40s, clean-shaven, wearing a well-fitted dark navy blazer over a white pocket-square dress shirt) is seated in a professional interview setup inside a Lagos studio or modern office: a plain light grey or off-white background behind him, one large softbox to the left providing diffused natural-quality light. A camera on a tripod is visible at the right edge of frame. The executive is mid-sentence, gesturing naturally with one hand, looking just off-camera to the right of lens. His expression is engaged and authoritative, not stiff. Shot from a 45-degree angle, slightly behind and beside the camera, 50mm lens. The feel is a corporate communications shoot or business podcast recording session. No dramatic backlighting, no artificial colour gels, no rim light. No colour grade. This should look like a behind-the-scenes photograph from a professional content production, not a studio compositing shot.
+
+Path: /assets/images/capabilities/digital-authority.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Home page — Core Capabilities section, Digital Authority & Personal Branding card thumbnail
+
+---
