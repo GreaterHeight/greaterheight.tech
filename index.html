@@ -196,6 +196,7 @@ ul{list-style:none;}
 .preloader-wordmark span{color:var(--cr-mid);}
 .preloader-bar{width:200px;height:2px;background:rgba(255,255,255,.1);border-radius:100px;overflow:hidden;}
 .preloader-fill{height:100%;background:var(--grad-rule);border-radius:100px;animation:preloaderLoad 1s ease-out forwards;}
+@keyframes blink{0%,100%{opacity:1;}50%{opacity:.3;}}
 @keyframes preloaderPulse{from{transform:scale(1);}to{transform:scale(1.05);}}
 @keyframes preloaderLoad{from{width:0%}to{width:100%}}
 
@@ -1566,56 +1567,146 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 <!-- =============================================
      SUCCESS STORIES
 ============================================= -->
+<!-- =============================================
+     CLIENT WORK
+============================================= -->
 <section class="stories" aria-labelledby="stories-h2">
   <div class="wrap">
     <div class="stories-top">
       <div>
-        <span class="eyebrow">Case Studies</span>
+        <span class="eyebrow">Client Work</span>
         <h2 id="stories-h2">Work that <span class="hl">speaks for itself</span></h2>
       </div>
-      <a href="/case-studies" class="btn btn-outline">All Case Studies</a>
+      <a href="/case-studies/" class="btn btn-outline">See All Client Work</a>
     </div>
     <div class="stories-grid">
+
+      <!-- ECertMan / WAEC — Featured -->
       <div class="story-card story-card--featured reveal">
-        <div class="story-img" style="background:linear-gradient(135deg,#0D3D28 0%,#1A7A5E 100%);">
+        <div class="story-img" style="background:linear-gradient(135deg,#0D3D28 0%,#003020 50%,#8C0D0C 100%);">
+          <img src="assets/images/case-studies/waec-certrequest-screenshot.jpg" alt="eCertMan — WAEC Certificate Request Portal at certrequest.waec.ng" loading="lazy" onerror="this.style.display='none'">
+          <div class="story-img-overlay"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+        </div>
+        <div class="story-body">
+          <div class="story-meta">
+            <span class="story-tag">Custom Software</span>
+            <span class="story-tag">Education</span>
+            <span class="story-tag">Government</span>
+          </div>
+          <h3>They Were Storing Millions of Certificates Nobody Had Asked For. We Eliminated the Warehouse.</h3>
+          <p>WAEC printed every certificate upfront and stored them in physical warehouses for years, waiting for candidates who often never came. GreaterHeight Technologies deployed eCertMan: certificates are now printed only after a verified, paying candidate formally requests one. Live at certrequest.waec.ng.</p>
+          <a href="/case-studies/ecertman-by-greaterheight/" class="story-link">Read Case Study &rarr;</a>
+        </div>
+      </div>
+
+      <!-- Julius Olugbade -->
+      <div class="story-card reveal" style="transition-delay:.08s;">
+        <div class="story-img" style="background:linear-gradient(135deg,#090C9B 0%,#3066BE 60%,#1EB496 100%);aspect-ratio:16/9;">
+          <div class="story-img-overlay"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        </div>
+        <div class="story-body">
+          <div class="story-meta">
+            <span class="story-tag">Personal Branding</span>
+            <span class="story-tag">Digital Authority</span>
+          </div>
+          <h3>He Had Three Decades of Expertise. The Internet Didn't Know It.</h3>
+          <p>Dr. Julius Ade Olugbade had built one of the most multidisciplinary careers in Nigerian professional services. We transformed that career into a 45-page digital authority platform, complete brand identity, and engineered LinkedIn presence.</p>
+          <a href="/case-studies/julius-olugbade/" class="story-link">Read Case Study &rarr;</a>
+        </div>
+      </div>
+
+      <!-- Femi Orimoloye -->
+      <div class="story-card reveal" style="transition-delay:.16s;">
+        <div class="story-img" style="background:linear-gradient(135deg,#0d1a3a 0%,#1B2230 50%,#1749B8 100%);overflow:hidden;aspect-ratio:16/9;position:relative;">
+          <img src="assets/images/case-studies/femi-orimoloye/portrait-hero.jpg" alt="Femi Orimoloye — People Strategy, Organisational Performance" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:top center;">
+        </div>
+        <div class="story-body">
+          <div class="story-meta">
+            <span class="story-tag">Personal Branding</span>
+            <span class="story-tag">People Strategy</span>
+          </div>
+          <h3>His Ideas Could Transform Organisations. The Internet Couldn't Find Them.</h3>
+          <p>Femi Orimoloye had spent years at the intersection of people strategy and organisational performance. GreaterHeight Technologies built the brand, the platform, and the editorial architecture to make that expertise unmistakable.</p>
+          <a href="/case-studies/femi-orimoloye-by-greaterheight/" class="story-link">Read Case Study &rarr;</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+     GREATERHEIGHT LAB
+============================================= -->
+<section style="background:var(--bg-alt);padding:5rem 0;border-top:1px solid var(--border);">
+  <div class="wrap">
+    <div class="stories-top" style="margin-bottom:1rem;">
+      <div>
+        <div style="display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;margin-bottom:.6rem;">
+          <span style="background:var(--cr);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.06em;padding:.35em .9em;border-radius:20px;">GreaterHeight Lab</span>
+          <span style="display:flex;align-items:center;gap:.4rem;font-size:.8rem;color:var(--txt-2);"><span style="width:7px;height:7px;border-radius:50%;background:#1EB496;display:inline-block;animation:blink 2s ease-in-out infinite;"></span>Prototypes Complete &middot; Seeking Founding Clients</span>
+        </div>
+        <h2 id="lab-h2" style="font-size:clamp(1.4rem,2.8vw,2rem);font-weight:800;color:var(--forest-deep);margin:0;">Concepts we have <span class="hl">designed and prototyped</span></h2>
+      </div>
+      <a href="/case-studies/#lab" class="btn btn-outline">Explore Lab Concepts</a>
+    </div>
+    <p style="color:var(--txt-2);line-height:1.75;max-width:66ch;margin-bottom:3rem;">In parallel with client delivery, the GreaterHeight Lab team invests in researching and prototyping the next generation of African software platforms. These are production-ready concepts, not client projects. We are seeking founding partners to build and deploy each one.</p>
+    <div class="stories-grid">
+
+      <!-- AI Telehealth Lab -->
+      <div class="story-card reveal" style="border:1.5px solid rgba(140,13,12,.18);position:relative;overflow:visible;">
+        <div style="position:absolute;top:-12px;left:1.5rem;background:var(--cr);color:#fff;font-size:.68rem;font-weight:700;padding:.25em .8em;border-radius:12px;letter-spacing:.05em;z-index:2;">LAB CONCEPT</div>
+        <div class="story-img" style="background:linear-gradient(135deg,#003020 0%,#005A3C 60%,#1EB496 100%);aspect-ratio:16/9;">
+          <img src="assets/images/case-studies/ai-telehealth.jpg" alt="AI Telehealth Platform for Rural Diagnostics" loading="lazy" onerror="this.style.display='none'">
+          <div class="story-img-overlay"><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+        </div>
+        <div class="story-body">
+          <div class="story-meta">
+            <span class="story-tag">Healthcare</span>
+            <span class="story-tag">AI Diagnostics</span>
+          </div>
+          <h3>AI Telehealth Platform for Rural Diagnostics</h3>
+          <p>A complete clinical consultation and remote diagnostics prototype for African healthcare networks. Offline-first, AI-augmented triage, FHIR R4 compliant. 138 screens prototyped. Seeking a health network or ministry as founding client.</p>
+          <a href="/case-studies/ai-telehealth/" class="story-link">Explore Lab Concept &rarr;</a>
+        </div>
+      </div>
+
+      <!-- Salon Booking Lab -->
+      <div class="story-card reveal" style="border:1.5px solid rgba(140,13,12,.18);position:relative;overflow:visible;transition-delay:.08s;">
+        <div style="position:absolute;top:-12px;left:1.5rem;background:var(--cr);color:#fff;font-size:.68rem;font-weight:700;padding:.25em .8em;border-radius:12px;letter-spacing:.05em;z-index:2;">LAB CONCEPT</div>
+        <div class="story-img" style="background:linear-gradient(135deg,#1A7A5E 0%,#C9A84C 100%);aspect-ratio:16/9;">
+          <img src="assets/images/case-studies/salon-booking.jpg" alt="Real-Time Salon Booking and POS Platform" loading="lazy" onerror="this.style.display='none'">
+          <div class="story-img-overlay"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+        </div>
+        <div class="story-body">
+          <div class="story-meta">
+            <span class="story-tag">SaaS</span>
+            <span class="story-tag">Beauty &amp; Wellness</span>
+          </div>
+          <h3>Real-Time Salon Booking &amp; POS Platform</h3>
+          <p>A complete booking, POS, and business management platform prototype for African salon and barbershop chains. Walk-in queue, Paystack payments, WhatsApp reminders. 112 screens prototyped. Seeking a chain operator as founding client.</p>
+          <a href="/case-studies/salon-booking/" class="story-link">Explore Lab Concept &rarr;</a>
+        </div>
+      </div>
+
+      <!-- Fintech Lab -->
+      <div class="story-card reveal" style="border:1.5px solid rgba(140,13,12,.18);position:relative;overflow:visible;transition-delay:.16s;">
+        <div style="position:absolute;top:-12px;left:1.5rem;background:var(--cr);color:#fff;font-size:.68rem;font-weight:700;padding:.25em .8em;border-radius:12px;letter-spacing:.05em;z-index:2;">LAB CONCEPT</div>
+        <div class="story-img" style="background:linear-gradient(135deg,#0D3D28 0%,#1A7A5E 100%);aspect-ratio:16/9;">
           <img src="assets/images/case-studies/fintech-platform.jpg" alt="Next-Generation Fintech Platform" loading="lazy" onerror="this.style.display='none'">
           <div class="story-img-overlay"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
         </div>
         <div class="story-body">
           <div class="story-meta">
             <span class="story-tag">Fintech</span>
-            <span class="story-tag">AI</span>
-            <span class="story-tag">Mobile</span>
+            <span class="story-tag">Digital Banking</span>
           </div>
-          <h3>Next-Generation Fintech Platform Serving 2M+ Users</h3>
-          <p>A leading African payments company needed to rebuild their core transaction engine to handle 10× volume growth. Our Delivery Pod shipped a microservices architecture in 18 weeks, reducing transaction latency by 67% and enabling 2 million concurrent users.</p>
-          <a href="/case-studies/fintech-platform" class="story-link">Read Full Case Study →</a>
+          <h3>Next-Generation Fintech Platform for 2M+ Users</h3>
+          <p>A complete digital banking and payments prototype: wallets, NIP transfers, virtual cards, Ajo savings, AI credit scoring, and CBN-compliant compliance engine. 154 screens prototyped. Seeking a fintech or investor as founding client.</p>
+          <a href="/case-studies/fintech-platform/" class="story-link">Explore Lab Concept &rarr;</a>
         </div>
       </div>
-      <div class="story-card reveal" style="transition-delay:.08s;">
-        <div class="story-img" style="background:linear-gradient(135deg,#8C0D0C 0%,#005A3C 100%);aspect-ratio:16/9;">
-          <img src="assets/images/case-studies/ai-telehealth.jpg" alt="AI Telehealth Platform for Rural Diagnostics" loading="lazy" onerror="this.style.display='none'">
-          <div class="story-img-overlay"><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
-        </div>
-        <div class="story-body">
-          <div class="story-meta"><span class="story-tag">Healthcare</span><span class="story-tag">AI</span></div>
-          <h3>AI Telehealth Platform for Rural Diagnostics</h3>
-          <p>Built an offline-capable telehealth app with AI-assisted triage for healthcare workers in low-connectivity environments across three African countries.</p>
-          <a href="/case-studies/ai-telehealth" class="story-link">Read Case Study →</a>
-        </div>
-      </div>
-      <div class="story-card reveal" style="transition-delay:.16s;">
-        <div class="story-img" style="background:linear-gradient(135deg,#1A7A5E 0%,#C9A84C 100%);aspect-ratio:16/9;">
-          <img src="assets/images/case-studies/salon-booking.jpg" alt="Real-Time Salon Booking & POS Platform" loading="lazy" onerror="this.style.display='none'">
-          <div class="story-img-overlay"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
-        </div>
-        <div class="story-body">
-          <div class="story-meta"><span class="story-tag">SaaS</span><span class="story-tag">Real-Time</span></div>
-          <h3>Real-Time Salon Booking &amp; POS Platform</h3>
-          <p>A multi-location beauty business needed one platform for appointments, POS, inventory, and staff management. We delivered in 12 weeks with a custom React Native app.</p>
-          <a href="/case-studies/salon-booking" class="story-link">Read Case Study →</a>
-        </div>
-      </div>
+
     </div>
   </div>
 </section>
