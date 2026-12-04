@@ -2415,3 +2415,32 @@ Dimensions: 800 × 450 px minimum, 16:9 landscape
 Placement: Home page — Core Capabilities section, Digital Authority & Personal Branding card thumbnail
 
 ---
+
+## Our Approach Page
+
+## [who-we-are/approach/hero-bg.jpg]
+Page Name: /who-we-are/our-approach/
+Prompt: Wide editorial photograph of a discovery and strategy workshop in progress inside a modern Lagos office. Five Nigerian professionals (three men, two women, ages 30–50) are gathered around a rectangular conference table: two are standing at the far end, gesturing toward a whiteboard covered in handwritten notes and sticky notes; three are seated, leaning forward in engaged discussion, notebooks and laptops open in front of them. The room has floor-to-ceiling glass panels on one side showing a city skyline or greenery beyond; natural daylight from the right floods the scene. No projector screen in frame. The atmosphere is active but disciplined: working professionals mid-process, not posed. Shot at a wide angle (28–35mm equivalent), slightly elevated — just above eye line — capturing the full table and the engagement across all five faces. Available light only: no flash, no fill. No colour grade, no vignette. Colour accents: one woman's blazer is a deep forest green (#0D3D28); sticky notes on the whiteboard include a cluster of cream and crimson (#8C0D0C) cards; a whiteboard marker tray shows a teal (#005A3C) marker; the desk surface has a teal-glow (#1EB496) cable or USB hub visible. The image must read clearly against a dark overlay at 70–90% opacity.
+Path: /assets/images/who-we-are/approach/hero-bg.jpg
+Dimensions: 1440 × 810 px minimum, 16:9
+Placement: Our Approach page — full-bleed hero background image, displayed behind a dark gradient overlay
+
+---
+
+## [who-we-are/approach/discovery-session.jpg]
+Page Name: /who-we-are/our-approach/
+Prompt: Panoramic editorial photograph of a discovery session between a consulting team and a client stakeholder group. Setting: a long conference table in a Lagos boardroom or modern co-working space with large windows along the left wall. Seven or eight Nigerian professionals are present: three on one side of the table (the GreaterHeight consultants), four on the other (client stakeholders, mixed seniority). One consultant is standing at the near end of the table, hand on the surface, speaking directly across to a client executive seated opposite. The client executive is listening attentively with arms folded — not defensive, but considering. Documents and printed reports are visible on the table. The scene is natural daylight from the windows; soft and even. Shot wide (24mm equivalent), low horizon, capturing the full length of the table and both groups in a single frame. No staging, no matching outfits. No colour grade, no cinematic tone. Colour accents: the standing consultant wears a crimson (#8C0D0C) tie; a teal (#005A3C) branded notebook binder is visible mid-table; one client stakeholder has a forest-green (#0D3D28) blazer; the window light creates a natural mint (#97EFC9) cast on the wall behind the consultants.
+Path: /assets/images/who-we-are/approach/discovery-session.jpg
+Dimensions: 1440 × 460 px minimum, panoramic/cinematic crop
+Placement: Our Approach page — full-width image reveal strip between Intro section and Who This Serves section
+
+---
+
+## [who-we-are/approach/handover-session.jpg]
+Page Name: /who-we-are/our-approach/
+Prompt: Editorial photograph of a knowledge transfer session between an IT consultant and a client's internal team. Setting: a training or small meeting room in a Lagos corporate office. Three Nigerian professionals are present: one GreaterHeight consultant (man, early 40s, standing) is pointing at a laptop screen on a desk; two client staff members (a man and a woman, late 20s to early 30s) are seated beside the desk, both looking at the screen, one taking handwritten notes. The screen shows a system dashboard or documentation interface — not code, but a real application. The room has natural light from a window to the left; indirect and even. The feeling is hands-on instruction: competence being transferred, not a formal presentation. Shot at 50mm, eye-level with the seated figures. No colour grade, no dramatic lighting. Colour accents: the consultant's pocket square is crimson (#8C0D0C); a branded training folder on the desk is forest green (#0D3D28); the laptop screen emits a faint teal-glow (#1EB496) ambient light; a water bottle on the table is mint-tinted (#97EFC9).
+Path: /assets/images/who-we-are/approach/handover-session.jpg
+Dimensions: 800 × 600 px minimum, 4:3
+Placement: Our Approach page — Handover section, right column, above the callout quote
+
+---

@@ -71,12 +71,18 @@
     #scroll-progress{position:fixed;top:0;left:0;height:3px;width:0%;background:var(--grad-rule);z-index:9998;transition:width 80ms linear}
 
     /* PRELOADER */
-    #preloader{position:fixed;inset:0;background:var(--bg-dark);display:flex;align-items:center;justify-content:center;z-index:9999;transition:opacity var(--dur-slow) var(--ease-out),visibility var(--dur-slow)}
-    #preloader.hidden{opacity:0;visibility:hidden;pointer-events:none}
-    .preloader-mark{width:52px;height:52px;background:var(--bg-dark);border-radius:10px;display:flex;align-items:center;justify-content:center;animation:preloaderPulse 1s ease-in-out infinite alternate}
-    .preloader-mark img{width:38px;height:38px;object-fit:contain;display:block}
-    @keyframes preloaderPulse{from{opacity:.5;transform:scale(.92)}to{opacity:1;transform:scale(1)}}
-    @media(prefers-reduced-motion:reduce){.preloader-mark{animation:none}}
+    #preloader{position:fixed;inset:0;background:var(--forest-deep);z-index:10000;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:1.5rem;transition:opacity .5s,visibility .5s;}
+    #preloader.hidden{opacity:0;visibility:hidden;pointer-events:none;}
+    .preloader-logo{display:flex;align-items:center;gap:.75rem;}
+    .preloader-mark{width:52px;height:52px;background:var(--bg-dark);border-radius:10px;display:flex;align-items:center;justify-content:center;animation:preloaderPulse 1s ease-in-out infinite alternate;}
+    .preloader-mark img{width:38px;height:38px;object-fit:contain;display:block;}
+    .preloader-wordmark{font-family:var(--font);font-size:1.8rem;font-weight:800;color:#fff;letter-spacing:.02em;}
+    .preloader-wordmark span{color:var(--cr-mid);}
+    .preloader-bar{width:200px;height:2px;background:rgba(255,255,255,.1);border-radius:100px;overflow:hidden;}
+    .preloader-fill{height:100%;background:var(--grad-rule);border-radius:100px;animation:preloaderLoad 1s ease-out forwards;}
+    @keyframes preloaderPulse{from{transform:scale(1);}to{transform:scale(1.05);}}
+    @keyframes preloaderLoad{from{width:0%}to{width:100%}}
+    @media(prefers-reduced-motion:reduce){.preloader-mark{animation:none;}.preloader-fill{animation:none;width:100%;}}
 
     /* HEADER */
     .site-header{position:sticky;top:0;z-index:900;background:rgba(253,250,244,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);transition:box-shadow var(--dur-fast)}
@@ -127,15 +133,17 @@
     .breadcrumb-sep{color:var(--txt-3);font-size:10px}
 
     /* HERO */
-    .page-hero{background:var(--bg-dark);padding:var(--sp-10) 0 var(--sp-9);position:relative;overflow:hidden}
-    .page-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 70% at 85% 0%,rgba(30,180,150,.1) 0%,transparent 55%),radial-gradient(ellipse 50% 60% at 15% 90%,rgba(140,13,12,.08) 0%,transparent 55%);pointer-events:none}
+    .page-hero{position:relative;padding:var(--sp-10) 0 var(--sp-9);overflow:hidden;min-height:600px;display:flex;align-items:center;background:var(--forest-deep);}
+    .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;display:block;}
+    .hero-overlay{position:absolute;inset:0;background:linear-gradient(140deg,rgba(0,48,32,.96) 0%,rgba(13,61,40,.88) 45%,rgba(0,48,32,.7) 70%,rgba(107,15,26,.5) 100%);pointer-events:none;}
     .hero-inner{max-width:1400px;margin:0 auto;padding:0 var(--sp-6);position:relative;z-index:1}
     .hero-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:var(--ts-xs);font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:var(--sp-5)}
     .hero-eyebrow::before{content:'';display:block;width:24px;height:2px;background:var(--gold)}
-    .page-hero h1{font-size:clamp(2.2rem,5vw,3.6rem);font-weight:300;color:var(--white);line-height:1.12;letter-spacing:-.025em;margin-bottom:var(--sp-6);max-width:860px}
+    .page-hero h1{font-size:clamp(2.2rem,5vw,3.6rem);font-weight:300;color:var(--white);line-height:1.12;letter-spacing:-.025em;margin-bottom:var(--sp-5);max-width:860px}
     .page-hero h1 strong{font-weight:700}
     .page-hero h1 em{font-style:normal;color:var(--mint)}
-    .hero-sub{font-size:var(--ts-md);color:rgba(255,255,255,.55);line-height:1.7;max-width:680px}
+    .hero-sub{font-size:var(--ts-md);color:rgba(255,255,255,.65);line-height:1.7;max-width:620px;margin-bottom:var(--sp-7);}
+    .hero-cta-pair{display:flex;gap:var(--sp-4);flex-wrap:wrap;}
 
     /* UTILS */
     .section{padding:var(--sp-9) 0}
@@ -303,9 +311,58 @@
     .footer-copyright a{color:rgba(255,255,255,.4);transition:color var(--dur-fast)}
     .footer-copyright a:hover{color:var(--mint)}
 
+    /* IMAGE REVEAL STRIP */
+    .img-reveal{position:relative;overflow:hidden;background:var(--forest-deep);}
+    .img-reveal img{width:100%;height:460px;object-fit:cover;object-position:center;display:block;opacity:.82;}
+    .img-reveal-overlay{position:absolute;inset:0;background:linear-gradient(to right,rgba(0,48,32,.9) 0%,rgba(0,48,32,.35) 55%,transparent 100%);}
+    .img-reveal-quote{position:absolute;top:50%;left:0;transform:translateY(-50%);padding:0 var(--sp-9);max-width:600px;}
+    .img-reveal-quote blockquote{font-size:clamp(1rem,1.8vw,1.35rem);font-weight:300;color:rgba(255,255,255,.92);line-height:1.65;font-style:italic;}
+    .img-reveal-quote blockquote strong{color:var(--mint);font-style:normal;font-weight:700;}
+
+    /* WHO THIS SERVES */
+    .serves-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-5);}
+    .serve-card{background:var(--bg-card);border:1px solid var(--border);border-radius:18px;padding:var(--sp-6);border-top:3px solid transparent;}
+    .serve-card.cr{border-top-color:var(--cr);}
+    .serve-card.teal{border-top-color:var(--teal-glow);}
+    .serve-card.gold{border-top-color:var(--gold);}
+    .serve-icon{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:var(--sp-5);}
+    .serve-icon.cr{background:var(--cr-lite);}
+    .serve-icon.teal{background:var(--teal-lite);}
+    .serve-icon.gold{background:#FBF4E0;}
+    .serve-icon svg{width:22px;height:22px;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+    .serve-icon.cr svg{stroke:var(--cr);}
+    .serve-icon.teal svg{stroke:var(--teal-mid);}
+    .serve-icon.gold svg{stroke:var(--gold);}
+    .serve-card-title{font-size:var(--ts-lg);font-weight:700;color:var(--txt);margin-bottom:var(--sp-3);}
+    .serve-card-desc{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.75;margin-bottom:var(--sp-5);}
+    .serve-tags{display:flex;flex-wrap:wrap;gap:6px;}
+    .serve-tag{background:var(--bg-alt);border:1px solid var(--border);border-radius:100px;padding:3px 10px;font-size:var(--ts-xs);color:var(--txt-2);}
+
+    /* OUTCOMES */
+    .outcomes-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-5);}
+    .outcome-item{padding:var(--sp-6);background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:18px;display:flex;gap:var(--sp-5);align-items:flex-start;}
+    .outcome-num{font-size:3.2rem;font-weight:100;color:var(--teal-glow);line-height:1;letter-spacing:-.03em;flex-shrink:0;padding-top:4px;}
+    .outcome-body h3{font-size:var(--ts-lg);font-weight:700;color:var(--white);margin-bottom:var(--sp-3);}
+    .outcome-body p{font-size:var(--ts-sm);color:rgba(255,255,255,.62);line-height:1.75;}
+
+    /* FAQ */
+    .faq-list{display:flex;flex-direction:column;gap:4px;max-width:900px;}
+    .faq-item{border:1px solid var(--border);border-radius:12px;overflow:hidden;background:var(--bg-card);}
+    .faq-btn{width:100%;display:flex;align-items:center;justify-content:space-between;gap:var(--sp-5);padding:var(--sp-5) var(--sp-6);background:none;border:none;cursor:pointer;text-align:left;font-family:var(--font);transition:background var(--dur-fast);}
+    .faq-btn:hover{background:var(--bg-alt);}
+    .faq-q{font-size:var(--ts-base);font-weight:700;color:var(--txt);}
+    .faq-icon{width:20px;height:20px;flex-shrink:0;stroke:var(--teal-mid);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform var(--dur-fast);}
+    .faq-item.open .faq-icon{transform:rotate(45deg);}
+    .faq-panel{padding:0 var(--sp-6) var(--sp-5);display:none;font-size:var(--ts-sm);color:var(--txt-2);line-height:1.8;}
+    .faq-item.open .faq-panel{display:block;}
+
+    /* HANDOVER IMAGE */
+    .handover-img-wrap{border-radius:16px;overflow:hidden;background:var(--bg-dark);aspect-ratio:4/3;position:relative;margin-bottom:var(--sp-5);}
+    .handover-img-wrap img{width:100%;height:100%;object-fit:cover;display:block;}
+
     /* RESPONSIVE */
     @media(max-width:1100px){.principles-grid{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:1fr 1fr 1fr}}
-    @media(max-width:900px){.intro-grid{grid-template-columns:1fr}.handover-grid{grid-template-columns:1fr}.cta-band-inner{flex-direction:column;text-align:center}.cta-pair{justify-content:center}.footer-offices-grid{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:1fr 1fr}.phase-item{grid-template-columns:76px 1fr}}
+    @media(max-width:900px){.intro-grid{grid-template-columns:1fr}.handover-grid{grid-template-columns:1fr}.cta-band-inner{flex-direction:column;text-align:center}.cta-pair{justify-content:center}.footer-offices-grid{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:1fr 1fr}.phase-item{grid-template-columns:76px 1fr}.serves-grid{grid-template-columns:1fr}.outcomes-grid{grid-template-columns:1fr}.img-reveal img{height:280px}.img-reveal-quote{padding:0 var(--sp-6);max-width:92%}}
     @media(max-width:768px){.primary-nav,.header-actions .btn-cta{display:none}.mobile-toggle{display:flex}.principles-grid{grid-template-columns:1fr}.phases-track{left:38px}.phase-badge{width:40px;height:40px;font-size:var(--ts-sm)}.phase-item{grid-template-columns:56px 1fr;gap:var(--sp-4)}.footer-grid{grid-template-columns:1fr}.footer-lower{flex-direction:column;align-items:flex-start}.footer-copyright{flex-direction:column}}
   
 /* ── Mega panel header/footer (all pages) ── */
@@ -446,10 +503,14 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
   <div id="scroll-progress" role="progressbar" aria-label="Page scroll progress"></div>
-  <div id="preloader" role="status" aria-label="Loading">
-    <div class="preloader-mark">
-      <img src="../../assets/images/logo/favicon.png" alt="" aria-hidden="true" width="38" height="38">
+  <div id="preloader" role="status" aria-label="Loading GreaterHeight Technologies">
+    <div class="preloader-logo">
+      <div class="preloader-mark">
+        <img src="../../assets/images/logo/favicon.png" alt="" aria-hidden="true" width="38" height="38">
+      </div>
+      <div class="preloader-wordmark">GREATER<span>HEIGHT</span></div>
     </div>
+    <div class="preloader-bar"><div class="preloader-fill"></div></div>
   </div>
 
   <nav id="main-nav" role="navigation" aria-label="Main navigation">
@@ -807,12 +868,18 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
 
     <!-- HERO -->
     <section class="page-hero" aria-labelledby="hero-heading">
+      <img class="hero-bg" src="../../assets/images/who-we-are/approach/hero-bg.jpg" alt="" aria-hidden="true" width="1440" height="810" loading="eager">
+      <div class="hero-overlay" aria-hidden="true"></div>
       <div class="hero-inner">
         <p class="hero-eyebrow">Our Approach</p>
         <h1 id="hero-heading">
-          How we think before we build —<br>and stay <em><strong>honest</strong></em> throughout.
+          We think before we build.<br>We stay <em><strong>honest</strong></em> throughout.
         </h1>
-        <p class="hero-sub">Most projects fail not because of inadequate tools, but because of misunderstood requirements, poor scoping, and no knowledge transfer. Our approach is designed to address all three.</p>
+        <p class="hero-sub">Most projects fail not because of inadequate tools, but because of misunderstood requirements, poor scoping, and no knowledge transfer. Our entire operating model is designed to address all three.</p>
+        <div class="hero-cta-pair">
+          <a href="/contact/" class="btn-primary">Start a Discovery Conversation</a>
+          <a href="#phases" class="btn-outline-white">See Our Five Phases</a>
+        </div>
       </div>
     </section>
 
@@ -879,8 +946,67 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
       </div>
     </section>
 
+    <!-- IMAGE BREAK: DISCOVERY SESSION -->
+    <div class="img-reveal">
+      <img src="../../assets/images/who-we-are/approach/discovery-session.jpg" alt="GreaterHeight discovery session with client stakeholders" width="1440" height="460" loading="lazy">
+      <div class="img-reveal-overlay" aria-hidden="true"></div>
+      <div class="img-reveal-quote">
+        <blockquote>"The best solutions come from the deepest understanding. We invest in discovery because it protects everyone: us, the client, and the people who will use what we build."</blockquote>
+      </div>
+    </div>
+
+    <!-- WHO THIS APPROACH SERVES -->
+    <section class="section" aria-labelledby="serves-heading">
+      <div class="container">
+        <div class="reveal" style="max-width:640px;margin-bottom:var(--sp-7)">
+          <p class="section-label">Who this is built for</p>
+          <div class="rule-line"></div>
+          <h2 class="section-title" id="serves-heading">This approach is designed for organisations that have been burned before</h2>
+          <p class="section-lead">Clients who have experienced failed projects, abandoned systems, or vendor lock-in understand why our methodology is structured the way it is. We did not design it for first-time buyers.</p>
+        </div>
+        <div class="serves-grid">
+          <div class="serve-card cr reveal">
+            <div class="serve-icon cr">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3H8"/><path d="M12 7v14"/></svg>
+            </div>
+            <h3 class="serve-card-title">Established enterprises &amp; corporations</h3>
+            <p class="serve-card-desc">Organisations with existing systems, real data, and teams who will inherit whatever we build. They need an approach that respects context, documents decisions, and transfers knowledge: not a vendor who optimises for speed at the expense of stability.</p>
+            <div class="serve-tags">
+              <span class="serve-tag">Complex integrations</span>
+              <span class="serve-tag">Legacy modernisation</span>
+              <span class="serve-tag">Multiple stakeholders</span>
+            </div>
+          </div>
+          <div class="serve-card teal reveal">
+            <div class="serve-icon teal">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+            </div>
+            <h3 class="serve-card-title">Government agencies &amp; public institutions</h3>
+            <p class="serve-card-desc">Public-sector clients operate under procurement rules, audit obligations, and accountability requirements that most IT firms treat as obstacles. We treat them as constraints to be managed: documented, transparent, and defensible.</p>
+            <div class="serve-tags">
+              <span class="serve-tag">Compliance documentation</span>
+              <span class="serve-tag">Audit trails</span>
+              <span class="serve-tag">Procurement-ready</span>
+            </div>
+          </div>
+          <div class="serve-card gold reveal">
+            <div class="serve-icon gold">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+            </div>
+            <h3 class="serve-card-title">Growing businesses with internal teams</h3>
+            <p class="serve-card-desc">Companies scaling from early-stage to maturity often have partial technical teams who can contribute but cannot lead a full engagement independently. Our methodology is designed to run alongside internal teams: building their capability, not sidelining it.</p>
+            <div class="serve-tags">
+              <span class="serve-tag">Team augmentation</span>
+              <span class="serve-tag">Capability building</span>
+              <span class="serve-tag">Scalable delivery</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- PHASES -->
-    <section class="section section-alt" aria-labelledby="phases-heading">
+    <section class="section section-alt" id="phases" aria-labelledby="phases-heading">
       <div class="container">
         <div class="reveal" style="max-width:640px;margin-bottom:var(--sp-8)">
           <p class="section-label">How an engagement runs</p>
@@ -1098,12 +1224,113 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
             </div>
           </div>
           <div class="handover-right">
-            <p>The handover package is not a courtesy gesture or a nice-to-have. It is a contractual commitment on every GreaterHeight engagement. We define what it contains during Scoping and we deliver it during Phase Five — not as an afterthought, but as a planned phase with its own timeline and sign-off criteria.</p>
-            <p>The reason this matters is straightforward: a client who cannot operate their own system is a client who is still dependent on us, whether or not that dependency is costed. We do not consider a project closed until the client can demonstrate operational competence over what we built.</p>
-            <p>On some engagements, clients elect to keep GreaterHeight on a support or managed services retainer after handover. That is a separate commercial arrangement — and it is one the client enters from a position of competence, not one we engineer by withholding knowledge during the handover.</p>
-            <div class="handover-callout">
-              <p>"The job is not done when the code is shipped. The job is done when the client <strong>can operate what we built</strong> without us standing next to them."</p>
+            <div class="handover-img-wrap reveal">
+              <img src="../../assets/images/who-we-are/approach/handover-session.jpg" alt="GreaterHeight team conducting a knowledge transfer session with a client" width="800" height="600" loading="lazy">
             </div>
+            <div style="margin-top:var(--sp-5);">
+              <p>The handover package is not a courtesy gesture or a nice-to-have. It is a contractual commitment on every GreaterHeight engagement: defined during Scoping and delivered during Phase Five with its own timeline and sign-off criteria.</p>
+              <div class="handover-callout" style="margin-top:var(--sp-5);">
+                <p>"The job is not done when the code is shipped. The job is done when the client <strong>can operate what we built</strong> without us standing next to them."</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUTCOMES -->
+    <section class="section section-dark" aria-labelledby="outcomes-heading">
+      <div class="container">
+        <div class="reveal" style="max-width:640px;margin-bottom:var(--sp-7)">
+          <p class="section-label light">What changes after an engagement</p>
+          <div class="rule-line"></div>
+          <h2 class="section-title light" id="outcomes-heading">What you can expect when we close an engagement</h2>
+          <p class="section-lead light">We define success by what remains after we leave: not by what was delivered at go-live.</p>
+        </div>
+        <div class="outcomes-grid">
+          <div class="outcome-item reveal">
+            <div class="outcome-num">01</div>
+            <div class="outcome-body">
+              <h3>No dependency by design</h3>
+              <p>Every engagement ends with the client's team holding operational ownership. We do not engineer lock-in. If you choose to continue with us on a retainer, it is a deliberate commercial decision, not a consequence of incomplete knowledge transfer.</p>
+            </div>
+          </div>
+          <div class="outcome-item reveal">
+            <div class="outcome-num">02</div>
+            <div class="outcome-body">
+              <h3>Scope and cost: documented from day one</h3>
+              <p>Surprises in IT engagements are almost always a scoping failure. We invest heavily in Phase Two to prevent them. What was agreed is documented. What changed is logged. What was delivered matches what was signed off.</p>
+            </div>
+          </div>
+          <div class="outcome-item reveal">
+            <div class="outcome-num">03</div>
+            <div class="outcome-body">
+              <h3>Decisions your team can defend</h3>
+              <p>Every architectural and strategic decision made during the engagement is documented with rationale. When questions arise after handover, from auditors, from new staff, from leadership, your team has the record to answer them without calling us.</p>
+            </div>
+          </div>
+          <div class="outcome-item reveal">
+            <div class="outcome-num">04</div>
+            <div class="outcome-body">
+              <h3>A system built for your context</h3>
+              <p>We do not ship the same architecture to every client. Technology choices are evaluated against your infrastructure constraints, your team's capability, your regulatory environment, and your budget: not against what we used on the last project.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="reveal" style="max-width:640px;margin-bottom:var(--sp-7)">
+          <p class="section-label">Common questions</p>
+          <div class="rule-line"></div>
+          <h2 class="section-title" id="faq-heading">Frequently asked questions</h2>
+          <p class="section-lead">Honest answers about how we work, what to expect, and when our approach may not be the right fit.</p>
+        </div>
+        <div class="faq-list" id="faq-list">
+          <div class="faq-item">
+            <button class="faq-btn" aria-expanded="false">
+              <span class="faq-q">How long does Discovery typically take?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div class="faq-panel" hidden>Discovery duration depends on engagement complexity, the number of stakeholders, and the state of existing systems. For a focused software project with a clear problem, Discovery may take one to two weeks. For a complex enterprise engagement with multiple departments and legacy systems, it can take four to six weeks. We define the Discovery scope and timeline at the first conversation: it is not an open-ended exercise.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-btn" aria-expanded="false">
+              <span class="faq-q">What if we already know what we want to build?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div class="faq-panel" hidden>We hear this often. Our response is: tell us. During Discovery, we work with what you have, including an existing specification, wireframes, or technical direction. What we are looking for is not to replace your thinking but to validate it against the constraints we uncover. If your specification is well-formed and the problem is correctly understood, Discovery is fast and confirms your approach. If there are gaps, Discovery surfaces them before they become expensive.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-btn" aria-expanded="false">
+              <span class="faq-q">Can we engage GreaterHeight for one phase only?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div class="faq-panel" hidden>Yes, with caveats. Discovery-only engagements are common: organisations sometimes need an independent assessment of a problem or a proposed solution before committing to a build. Build-only engagements are possible when a scope document already exists and has been reviewed. We do not, as a rule, skip Discovery to go directly to Build on a net-new engagement, because Discovery is what makes the scope document defensible. We will tell you clearly at the first conversation whether a phase-only engagement is appropriate for your situation.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-btn" aria-expanded="false">
+              <span class="faq-q">What happens if scope changes during Build?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div class="faq-panel" hidden>Scope changes are managed through a formal change request process. When a change is requested (by the client or by us in response to something we discover during Build), we document the change, assess the impact on timeline and cost, and obtain written approval before proceeding. We do not absorb scope changes silently. We also do not refuse them: requirements evolve, and a methodology that cannot accommodate genuine changes is not fit for real-world engagements.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-btn" aria-expanded="false">
+              <span class="faq-q">Is the handover package available after the engagement closes?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div class="faq-panel" hidden>All handover materials (documentation, recorded walkthroughs, source code) are owned by the client and stored in client-controlled repositories and storage. They are not held by GreaterHeight. Access does not expire. We do not gate any materials behind a support retainer. The handover is complete when the materials are delivered and the sign-off is obtained: after that, they are entirely in the client's hands.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-btn" aria-expanded="false">
+              <span class="faq-q">Do you work with clients outside Nigeria?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div class="faq-panel" hidden>Yes. Our team works remotely across time zones, and we have delivered engagements for clients across West Africa, the United Kingdom, and North America. Where an engagement requires on-site presence (for Discovery workshops or for training sessions during Knowledge Transfer, for example), we can arrange this. Time zone and location considerations are part of the Scoping conversation.</div>
           </div>
         </div>
       </div>
@@ -1113,12 +1340,12 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
     <section class="cta-band" aria-labelledby="cta-heading">
       <div class="cta-band-inner">
         <div>
-          <h2 id="cta-heading">Want to see this approach applied to your project?</h2>
-          <p>We start every engagement with a Discovery conversation — no pitch, no proposal, no cost. Just a structured discussion about your problem.</p>
+          <h2 id="cta-heading">Ready to work with a team that tells you the truth?</h2>
+          <p>We start every engagement with a Discovery conversation: no pitch, no proposal, no cost. A structured discussion about your problem, honest about what we see.</p>
         </div>
         <div class="cta-pair">
-          <a href="/contact/" class="btn-primary">Start the Conversation</a>
-          <a href="/who-we-are/our-infrastructure/" class="btn-outline-white">Our Infrastructure</a>
+          <a href="/contact/" class="btn-primary">Start a Discovery Conversation</a>
+          <a href="/what-we-do/" class="btn-outline-white">See What We Build</a>
         </div>
       </div>
     </section>
@@ -1335,24 +1562,10 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
     'use strict';
     var preloader=document.getElementById('preloader');
     if(sessionStorage.getItem('gh_visited')){preloader.classList.add('hidden')}else{window.addEventListener('load',function(){setTimeout(function(){preloader.classList.add('hidden');sessionStorage.setItem('gh_visited','1')},600)})}
-    var progressBar=document.getElementById('scroll-progress'),header=document.getElementById('site-header'),btt=document.getElementById('back-to-top');
+    var progressBar=document.getElementById('scroll-progress'),header=document.getElementById('main-nav'),btt=document.getElementById('back-to-top');
     window.addEventListener('scroll',function(){var s=window.scrollY,d=document.documentElement.scrollHeight-window.innerHeight;progressBar.style.width=(d>0?(s/d)*100:0)+'%';
 btt.classList.toggle('visible',s>400)},{passive:true});
     btt.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
-    function closeAll(){navItems.forEach(function(item){var btn=item.querySelector('.nav-link'),panel=item.querySelector('.mega-panel');if(btn)btn.setAttribute('aria-expanded','false');if(panel)panel.classList.remove('open')})}
-    navItems.forEach(function(item){
-      var btn=item.querySelector('button.nav-link'),panel=item.querySelector('.mega-panel');
-      if(!btn||!panel)return;
-      var _t;
-      function openP(){closeAll();btn.setAttribute('aria-expanded','true');panel.classList.add('open');var r=panel.getBoundingClientRect();if(r.right>window.innerWidth-16){panel.style.left='auto';panel.style.right='0';panel.style.transform='translateY(0)';}}
-      function closeP(){_t=setTimeout(function(){btn.setAttribute('aria-expanded','false');panel.classList.remove('open');panel.style.left='';panel.style.right='';panel.style.transform='';},150);}
-      item.addEventListener('mouseenter',function(){clearTimeout(_t);openP();});
-      item.addEventListener('mouseleave',closeP);
-      panel.addEventListener('mouseenter',function(){clearTimeout(_t);});
-      panel.addEventListener('mouseleave',closeP);
-      btn.addEventListener('click',function(e){e.stopPropagation();var isOpen=panel.classList.contains('open');closeAll();if(!isOpen){btn.setAttribute('aria-expanded','true');panel.classList.add('open')}});
-    });
-    document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll()});
     
     
     if('IntersectionObserver'in window){var io=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting){entry.target.classList.add('visible');io.unobserve(entry.target)}})},{threshold:0.1});document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)})}else{document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('visible')})}
@@ -1557,6 +1770,25 @@ if(searchInput) searchInput.addEventListener('input', function(){
     a.setAttribute('role','option');
     a.innerHTML = '<div class="search-result-text"><div class="search-result-title">'+item.title+'</div><div class="search-result-path">'+item.url+'</div></div>';
     searchResults.appendChild(a);
+  });
+});
+
+/* ---- FAQ ACCORDION ---- */
+document.querySelectorAll('.faq-btn').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var item=btn.closest('.faq-item');
+    var panel=item.querySelector('.faq-panel');
+    var isOpen=item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(function(i){
+      i.classList.remove('open');
+      i.querySelector('.faq-btn').setAttribute('aria-expanded','false');
+      i.querySelector('.faq-panel').hidden=true;
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      btn.setAttribute('aria-expanded','true');
+      panel.hidden=false;
+    }
   });
 });
 
