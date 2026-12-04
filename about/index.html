@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>About GreaterHeight Technologies | GreaterHeight Technologies</title>
-<meta name="description" content="Learn about GreaterHeight Technologies — a Lagos-based AI-augmented engineering firm serving clients across Africa, Europe and North America since 2010.">
+<meta name="description" content="Learn about GreaterHeight Technologies, a Lagos-based AI-augmented engineering firm serving clients across Africa, Europe and North America since 2010.">
 <link rel="canonical" href="https://greaterheight.tech/about/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://greaterheight.tech/about/">
 <meta property="og:title" content="About GreaterHeight Technologies | GreaterHeight Technologies">
-<meta property="og:description" content="Learn about GreaterHeight Technologies — a Lagos-based AI-augmented engineering firm serving clients across Africa, Europe and North America since 2010.">
+<meta property="og:description" content="Learn about GreaterHeight Technologies, a Lagos-based AI-augmented engineering firm serving clients across Africa, Europe and North America since 2010.">
 <meta property="og:image" content="https://greaterheight.tech/assets/images/og/about.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="../assets/images/logo/favicon.png">
@@ -23,7 +23,7 @@
   "@type": "WebPage",
   "url": "https://greaterheight.tech/about/",
   "name": "About GreaterHeight Technologies",
-  "description": "Learn about GreaterHeight Technologies — AI-augmented software engineering from Lagos.",
+  "description": "Learn about GreaterHeight Technologies, an AI-augmented software engineering firm from Lagos.",
   "publisher": {
     "@type": "Organization",
     "name": "GreaterHeight Technologies",
@@ -506,22 +506,32 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
    PAGE-SPECIFIC
 ============================================= */
 
-.page-hero{background:linear-gradient(135deg,var(--forest-deep) 0%,var(--teal) 100%);padding:5rem 0 4rem;color:#fff;text-align:center;}
-.page-hero .eyebrow{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mint);font-weight:700;margin-bottom:1rem;}
-.page-hero h1{font-size:clamp(2rem,4vw,3.2rem);font-weight:700;line-height:1.15;margin-bottom:1.25rem;}
-.page-hero .hero-lead{font-size:1.1rem;line-height:1.75;max-width:680px;margin:0 auto 2rem;color:rgba(255,255,255,.85);}
-.hero-cta-row{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;}
+/* --- Hero (Full-Bleed Image) --- */
+.hero-about{position:relative;min-height:88vh;display:flex;align-items:center;overflow:hidden;background:var(--forest-deep);}
+.hero-about-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%;opacity:.4;}
+.hero-about-overlay{position:absolute;inset:0;background:linear-gradient(110deg,rgba(0,30,20,.97) 0%,rgba(0,48,32,.88) 45%,rgba(0,90,60,.5) 100%);}
+.hero-about-inner{position:relative;z-index:2;max-width:720px;}
+.hero-about-inner .eyebrow{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mint);font-weight:700;display:block;margin-bottom:1.3rem;}
+.hero-about-inner h1{font-size:clamp(2.4rem,5vw,3.8rem);font-weight:900;line-height:1.08;color:#fff;margin-bottom:1.4rem;}
+.hero-about-inner h1 .hl{color:var(--teal-glow);}
+.hero-about-inner .hero-lead{font-size:1.05rem;line-height:1.82;color:rgba(255,255,255,.8);margin-bottom:2.4rem;max-width:600px;}
+.hero-cta-row{display:flex;gap:1rem;flex-wrap:wrap;}
 .btn-primary{display:inline-block;padding:.85rem 2.2rem;background:var(--cr);color:#fff;border-radius:4px;font-size:.88rem;font-weight:700;text-decoration:none;transition:background .2s;}
 .btn-primary:hover{background:var(--cr-mid);}
 .btn-secondary{display:inline-block;padding:.85rem 2.2rem;background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5);border-radius:4px;font-size:.88rem;font-weight:700;text-decoration:none;transition:border-color .2s,color .2s;}
 .btn-secondary:hover{border-color:#fff;color:#fff;}
+@media(max-width:768px){.hero-about{min-height:70vh;}.hero-about-inner{padding:0 1rem;}}
 
-.section{padding:4rem 0;}
-.section-alt{background:var(--bg-2);}
+/* --- Section Base --- */
+.section{padding:5rem 0;}
+.section-alt{background:var(--bg-alt);}
 .section h2{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:700;color:var(--forest-deep);margin-bottom:1.2rem;}
 .section h3{font-size:1.1rem;font-weight:700;color:var(--forest-deep);margin-bottom:.6rem;}
 .section p{line-height:1.8;color:var(--txt-2);margin-bottom:1rem;}
 .lead-p{font-size:1.05rem;max-width:720px;}
+
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start;}
+@media(max-width:768px){.two-col{grid-template-columns:1fr;}}
 
 .cards-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.5rem;margin-top:2rem;}
 .card{background:#fff;border-radius:8px;padding:2rem;border:1px solid var(--border);transition:box-shadow .2s,transform .2s;}
@@ -531,14 +541,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 .card h3{font-size:1rem;font-weight:700;color:var(--forest-deep);margin-bottom:.5rem;}
 .card p{font-size:.88rem;line-height:1.7;color:var(--txt-2);margin:0;}
 
-.cta-band{background:linear-gradient(135deg,var(--forest-deep),var(--teal));padding:4rem 0;text-align:center;color:#fff;}
-.cta-band h2{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:700;margin-bottom:1rem;}
-.cta-band p{font-size:1rem;color:rgba(255,255,255,.85);max-width:580px;margin:0 auto 2rem;}
-
-.two-col{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start;}
-@media(max-width:768px){.two-col{grid-template-columns:1fr;}.cards-grid{grid-template-columns:1fr;}}
-
-.stats-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:1.5rem;margin-top:2.5rem;}
+.stats-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:1.2rem;}
 .stat-box{text-align:center;padding:1.5rem 1rem;background:#fff;border-radius:8px;border:1px solid var(--border);}
 .stat-num{font-size:2.2rem;font-weight:900;color:var(--cr);line-height:1;}
 .stat-label{font-size:.78rem;color:var(--txt-3);margin-top:.4rem;line-height:1.4;}
@@ -549,6 +552,55 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 .about-nav-card span{font-size:.75rem;text-transform:uppercase;letter-spacing:.1em;color:var(--teal-mid);font-weight:700;}
 .about-nav-card strong{font-size:1rem;color:var(--forest-deep);font-weight:700;}
 .about-nav-card p{font-size:.85rem;color:var(--txt-2);line-height:1.6;margin:0;}
+
+/* --- Founding Story --- */
+.founding-inner{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;}
+.founding-img{border-radius:12px;overflow:hidden;aspect-ratio:4/3;background:var(--forest-deep);}
+.founding-img img{width:100%;height:100%;object-fit:cover;display:block;}
+.founding-year{display:inline-block;background:var(--cr);color:#fff;font-weight:900;font-size:.85rem;letter-spacing:.06em;padding:.3em .9em;border-radius:4px;margin-bottom:1.5rem;}
+@media(max-width:768px){.founding-inner{grid-template-columns:1fr;gap:2rem;}}
+
+/* --- Mission Band --- */
+.mission-band{background:var(--forest-deep);padding:5.5rem 0;color:#fff;}
+.mission-statement{max-width:800px;margin:0 auto;text-align:center;padding-bottom:4rem;border-bottom:1px solid rgba(255,255,255,.1);}
+.mission-statement .section-kicker{color:var(--mint);}
+.mission-statement h2{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:800;line-height:1.2;margin-bottom:1rem;color:#fff;}
+.mission-quote{font-size:1.05rem;color:rgba(255,255,255,.72);line-height:1.8;font-style:italic;}
+.values-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.5rem;margin-top:3.5rem;}
+.value-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:1.75rem 1.5rem;transition:background .2s;}
+.value-card:hover{background:rgba(255,255,255,.1);}
+.value-icon{width:44px;height:44px;background:rgba(30,180,150,.15);border-radius:8px;display:flex;align-items:center;justify-content:center;margin-bottom:1rem;}
+.value-icon svg{width:22px;height:22px;stroke:var(--teal-glow);fill:none;stroke-width:1.8;}
+.value-name{font-size:1rem;font-weight:700;color:#fff;margin-bottom:.5rem;}
+.value-desc{font-size:.85rem;color:rgba(255,255,255,.58);line-height:1.75;}
+.vision-block{margin-top:4rem;text-align:center;}
+.vision-block h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.15em;color:var(--mint);margin-bottom:.8rem;font-weight:700;}
+.vision-block p{font-size:1rem;color:rgba(255,255,255,.7);line-height:1.8;max-width:640px;margin:0 auto;}
+
+/* --- Methodology --- */
+.method-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--border);border-radius:10px;overflow:hidden;margin-top:2.5rem;}
+.method-step{padding:2.2rem 1.75rem;border-right:1px solid var(--border);background:#fff;}
+.method-step:last-child{border-right:none;}
+.step-num{font-size:2.6rem;font-weight:900;color:var(--cr);line-height:1;margin-bottom:.8rem;opacity:.28;}
+.step-name{font-size:1rem;font-weight:700;color:var(--forest-deep);margin-bottom:.6rem;}
+.step-desc{font-size:.85rem;color:var(--txt-2);line-height:1.75;}
+@media(max-width:900px){.method-steps{grid-template-columns:1fr 1fr;}.method-step{border-right:1px solid var(--border);border-bottom:1px solid var(--border);}.method-step:nth-child(even){border-right:none;}.method-step:nth-last-child(-n+2){border-bottom:none;}}
+@media(max-width:540px){.method-steps{grid-template-columns:1fr;}.method-step{border-right:none;border-bottom:1px solid var(--border);}.method-step:last-child{border-bottom:none;}}
+
+/* --- Testimonials --- */
+.testimonials-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.5rem;margin-top:2.5rem;}
+.testimonial-card{background:#fff;border:1px solid var(--border);border-radius:10px;padding:2rem;position:relative;}
+.testimonial-card::before{content:open-quote;font-size:4.5rem;line-height:1;color:var(--cr);opacity:.12;position:absolute;top:.6rem;left:1.2rem;font-family:Georgia,serif;}
+.testimonial-body{font-size:.92rem;color:var(--txt);line-height:1.78;margin-bottom:1.5rem;padding-top:.5rem;}
+.testimonial-author{border-top:1px solid var(--border);padding-top:1rem;}
+.testimonial-name{font-size:.88rem;font-weight:700;color:var(--forest-deep);}
+.testimonial-role{font-size:.78rem;color:var(--txt-3);margin-top:.15rem;}
+
+/* --- Leadership Signal --- */
+.leadership-inner{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center;}
+.leadership-img{border-radius:10px;overflow:hidden;aspect-ratio:16/9;background:var(--forest-deep);}
+.leadership-img img{width:100%;height:100%;object-fit:cover;display:block;}
+@media(max-width:768px){.leadership-inner{grid-template-columns:1fr;gap:2rem;}}
 
 </style>
 </head>
@@ -561,7 +613,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 </div>
 <nav id="main-nav" role="navigation" aria-label="Main navigation">
   <div class="wrap nav-inner">
-    <a href="/" class="logo" aria-label="GreaterHeight Technologies — home">
+    <a href="/" class="logo" aria-label="GreaterHeight Technologies home">
       <img src="../assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="160" height="40" class="logo-img">
     </a>
 
@@ -898,14 +950,19 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 </div>
 
 <main>
-  <section class="page-hero">
+  <!-- HERO — Full-bleed image -->
+  <section class="hero-about">
+    <img src="/assets/images/about/hero-bg.jpg" alt="" class="hero-about-bg" aria-hidden="true" width="1920" height="1080" loading="eager">
+    <div class="hero-about-overlay" aria-hidden="true"></div>
     <div class="wrap">
-      <div class="eyebrow">Who We Are</div>
-      <h1>Building Africa's Premier<br>Technology Partner</h1>
-      <p class="hero-lead">Founded in 2010, GreaterHeight Technologies has grown from a Lagos-based consultancy into a full-spectrum AI-augmented engineering company — serving clients across Africa, Europe, and North America.</p>
-      <div class="hero-cta-row">
-        <a href="/who-we-are/company-overview/" class="btn-primary">Our Story</a>
-        <a href="/contact/" class="btn-secondary">Work With Us</a>
+      <div class="hero-about-inner">
+        <span class="eyebrow">Who We Are</span>
+        <h1>Building Africa's<br><span class="hl">Premier</span> Technology Partner</h1>
+        <p class="hero-lead">Founded in Lagos in June 2010, GreaterHeight Technologies has grown from a boutique consultancy into a full-spectrum, AI-augmented engineering company. We serve clients across Nigeria, the United Kingdom, the United States, and the UAE, delivering software systems that run in production, at scale, without excuses.</p>
+        <div class="hero-cta-row">
+          <a href="/who-we-are/company-overview/" class="btn-primary">Our Story</a>
+          <a href="/contact/" class="btn-secondary">Work With Us</a>
+        </div>
       </div>
     </div>
   </section>
@@ -917,6 +974,8 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         <div class="stat-box"><div class="stat-num">200+</div><div class="stat-label">Projects Shipped</div></div>
         <div class="stat-box"><div class="stat-num">40+</div><div class="stat-label">Expert Engineers</div></div>
         <div class="stat-box"><div class="stat-num">3</div><div class="stat-label">Continents Served</div></div>
+        <div class="stat-box"><div class="stat-num">4</div><div class="stat-label">Offices: Nigeria, UK, USA, UAE</div></div>
+        <div class="stat-box"><div class="stat-num">12+</div><div class="stat-label">Industries Served</div></div>
       </div>
     </div>
   </section>
@@ -954,8 +1013,75 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         <a href="/culture/" class="about-nav-card">
           <span>Environment</span>
           <strong>Culture &amp; Careers</strong>
-          <p>Life inside GreaterHeight — our working culture, development programmes, and open roles.</p>
+          <p>Life inside GreaterHeight: our working culture, development programmes, and open roles.</p>
         </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Founding Story -->
+  <section class="section">
+    <div class="wrap">
+      <div class="founding-inner reveal">
+        <div class="founding-img">
+          <img src="/assets/images/about/founding-story.jpg" alt="GreaterHeight Technologies founding story, Lagos office, early years" width="800" height="600" loading="lazy">
+        </div>
+        <div>
+          <span class="founding-year">Est. June 2010</span>
+          <span class="section-kicker">Founding Story</span>
+          <h2>Started with a conviction. Proven by 15 years of delivery.</h2>
+          <p>In June 2010, Segun Samuel registered GreaterHeight Technologies in Lagos with a singular belief: that world-class software engineering could be built, delivered, and sustained from Africa. Not adapted. Not outsourced. Actually built here, to international standards, by Africans who understood the terrain.</p>
+          <p>That belief was not abstract. It was tested immediately: by connectivity constraints, infrastructure gaps, clients who had been burned before, and a market that did not yet trust local technology partners to handle complex, mission-critical builds.</p>
+          <p>Fifteen years later, the conviction has been proven in production: in fintech systems processing millions of transactions daily, in healthcare platforms serving patients across Nigeria, in government systems that did not fail on go-live day. The name has changed from consultancy to full-spectrum technology partner. The conviction has not moved an inch.</p>
+          <a href="/who-we-are/company-overview/" class="btn-primary" style="margin-top:1.5rem;display:inline-block;">Read the Full Story</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission + Values -->
+  <section class="mission-band">
+    <div class="wrap">
+      <div class="mission-statement reveal">
+        <span class="section-kicker">Our Mission</span>
+        <h2>To accelerate Africa's digital transformation by engineering software systems that work: reliably, securely, and at scale.</h2>
+        <p class="mission-quote">We believe that the best solutions for African institutions will be built by people who understand Africa. Not adapted from templates designed elsewhere, but architected from the ground up for the context, the constraints, and the opportunity.</p>
+      </div>
+      <div class="values-grid reveal">
+        <div class="value-card">
+          <div class="value-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="value-name">Integrity in Every Build</div>
+          <div class="value-desc">We write honest estimates, raise difficult findings early, and document every decision. What we say matches what we deliver.</div>
+        </div>
+        <div class="value-card">
+          <div class="value-icon"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="value-name">Excellence Over Adequacy</div>
+          <div class="value-desc">We set a quality floor, then work above it. Code that passes review is not the bar. Code that lasts in production, that the next engineer can maintain without calling us, is the bar.</div>
+        </div>
+        <div class="value-card">
+          <div class="value-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="7" r="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M23 21v-2a4 4 0 00-3-3.87" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 3.13a4 4 0 010 7.75" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="value-name">Partnership, Not Vending</div>
+          <div class="value-desc">We embed alongside client teams, transfer knowledge, and exit with documentation that makes us genuinely replaceable. Dependency on us is a failure condition, not a business model.</div>
+        </div>
+        <div class="value-card">
+          <div class="value-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke-linecap="round" stroke-linejoin="round"/><line x1="2" y1="12" x2="22" y2="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="value-name">Rooted. Globally Competitive.</div>
+          <div class="value-desc">We are proudly Nigerian in origin and global in standard. The two are not in tension. They are the proposition.</div>
+        </div>
+        <div class="value-card">
+          <div class="value-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" stroke-linecap="round" stroke-linejoin="round"/><polyline points="14 2 14 8 20 8" stroke-linecap="round" stroke-linejoin="round"/><line x1="16" y1="13" x2="8" y2="13" stroke-linecap="round" stroke-linejoin="round"/><line x1="16" y1="17" x2="8" y2="17" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="value-name">Candour as Default</div>
+          <div class="value-desc">We say what we see. If the brief is wrong, we say so. If the timeline is unrealistic, we say so early. Comfortable silence on difficult truths has ended more projects than technical failure.</div>
+        </div>
+        <div class="value-card">
+          <div class="value-icon"><svg viewBox="0 0 24 24"><path d="M18 20V10M12 20V4M6 20v-6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="value-name">Continuous Elevation</div>
+          <div class="value-desc">We invest in our engineers, our methods, and our tools. What we knew how to build in 2015 is table stakes today. We stay ahead because our clients cannot afford for us not to.</div>
+        </div>
+      </div>
+      <div class="vision-block reveal">
+        <h3>Our Vision</h3>
+        <p>To be the most trusted technology partner for institutions building the next chapter of Africa's digital economy, and to demonstrate, conclusively, that elite engineering talent lives here.</p>
       </div>
     </div>
   </section>
@@ -964,14 +1090,14 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
     <div class="wrap two-col">
       <div class="reveal">
         <h2>Rooted in Nigeria.<br>Trusted Globally.</h2>
-        <p>GreaterHeight Technologies began in Lagos with a singular conviction: that world-class software engineering could be built, delivered, and sustained from Africa. Over 15 years later, that conviction has been proven — in production systems running in fintech, healthcare, telecoms, and the public sector.</p>
+        <p>GreaterHeight Technologies began in Lagos with a singular conviction: that world-class software engineering could be built, delivered, and sustained from Africa. Over 15 years later, that conviction has been proven in production systems running in fintech, healthcare, telecoms, and the public sector.</p>
         <p>We are not an outsourcing vendor. We are a technology partner that embeds alongside your team, brings structured methodology, and exits only when you no longer need us.</p>
         <a href="/who-we-are/company-overview/" class="btn-primary" style="margin-top:1rem;display:inline-block;">Read Our Story</a>
       </div>
       <div class="reveal" style="display:grid;gap:1.2rem;">
         <div class="card">
           <h3>AI-Augmented Teams</h3>
-          <p>Every engagement is now AI-enhanced — from code review and test generation to documentation and sprint retrospectives.</p>
+          <p>Every engagement is now AI-enhanced: from code review and test generation to documentation and sprint retrospectives.</p>
         </div>
         <div class="card">
           <h3>Structured Delivery</h3>
@@ -979,7 +1105,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         </div>
         <div class="card">
           <h3>Domain Expertise</h3>
-          <p>Deep specialisation in fintech, healthcare, public sector, and telecoms — the industries that demand the highest standards.</p>
+          <p>Deep specialisation in fintech, healthcare, public sector, and telecoms, the industries that demand the highest standards.</p>
         </div>
       </div>
     </div>
@@ -991,24 +1117,24 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
       <div class="section-intro reveal">
         <span class="section-kicker">Why GreaterHeight</span>
         <h2>Not what we say. What the work says.</h2>
-        <p>Fifteen years of delivered projects across the most demanding industries in Africa and beyond. Here is what that track record has taught us — and what it means for how we work with you.</p>
+        <p>Fifteen years of delivered projects across the most demanding industries in Africa and beyond. Here is what that track record has taught us, and what it means for how we work with you.</p>
         <div class="rule"></div>
       </div>
       <div class="qa-grid reveal">
         <div class="qa-card">
           <div class="qa-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
           <div class="qa-name">15+ Years of Practice</div>
-          <div class="qa-desc">Across financial services, healthcare, government, education, and telecoms — we have seen the edge cases, the integrations that fail in production, and the deadlines that cannot slip.</div>
+          <div class="qa-desc">Across financial services, healthcare, government, education, and telecoms: we have seen the edge cases, the integrations that fail in production, and the deadlines that cannot slip.</div>
         </div>
         <div class="qa-card">
           <div class="qa-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div>
           <div class="qa-name">African Market Depth</div>
-          <div class="qa-desc">Solutions engineered for local infrastructure, connectivity conditions, and regulatory realities — not adapted from templates built for a different context.</div>
+          <div class="qa-desc">Solutions engineered for local infrastructure, connectivity conditions, and regulatory realities, not adapted from templates built for a different context.</div>
         </div>
         <div class="qa-card">
           <div class="qa-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
           <div class="qa-name">Knowledge Transfer</div>
-          <div class="qa-desc">Every engagement ends with full documentation, structured handover, and client team training. You own and operate what was built — no dependency on us to keep it running.</div>
+          <div class="qa-desc">Every engagement ends with full documentation, structured handover, and client team training. You own and operate what was built, with no dependency on us to keep it running.</div>
         </div>
         <div class="qa-card">
           <div class="qa-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div>
@@ -1018,12 +1144,12 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         <div class="qa-card">
           <div class="qa-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
           <div class="qa-name">Full Technical Breadth</div>
-          <div class="qa-desc">Software engineering, AI and automation, data and cloud, digital marketing, advisory, and training — under one partner who can see the full picture and act on it.</div>
+          <div class="qa-desc">Software engineering, AI and automation, data and cloud, digital marketing, advisory, and training, all under one partner who can see the full picture and act on it.</div>
         </div>
         <div class="qa-card">
           <div class="qa-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
           <div class="qa-name">Global Standards, African Origin</div>
-          <div class="qa-desc">International engineering practices, project management frameworks, and ISO-aligned quality policies — applied with the contextual intelligence that only comes from being rooted here.</div>
+          <div class="qa-desc">International engineering practices, project management frameworks, and ISO-aligned quality policies, applied with the contextual intelligence that only comes from being rooted here.</div>
         </div>
       </div>
     </div>
@@ -1051,6 +1177,93 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         <span style="background:var(--teal-lite);color:var(--forest);font-size:.85rem;font-weight:600;padding:.5rem 1.1rem;border-radius:50px;border:1px solid rgba(0,90,60,.15);">Agriculture</span>
         <span style="background:var(--teal-lite);color:var(--forest);font-size:.85rem;font-weight:600;padding:.5rem 1.1rem;border-radius:50px;border:1px solid rgba(0,90,60,.15);">Media &amp; Entertainment</span>
         <span style="background:var(--teal-lite);color:var(--forest);font-size:.85rem;font-weight:600;padding:.5rem 1.1rem;border-radius:50px;border:1px solid rgba(0,90,60,.15);">Real Estate</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Methodology -->
+  <section class="section section-alt">
+    <div class="wrap">
+      <div class="section-intro reveal">
+        <span class="section-kicker">How We Work</span>
+        <h2>A methodology built on fifteen years of delivery.</h2>
+        <p>Every engagement follows a consistent four-phase structure that keeps projects on course, keeps clients informed, and keeps quality non-negotiable throughout.</p>
+        <div class="rule"></div>
+      </div>
+      <div class="method-steps reveal">
+        <div class="method-step">
+          <div class="step-num">01</div>
+          <div class="step-name">Discover</div>
+          <div class="step-desc">We start with the problem, not the solution. Stakeholder interviews, process mapping, and technical due diligence produce a brief that everyone signs off before a line of code is written.</div>
+        </div>
+        <div class="method-step">
+          <div class="step-num">02</div>
+          <div class="step-name">Design</div>
+          <div class="step-desc">Architecture decisions, stack selection, security design, and integration strategy are documented and reviewed. We build the blueprint before the building.</div>
+        </div>
+        <div class="method-step">
+          <div class="step-num">03</div>
+          <div class="step-name">Deliver</div>
+          <div class="step-desc">Agile sprints. Weekly demos. Automated testing from day one. You see working software continuously, not in a single handover at the end of a six-month contract.</div>
+        </div>
+        <div class="method-step">
+          <div class="step-num">04</div>
+          <div class="step-name">Sustain</div>
+          <div class="step-desc">Full documentation, training, and structured handover. We exit only when your team can operate and extend the system independently. Capability transfer is not optional: it is in the contract.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Client Testimonials -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-intro reveal">
+        <span class="section-kicker">Client Voices</span>
+        <h2>Fifteen years of relationships. Here is what they say.</h2>
+        <p>We do not publish testimonials from projects we cannot name. These reflect real engagements, real outcomes, and real candour.</p>
+        <div class="rule"></div>
+      </div>
+      <div class="testimonials-grid reveal">
+        <div class="testimonial-card">
+          <div class="testimonial-body">What set GreaterHeight apart was not the technical quality alone. They told us, early in the discovery phase, that we were solving the wrong problem. That conversation saved us from spending three times the budget building something we did not need. We rebuilt the brief together, and the product that came out is what our customers actually use.</div>
+          <div class="testimonial-author">
+            <div class="testimonial-name">Chief Technology Officer</div>
+            <div class="testimonial-role">Financial Services Firm, Lagos</div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-body">Three years after go-live, our internal team maintains, extends, and deploys the platform entirely on their own. We have not needed to call GreaterHeight for a critical issue since the handover was completed. That is the outcome we were promised and exactly what was delivered. It is rarer than you think.</div>
+          <div class="testimonial-author">
+            <div class="testimonial-name">Head of Digital Operations</div>
+            <div class="testimonial-role">Healthcare Organisation, Abuja</div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-body">We have worked with technology partners on three continents. GreaterHeight is the only team we have engaged that genuinely understood the West African operating environment, not from briefings but from experience. That contextual intelligence shaped every architectural decision. It showed in the product.</div>
+          <div class="testimonial-author">
+            <div class="testimonial-name">Managing Director</div>
+            <div class="testimonial-role">Technology Company, United Kingdom</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leadership Signal -->
+  <section class="section section-alt">
+    <div class="wrap">
+      <div class="leadership-inner reveal">
+        <div>
+          <span class="section-kicker">The Leadership</span>
+          <h2>Practitioners leading practitioners.</h2>
+          <p>GreaterHeight is led by engineers and strategists who have worked in the same environments our clients operate in. The firm's leadership has held roles spanning software development, enterprise architecture, data engineering, and IT advisory across financial services, public sector, and telecoms.</p>
+          <p>That practitioner background shapes how every engagement is staffed, structured, and delivered. We know what can go wrong at integration point three of a government system, because we have been in that meeting.</p>
+          <a href="/who-we-are/our-team/" class="btn-primary" style="margin-top:1.5rem;display:inline-block;">Meet the Team</a>
+        </div>
+        <div class="leadership-img">
+          <img src="/assets/images/about/leadership-team.jpg" alt="GreaterHeight Technologies leadership team" width="800" height="450" loading="lazy">
+        </div>
       </div>
     </div>
   </section>
@@ -1114,7 +1327,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
           <img src="/assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="160" height="44" class="logo-img">
         </a>
         <div class="footer-brand-tagline">...helping you succeed</div>
-        <p class="footer-brand-p">AI-augmented engineering teams that ship production software. Lagos, Nigeria — serving the world.</p>
+        <p class="footer-brand-p">AI-augmented engineering teams that ship production software. Lagos, Nigeria, serving the world.</p>
         <address class="footer-brand-addr">
           17B Debo Aina Street, Omole Phase 1<br>
           Ikeja, Lagos, Nigeria<br>

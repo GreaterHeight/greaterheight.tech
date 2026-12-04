@@ -2256,3 +2256,40 @@ Dimensions: 1920 × 600 px minimum, panoramic landscape (3:1 or wider)
 Placement: Why GreaterHeight page — full-width visual banner above the Fifteen Years track record stats grid
 
 ---
+
+
+---
+
+## About Page (/about/)
+
+---
+
+## [about/hero-bg.jpg]
+Page Name: /about/
+Prompt: Full-width editorial photograph for a hero background, intended to sit behind a dark gradient overlay at approximately 40% opacity. Scene: aerial or slightly elevated exterior view of Victoria Island or Lekki, Lagos at golden hour (late afternoon sun). The frame shows a mix of modern glass office buildings and mid-rise commercial structures, with Lagos Lagoon visible in the mid-distance and the Atlantic horizon beyond. The colour temperature is warm (5000K–5500K). Roads visible at street level show moderate daytime traffic. The image should feel proud and aspirational without being artificially dramatic — a real city at its best, not a composite or processed fake. No people close enough to be identifiable. No text, watermarks, or UI elements. The image must be high resolution enough to cover a 1920 × 1080 viewport at full bleed. Colour accents: forest green (#0D3D28) foliage or signage visible where natural, teal-blue water reflections from the lagoon. No heavy vignette. No cinematic colour grade. This is documentary photography of a real African city, treated with pride.
+
+Path: /assets/images/about/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: /about/ page — full-bleed hero background image, displayed beneath a dark gradient overlay (overlaid with headline and CTA)
+
+---
+
+## [about/founding-story.jpg]
+Page Name: /about/
+Prompt: Editorial photograph evoking the early chapter of a Lagos technology consultancy. Scene: a small, focused team of two or three Nigerian professionals working at a modest office setup in a bright Lagos workspace, circa early 2010s feel (but not dated — clean, functional, optimistic). One man in his late 20s to early 30s (neatly dressed, natural hairstyle, wearing a plain white or light grey shirt) is seated at a desk with a laptop open, reviewing printed code or a system architecture diagram laid flat on the desk. A second person, a woman in her late 20s in a smart blouse, stands beside him pointing at the document. The office has clean white walls, natural window light streaming in from the left, a potted plant in the corner, and a small whiteboard on the wall with handwritten notes and diagrams in teal and black marker. The feel is purposeful and grounded, not startup-cliché. No ping pong tables, no beanbags. This is a real working office where serious technical work happens. Shot at eye level, 35–50mm focal length. No colour grade. No vignette. Forest green (#0D3D28) plant in background, teal (#005A3C) marker ink on whiteboard.
+
+Path: /assets/images/about/founding-story.jpg
+Dimensions: 800 × 600 px minimum, 4:3 landscape
+Placement: /about/ page — Founding Story section, left column image beside the founding narrative text
+
+---
+
+## [about/leadership-team.jpg]
+Page Name: /about/
+Prompt: Editorial group photograph of three to four senior African professionals in a modern Lagos boardroom. The group consists of mixed genders (at least one woman, the rest men), ages ranging from mid-30s to early 50s. Business formal to business casual attire: dark suits, blazers, one person in an Ankara-print blazer. They are gathered at the head of a long dark wood conference table, some seated and some standing, in a relaxed but focused posture — not posed rigidly for the camera, but caught in a genuine moment of conversation. The room features floor-to-ceiling windows behind the group showing a Lagos skyline in soft afternoon light. A forest-green branded panel or signage is visible in the background. One open laptop on the table showing a presentation slide. The image should read as a real leadership team, not a stock photo. Shot from a slight angle (not dead-on) at eye level. Natural expression — engaged, confident, not smiling directly at the camera. Colour temperature 5500K. No colour grade. No vignette. Forest green (#0D3D28) in branding elements, teal (#005A3C) accent in clothing or decor.
+
+Path: /assets/images/about/leadership-team.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: /about/ page — Leadership Signal section, right column beside the leadership narrative text
+
+---
