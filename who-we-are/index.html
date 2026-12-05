@@ -3,13 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#003020">
 <title>Who We Are | GreaterHeight Technologies</title>
 <meta name="description" content="GreaterHeight Technologies — a Lagos-founded IT consultancy with 15+ years building software, AI solutions and digital products for individuals, businesses and organisations across Africa and the world.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://greaterheight.tech/who-we-are/">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="icon" href="../assets/images/logo/favicon.png" type="image/png">
 <link rel="shortcut icon" href="../assets/images/logo/favicon.png" type="image/png">
-<link rel="apple-touch-icon" href="../assets/images/logo/favicon.png">
+<link rel="apple-touch-icon" href="/assets/images/icons/apple-touch-icon.png">
 <meta property="og:title" content="Who We Are | GreaterHeight Technologies">
 <meta property="og:description" content="Founded in 2010. Built on purpose. Driven by craft.">
 <meta property="og:url" content="https://greaterheight.tech/who-we-are/">
@@ -1695,6 +1697,13 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
     counters.forEach(function(c){cio.observe(c);});
   } else {counters.forEach(animateCounter);}
 })();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js');
+  });
+}
 </script>
 </body>
 </html>

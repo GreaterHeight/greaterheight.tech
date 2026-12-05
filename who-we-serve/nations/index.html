@@ -3,10 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#003020">
   <title>For Nations | GreaterHeight Technologies</title>
   <meta name="description" content="GreaterHeight Technologies partners with government agencies and public-sector bodies to build e-government systems, digital public services, national data infrastructure, and the civic technology platforms that serve citizens at scale.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://greaterheight.tech/who-we-serve/nations/">
+<link rel="manifest" href="/site.webmanifest">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
@@ -18,7 +20,7 @@
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="../../assets/images/logo/favicon.png">
-  <link rel="apple-touch-icon" href="../../assets/images/logo/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/images/icons/apple-touch-icon.png">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -2068,5 +2070,12 @@ if(searchInput) searchInput.addEventListener('input', function(){
 
     }());
   </script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js');
+  });
+}
+</script>
 </body>
 </html>

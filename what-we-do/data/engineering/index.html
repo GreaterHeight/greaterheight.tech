@@ -3,10 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#003020">
   <title>Data Engineering | GreaterHeight Technologies</title>
   <meta name="description" content="GreaterHeight Technologies designs and builds data engineering systems, including pipelines, data lakes, streaming infrastructure, and observability, treated as production software rather than throwaway scripts.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://greaterheight.tech/what-we-do/data/engineering/">
+<link rel="manifest" href="/site.webmanifest">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://greaterheight.tech/what-we-do/data/engineering/">
   <meta property="og:title" content="Data Engineering | GreaterHeight Technologies">
@@ -14,7 +16,7 @@
   <meta property="og:image" content="https://greaterheight.tech/assets/images/data-engineering/hero-bg.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="/assets/images/logo/favicon.png">
-  <link rel="apple-touch-icon" href="/assets/images/logo/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/images/icons/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
@@ -913,6 +915,13 @@ var CATEGORY_ICONS={
   contact:'<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>',
 };
 (function(){var overlay=document.getElementById('search-overlay'),btn=document.getElementById('search-btn'),input,results,activeIdx=-1;if(!overlay)return;function openSearch(){overlay.classList.add('open');overlay.setAttribute('aria-hidden','false');if(input)input.focus();document.body.style.overflow='hidden';}function closeSearch(){overlay.classList.remove('open');overlay.setAttribute('aria-hidden','true');document.body.style.overflow='';if(input)input.value='';if(results)results.innerHTML='';activeIdx=-1;}if(btn)btn.addEventListener('click',openSearch);document.addEventListener('keydown',function(e){if((e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA')||(e.ctrlKey&&e.key==='k')){e.preventDefault();openSearch();}if(e.key==='Escape'&&overlay.classList.contains('open'))closeSearch();});overlay.addEventListener('click',function(e){if(e.target===overlay)closeSearch();});overlay.querySelector('.search-esc-badge').addEventListener('click',closeSearch);input=overlay.querySelector('input');results=overlay.querySelector('.search-results');function escHtml(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}function filter(q){q=q.toLowerCase().trim();results.innerHTML='';activeIdx=-1;if(!q)return;var matched=SEARCH_INDEX.filter(function(i){return i.title.toLowerCase().includes(q)||i.group.toLowerCase().includes(q)||i.path.toLowerCase().includes(q);});if(!matched.length){results.innerHTML='<p style="padding:1.5rem 1.25rem;color:#9A9A94;font-size:.9rem;">No results for <strong>'+escHtml(q)+'</strong></p>';return;}var groups={};matched.forEach(function(i){if(!groups[i.group])groups[i.group]=[];groups[i.group].push(i);});Object.keys(groups).forEach(function(grp){var head=document.createElement('div');head.className='search-result-group-head';head.textContent=grp;results.appendChild(head);groups[grp].forEach(function(item){var icon=CATEGORY_ICONS[item.category]||CATEGORY_ICONS.service;var el=document.createElement('a');el.className='search-result-item';el.href=item.path;el.setAttribute('role','option');el.innerHTML='<div class="search-result-icon"><svg viewBox="0 0 24 24" aria-hidden="true">'+icon+'</svg></div><div class="search-result-text"><div class="search-result-title">'+escHtml(item.title)+'</div><div class="search-result-path">greaterheight.tech'+escHtml(item.path)+'</div></div><span class="search-result-enter">&#8629; open</span>';el.addEventListener('click',function(e){e.preventDefault();closeSearch();window.location.href=item.path;});results.appendChild(el);});});}function getItems(){return Array.from(results.querySelectorAll('.search-result-item'));}function setActive(idx){var items=getItems();items.forEach(function(el,i){el.classList.toggle('active',i===idx);});if(items[idx])items[idx].scrollIntoView({block:'nearest'});activeIdx=idx;}input.addEventListener('input',function(){filter(input.value);});overlay.addEventListener('keydown',function(e){var items=getItems();if(e.key==='ArrowDown'){e.preventDefault();setActive(Math.min(activeIdx+1,items.length-1));}else if(e.key==='ArrowUp'){e.preventDefault();setActive(Math.max(activeIdx-1,0));}else if(e.key==='Enter'&&activeIdx>=0&&items[activeIdx]){var href=items[activeIdx].href;closeSearch();window.location.href=href;}});})();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js');
+  });
+}
 </script>
 </body>
 </html>

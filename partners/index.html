@@ -3,13 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#003020">
 <title>Partners &amp; Clients | GreaterHeight Technologies</title>
 <meta name="description" content="The organisations that trust GreaterHeight Technologies — banks, telecoms, government agencies, educational institutions, and global enterprises across Nigeria and beyond.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://greaterheight.tech/partners/">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="icon" href="../assets/images/logo/favicon.png" type="image/png">
 <link rel="shortcut icon" href="../assets/images/logo/favicon.png" type="image/png">
-<link rel="apple-touch-icon" href="../assets/images/logo/favicon.png">
+<link rel="apple-touch-icon" href="/assets/images/icons/apple-touch-icon.png">
 <meta property="og:title" content="Partners &amp; Clients | GreaterHeight Technologies">
 <meta property="og:description" content="19 organisations and counting — the clients who trust GreaterHeight to deliver.">
 <meta property="og:url" content="https://greaterheight.tech/partners/">
@@ -1406,6 +1408,13 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
     counters.forEach(function(c){cio.observe(c);});
   } else {counters.forEach(animateCounter);}
 })();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js');
+  });
+}
 </script>
 </body>
 </html>

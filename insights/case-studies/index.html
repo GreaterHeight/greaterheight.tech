@@ -3,10 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#003020">
   <title>Case Studies | GreaterHeight Technologies</title>
   <meta name="description" content="GreaterHeight Technologies case studies — real client projects across fintech, healthcare, EdTech, logistics, government, and enterprise digital transformation in Nigeria and Africa.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://greaterheight.tech/case-studies/">
+<link rel="manifest" href="/site.webmanifest">
   <meta http-equiv="refresh" content="0;url=https://greaterheight.tech/case-studies/">
 
   <!-- Open Graph -->
@@ -19,7 +21,7 @@
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="../../assets/images/logo/favicon.png">
-  <link rel="apple-touch-icon" href="../../assets/images/logo/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/images/icons/apple-touch-icon.png">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -2270,5 +2272,12 @@ if(searchInput) searchInput.addEventListener('input', function(){
     }
   }());
   </script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js');
+  });
+}
+</script>
 </body>
 </html>

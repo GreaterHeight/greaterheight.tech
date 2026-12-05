@@ -3,10 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#003020">
   <title>DigitalSIWES | GreaterHeight Technologies</title>
   <meta name="description" content="DigitalSIWES is GreaterHeight Technologies' cloud platform for digitalising Nigeria's Student Industrial Work Experience Scheme (SIWES) — connecting students, employers, supervisors, and the Industrial Training Fund in one unified system.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://greaterheight.tech/products/digitalsiwes/">
+<link rel="manifest" href="/site.webmanifest">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
@@ -18,7 +20,7 @@
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="../../assets/images/logo/favicon.png">
-  <link rel="apple-touch-icon" href="../../assets/images/logo/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/images/icons/apple-touch-icon.png">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1980,5 +1982,12 @@ if(searchInput) searchInput.addEventListener('input', function(){
 
     }());
   </script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js');
+  });
+}
+</script>
 </body>
 </html>

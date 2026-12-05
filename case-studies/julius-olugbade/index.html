@@ -3,16 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#003020">
 <title>Engineering a Professional Legacy into Digital Authority — Dr. Julius Olugbade | GreaterHeight Technologies</title>
 <meta name="description" content="How GreaterHeight Technologies transformed three decades of professional expertise into a coherent personal brand and 45-page digital authority platform for Dr. Julius Ade Olugbade.">
 <link rel="canonical" href="https://greaterheight.tech/case-studies/julius-olugbade/">
+<link rel="manifest" href="/site.webmanifest">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://greaterheight.tech/case-studies/julius-olugbade/">
 <meta property="og:title" content="Engineering a Professional Legacy into Digital Authority — Dr. Julius Olugbade | GreaterHeight Technologies">
 <meta property="og:description" content="How GreaterHeight Technologies transformed three decades of professional expertise into a coherent personal brand and 45-page digital authority platform.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="/assets/images/logo/favicon.png">
-<link rel="apple-touch-icon" href="/assets/images/logo/favicon.png">
+<link rel="apple-touch-icon" href="/assets/images/icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
@@ -1198,6 +1200,13 @@ window.toggleDrawer=function(btn){var sub=btn.nextElementSibling;var isOpen=sub.
 if(window.matchMedia('(prefers-reduced-motion:reduce)').matches){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('visible');});}
 else{var ro=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');ro.unobserve(e.target);}});},{threshold:0.08});document.querySelectorAll('.reveal').forEach(function(el){ro.observe(el);});}
 })();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js');
+  });
+}
 </script>
 </body>
 </html>
