@@ -1034,6 +1034,133 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 @media(max-width:540px){.footer-offices-inner{grid-template-columns:1fr 1fr;}.footer-grid{grid-template-columns:1fr;}.footer-copyright-inner{flex-direction:column;text-align:center;}}
 footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-area-inset-left,0px));padding-right:max(1.5rem,env(safe-area-inset-right,0px));}
 
+/* ============================================================
+   BLOG LISTING — EDITORIAL HEADER
+============================================================ */
+.blog-page-header{background:var(--white);border-bottom:1px solid var(--border);padding:var(--sp-7) 0 var(--sp-6);}
+.blog-eyebrow{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--cr);display:block;margin-bottom:var(--sp-2);}
+.blog-page-header h1{font-size:clamp(2rem,4vw,3rem);font-weight:700;color:var(--forest-deep);margin-bottom:var(--sp-3);}
+.blog-page-header .blog-subtitle{font-size:var(--ts-md);color:var(--txt-2);max-width:60ch;}
+
+/* ============================================================
+   CATEGORY NAV
+============================================================ */
+.cat-nav-wrap{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:72px;z-index:80;}
+.cat-nav{display:flex;align-items:center;gap:var(--sp-2);padding:var(--sp-3) 0;}
+.cat-pills-track{display:flex;align-items:center;gap:var(--sp-2);overflow-x:auto;scrollbar-width:none;flex:1;padding:var(--sp-1) 0;}
+.cat-pills-track::-webkit-scrollbar{display:none;}
+.cat-pill{display:inline-flex;align-items:center;padding:7px 16px;border-radius:999px;font-size:var(--ts-sm);font-weight:600;white-space:nowrap;color:var(--txt-2);background:var(--bg-alt);border:1px solid var(--border);transition:all var(--dur-fast);text-decoration:none;}
+.cat-pill:hover{background:var(--teal-lite);color:var(--teal);border-color:var(--teal-glow);}
+.cat-pill.active{background:var(--forest);color:var(--white);border-color:var(--forest);}
+.cat-arrow{width:32px;height:32px;border:1px solid var(--border);border-radius:50%;background:var(--white);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:1.1rem;color:var(--txt-2);flex-shrink:0;transition:all var(--dur-fast);line-height:1;}
+.cat-arrow:hover{background:var(--teal-lite);color:var(--teal);border-color:var(--teal-glow);}
+.cat-picker-wrap{position:relative;flex-shrink:0;}
+.cat-picker-btn{display:flex;align-items:center;gap:5px;padding:7px 14px;border-radius:6px;border:1px solid var(--border);background:var(--white);font-size:var(--ts-sm);font-weight:600;color:var(--txt);cursor:pointer;font-family:var(--font);transition:all var(--dur-fast);white-space:nowrap;}
+.cat-picker-btn:hover{border-color:var(--teal-glow);color:var(--teal);}
+.cat-picker-dropdown{position:absolute;top:calc(100% + 6px);right:0;background:var(--white);border:1px solid var(--border);border-radius:var(--r);box-shadow:var(--sh-lg);min-width:200px;padding:var(--sp-2) 0;list-style:none;opacity:0;visibility:hidden;transform:translateY(-6px);transition:all var(--dur-fast);z-index:100;}
+.cat-picker-dropdown.open{opacity:1;visibility:visible;transform:none;}
+.cat-picker-dropdown li a{display:block;padding:8px 16px;font-size:var(--ts-sm);color:var(--txt);transition:background var(--dur-fast),color var(--dur-fast);}
+.cat-picker-dropdown li a:hover{background:var(--teal-lite);color:var(--forest);}
+
+/* ============================================================
+   EDITORIAL LEAD
+============================================================ */
+.editorial-lead-section{padding:var(--sp-7) 0;background:var(--white);border-bottom:1px solid var(--border);}
+.editorial-lead{display:grid;grid-template-columns:54% minmax(0,1fr);gap:var(--sp-7);align-items:start;}
+@media(max-width:900px){.editorial-lead{grid-template-columns:1fr;}}
+.featured-article{background:var(--white);border-radius:var(--r);overflow:hidden;border:1px solid var(--border);box-shadow:var(--sh-sm);}
+.featured-img-link{display:block;}
+.featured-img-wrap{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--bg-alt);}
+.featured-img-wrap img{width:100%;height:100%;object-fit:cover;transition:transform var(--dur-slow) var(--ease-out);display:block;}
+.featured-article:hover .featured-img-wrap img{transform:scale(1.03);}
+.featured-badge{position:absolute;top:var(--sp-3);left:var(--sp-3);padding:4px 10px;border-radius:999px;background:var(--cr);color:var(--white);font-size:var(--ts-xs);font-weight:700;}
+.featured-body{padding:var(--sp-5);}
+.featured-body h2{font-size:var(--ts-xl);font-weight:700;color:var(--forest-deep);margin:var(--sp-2) 0 var(--sp-3);line-height:1.3;}
+.featured-body h2 a:hover{color:var(--cr);}
+.featured-body p{font-size:var(--ts-base);color:var(--txt-2);line-height:1.7;margin-bottom:var(--sp-4);}
+.featured-footer{display:flex;align-items:center;justify-content:space-between;padding-top:var(--sp-3);border-top:1px solid var(--border);}
+.author-name{font-size:var(--ts-sm);color:var(--txt-2);font-weight:600;}
+.read-more-btn{display:inline-flex;align-items:center;gap:5px;padding:8px 18px;background:var(--cr);color:var(--white);border-radius:6px;font-size:var(--ts-sm);font-weight:700;transition:background var(--dur-fast);text-decoration:none;}
+.read-more-btn:hover{background:var(--cr-mid);}
+.article-meta{display:flex;align-items:center;gap:var(--sp-2);font-size:var(--ts-xs);color:var(--txt-3);margin-bottom:var(--sp-2);}
+.meta-dot{color:var(--border);}
+.recent-stack{display:flex;flex-direction:column;gap:0;}
+.recent-stack-head{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--txt-3);padding-bottom:var(--sp-3);border-bottom:2px solid var(--cr);margin-bottom:0;}
+.recent-item{display:grid;grid-template-columns:100px 1fr;gap:var(--sp-3);padding:var(--sp-4) 0;border-bottom:1px solid var(--border);align-items:start;}
+.recent-item:last-child{border-bottom:none;}
+.recent-thumb{width:100px;aspect-ratio:3/2;border-radius:8px;overflow:hidden;background:var(--bg-alt);flex-shrink:0;}
+.recent-thumb img{width:100%;height:100%;object-fit:cover;display:block;}
+.recent-info .recent-cat{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--cr);display:block;margin-bottom:4px;}
+.recent-info h3{font-size:var(--ts-sm);font-weight:700;color:var(--forest-deep);line-height:1.4;margin-bottom:4px;}
+.recent-info h3 a:hover{color:var(--cr);}
+.recent-meta{font-size:var(--ts-xs);color:var(--txt-3);}
+
+/* ============================================================
+   SERVICES DISCOVERY
+============================================================ */
+.services-discovery{background:var(--forest-deep);padding:var(--sp-9) 0;color:var(--white);}
+.sd-header{text-align:center;margin-bottom:var(--sp-7);}
+.sd-header h2{font-size:clamp(1.5rem,3vw,2.25rem);font-weight:700;color:var(--white);margin-bottom:var(--sp-3);}
+.sd-header p{font-size:var(--ts-md);color:rgba(255,255,255,.75);max-width:55ch;margin:0 auto;}
+.sd-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-4);}
+@media(max-width:900px){.sd-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:600px){.sd-grid{grid-template-columns:1fr;}}
+.sd-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:var(--sp-5);transition:all var(--dur-med);text-decoration:none;display:block;color:var(--white);}
+.sd-card:hover{background:rgba(255,255,255,.12);border-color:var(--teal-glow);transform:translateY(-3px);}
+.sd-card-icon{width:40px;height:40px;background:rgba(30,180,150,.2);border-radius:8px;display:flex;align-items:center;justify-content:center;margin-bottom:var(--sp-3);}
+.sd-card-icon svg{width:20px;height:20px;stroke:var(--teal-glow);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+.sd-card h3{font-size:var(--ts-base);font-weight:700;margin-bottom:var(--sp-2);color:var(--white);}
+.sd-card p{font-size:var(--ts-sm);color:rgba(255,255,255,.65);line-height:1.6;}
+.sd-cta-row{text-align:center;margin-top:var(--sp-6);}
+
+/* ============================================================
+   ARTICLE GRID
+============================================================ */
+.article-grid-section{padding:var(--sp-9) 0;background:var(--bg);}
+.section-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:var(--sp-6);}
+.section-head h2{font-size:var(--ts-2xl);font-weight:700;color:var(--forest-deep);}
+.article-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-5);}
+@media(max-width:1024px){.article-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:640px){.article-grid{grid-template-columns:1fr;}}
+.article-card{background:var(--white);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:box-shadow var(--dur-med),transform var(--dur-med);}
+.article-card:hover{box-shadow:var(--sh-lg);transform:translateY(-4px);}
+.article-card-media{aspect-ratio:2/1;overflow:hidden;background:var(--bg-alt);position:relative;}
+.article-card-media img{width:100%;height:100%;object-fit:cover;transition:transform var(--dur-slow) var(--ease-out);display:block;}
+.article-card:hover .article-card-media img{transform:scale(1.05);}
+.article-card-badge{position:absolute;bottom:var(--sp-3);left:var(--sp-3);padding:4px 10px;border-radius:999px;font-size:var(--ts-xs);font-weight:700;background:var(--cr);color:var(--white);}
+.article-card-body{padding:var(--sp-4);flex:1;display:flex;flex-direction:column;}
+.article-card-body h2{font-size:var(--ts-base);font-weight:700;color:var(--forest-deep);line-height:1.4;margin:var(--sp-2) 0;}
+.article-card-body h2 a:hover{color:var(--cr);}
+.article-card-body p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.6;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;flex:1;}
+.article-card-footer{margin-top:var(--sp-3);padding-top:var(--sp-3);border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;}
+.article-card-footer .by-line{font-size:var(--ts-xs);color:var(--txt-3);}
+.card-cta{display:inline-flex;align-items:center;gap:4px;padding:6px 14px;background:var(--teal-glow);color:var(--white);border-radius:5px;font-size:var(--ts-xs);font-weight:700;text-decoration:none;transition:background var(--dur-fast);}
+.card-cta:hover{background:var(--teal-mid);}
+
+/* ============================================================
+   NEWSLETTER STRIP
+============================================================ */
+.newsletter-strip{background:var(--cr);padding:var(--sp-7) 0;}
+.newsletter-inner{display:flex;align-items:center;justify-content:space-between;gap:var(--sp-6);flex-wrap:wrap;}
+.newsletter-inner h2{font-size:var(--ts-xl);font-weight:700;color:var(--white);margin-bottom:var(--sp-2);}
+.newsletter-inner p{font-size:var(--ts-base);color:rgba(255,255,255,.8);}
+.newsletter-form{display:flex;gap:var(--sp-2);flex-shrink:0;}
+.newsletter-form input[type="email"]{padding:10px 16px;border-radius:6px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:var(--white);font-size:var(--ts-sm);font-family:var(--font);min-width:240px;outline:none;}
+.newsletter-form input[type="email"]::placeholder{color:rgba(255,255,255,.6);}
+.newsletter-form button{padding:10px 20px;background:var(--white);color:var(--cr);border:none;border-radius:6px;font-size:var(--ts-sm);font-weight:700;cursor:pointer;font-family:var(--font);transition:background var(--dur-fast);white-space:nowrap;}
+.newsletter-form button:hover{background:var(--cr-lite);}
+@media(max-width:700px){.newsletter-inner{flex-direction:column;}.newsletter-form{flex-direction:column;width:100%;}.newsletter-form input[type="email"]{min-width:auto;}}
+
+/* ============================================================
+   PAGINATION
+============================================================ */
+.pagination-wrap{display:flex;justify-content:center;padding:var(--sp-6) 0 var(--sp-9);background:var(--bg);}
+.pagination{display:flex;align-items:center;gap:var(--sp-2);}
+.page-btn{width:40px;height:40px;display:flex;align-items:center;justify-content:center;border-radius:6px;border:1px solid var(--border);font-size:var(--ts-sm);font-weight:600;color:var(--txt-2);background:var(--white);text-decoration:none;transition:all var(--dur-fast);}
+.page-btn:hover{background:var(--teal-lite);color:var(--teal);border-color:var(--teal-glow);}
+.page-btn.active{background:var(--forest);color:var(--white);border-color:var(--forest);}
+.page-btn.prev-next{width:auto;padding:0 16px;}
+
     </style>
 </head>
 <body>
@@ -1409,98 +1536,376 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
   ============================================================ -->
   <main id="main-content">
 
-    <section class="page-hero" aria-labelledby="hero-heading">
+    <!-- EDITORIAL HEADER -->
+    <div class="blog-page-header">
       <div class="container">
-        <div class="page-hero-inner">
-          <div class="page-hero-content">
-            <span class="page-hero-eyebrow">Insights</span>
-            <h1 id="hero-heading">Blog &amp; Articles</h1>
-            <p class="page-hero-lead">Practical perspectives on technology, from engineers and consultants who build and deploy systems in the real conditions of African and global technology markets.</p>
-            <div class="hero-meta" style="margin-top:var(--sp-5);">
-              <div class="hero-meta-item">
-                <span class="hero-meta-value">Expert</span>
-                <span class="hero-meta-label">Practitioners</span>
+        <span class="blog-eyebrow">Insights</span>
+        <h1>Blog &amp; Articles</h1>
+        <p class="blog-subtitle">Practical perspectives on technology from engineers and consultants building in real African and global conditions.</p>
+      </div>
+    </div>
+
+    <!-- CATEGORY NAV -->
+    <div class="cat-nav-wrap" role="navigation" aria-label="Article categories">
+      <div class="container">
+        <div class="cat-nav">
+          <button class="cat-arrow cat-arrow-left" aria-label="Scroll categories left">&#8249;</button>
+          <div class="cat-pills-track" role="list">
+            <a href="/insights/blog/" class="cat-pill active" role="listitem" aria-current="true">All Articles</a>
+            <a href="/insights/blog/?cat=ai" class="cat-pill" role="listitem">AI &amp; Machine Learning</a>
+            <a href="/insights/blog/?cat=engineering" class="cat-pill" role="listitem">Software Engineering</a>
+            <a href="/insights/blog/?cat=cloud" class="cat-pill" role="listitem">Cloud &amp; Infrastructure</a>
+            <a href="/insights/blog/?cat=data" class="cat-pill" role="listitem">Data &amp; Analytics</a>
+            <a href="/insights/blog/?cat=digital-transformation" class="cat-pill" role="listitem">Digital Transformation</a>
+            <a href="/insights/blog/?cat=african-tech" class="cat-pill" role="listitem">African Tech</a>
+            <a href="/insights/blog/?cat=news" class="cat-pill" role="listitem">Company News</a>
+          </div>
+          <button class="cat-arrow cat-arrow-right" aria-label="Scroll categories right">&#8250;</button>
+          <div class="cat-picker-wrap">
+            <button class="cat-picker-btn" aria-haspopup="listbox" aria-expanded="false" id="cat-picker-btn">
+              Browse categories
+              <svg viewBox="0 0 24 24" width="12" height="12" stroke="currentColor" fill="none" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <ul class="cat-picker-dropdown" role="listbox" id="cat-picker-list" aria-label="Article categories">
+              <li role="option"><a href="/insights/blog/">All Articles</a></li>
+              <li role="option"><a href="/insights/blog/?cat=ai">AI &amp; Machine Learning</a></li>
+              <li role="option"><a href="/insights/blog/?cat=engineering">Software Engineering</a></li>
+              <li role="option"><a href="/insights/blog/?cat=cloud">Cloud &amp; Infrastructure</a></li>
+              <li role="option"><a href="/insights/blog/?cat=data">Data &amp; Analytics</a></li>
+              <li role="option"><a href="/insights/blog/?cat=digital-transformation">Digital Transformation</a></li>
+              <li role="option"><a href="/insights/blog/?cat=african-tech">African Tech</a></li>
+              <li role="option"><a href="/insights/blog/?cat=news">Company News</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- EDITORIAL LEAD -->
+    <section class="editorial-lead-section" aria-label="Featured and recent articles">
+      <div class="container">
+        <div class="editorial-lead">
+
+          <!-- Featured article: 54% -->
+          <div class="featured-article">
+            <a href="/insights/blog/ai-transforming-african-tech/" class="featured-img-link">
+              <div class="featured-img-wrap">
+                <img src="/assets/images/blog/ai-africa-featured.jpg" alt="Nigerian software engineers collaborating at workstations in a Lagos tech office" width="740" height="416" loading="eager">
+                <span class="featured-badge">AI &amp; Machine Learning</span>
               </div>
-              <div class="hero-meta-item">
-                <span class="hero-meta-value">Africa</span>
-                <span class="hero-meta-label">Market Focus</span>
+            </a>
+            <div class="featured-body">
+              <div class="article-meta">
+                <span>28 Nov 2026</span>
+                <span class="meta-dot">&middot;</span>
+                <span>8 min read</span>
               </div>
-              <div class="hero-meta-item">
-                <span class="hero-meta-value">Zero</span>
-                <span class="hero-meta-label">Trend Chasing</span>
+              <h2><a href="/insights/blog/ai-transforming-african-tech/">How AI Is Reshaping Software Development Across Africa</a></h2>
+              <p>From Lagos to Nairobi, engineering teams are integrating AI tooling into their workflows. We examine what production-ready AI adoption actually looks like in African market conditions: the wins, the limits, and the false starts.</p>
+              <div class="featured-footer">
+                <span class="author-name">By Segun Samuel</span>
+                <a href="/insights/blog/ai-transforming-african-tech/" class="read-more-btn">Read Article &rarr;</a>
               </div>
-            </div>
-            <div class="hero-ctas">
-              <a href="https://www.linkedin.com/company/greaterheighttech" class="btn btn-primary">Follow on LinkedIn</a>
             </div>
           </div>
-          <div class="hero-visual">
-            <div class="hero-card-stack">
-              <div class="hero-fact-card">
-                <div class="fact-label">What We Write About</div>
-                <p>Engineering practices, cloud architecture, AI implementation, data strategy, and technology in African markets.</p>
+
+          <!-- Recent stack: 46% -->
+          <div class="recent-stack" aria-label="Recent articles">
+            <h3 class="recent-stack-head">Recent</h3>
+
+            <article class="recent-item">
+              <div class="recent-thumb">
+                <img src="/assets/images/blog/cloud-migration-thumb.jpg" alt="Cloud infrastructure whiteboard" width="100" height="67" loading="lazy">
               </div>
-              <div class="hero-fact-card">
-                <div class="fact-label">Who Writes Here</div>
-                <p>Content from across the GreaterHeight team — engineers, architects, AI specialists, project leads, and our founders.</p>
+              <div class="recent-info">
+                <span class="recent-cat">Cloud &amp; Infrastructure</span>
+                <h3><a href="/insights/blog/why-cloud-migrations-fail/">Why Cloud Migration Projects Fail (And How to Fix Them)</a></h3>
+                <span class="recent-meta">24 Nov 2026 &middot; 6 min read</span>
               </div>
-              <div class="hero-fact-card">
-                <div class="fact-label">Our Standard</div>
-                <p>We publish when we have something specific and useful to say — not for content volume or search optimisation.</p>
+            </article>
+
+            <article class="recent-item">
+              <div class="recent-thumb">
+                <img src="/assets/images/blog/mobile-first-thumb.jpg" alt="Developer testing a mobile application" width="100" height="67" loading="lazy">
               </div>
-            </div>
+              <div class="recent-info">
+                <span class="recent-cat">Software Engineering</span>
+                <h3><a href="/insights/blog/mobile-first-low-bandwidth/">Building Mobile-First Apps for Low-Bandwidth Environments</a></h3>
+                <span class="recent-meta">18 Nov 2026 &middot; 7 min read</span>
+              </div>
+            </article>
+
+            <article class="recent-item">
+              <div class="recent-thumb">
+                <img src="/assets/images/blog/fintech-nigeria-thumb.jpg" alt="Fintech professionals at a Lagos conference table" width="100" height="67" loading="lazy">
+              </div>
+              <div class="recent-info">
+                <span class="recent-cat">African Tech</span>
+                <h3><a href="/insights/blog/fintech-nigeria-software-teams/">The Rise of Fintech in Nigeria: What It Means for Software Teams</a></h3>
+                <span class="recent-meta">12 Nov 2026 &middot; 5 min read</span>
+              </div>
+            </article>
+
+            <article class="recent-item">
+              <div class="recent-thumb">
+                <img src="/assets/images/blog/rag-pipelines-thumb.jpg" alt="Data scientist reviewing pipeline metrics on two monitors" width="100" height="67" loading="lazy">
+              </div>
+              <div class="recent-info">
+                <span class="recent-cat">AI &amp; Machine Learning</span>
+                <h3><a href="/insights/blog/rag-pipelines-production/">Understanding RAG Pipelines in Production: Lessons from the Field</a></h3>
+                <span class="recent-meta">5 Nov 2026 &middot; 9 min read</span>
+              </div>
+            </article>
           </div>
+
         </div>
       </div>
     </section>
 
-    <section class="section section-alt">
+    <!-- SERVICES DISCOVERY -->
+    <section class="services-discovery" aria-label="What GreaterHeight builds">
       <div class="container">
-        <span class="section-label">Topics We Cover</span>
-        <h2 class="section-title">What We Write About</h2>
-        <p class="section-lead">We write from direct experience as practitioners navigating the same technical and commercial decisions alongside our clients every day — not as commentators on trends.</p>
-        <div class="pillar-grid">
-              <div class="pillar-card">
-                <div class="pillar-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></div>
-                <h3>Cloud Architecture</h3>
-                <p>Practical guidance on cloud infrastructure, multi-region deployment, cost management, and architecture decisions for production systems on AWS, Azure, and GCP.</p>
-              </div>
-              <div class="pillar-card">
-                <div class="pillar-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2a2 2 0 0 1 2 2c0 .74-.4 1.38-1 1.73V7h1a7 7 0 0 1 7 7h1a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-1v1a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-1H2a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1h1a7 7 0 0 1 7-7h1V5.73A2 2 0 0 1 10 4a2 2 0 0 1 2-2z"/>
-<path d="M9 14h.01M15 14h.01"/></svg></div>
-                <h3>AI & Machine Learning</h3>
-                <p>Implementation experience with AI systems in production — LLM integration, RAG pipelines, computer vision, and predictive analytics for African market conditions.</p>
-              </div>
-              <div class="pillar-card">
-                <div class="pillar-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M16 18l6-6-6-6"/>
-<path d="M8 6l-6 6 6 6"/></svg></div>
-                <h3>Engineering Practice</h3>
-                <p>Software engineering principles, delivery methodology, code quality, and the craft of building maintainable systems at real scale in complex environments.</p>
-              </div>
-              <div class="pillar-card">
-                <div class="pillar-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/>
-<path d="M2 12h20"/>
-<path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
-                <h3>Building for Africa</h3>
-                <p>The specific challenges and opportunities of technology in African markets — connectivity constraints, mobile-first design, payment infrastructure, and regulatory environments.</p>
-              </div>
+        <div class="sd-header">
+          <h2>Beyond the Articles: What We Build</h2>
+          <p>We don't just write about technology. We engineer it, deploy it, and maintain it for clients across Nigeria, Africa, and globally.</p>
+        </div>
+        <div class="sd-grid">
+          <a href="/what-we-do/ai/consulting/" class="sd-card">
+            <div class="sd-card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a2 2 0 0 1 2 2c0 .74-.4 1.38-1 1.73V7h1a7 7 0 0 1 7 7h1a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-1v1a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-1H2a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1h1a7 7 0 0 1 7-7h1V5.73A2 2 0 0 1 10 4a2 2 0 0 1 2-2z"/></svg></div>
+            <h3>AI &amp; Automation</h3>
+            <p>AI consulting, LLM integration, generative AI, and production-grade AI agents for real business problems.</p>
+          </a>
+          <a href="/what-we-do/engineering/custom-software/" class="sd-card">
+            <div class="sd-card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+            <h3>Custom Software</h3>
+            <p>Bespoke software built for your specific workflows, integrations, and scale requirements from first principles.</p>
+          </a>
+          <a href="/what-we-do/data/engineering/" class="sd-card">
+            <div class="sd-card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></div>
+            <h3>Data Engineering</h3>
+            <p>Data pipelines, warehousing, analytics, and BI systems that turn raw data into decision-ready intelligence.</p>
+          </a>
+          <a href="/what-we-do/data/cloud-migration/" class="sd-card">
+            <div class="sd-card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></div>
+            <h3>Cloud &amp; DevOps</h3>
+            <p>Cloud architecture, migration, infrastructure-as-code, and DevOps practices on AWS, Azure, and GCP.</p>
+          </a>
+          <a href="/what-we-do/engineering/mobile-app/" class="sd-card">
+            <div class="sd-card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></div>
+            <h3>Mobile &amp; Web Apps</h3>
+            <p>Cross-platform mobile apps and web applications designed for performance in real African network conditions.</p>
+          </a>
+          <a href="/what-we-do/enterprise/digital-transformation/" class="sd-card">
+            <div class="sd-card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></div>
+            <h3>Digital Transformation</h3>
+            <p>End-to-end transformation programmes that modernise operations, systems, and customer experiences.</p>
+          </a>
+          <a href="/what-we-do/enterprise/legacy-modernisation/" class="sd-card">
+            <div class="sd-card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
+            <h3>Legacy Modernisation</h3>
+            <p>Re-platforming and re-engineering legacy systems without disrupting the business operations they support.</p>
+          </a>
+          <a href="/what-we-do/marketing/seo/" class="sd-card">
+            <div class="sd-card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+            <h3>SEO &amp; Digital Marketing</h3>
+            <p>Search optimisation, content strategy, and digital marketing that drives qualified traffic and leads.</p>
+          </a>
+          <a href="/what-we-do/data/analytics-bi/" class="sd-card">
+            <div class="sd-card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
+            <h3>Analytics &amp; BI</h3>
+            <p>Business intelligence dashboards, KPI frameworks, and reporting infrastructure built for how your team actually works.</p>
+          </a>
+        </div>
+        <div class="sd-cta-row">
+          <a href="/what-we-do/" class="btn btn-primary" style="display:inline-flex;">See All Services &rarr;</a>
         </div>
       </div>
     </section>
 
-    <section class="cta-band">
+    <!-- ARTICLE GRID -->
+    <section class="article-grid-section" aria-label="All articles">
       <div class="container">
-        <div class="cta-band-inner">
+        <div class="section-head">
+          <h2>All Articles</h2>
+          <span style="font-size:var(--ts-sm);color:var(--txt-3);">9 articles</span>
+        </div>
+        <div class="article-grid">
+
+          <article class="article-card">
+            <div class="article-card-media">
+              <img src="/assets/images/blog/ai-africa-featured.jpg" alt="Nigerian software engineers at workstations with AI tools" width="420" height="210" loading="lazy">
+              <span class="article-card-badge">AI &amp; ML</span>
+            </div>
+            <div class="article-card-body">
+              <div class="article-meta"><span>28 Nov 2026</span><span class="meta-dot">&middot;</span><span>8 min</span></div>
+              <h2><a href="/insights/blog/ai-transforming-african-tech/">How AI Is Reshaping Software Development Across Africa</a></h2>
+              <p>From Lagos to Nairobi, engineering teams are integrating AI tooling into their workflows. We examine what production-ready AI adoption actually looks like in African market conditions.</p>
+              <div class="article-card-footer">
+                <span class="by-line">Segun Samuel</span>
+                <a href="/insights/blog/ai-transforming-african-tech/" class="card-cta">Read &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="article-card">
+            <div class="article-card-media">
+              <img src="/assets/images/blog/cloud-migration-thumb.jpg" alt="Cloud architecture diagram on whiteboard" width="420" height="210" loading="lazy">
+              <span class="article-card-badge">Cloud</span>
+            </div>
+            <div class="article-card-body">
+              <div class="article-meta"><span>24 Nov 2026</span><span class="meta-dot">&middot;</span><span>6 min</span></div>
+              <h2><a href="/insights/blog/why-cloud-migrations-fail/">Why Cloud Migration Projects Fail (And How to Fix Them)</a></h2>
+              <p>Most cloud migrations take twice as long and cost 40% more than planned. We break down the five most common failure modes and what to do instead.</p>
+              <div class="article-card-footer">
+                <span class="by-line">GreaterHeight Team</span>
+                <a href="/insights/blog/why-cloud-migrations-fail/" class="card-cta">Read &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="article-card">
+            <div class="article-card-media">
+              <img src="/assets/images/blog/mobile-first-thumb.jpg" alt="Mobile developer testing an application on a phone" width="420" height="210" loading="lazy">
+              <span class="article-card-badge">Engineering</span>
+            </div>
+            <div class="article-card-body">
+              <div class="article-meta"><span>18 Nov 2026</span><span class="meta-dot">&middot;</span><span>7 min</span></div>
+              <h2><a href="/insights/blog/mobile-first-low-bandwidth/">Building Mobile-First Apps for Low-Bandwidth Environments</a></h2>
+              <p>Designing for 2G and intermittent connectivity is not a constraint. It is a discipline that makes better software for everyone.</p>
+              <div class="article-card-footer">
+                <span class="by-line">GreaterHeight Team</span>
+                <a href="/insights/blog/mobile-first-low-bandwidth/" class="card-cta">Read &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="article-card">
+            <div class="article-card-media">
+              <img src="/assets/images/blog/fintech-nigeria-thumb.jpg" alt="Fintech professionals reviewing data in a Lagos boardroom" width="420" height="210" loading="lazy">
+              <span class="article-card-badge">African Tech</span>
+            </div>
+            <div class="article-card-body">
+              <div class="article-meta"><span>12 Nov 2026</span><span class="meta-dot">&middot;</span><span>5 min</span></div>
+              <h2><a href="/insights/blog/fintech-nigeria-software-teams/">The Rise of Fintech in Nigeria: What It Means for Software Teams</a></h2>
+              <p>Nigeria's fintech sector is growing faster than engineering talent. Here is how software teams can adapt and what skills are most in demand.</p>
+              <div class="article-card-footer">
+                <span class="by-line">Segun Samuel</span>
+                <a href="/insights/blog/fintech-nigeria-software-teams/" class="card-cta">Read &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="article-card">
+            <div class="article-card-media">
+              <img src="/assets/images/blog/rag-pipelines-thumb.jpg" alt="Data scientist reviewing pipeline metrics on two monitors" width="420" height="210" loading="lazy">
+              <span class="article-card-badge">AI &amp; ML</span>
+            </div>
+            <div class="article-card-body">
+              <div class="article-meta"><span>5 Nov 2026</span><span class="meta-dot">&middot;</span><span>9 min</span></div>
+              <h2><a href="/insights/blog/rag-pipelines-production/">Understanding RAG Pipelines in Production: Lessons from the Field</a></h2>
+              <p>Retrieval-Augmented Generation is powerful but fragile in production. We cover the common failure points and architectural patterns that hold up under real load.</p>
+              <div class="article-card-footer">
+                <span class="by-line">GreaterHeight AI Team</span>
+                <a href="/insights/blog/rag-pipelines-production/" class="card-cta">Read &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="article-card">
+            <div class="article-card-media">
+              <img src="/assets/images/blog/data-engineering-thumb.jpg" alt="Data engineer at a workstation with pipeline dashboards" width="420" height="210" loading="lazy">
+              <span class="article-card-badge">Data</span>
+            </div>
+            <div class="article-card-body">
+              <div class="article-meta"><span>28 Oct 2026</span><span class="meta-dot">&middot;</span><span>8 min</span></div>
+              <h2><a href="/insights/blog/data-engineering-african-enterprises/">Data Engineering for African Enterprises: Challenges and Solutions</a></h2>
+              <p>Fragmented legacy systems, inconsistent data standards, and limited tooling access make data engineering uniquely complex in African enterprise contexts.</p>
+              <div class="article-card-footer">
+                <span class="by-line">GreaterHeight Data Team</span>
+                <a href="/insights/blog/data-engineering-african-enterprises/" class="card-cta">Read &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="article-card">
+            <div class="article-card-media">
+              <img src="/assets/images/blog/legacy-systems-thumb.jpg" alt="Older server room with modern monitoring screens alongside" width="420" height="210" loading="lazy">
+              <span class="article-card-badge">Digital Transformation</span>
+            </div>
+            <div class="article-card-body">
+              <div class="article-meta"><span>18 Oct 2026</span><span class="meta-dot">&middot;</span><span>6 min</span></div>
+              <h2><a href="/insights/blog/legacy-systems-nigerian-enterprises/">How Legacy Systems Are Holding Back Nigerian Enterprises</a></h2>
+              <p>Outdated core systems aren't just a technical problem. They are a strategic liability. We map the hidden costs and the realistic path forward.</p>
+              <div class="article-card-footer">
+                <span class="by-line">GreaterHeight Team</span>
+                <a href="/insights/blog/legacy-systems-nigerian-enterprises/" class="card-cta">Read &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="article-card">
+            <div class="article-card-media">
+              <img src="/assets/images/blog/microservices-thumb.jpg" alt="Architecture diagram on a whiteboard in an engineering office" width="420" height="210" loading="lazy">
+              <span class="article-card-badge">Engineering</span>
+            </div>
+            <div class="article-card-body">
+              <div class="article-meta"><span>8 Oct 2026</span><span class="meta-dot">&middot;</span><span>7 min</span></div>
+              <h2><a href="/insights/blog/microservices-vs-monolith/">Microservices vs Monolith: Making the Right Choice for Your Stage</a></h2>
+              <p>The debate is often framed wrong. The right question isn't which architecture is better: it's which is right for where you are now.</p>
+              <div class="article-card-footer">
+                <span class="by-line">GreaterHeight Engineering</span>
+                <a href="/insights/blog/microservices-vs-monolith/" class="card-cta">Read &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="article-card">
+            <div class="article-card-media">
+              <img src="/assets/images/blog/15-years-lagos-thumb.jpg" alt="Segun Samuel speaking to a team in a Mainland Lagos office" width="420" height="210" loading="lazy">
+              <span class="article-card-badge">Company</span>
+            </div>
+            <div class="article-card-body">
+              <div class="article-meta"><span>1 Oct 2026</span><span class="meta-dot">&middot;</span><span>5 min</span></div>
+              <h2><a href="/insights/blog/15-years-it-consulting-lagos/">What 15 Years of IT Consulting in Lagos Taught Us About Delivery</a></h2>
+              <p>After more than a decade of shipping software for clients across Nigeria and beyond, here are the lessons that have held up and the ones that surprised us.</p>
+              <div class="article-card-footer">
+                <span class="by-line">Segun Samuel</span>
+                <a href="/insights/blog/15-years-it-consulting-lagos/" class="card-cta">Read &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter-strip" aria-label="Stay informed">
+      <div class="container">
+        <div class="newsletter-inner">
           <div>
-            <h2>Stay informed</h2>
-            <p>Follow GreaterHeight on LinkedIn for new articles, event announcements, and perspectives from our team.</p>
+            <h2>Stay Ahead of the Curve</h2>
+            <p>New articles, event updates, and insights from the GreaterHeight team. Useful work, no content calendars.</p>
           </div>
-          <div class="cta-band-actions">
-            <a href="https://www.linkedin.com/company/greaterheighttech" class="btn btn-primary">Follow on LinkedIn</a>
-          </div>
+          <form class="newsletter-form" action="/newsletter-signup/" method="post" onsubmit="return false;">
+            <input type="email" placeholder="Your work email" aria-label="Email address" required>
+            <button type="submit">Subscribe</button>
+          </form>
         </div>
       </div>
     </section>
+
+    <!-- PAGINATION -->
+    <div class="pagination-wrap">
+      <nav class="pagination" aria-label="Article pages">
+        <a href="#" class="page-btn prev-next" aria-disabled="true" aria-label="Previous page">&larr; Prev</a>
+        <a href="#" class="page-btn active" aria-current="page" aria-label="Page 1">1</a>
+        <a href="#" class="page-btn" aria-label="Page 2">2</a>
+        <a href="#" class="page-btn" aria-label="Page 3">3</a>
+        <a href="#" class="page-btn prev-next" aria-label="Next page">Next &rarr;</a>
+      </nav>
+    </div>
+
   </main>
 
 
@@ -1519,7 +1924,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
           <img src="/assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="160" height="44" class="logo-img">
         </a>
         <div class="footer-brand-tagline">...helping you succeed</div>
-        <p class="footer-brand-p">AI-augmented engineering teams that ship production software. Lagos, Nigeria — serving the world.</p>
+        <p class="footer-brand-p">AI-augmented engineering teams that ship production software. Lagos, Nigeria: serving the world.</p>
         <address class="footer-brand-addr">
           17B Debo Aina Street, Omole Phase 1<br>
           Ikeja, Lagos, Nigeria<br>
@@ -1978,6 +2383,60 @@ if(searchInput) searchInput.addEventListener('input', function(){
     searchResults.appendChild(a);
   });
 });
+
+    // ── Category Nav: left/right scroll + picker dropdown ──────────────
+    (function(){
+      var track   = document.querySelector('.cat-pills-track');
+      var btnL    = document.querySelector('.cat-arrow-left');
+      var btnR    = document.querySelector('.cat-arrow-right');
+      var pickerBtn = document.getElementById('cat-picker-btn');
+      var pickerList = document.getElementById('cat-picker-list');
+
+      function scrollBy(dir){
+        if(track) track.scrollBy({ left: dir * 180, behavior: 'smooth' });
+      }
+      function updateArrows(){
+        if(!track || !btnL || !btnR) return;
+        btnL.style.opacity = track.scrollLeft < 8 ? '0.3' : '1';
+        btnR.style.opacity = (track.scrollLeft + track.clientWidth >= track.scrollWidth - 8) ? '0.3' : '1';
+      }
+      if(btnL) btnL.addEventListener('click', function(){ scrollBy(-1); });
+      if(btnR) btnR.addEventListener('click', function(){ scrollBy(1); });
+      if(track){
+        track.addEventListener('scroll', updateArrows, { passive: true });
+        updateArrows();
+      }
+
+      // picker toggle
+      if(pickerBtn && pickerList){
+        pickerBtn.addEventListener('click', function(e){
+          e.stopPropagation();
+          var open = pickerList.classList.toggle('open');
+          pickerBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        document.addEventListener('click', function(){
+          pickerList.classList.remove('open');
+          pickerBtn.setAttribute('aria-expanded','false');
+        });
+        pickerList.addEventListener('click', function(e){ e.stopPropagation(); });
+      }
+
+      // active pill highlight from URL param
+      var params = new URLSearchParams(window.location.search);
+      var activeCat = params.get('cat');
+      if(activeCat){
+        document.querySelectorAll('.cat-pill').forEach(function(pill){
+          var href = pill.getAttribute('href') || '';
+          if(href.includes('cat='+activeCat)){
+            pill.classList.add('active');
+            pill.setAttribute('aria-current','true');
+          } else {
+            pill.classList.remove('active');
+            pill.removeAttribute('aria-current');
+          }
+        });
+      }
+    }());
 
     }());
   </script>
