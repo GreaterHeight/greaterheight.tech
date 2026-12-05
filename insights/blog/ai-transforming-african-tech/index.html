@@ -169,136 +169,138 @@
     }
     .btn-outline:hover { background: var(--forest); color: var(--white); }
 
-    /* ============================================================
-       NAVIGATION — same as blog index
-    ============================================================ */
-    .site-nav {
-      position: fixed; top: 0; left: 0; right: 0; z-index: 200;
-      height: var(--nav-h);
-      background: var(--forest-deep);
-      display: flex; align-items: center;
-      box-shadow: 0 2px 8px rgba(0,0,0,.18);
-    }
-    .nav-inner {
-      display: flex; align-items: center; justify-content: space-between;
-      width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 var(--sp-6);
-      gap: var(--sp-5);
-    }
-    .nav-logo a { display: flex; align-items: center; gap: var(--sp-2); }
-    .nav-logo-mark {
-      width: 36px; height: 36px; border-radius: var(--r-sm);
-      background: var(--cr); display: flex; align-items: center; justify-content: center;
-      font-weight: 900; font-size: 1rem; color: var(--white);
-    }
-    .nav-logo-text { font-size: var(--ts-lg); font-weight: 700; color: var(--white); line-height: 1.1; }
-    .nav-logo-sub  { font-size: 0.6rem; font-weight: 300; color: var(--mint); letter-spacing: .5px; display: block; }
-    .nav-links { display: flex; align-items: center; gap: 2px; }
-    .nav-link {
-      padding: 6px 11px; border-radius: var(--r-sm);
-      font-size: var(--ts-sm); font-weight: 400; color: rgba(255,255,255,.85);
-      transition: background .15s, color .15s;
-      white-space: nowrap;
-    }
-    .nav-link:hover, .nav-link.active { background: rgba(255,255,255,.1); color: var(--white); }
-    .nav-actions { display: flex; align-items: center; gap: var(--sp-2); }
-    .nav-search-btn {
-      width: 36px; height: 36px; border-radius: var(--r-sm);
-      display: flex; align-items: center; justify-content: center;
-      color: rgba(255,255,255,.8); transition: background .15s;
-    }
-    .nav-search-btn:hover { background: rgba(255,255,255,.1); color: var(--white); }
-    .nav-search-btn svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-    .nav-cta { font-size: var(--ts-sm) !important; padding: 8px 18px !important; }
-    .hamburger {
-      display: none; width: 36px; height: 36px; border-radius: var(--r-sm);
-      align-items: center; justify-content: center; color: var(--white);
-      transition: background .15s;
-    }
-    .hamburger:hover { background: rgba(255,255,255,.1); }
-    .hamburger svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; }
+/* =============================================
+   SCROLL PROGRESS
+============================================= */
+#scroll-progress{position:fixed;top:0;left:0;width:0%;height:3px;background:var(--grad-rule);z-index:9999;transition:width .1s linear;}
 
-    /* Mobile drawer */
-    .mobile-drawer {
-      position: fixed; top: 0; right: -100%; width: min(320px,90vw); height: 100%;
-      background: var(--forest-deep); z-index: 300;
-      padding: var(--sp-6); overflow-y: auto;
-      transition: right .3s cubic-bezier(.4,0,.2,1);
-      box-shadow: -4px 0 20px rgba(0,0,0,.3);
-    }
-    .mobile-drawer.open { right: 0; }
-    .drawer-close {
-      position: absolute; top: var(--sp-5); right: var(--sp-5);
-      width: 32px; height: 32px; border-radius: var(--r-sm);
-      display: flex; align-items: center; justify-content: center;
-      color: rgba(255,255,255,.7); transition: background .15s;
-    }
-    .drawer-close:hover { background: rgba(255,255,255,.1); color: var(--white); }
-    .drawer-close svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; }
-    .drawer-links { margin-top: var(--sp-8); display: flex; flex-direction: column; gap: 2px; }
-    .drawer-link {
-      display: block; padding: 10px var(--sp-3); border-radius: var(--r-sm);
-      color: rgba(255,255,255,.85); font-size: var(--ts-base); transition: background .15s;
-    }
-    .drawer-link:hover { background: rgba(255,255,255,.08); color: var(--white); }
-    .drawer-overlay {
-      display: none; position: fixed; inset: 0; background: rgba(0,0,0,.5); z-index: 290;
-    }
-    .drawer-overlay.open { display: block; }
+/* =============================================
+   PRELOADER
+============================================= */
+#preloader{position:fixed;inset:0;background:var(--forest-deep);z-index:10000;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:1.5rem;transition:opacity .5s,visibility .5s;}
+#preloader.hidden{opacity:0;visibility:hidden;pointer-events:none;}
+.preloader-logo{display:flex;align-items:center;gap:.75rem;}
+.preloader-mark{width:52px;height:52px;background:var(--bg-dark);border-radius:10px;display:flex;align-items:center;justify-content:center;animation:preloaderPulse 1s ease-in-out infinite alternate;}
+.preloader-mark img{width:38px;height:38px;object-fit:contain;display:block;}
+.preloader-wordmark{font-family:var(--font);font-size:1.8rem;font-weight:800;color:#fff;letter-spacing:.02em;}
+.preloader-wordmark span{color:var(--cr-mid);}
+.preloader-bar{width:200px;height:2px;background:rgba(255,255,255,.1);border-radius:100px;overflow:hidden;}
+.preloader-fill{height:100%;background:var(--grad-rule);border-radius:100px;animation:preloaderLoad 1s ease-out forwards;}
+@keyframes blink{0%,100%{opacity:1;}50%{opacity:.3;}}
+@keyframes preloaderPulse{from{transform:scale(1);}to{transform:scale(1.05);}}
+@keyframes preloaderLoad{from{width:0%}to{width:100%}}
 
-    /* Search overlay */
-    .search-overlay {
-      display: none; position: fixed; inset: 0; background: rgba(0,30,20,.92);
-      z-index: 400; align-items: flex-start; justify-content: center; padding-top: 80px;
-    }
-    .search-overlay.open { display: flex; }
-    .search-box {
-      width: 100%; max-width: 640px; padding: 0 var(--sp-5);
-    }
-    .search-input-wrap { position: relative; }
-    .search-input {
-      width: 100%; padding: 16px 56px 16px var(--sp-5);
-      border: 2px solid var(--teal-glow); border-radius: var(--r-md);
-      background: rgba(255,255,255,.05); color: var(--white);
-      font: inherit; font-size: var(--ts-xl); outline: none;
-    }
-    .search-input::placeholder { color: rgba(255,255,255,.4); }
-    .search-close {
-      position: absolute; right: 16px; top: 50%; transform: translateY(-50%);
-      color: rgba(255,255,255,.6); padding: 4px;
-    }
-    .search-close svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; }
-    .search-results { margin-top: var(--sp-3); background: var(--white); border-radius: var(--r-md); overflow: hidden; box-shadow: var(--sh-lg); }
-    .search-result-item {
-      display: flex; align-items: center; gap: var(--sp-3);
-      padding: 12px var(--sp-4); border-bottom: 1px solid var(--border);
-      color: var(--txt); transition: background .12s;
-    }
-    .search-result-item:last-child { border-bottom: none; }
-    .search-result-item:hover { background: var(--teal-pale); }
-    .search-result-title { font-weight: 600; font-size: var(--ts-sm); }
-    .search-result-path { font-size: var(--ts-xs); color: var(--txt-3); }
+/* =============================================
+   NAV & MEGA MENU
+============================================= */
+nav{position:sticky;top:0;z-index:100;background:rgba(253,250,244,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--border);}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;}#main-nav .nav-inner{padding-block:.85rem;}
+.logo{display:inline-flex;align-items:center;text-decoration:none;}
+.logo-img{height:40px;width:auto;display:block;}
+.nav-tagline{font-size:.65rem;color:var(--txt-3);letter-spacing:.06em;font-style:italic;margin-left:.2rem;display:none;}
+@media(min-width:1100px){.nav-tagline{display:block;}}
+.nav-links{display:flex;align-items:center;gap:.2rem;}
+.nav-item{position:relative;}
+.nav-item:not(.nav-cta) > a,.nav-item > button{font-family:var(--font);font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--txt);background:none;border:none;cursor:pointer;padding:.5rem .8rem;border-radius:6px;transition:color .2s,background .2s;display:flex;align-items:center;gap:.3rem;}
+.nav-item:not(.nav-cta) > a:hover,.nav-item > button:hover,.nav-item:not(.nav-cta) > a:focus,.nav-item > button:focus{color:var(--cr);background:var(--cr-lite);outline:none;}
+.nav-item > button svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:2;transition:transform .2s;}
+.nav-item[aria-expanded="true"] > button svg{transform:rotate(180deg);}
+.nav-cta{margin-left:.8rem;}
+.mega-panel{position:absolute;top:calc(100% + 12px);left:50%;transform:translateX(-50%) translateY(6px);background:#fff;border:1px solid var(--border);border-radius:var(--r);box-shadow:0 16px 48px rgba(0,0,0,.12);min-width:280px;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s ease,transform .18s ease,visibility .18s;z-index:200;}
+.mega-panel.wide{min-width:640px;}
+.mega-panel.xwide{min-width:860px;}
+.mega-panel.xxwide{min-width:1060px;}
+.nav-item[aria-expanded="true"] .mega-panel{opacity:1;visibility:visible;pointer-events:auto;transform:translateX(-50%) translateY(0);}
+.mega-inner{padding:1.5rem;}
+.mega-cols{display:grid;gap:1.5rem;}
+.mega-cols.c2{grid-template-columns:1fr 1fr;}
+.mega-cols.c3{grid-template-columns:repeat(3,1fr);}
+.mega-cols.c4{grid-template-columns:repeat(4,1fr);}
+.mega-col-head{font-family:var(--font);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);border-bottom:1px solid var(--border);padding-bottom:.5rem;margin-bottom:.75rem;}
+.mega-col-subhead{font-family:var(--font);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);padding:.7rem 0 .3rem;margin-top:.4rem;border-top:1px solid var(--border);}
+.mega-links{display:flex;flex-direction:column;gap:.2rem;}
+.mega-links a{font-size:.82rem;color:var(--txt);padding:.28rem .5rem;border-radius:6px;transition:background .15s,color .15s;display:flex;align-items:center;gap:.5rem;white-space:nowrap;}
+.mega-links a:hover{background:var(--teal-lite);color:var(--forest);}
+.mega-links a svg{width:14px;height:14px;stroke:var(--teal-mid);fill:none;stroke-width:2;flex-shrink:0;}
+.mega-featured{background:var(--forest);border-radius:8px;padding:1rem 1.2rem;margin-top:.5rem;}
+.mega-featured p{font-size:.78rem;color:rgba(255,255,255,.65);margin-bottom:.7rem;line-height:1.5;}
+.mega-featured a{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mint);}
+.drawer-sub-head{font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);padding:.7rem 0 .2rem;font-weight:700;}
+.ham-btn{display:none;background:none;border:none;cursor:pointer;padding:.4rem;color:var(--txt);}
+.ham-btn svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;}
+@media(max-width:900px){.nav-links{display:none;}.ham-btn{display:flex;align-items:center;}}
+.nav-search-trigger button{padding:.4rem .55rem;}
 
-    /* Cookie banner */
-    .cookie-banner {
-      position: fixed; bottom: 0; left: 0; right: 0; z-index: 350;
-      background: var(--forest-deep); color: rgba(255,255,255,.9);
-      padding: var(--sp-4) var(--sp-6); display: flex; align-items: center;
-      justify-content: space-between; gap: var(--sp-5); flex-wrap: wrap;
-      box-shadow: 0 -2px 12px rgba(0,0,0,.2);
-      transform: translateY(100%); transition: transform .3s .5s;
-    }
-    .cookie-banner.visible { transform: translateY(0); }
-    .cookie-text { font-size: var(--ts-sm); max-width: 700px; }
-    .cookie-text a { color: var(--mint); text-decoration: underline; }
-    .cookie-actions { display: flex; gap: var(--sp-2); flex-shrink: 0; }
-    .cookie-btn {
-      padding: 8px 18px; border-radius: var(--r-sm); font-size: var(--ts-sm);
-      font-weight: 700; cursor: pointer; border: none; transition: background .15s;
-    }
-    .cookie-accept { background: var(--cr); color: var(--white); }
-    .cookie-accept:hover { background: var(--cr-mid); }
-    .cookie-decline { background: rgba(255,255,255,.1); color: rgba(255,255,255,.8); }
-    .cookie-decline:hover { background: rgba(255,255,255,.15); }
+/* Search overlay */
+#search-overlay{position:fixed;inset:0;z-index:8000;background:rgba(10,20,40,.88);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:flex;align-items:flex-start;justify-content:center;padding-top:8vh;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s;}
+#search-overlay.open{opacity:1;visibility:visible;}
+.search-modal{background:#fff;border-radius:14px;width:min(840px,94vw);box-shadow:0 24px 80px rgba(0,0,0,.3);overflow:hidden;max-height:80vh;display:flex;flex-direction:column;}
+.search-input-row{display:flex;align-items:center;gap:.75rem;padding:1rem 1.25rem;border-bottom:1px solid var(--border);}
+.search-input-row svg{flex-shrink:0;color:var(--txt-3);}
+.search-input-row input{flex:1;border:none;outline:none;font-family:var(--font);font-size:1rem;color:var(--txt);background:transparent;}
+.search-input-row input::placeholder{color:var(--txt-3);}
+.search-esc-badge{font-family:var(--font);font-size:.72rem;border:1px solid var(--border);border-radius:5px;padding:.2rem .55rem;color:var(--txt-3);cursor:pointer;flex-shrink:0;background:none;}
+.search-results{overflow-y:auto;flex:1;}
+.search-results:empty::before{content:"Start typing to search...";display:block;padding:2rem 1.25rem;color:var(--txt-3);font-size:.9rem;}
+.search-result-group-head{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);padding:.7rem 1.25rem .3rem;background:var(--bg);}
+.search-result-item{display:flex;align-items:center;gap:.9rem;padding:.65rem 1.25rem;cursor:pointer;transition:background .12s;text-decoration:none;}
+.search-result-item:hover,.search-result-item.active{background:#F0F4FF;}
+.search-result-icon{width:34px;height:34px;border-radius:8px;background:#EEF2FF;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.search-result-icon svg{width:16px;height:16px;stroke:#4F6EF7;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+.search-result-text{flex:1;min-width:0;}
+.search-result-title{font-size:.9rem;font-weight:600;color:var(--txt);}
+.search-result-path{font-size:.75rem;color:var(--txt-3);margin-top:.1rem;}
+.search-result-enter{font-size:.72rem;color:var(--txt-3);flex-shrink:0;opacity:0;white-space:nowrap;}
+.search-result-item.active .search-result-enter{opacity:1;}
+.search-kbd-bar{padding:.55rem 1.25rem;border-top:1px solid var(--border);display:flex;gap:1.2rem;font-size:.72rem;color:var(--txt-3);}
+.search-kbd-bar kbd{font-family:var(--font);border:1px solid var(--border);border-radius:4px;padding:.1rem .35rem;font-size:.68rem;}
+
+/* Mobile drawer */
+#mobile-nav{position:fixed;inset:0;z-index:5000;background:rgba(0,48,32,.92);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s;}
+#mobile-nav.open{opacity:1;visibility:visible;}
+.mobile-drawer{position:absolute;top:0;right:0;width:min(340px,92vw);height:100%;background:var(--bg);overflow-y:auto;transform:translateX(100%);transition:transform .3s ease;}
+#mobile-nav.open .mobile-drawer{transform:none;}
+.drawer-head{display:flex;align-items:center;justify-content:space-between;padding:1rem 1.25rem;border-bottom:1px solid var(--border);}
+.drawer-close{background:none;border:none;cursor:pointer;padding:.3rem;color:var(--txt-2);}
+.drawer-close svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;}
+.drawer-links{padding:1rem 0 2rem;}
+.drawer-item{border-bottom:1px solid var(--border);}
+.drawer-item > a,.drawer-item > button{width:100%;display:flex;align-items:center;justify-content:space-between;padding:.85rem 1.25rem;font-family:var(--font);font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:var(--txt);background:none;border:none;cursor:pointer;}
+.drawer-item > a:hover,.drawer-item > button:hover{color:var(--cr);}
+.drawer-sub{padding:0 1.25rem .5rem 1.5rem;display:none;}
+.drawer-sub.open{display:block;}
+.drawer-sub a{display:block;padding:.4rem 0;font-size:.82rem;color:var(--txt-2);}
+.drawer-sub a:hover{color:var(--cr);}
+.drawer-cta{padding:1.25rem 1.25rem .5rem;}
+
+/* ====== COOKIE CONSENT ====== */
+#cookie-overlay{position:fixed;inset:0;z-index:3000;display:flex;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .35s ease;}
+#cookie-overlay.visible{opacity:1;pointer-events:auto;}
+#cookie-banner{background:#fff;color:#1a1a1a;border-radius:12px 12px 0 0;width:100%;max-width:900px;padding:1.75rem 2rem 1.5rem;box-shadow:0 -8px 32px rgba(0,0,0,.18);transform:translateY(24px);transition:transform .35s ease;}
+#cookie-overlay.visible #cookie-banner{transform:none;}
+.cookie-title{font-size:1rem;font-weight:700;color:#002a1e;margin-bottom:.75rem;}
+#cookie-banner>p{font-size:.82rem;line-height:1.7;color:#444;margin-bottom:1.25rem;}
+#cookie-banner>p a{color:#0e8a6c;text-decoration:underline;}
+#cookie-banner>p a:hover{color:#007557;}
+.cookie-btns{display:flex;gap:.625rem;flex-wrap:wrap;justify-content:flex-end;align-items:center;}
+.cookie-btn{font-size:.78rem;font-weight:600;border-radius:6px;padding:.55rem 1.1rem;cursor:pointer;transition:all .2s;border:1px solid transparent;white-space:nowrap;font-family:inherit;}
+.cookie-btn.accept{background:#003020;color:#fff;border-color:#003020;}
+.cookie-btn.accept:hover{background:#004d33;}
+.cookie-btn.necessary{background:#fff;color:#333;border-color:#ccc;}
+.cookie-btn.necessary:hover{background:#f5f5f5;}
+.cookie-btn.settings{background:transparent;color:#666;border-color:transparent;}
+.cookie-btn.settings:hover{color:#222;}
+@media(max-width:520px){.cookie-btns{flex-direction:column-reverse;}.cookie-btn{width:100%;text-align:center;}}
+
+/* ── Mega panel header/footer (all pages) ── */
+.mega-panel-hd{padding:1.25rem 1.5rem .75rem;border-bottom:1px solid var(--border);margin-bottom:.5rem;}
+.mega-panel-eyebrow{font-size:.6rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--cr);margin-bottom:4px;}
+.mega-hdesc{font-size:.82rem;color:var(--txt-2);line-height:1.5;}
+.mega-hdesc span{color:var(--txt-3);}
+.mega-panel-ft{padding:.75rem 1.5rem 1.25rem;border-top:1px solid var(--border);margin-top:.5rem;display:flex;align-items:center;justify-content:flex-end;gap:1rem;flex-wrap:wrap;}
+.mega-panel-ft p{font-size:.78rem;color:var(--txt-2);line-height:1.5;flex:1;min-width:200px;}
+.mega-cta-link{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;background:var(--cr);color:var(--white);border-radius:6px;font-size:.78rem;font-weight:700;white-space:nowrap;transition:background .15s;}
+.mega-cta-link:hover{background:var(--cr-mid);}
 
     /* ============================================================
        BREADCRUMB
@@ -306,7 +308,7 @@
     .breadcrumb {
       background: var(--white); border-bottom: 1px solid var(--border);
       padding: 10px 0;
-      margin-top: var(--nav-h);
+      margin-top: 0;
     }
     .breadcrumb ol {
       display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
@@ -645,175 +647,456 @@
     .related-card-meta { font-size: var(--ts-xs); color: var(--txt-3); }
 
     /* ============================================================
-       FOOTER — same as main site
+       RESPONSIVE — article-specific only
     ============================================================ */
-    footer {
-      background: var(--forest-deep);
-      color: rgba(255,255,255,.8);
-      padding: var(--sp-9) 0 0;
+    @media(max-width:1100px){
+      .article-wrap{grid-template-columns:240px minmax(0,1fr);gap:32px;}
+      .related-grid{grid-template-columns:repeat(2,1fr);}
     }
-    footer .wrap { max-width: 1240px; margin: 0 auto; padding: 0 var(--sp-6); }
-    .footer-top {
-      display: grid;
-      grid-template-columns: 220px 1fr;
-      gap: var(--sp-7);
-      padding-bottom: var(--sp-7);
-      border-bottom: 1px solid rgba(255,255,255,.08);
+    @media(max-width:1000px){
+      .article-wrap{display:block;}
+      .article-sidebar{position:static;margin-bottom:var(--sp-6);}
+      .toc-toggle{display:flex;}
+      .toc-list{display:none;}
+      .toc-list.open{display:block;}
     }
-    .footer-brand {}
-    .footer-brand-name { font-size: var(--ts-lg); font-weight: 700; color: var(--white); margin-bottom: 4px; }
-    .footer-brand-sub  { font-size: var(--ts-xs); color: var(--mint); letter-spacing: .4px; margin-bottom: var(--sp-4); }
-    .footer-brand p { font-size: var(--ts-sm); color: rgba(255,255,255,.65); line-height: 1.65; margin-bottom: var(--sp-3); }
-    .footer-contact-line { font-size: var(--ts-sm); color: rgba(255,255,255,.6); margin-bottom: 4px; }
-    .footer-contact-line a { color: var(--mint); }
-    .footer-links-grid {
-      display: grid;
-      grid-template-columns: repeat(6, 1fr);
-      gap: var(--sp-4);
+    @media(max-width:768px){
+      .article-hero h1{font-size:1.5rem;}
+      .related-grid{grid-template-columns:1fr;}
+      .article-meta-row{flex-direction:column;gap:var(--sp-4);}
+      .author-byline{flex-direction:column;align-items:flex-start;}
     }
-    .footer-col-head {
-      font-size: var(--ts-xs); font-weight: 700; letter-spacing: .5px;
-      color: var(--mint); margin-bottom: var(--sp-3);
+    @media(max-width:480px){
+      .container,.wrap{padding:0 var(--sp-4);}
+      .stat-row{grid-template-columns:repeat(2,1fr);}
     }
-    .footer-col-subhead {
-      font-size: var(--ts-xs); font-weight: 700;
-      color: rgba(255,255,255,.5); margin: var(--sp-3) 0 var(--sp-2);
-    }
-    .footer-col-list { display: flex; flex-direction: column; gap: 4px; }
-    .footer-col-list li a {
-      font-size: var(--ts-xs); color: rgba(255,255,255,.65);
-      transition: color .15s; line-height: 1.6;
-    }
-    .footer-col-list li a:hover { color: var(--mint); }
-    .footer-lower {
-      padding: var(--sp-5) 0;
-      border-top: 1px solid rgba(255,255,255,.08);
-    }
-    .footer-lower-inner {
-      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: var(--sp-4);
-    }
-    .footer-follow-label { font-size: var(--ts-xs); color: rgba(255,255,255,.5); margin-bottom: var(--sp-2); }
-    .footer-social-row { display: flex; gap: var(--sp-3); }
-    .footer-social-row a {
-      display: flex; align-items: center; justify-content: center;
-      width: 32px; height: 32px; border-radius: var(--r-sm);
-      background: rgba(255,255,255,.08); color: rgba(255,255,255,.75);
-      transition: background .15s, color .15s;
-    }
-    .footer-social-row a:hover { background: var(--cr); color: var(--white); }
-    .footer-social-row svg { width: 15px; height: 15px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-    .footer-legal { display: flex; align-items: center; gap: var(--sp-5); flex-wrap: wrap; }
-    .footer-legal p { font-size: var(--ts-xs); color: rgba(255,255,255,.45); }
-    .footer-legal-links { display: flex; gap: var(--sp-4); flex-wrap: wrap; }
-    .footer-legal-links a { font-size: var(--ts-xs); color: rgba(255,255,255,.45); transition: color .15s; }
-    .footer-legal-links a:hover { color: var(--mint); }
 
-    /* ============================================================
-       RESPONSIVE
-    ============================================================ */
-    @media (max-width: 1100px) {
-      .article-wrap { grid-template-columns: 240px minmax(0,1fr); gap: 32px; }
-      .related-grid { grid-template-columns: repeat(2,1fr); }
-      .footer-links-grid { grid-template-columns: repeat(3,1fr); }
-    }
-    @media (max-width: 1000px) {
-      .article-wrap { display: block; }
-      .article-sidebar { position: static; margin-bottom: var(--sp-6); }
-      .toc-toggle { display: flex; }
-      .toc-list { display: none; }
-      .toc-list.open { display: block; }
-      .footer-top { grid-template-columns: 1fr; gap: var(--sp-5); }
-    }
-    @media (max-width: 768px) {
-      .nav-links, .nav-search-btn, .nav-cta { display: none; }
-      .hamburger { display: flex; }
-      .article-hero h1 { font-size: 1.5rem; }
-      .related-grid { grid-template-columns: 1fr; }
-      .footer-links-grid { grid-template-columns: repeat(2,1fr); }
-      .article-meta-row { flex-direction: column; gap: var(--sp-4); }
-      .author-byline { flex-direction: column; align-items: flex-start; }
-    }
-    @media (max-width: 480px) {
-      .container, .wrap { padding: 0 var(--sp-4); }
-      .footer-links-grid { grid-template-columns: 1fr; }
-      .stat-row { grid-template-columns: repeat(2,1fr); }
-    }
+/* =============================================
+   FOOTER
+============================================= */
+footer{background:var(--wine);color:rgba(255,255,255,.88);}
+.footer-main{padding:3.5rem 0 2.5rem;}
+.footer-grid{display:grid;grid-template-columns:190px 1fr 1.3fr 1.3fr 1fr 1fr;gap:1.5rem;}
+.footer-col h4{font-family:var(--font);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:1rem;}
+.footer-col ul{display:flex;flex-direction:column;gap:.45rem;}
+.footer-col a{font-size:.82rem;color:rgba(255,255,255,.72);transition:color .15s;}
+.footer-col a:hover{color:#fff;}
+.footer-brand-logo{margin-bottom:1.25rem;}
+.footer-brand-logo img{height:36px;width:auto;filter:brightness(0) invert(1);opacity:.85;}
+.footer-brand-tagline{font-size:.78rem;color:rgba(255,255,255,.5);line-height:1.6;margin-bottom:1.25rem;}
+.footer-brand-cert{display:flex;flex-direction:column;gap:.35rem;}
+.footer-brand-cert span{font-size:.68rem;color:rgba(255,255,255,.4);display:flex;align-items:center;gap:.35rem;}
+.footer-brand-cert span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--teal-glow);flex-shrink:0;}
+.footer-lower{background:rgba(0,0,0,.28);padding:1.3rem 0;}
+.footer-lower-inner{display:grid;grid-template-columns:auto 1fr;gap:3rem;align-items:start;}
+.footer-social{display:flex;gap:.6rem;}
+.footer-social a{width:34px;height:34px;border-radius:8px;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;transition:background .15s;}
+.footer-social a:hover{background:rgba(255,255,255,.18);}
+.footer-social svg{width:16px;height:16px;stroke:rgba(255,255,255,.7);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+.footer-resources{display:flex;flex-wrap:wrap;gap:.35rem .9rem;}
+.footer-resources a{font-size:.75rem;color:rgba(255,255,255,.5);transition:color .15s;}
+.footer-resources a:hover{color:#fff;}
+.footer-copyright{background:rgba(0,0,0,.4);padding:.85rem 0;}
+.footer-copyright-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+.footer-copyright-inner span,.footer-copyright-inner a{font-size:.72rem;color:rgba(255,255,255,.4);}
+.footer-copyright-inner a:hover{color:rgba(255,255,255,.75);}
+.footer-copyright-policy{display:flex;gap:1.25rem;flex-wrap:wrap;}
+@media(max-width:1200px){.footer-grid{grid-template-columns:1fr 1fr 1fr;}}
+@media(max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;}.footer-lower-inner{grid-template-columns:1fr;}}
+@media(max-width:540px){.footer-grid{grid-template-columns:1fr;}.footer-copyright-inner{flex-direction:column;text-align:center;}}
+
+/* WhatsApp float + Back-to-top */
+#wa-btn{position:fixed;bottom:2rem;right:2rem;z-index:500;width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(37,211,102,.4);transition:transform .2s,box-shadow .2s;text-decoration:none;}
+#wa-btn:hover{transform:scale(1.08);box-shadow:0 6px 20px rgba(37,211,102,.55);}
+#wa-btn svg{width:28px;height:28px;fill:#fff;}
+#wa-tooltip{position:absolute;right:calc(100% + 10px);top:50%;transform:translateY(-50%);background:#1a1a1a;color:#fff;font-size:.72rem;white-space:nowrap;padding:.35rem .7rem;border-radius:6px;opacity:0;pointer-events:none;transition:opacity .2s;}
+#wa-btn:hover #wa-tooltip{opacity:1;}
+#back-top{position:fixed;bottom:5.5rem;right:2rem;z-index:500;width:40px;height:40px;border-radius:50%;background:var(--forest);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s;cursor:pointer;border:none;}
+#back-top.visible{opacity:1;pointer-events:auto;}
+#back-top svg{width:16px;height:16px;stroke:#fff;fill:none;stroke-width:2.5;}
   </style>
 </head>
 <body>
 
-  <!-- ══════════════════════════════════════════════
-       NAVIGATION
-  ══════════════════════════════════════════════ -->
-  <nav class="site-nav" role="navigation" aria-label="Main navigation">
-    <div class="nav-inner wrap">
-      <div class="nav-logo">
-        <a href="/" aria-label="GreaterHeight Technologies home">
-          <div class="nav-logo-mark">GH</div>
-          <div class="nav-logo-text">
-            GreaterHeight
-            <span class="nav-logo-sub">Technologies</span>
-          </div>
-        </a>
-      </div>
-      <div class="nav-links" role="list">
-        <a href="/what-we-do/" class="nav-link" role="listitem">What We Do</a>
-        <a href="/who-we-serve/" class="nav-link" role="listitem">Who We Serve</a>
-        <a href="/industries/" class="nav-link" role="listitem">Industries</a>
-        <a href="/insights/" class="nav-link active" role="listitem">Insights</a>
-        <a href="/about/" class="nav-link" role="listitem">About</a>
-        <a href="/contact/" class="nav-link" role="listitem">Contact</a>
-      </div>
-      <div class="nav-actions">
-        <button class="nav-search-btn" aria-label="Search site" id="search-open-btn">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-        </button>
-        <a href="/contact/get-started/" class="btn btn-primary nav-cta">Get Started</a>
-        <button class="hamburger" aria-label="Open menu" aria-expanded="false" id="hamburger-btn">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
-        </button>
-      </div>
-    </div>
-  </nav>
+<!-- Scroll Progress -->
+<div id="scroll-progress" role="progressbar" aria-label="Page scroll progress"></div>
 
-  <!-- Mobile drawer -->
-  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
-    <button class="drawer-close" aria-label="Close menu" id="drawer-close-btn">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+<!-- Preloader -->
+<div id="preloader" role="status" aria-label="Loading GreaterHeight Technologies">
+  <div class="preloader-logo">
+    <div class="preloader-mark">
+      <img src="/assets/images/logo/favicon.png" alt="" aria-hidden="true" width="38" height="38">
+    </div>
+    <div class="preloader-wordmark">GREATER<span>HEIGHT</span></div>
+  </div>
+  <div class="preloader-bar"><div class="preloader-fill"></div></div>
+</div>
+
+<!-- WhatsApp Float -->
+<a id="wa-btn" href="https://wa.me/2349139999700?text=Hello%20GreaterHeight%20Technologies%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
+  <div id="wa-tooltip">Chat with us</div>
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.555 4.122 1.527 5.855L.057 23.428a.5.5 0 00.515.572l5.736-1.502A11.943 11.943 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.804 9.804 0 01-4.99-1.366l-.358-.213-3.71.973.991-3.617-.234-.371A9.818 9.818 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818 5.42 0 9.818 4.398 9.818 9.818 0 5.42-4.398 9.818-9.818 9.818z" fill-rule="evenodd"/></svg>
+</a>
+
+<!-- Back to Top -->
+<button id="back-top" aria-label="Back to top">
+  <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<!-- Cookie Consent -->
+<div id="cookie-overlay" role="dialog" aria-modal="true" aria-labelledby="cookie-title">
+  <div id="cookie-banner">
+    <p class="cookie-title" id="cookie-title">Cookie Consent</p>
+    <p>To improve your browsing experience on this website, GreaterHeight Technologies and its partners would like to place cookies and similar technologies (&ldquo;Cookies&rdquo;) on your device. That enables us to analyse website usage and optimise our marketing efforts for the best possible user experience. By clicking &ldquo;Accept All Cookies&rdquo; you agree to Cookie placement and respective use, as well as the subsequent processing of the collected data for the purposes of personalised advertising and marketing. Detailed information about the Cookies, the exact purposes, third-party recipients, Cookie lifetime, and more can be found in our <a href="/legal/cookies">Cookie Policy</a> and <a href="/privacy/">Privacy Policy</a>. You can always change your Cookie Settings to your own preference.</p>
+    <div class="cookie-btns">
+      <button class="cookie-btn settings" id="cookie-settings">Cookie Settings</button>
+      <button class="cookie-btn necessary" id="cookie-necessary">Only Necessary Cookies</button>
+      <button class="cookie-btn accept" id="cookie-accept">Accept All Cookies</button>
+    </div>
+  </div>
+</div>
+
+<!-- =============================================
+     NAV
+============================================= -->
+<nav id="main-nav" role="navigation" aria-label="Main navigation">
+  <div class="wrap nav-inner">
+    <a href="/" class="logo" aria-label="GreaterHeight Technologies — home">
+      <img src="/assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="160" height="40" class="logo-img">
+    </a>
+
+    <!-- Desktop nav -->
+    <ul class="nav-links" role="list">
+
+      <!-- 1. WHO WE ARE -->
+      <li class="nav-item" id="nav-who-we-are">
+        <button aria-haspopup="true" aria-expanded="false" aria-controls="panel-who-we-are">
+          Who We Are
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="mega-panel xxwide" id="panel-who-we-are" role="region" aria-label="Who We Are submenu">
+          <div class="mega-panel-hd">
+            <div class="mega-panel-eyebrow">Who We Are</div>
+            <div class="mega-hdesc">Over two decades of IT Consulting and Software Development</div>
+          </div>
+          <div class="mega-inner mega-cols c4">
+            <div>
+              <div class="mega-col-head">About Us</div>
+              <ul class="mega-links">
+                <li><a href="/who-we-are/company-overview/">Company Overview</a></li>
+                <li><a href="/who-we-are/core-purpose-mission/">Core Purpose &amp; Mission</a></li>
+                <li><a href="/who-we-are/our-values/">Our Values</a></li>
+                <li><a href="/who-we-are/why-greaterheight/">Why GreaterHeight</a></li>
+                <li><a href="/who-we-are/our-team/">Our Team</a></li>
+                <li><a href="/who-we-are/our-approach/">Our Approach</a></li>
+              </ul>
+            </div>
+            <div>
+              <div class="mega-col-head">Insights</div>
+              <ul class="mega-links">
+                <li><a href="/insights/brochure/">Brochure</a></li>
+                <li><a href="/insights/webinars/">Webinars</a></li>
+                <li><a href="/case-studies/">Case Studies</a></li>
+                <li><a href="/insights/faq/">FAQ</a></li>
+                <li><a href="/insights/white-papers/">White Papers</a></li>
+                <li><a href="/insights/testimonials/">Client Reviews &amp; Testimonials</a></li>
+                <li><a href="/insights/blog/">Blog &amp; Articles</a></li>
+              </ul>
+            </div>
+            <div>
+              <div class="mega-col-head">Become a Partner</div>
+              <ul class="mega-links">
+                <li><a href="/partners/strategic/">Strategic Partnership</a></li>
+                <li><a href="/partners/affiliate/">Affiliate Partnership</a></li>
+                <li><a href="/partners/referral/">Referral Partnership</a></li>
+              </ul>
+            </div>
+            <div>
+              <div class="mega-col-head">Our Culture</div>
+              <ul class="mega-links">
+                <li><a href="/culture/career-overview/">Career Overview</a></li>
+                <li><a href="/culture/career-opportunities/">Career Opportunities</a></li>
+                <li><a href="/culture/csr/">Corporate Social Responsibility</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="mega-panel-ft">
+            <a href="/contact/" class="mega-cta-link">Talk to Us &#8594;</a>
+          </div>
+        </div>
+      </li>
+
+      <!-- 2. WHAT WE DO -->
+      <li class="nav-item" id="nav-what-we-do">
+        <button aria-haspopup="true" aria-expanded="false" aria-controls="panel-what-we-do">
+          What We Do
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="mega-panel xxwide" id="panel-what-we-do" role="region" aria-label="What We Do submenu">
+          <div class="mega-panel-hd">
+            <div class="mega-panel-eyebrow">What We Do</div>
+            <div class="mega-hdesc">Governed delivery in the AI era.</div>
+          </div>
+          <div class="mega-inner mega-cols c4">
+            <div>
+              <div class="mega-col-head">Products &amp; Solutions</div>
+              <ul class="mega-links">
+                <li><a href="/products/digitalsiwes/">DigitalSIWES</a></li>
+                <li><a href="/products/searchartisans/">SearchArtisans</a></li>
+                <li><a href="/products/ecertman/">eCertMan</a></li>
+                <li><a href="/products/matrimonyroll/">MatrimonyRoll</a></li>
+                <li><a href="/products/greaterheight-academy/">GreaterHeight Academy</a></li>
+              </ul>
+              <div class="mega-col-subhead">AI &amp; Automation</div>
+              <ul class="mega-links">
+                <li><a href="/what-we-do/ai/consulting/">AI Consulting</a></li>
+                <li><a href="/what-we-do/ai/augmented-development/">AI-Augmented Development</a></li>
+                <li><a href="/what-we-do/ai/generative-ai-llms/">Generative AI &amp; LLMs</a></li>
+                <li><a href="/what-we-do/ai/agents-automation/">AI Agents &amp; Automation</a></li>
+                <li><a href="/what-we-do/ai/production-assurance/">Production Assurance</a></li>
+              </ul>
+            </div>
+            <div>
+              <div class="mega-col-head">Product Engineering</div>
+              <ul class="mega-links">
+                <li><a href="/what-we-do/engineering/custom-software/">Custom Software Development</a></li>
+                <li><a href="/what-we-do/engineering/cross-platform/">Cross Platform App Development</a></li>
+                <li><a href="/what-we-do/engineering/web-application/">Web Application Development</a></li>
+                <li><a href="/what-we-do/engineering/mobile-app/">Mobile App Development</a></li>
+                <li><a href="/what-we-do/engineering/mvp/">MVP Development</a></li>
+                <li><a href="/what-we-do/engineering/saas/">SaaS Development</a></li>
+                <li><a href="/what-we-do/engineering/maintenance/">Software App Maintenance</a></li>
+                <li><a href="/what-we-do/engineering/qa/">Quality Assurance &amp; Testing</a></li>
+                <li><a href="/what-we-do/engineering/support/">Product Maintenance &amp; Support</a></li>
+                <li><a href="/what-we-do/engineering/prototyping/">Product Prototyping</a></li>
+              </ul>
+            </div>
+            <div>
+              <div class="mega-col-head">Data &amp; Cloud</div>
+              <ul class="mega-links">
+                <li><a href="/what-we-do/data/engineering/">Data Engineering</a></li>
+                <li><a href="/what-we-do/data/analytics-bi/">Analytics &amp; BI</a></li>
+                <li><a href="/what-we-do/data/warehouse/">Data Warehouse</a></li>
+                <li><a href="/what-we-do/data/cloud-migration/">Cloud Migration</a></li>
+                <li><a href="/what-we-do/data/cloud-devops/">Cloud &amp; DevOps</a></li>
+                <li><a href="/what-we-do/data/devops-solutions/">DevOps Solutions</a></li>
+                <li><a href="/what-we-do/data/cloud-solutions/">Cloud Solutions</a></li>
+              </ul>
+              <div class="mega-col-subhead">Enterprise &amp; Advisory</div>
+              <ul class="mega-links">
+                <li><a href="/what-we-do/enterprise/legacy-modernisation/">Legacy Modernisation</a></li>
+                <li><a href="/what-we-do/enterprise/digital-transformation/">Digital Transformation</a></li>
+                <li><a href="/what-we-do/enterprise/consulting/">Business / Technology Consulting</a></li>
+                <li><a href="/what-we-do/enterprise/it-strategy/">IT Strategy &amp; Consulting</a></li>
+                <li><a href="/what-we-do/enterprise/iot/">Internet of Things (IoT)</a></li>
+              </ul>
+            </div>
+            <div>
+              <div class="mega-col-head">Digital Marketing</div>
+              <ul class="mega-links">
+                <li><a href="/what-we-do/marketing/content/">Content Development Services</a></li>
+                <li><a href="/what-we-do/marketing/social-media/">Social Media Marketing</a></li>
+                <li><a href="/what-we-do/marketing/reputation/">Online Reputation Management</a></li>
+                <li><a href="/what-we-do/marketing/seo/">Search Engine Optimisation</a></li>
+                <li><a href="/what-we-do/marketing/ppc/">Pay Per Click</a></li>
+                <li><a href="/what-we-do/marketing/link-building/">Link Building Service</a></li>
+                <li><a href="/what-we-do/marketing/personal-branding/">Personal Branding</a></li>
+                <li><a href="/what-we-do/digital-pr-communication/">Digital PR &amp; Communication</a></li>
+              </ul>
+              <div class="mega-col-subhead">Processes</div>
+              <ul class="mega-links">
+                <li><a href="/who-we-are/processes/methodology/">Development Methodology</a></li>
+                <li><a href="/who-we-are/processes/delivery-models/">Delivery Models</a></li>
+                <li><a href="/who-we-are/processes/pricing-models/">Pricing Models</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="mega-panel-ft">
+            <p>Not sure where to start? Project Scoping is a fixed-fee 2&#8211;4 week engagement that de-risks any build.</p>
+            <a href="/contact/" class="mega-cta-link">Scope Your Project &#8594;</a>
+          </div>
+        </div>
+      </li>
+
+      <!-- 3. HOW WE DO IT -->
+      <li class="nav-item">
+        <a href="/how-we-do-it/">How We Do It</a>
+      </li>
+
+      <!-- 4. WHO WE SERVE -->
+      <li class="nav-item" id="nav-who-we-serve">
+        <button aria-haspopup="true" aria-expanded="false" aria-controls="panel-who-we-serve">
+          Who We Serve
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="mega-panel" id="panel-who-we-serve" role="region" aria-label="Who We Serve submenu">
+          <div class="mega-inner">
+            <ul class="mega-links">
+              <li><a href="/who-we-serve/individuals">Individuals</a></li>
+              <li><a href="/who-we-serve/businesses">Businesses</a></li>
+              <li><a href="/who-we-serve/organisations">Organisations</a></li>
+              <li><a href="/who-we-serve/nations">Nations</a></li>
+            </ul>
+          </div>
+        </div>
+      </li>
+
+      <!-- 5. INDUSTRIES -->
+      <li class="nav-item" id="nav-industries">
+        <button aria-haspopup="true" aria-expanded="false" aria-controls="panel-industries">
+          Industries
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="mega-panel wide" id="panel-industries" role="region" aria-label="Industries submenu">
+          <div class="mega-inner mega-cols c3">
+            <div>
+              <ul class="mega-links">
+                <li><a href="/industries/agriculture">Agriculture</a></li>
+                <li><a href="/industries/media-entertainment">Media &amp; Entertainment</a></li>
+                <li><a href="/industries/education-elearning">Education &amp; eLearning</a></li>
+                <li><a href="/industries/travel-hospitality">Travel &amp; Hospitality</a></li>
+              </ul>
+            </div>
+            <div>
+              <ul class="mega-links">
+                <li><a href="/industries/logistics">Logistics</a></li>
+                <li><a href="/industries/financial-technology">Financial Technology</a></li>
+                <li><a href="/industries/retail-ecommerce">Retail &amp; eCommerce</a></li>
+                <li><a href="/industries/healthcare">HealthCare</a></li>
+              </ul>
+            </div>
+            <div>
+              <ul class="mega-links">
+                <li><a href="/industries/automotive">Automotive</a></li>
+                <li><a href="/industries/isvs-product-companies">ISVs &amp; Product Companies</a></li>
+                <li><a href="/industries/digital-marketing-agencies">Digital &amp; Marketing Agencies</a></li>
+                <li><a href="/industries/real-estate">Real Estate</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <!-- 6. WHERE WE ARE -->
+      <li class="nav-item">
+        <a href="/contact/">Where We Are</a>
+      </li>
+
+      <!-- Search trigger -->
+      <li class="nav-item nav-search-trigger">
+        <button id="search-btn" aria-label="Search site" aria-haspopup="dialog" aria-controls="search-overlay">
+          <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        </button>
+      </li>
+
+      <!-- CTA -->
+      <li class="nav-item nav-cta">
+        <a href="/contact" class="btn btn-primary">Start a Project</a>
+      </li>
+    </ul>
+
+    <!-- Hamburger -->
+    <button class="ham-btn" id="ham-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
     </button>
-    <nav class="drawer-links" role="navigation" aria-label="Mobile navigation">
-      <a href="/what-we-do/" class="drawer-link">What We Do</a>
-      <a href="/who-we-serve/" class="drawer-link">Who We Serve</a>
-      <a href="/industries/" class="drawer-link">Industries</a>
-      <a href="/insights/" class="drawer-link">Insights</a>
-      <a href="/about/" class="drawer-link">About</a>
-      <a href="/contact/" class="drawer-link">Contact</a>
-      <a href="/contact/get-started/" class="btn btn-primary" style="margin-top:16px;">Get Started</a>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div id="mobile-nav" role="dialog" aria-modal="true" aria-label="Navigation menu">
+  <div class="mobile-drawer">
+    <div class="drawer-head">
+      <a href="/" class="logo" aria-label="GreaterHeight home">
+        <img src="/assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="140" height="38" class="logo-img">
+      </a>
+      <button class="drawer-close" id="drawer-close" aria-label="Close navigation">
+        <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <nav class="drawer-links" aria-label="Mobile navigation">
+      <div class="drawer-item">
+        <button onclick="toggleDrawer(this)">Who We Are <span>+</span></button>
+        <div class="drawer-sub">
+          <div class="drawer-sub-head">About Us</div>
+          <a href="/who-we-are/company-overview">Company Overview</a>
+          <a href="/who-we-are/core-purpose-mission">Core Purpose &amp; Mission</a>
+          <a href="/who-we-are/our-values">Our Values</a>
+          <a href="/who-we-are/our-team">Our Team</a>
+          <div class="drawer-sub-head">Insights</div>
+          <a href="/case-studies/">Case Studies</a>
+          <a href="/insights/blog">Blog &amp; Articles</a>
+          <a href="/insights/testimonials">Testimonials</a>
+          <div class="drawer-sub-head">Culture &amp; Partners</div>
+          <a href="/culture/career-opportunities">Career Opportunities</a>
+          <a href="/partners/strategic">Become a Partner</a>
+        </div>
+      </div>
+      <div class="drawer-item">
+        <button onclick="toggleDrawer(this)">What We Do <span>+</span></button>
+        <div class="drawer-sub">
+          <div class="drawer-sub-head">Products &amp; Solutions</div>
+          <a href="/products/digitalsiwes">DigitalSIWES</a>
+          <a href="/products/searchartisans">SearchArtisans</a>
+          <a href="/products/ecertman">eCertMan</a>
+          <a href="/products/matrimonyroll">MatrimonyRoll</a>
+          <a href="/products/greaterheight-academy">GreaterHeight Academy</a>
+          <div class="drawer-sub-head">AI &amp; Automation</div>
+          <a href="/what-we-do/ai/consulting">AI Consulting</a>
+          <a href="/what-we-do/ai/augmented-development">AI-Augmented Development</a>
+          <a href="/what-we-do/ai/generative-ai-llms">Generative AI &amp; LLMs</a>
+          <div class="drawer-sub-head">Product Engineering</div>
+          <a href="/what-we-do/engineering/custom-software">Custom Software Development</a>
+          <a href="/what-we-do/engineering/web-application">Web Application Development</a>
+          <a href="/what-we-do/engineering/mobile-app">Mobile App Development</a>
+          <div class="drawer-sub-head">Data &amp; Cloud</div>
+          <a href="/what-we-do/data/engineering">Data Engineering</a>
+          <a href="/what-we-do/data/analytics-bi">Analytics &amp; BI</a>
+          <a href="/what-we-do/data/cloud-solutions">Cloud Solutions</a>
+          <div class="drawer-sub-head">Digital Marketing</div>
+          <a href="/what-we-do/marketing/content">Content Development</a>
+          <a href="/what-we-do/marketing/seo">SEO</a>
+          <a href="/what-we-do/marketing/social-media">Social Media Marketing</a>
+          <div class="drawer-sub-head">Digital PR &amp; Communication</div>
+          <a href="/what-we-do/digital-pr-communication/">About e-PR</a>
+          <a href="/what-we-do/digital-pr-communication/thought-leadership/">Thought Leadership</a>
+          <a href="/what-we-do/digital-pr-communication/media-placement/">Media Placement</a>
+          <a href="/what-we-do/digital-pr-communication/bundles/">PR Bundles</a>
+        </div>
+      </div>
+      <div class="drawer-item"><a href="/how-we-do-it/">How We Do It</a></div>
+      <div class="drawer-item">
+        <button onclick="toggleDrawer(this)">Who We Serve <span>+</span></button>
+        <div class="drawer-sub">
+          <a href="/who-we-serve/individuals">Individuals</a>
+          <a href="/who-we-serve/businesses">Businesses</a>
+          <a href="/who-we-serve/organisations">Organisations</a>
+          <a href="/who-we-serve/nations">Nations</a>
+        </div>
+      </div>
+      <div class="drawer-item">
+        <button onclick="toggleDrawer(this)">Industries <span>+</span></button>
+        <div class="drawer-sub">
+          <a href="/industries/agriculture">Agriculture</a>
+          <a href="/industries/media-entertainment">Media &amp; Entertainment</a>
+          <a href="/industries/education-elearning">Education &amp; eLearning</a>
+          <a href="/industries/travel-hospitality">Travel &amp; Hospitality</a>
+          <a href="/industries/logistics">Logistics</a>
+          <a href="/industries/financial-technology">Financial Technology</a>
+          <a href="/industries/retail-ecommerce">Retail &amp; eCommerce</a>
+          <a href="/industries/healthcare">HealthCare</a>
+          <a href="/industries/automotive">Automotive</a>
+          <a href="/industries/isvs-product-companies">ISVs &amp; Product Companies</a>
+          <a href="/industries/digital-marketing-agencies">Digital &amp; Marketing Agencies</a>
+          <a href="/industries/real-estate">Real Estate</a>
+        </div>
+      </div>
+      <div class="drawer-item"><a href="/contact/">Where We Are</a></div>
+      <div class="drawer-cta">
+        <a href="/contact" class="btn btn-primary" style="width:100%;justify-content:center;">Start a Project</a>
+      </div>
     </nav>
   </div>
-  <div class="drawer-overlay" id="drawer-overlay" aria-hidden="true"></div>
-
-  <!-- Search overlay -->
-  <div class="search-overlay" id="search-overlay" role="search" aria-label="Site search" aria-hidden="true">
-    <div class="search-box">
-      <div class="search-input-wrap">
-        <input type="search" class="search-input" id="search-input" placeholder="Search articles, services, topics..." aria-label="Search">
-        <button class="search-close" id="search-close-btn" aria-label="Close search">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-        </button>
-      </div>
-      <div class="search-results" id="search-results" role="listbox" aria-label="Search results"></div>
-    </div>
-  </div>
-
-  <!-- Cookie banner -->
-  <div class="cookie-banner" id="cookie-banner" role="complementary" aria-label="Cookie preference">
-    <p class="cookie-text">We use essential cookies to run this site and optional analytics to understand how it is used. See our <a href="/legal/privacy-policy/">Privacy Policy</a>.</p>
-    <div class="cookie-actions">
-      <button class="cookie-btn cookie-decline" id="cookie-decline">Decline optional</button>
-      <button class="cookie-btn cookie-accept" id="cookie-accept">Accept all</button>
-    </div>
-  </div>
+</div>
 
   <!-- ══════════════════════════════════════════════
        BREADCRUMB
@@ -1136,246 +1419,554 @@
     </div><!-- /container -->
   </main>
 
-  <!-- ══════════════════════════════════════════════
-       FOOTER
-  ══════════════════════════════════════════════ -->
-  <footer>
-    <div class="wrap">
-      <div class="footer-top">
-        <div class="footer-brand">
-          <div class="footer-brand-name">GreaterHeight Technologies</div>
-          <div class="footer-brand-sub">Technology · Innovation · Excellence</div>
-          <p>Lagos-based IT consultancy and software development company delivering engineering, cloud, AI, and digital transformation for clients across Africa and globally since 2010.</p>
-          <div class="footer-contact-line">
-            <a href="tel:+2349139999700">+234 913 999 9700</a>
-          </div>
-          <div class="footer-contact-line">
-            <a href="mailto:info@mail.greaterheight.tech">info@mail.greaterheight.tech</a>
-          </div>
-          <div class="footer-contact-line" style="margin-top:8px; font-size:0.75rem; color:rgba(255,255,255,.45);">
-            17B Debo Aina Street, Omole Phase 1, Ikeja, Lagos
-          </div>
+<!-- =============================================
+     FOOTER
+============================================= -->
+<footer>
+
+  <!-- Main footer body -->
+  <div class="footer-main">
+    <div class="wrap footer-grid">
+
+      <!-- Col 1: Brand -->
+      <div>
+        <a href="/" class="footer-brand-logo" aria-label="GreaterHeight home">
+          <img src="/assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="160" height="44" class="logo-img">
+        </a>
+        <div class="footer-brand-tagline">...helping you succeed</div>
+        <p class="footer-brand-p">AI-augmented engineering teams that ship production software. Lagos, Nigeria, serving the world.</p>
+        <address class="footer-brand-addr">
+          17B Debo Aina Street, Omole Phase 1<br>
+          Ikeja, Lagos, Nigeria<br>
+          <a href="tel:+2349139999700">+234 913 999 9700</a><br>
+          <a href="mailto:info@mail.greaterheight.tech">info@mail.greaterheight.tech</a>
+        </address>
+      </div>
+
+      <!-- Col 2: Company -->
+      <div>
+        <div class="footer-col-head">Company</div>
+        <ul class="footer-col-list">
+          <li><a href="/who-we-are/company-overview">Who We Are</a></li>
+          <li><a href="/who-we-are/core-purpose-mission">Purpose &amp; Mission</a></li>
+          <li><a href="/who-we-are/our-team">Leadership Team</a></li>
+          <li><a href="/case-studies/">Case Studies</a></li>
+          <li><a href="/insights">Insights</a></li>
+          <li><a href="/culture/career-opportunities">Careers</a></li>
+          <li><a href="/insights/testimonials">Clients &amp; Testimonials</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Our Expertise -->
+      <div>
+        <div class="footer-col-head">Our Expertise</div>
+        <ul class="footer-col-list">
+          <li><a href="/what-we-do/engineering/custom-software">Software Product Engineering</a></li>
+          <li><a href="/what-we-do/engineering/mobile-app">Application Development</a></li>
+          <li><a href="/what-we-do/engineering/web-application">Web Application Development</a></li>
+          <li><a href="/what-we-do/engineering/mobile-app">Mobile App Development</a></li>
+          <li><a href="/what-we-do/engineering/cross-platform">Cross Platform App Development</a></li>
+          <li><a href="/what-we-do/enterprise/iot">Internet of Things (IoT)</a></li>
+          <li><a href="/what-we-do/enterprise/blockchain">Blockchain</a></li>
+          <li><a href="/what-we-do/enterprise/digital-transformation">Digital Transformation</a></li>
+          <li><a href="/what-we-do/data/engineering">Data Science &amp; Engineering</a></li>
+          <li><a href="/what-we-do/data/cloud-solutions">Cloud Services</a></li>
+          <li><a href="/what-we-do/ai/agents-automation">Artificial Intelligence &amp; ML</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 4: Digital Marketing -->
+      <div>
+        <div class="footer-col-head">Digital Marketing</div>
+        <ul class="footer-col-list">
+          <li><a href="/what-we-do/marketing/content">Content Development Services</a></li>
+          <li><a href="/what-we-do/marketing/social-media">Social Media Marketing</a></li>
+          <li><a href="/what-we-do/marketing/online-reputation">Online Reputation Management</a></li>
+          <li><a href="/what-we-do/marketing/seo">Search Engine Optimisation</a></li>
+          <li><a href="/what-we-do/marketing/ppc">Pay-Per-Click (PPC)</a></li>
+          <li><a href="/what-we-do/marketing/link-building">Link Building Service</a></li>
+          <li><a href="/what-we-do/marketing/display">Display Advertising Campaigns</a></li>
+          <li><a href="/what-we-do/marketing/lead-gen">Lead Gen Campaign</a></li>
+          <li><a href="/what-we-do/marketing/cro">Conversion Rate Optimisation</a></li>
+          <li><a href="/what-we-do/marketing/pr">Digital PR &amp; Communication</a></li>
+          <li><a href="/what-we-do/marketing/personal-branding">Personal Branding</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 5: e-PR & Communication -->
+      <div>
+        <div class="footer-col-head">e-PR &amp; Communication</div>
+        <ul class="footer-col-list">
+          <li><a href="/what-we-do/digital-pr-communication/">About e-PR</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/thought-leadership/">Thought Leadership</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/media-placement/">Media Placement &amp; Pricing</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/quarterly-retainer/">Quarterly Retainer</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/bundles/">Package Bundles</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/blog-network/">Blog Network</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/blog/">Blog and Articles</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 6: Clients + Industries -->
+      <div>
+        <div class="footer-col-head">Clients We Serve</div>
+        <ul class="footer-col-list">
+          <li><a href="/who-we-serve/businesses">For Startups</a></li>
+          <li><a href="/who-we-serve/businesses">For Enterprises</a></li>
+        </ul>
+        <div class="footer-col-subhead">Industries</div>
+        <ul class="footer-col-list">
+          <li><a href="/industries/financial-technology">Fintech</a></li>
+          <li><a href="/industries/financial-technology">Banking</a></li>
+          <li><a href="/industries/healthcare">Healthcare</a></li>
+          <li><a href="/industries/telecoms">Telecommunications</a></li>
+          <li><a href="/industries/oil-gas">Oil &amp; Gas</a></li>
+          <li><a href="/industries/public-sector">Public Sector</a></li>
+          <li><a href="/industries/retail-ecommerce">E-Commerce</a></li>
+          <li><a href="/industries/education-elearning">Education</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Social + Resources -->
+  <div class="footer-lower">
+    <div class="wrap footer-lower-inner">
+      <div>
+        <div class="footer-follow-label">Follow Us</div>
+        <div class="footer-social-row">
+          <a href="https://www.facebook.com/greaterheighttech" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="https://twitter.com/greaterheightng" target="_blank" rel="noopener" aria-label="X / Twitter">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/company/greaterheight-tech" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://www.instagram.com/greaterheighttech" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@greaterheighttech" target="_blank" rel="noopener" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+          </a>
         </div>
-        <div class="footer-links-grid">
-          <div>
-            <div class="footer-col-head">What We Do</div>
-            <ul class="footer-col-list">
-              <li><a href="/what-we-do/ai/consulting/">AI Consulting</a></li>
-              <li><a href="/what-we-do/engineering/custom-software/">Custom Software</a></li>
-              <li><a href="/what-we-do/data/cloud-migration/">Cloud Migration</a></li>
-              <li><a href="/what-we-do/data/engineering/">Data Engineering</a></li>
-              <li><a href="/what-we-do/engineering/mobile-app/">Mobile Apps</a></li>
-              <li><a href="/what-we-do/enterprise/digital-transformation/">Digital Transformation</a></li>
-              <li><a href="/what-we-do/enterprise/legacy-modernisation/">Legacy Modernisation</a></li>
-            </ul>
-          </div>
-          <div>
-            <div class="footer-col-head">Who We Serve</div>
-            <ul class="footer-col-list">
-              <li><a href="/who-we-serve/businesses/">Businesses</a></li>
-              <li><a href="/who-we-serve/government/">Government</a></li>
-              <li><a href="/who-we-serve/ngo/">NGOs</a></li>
-            </ul>
-            <div class="footer-col-subhead">Industries</div>
-            <ul class="footer-col-list">
-              <li><a href="/industries/financial-technology/">Fintech</a></li>
-              <li><a href="/industries/healthcare/">Healthcare</a></li>
-              <li><a href="/industries/telecoms/">Telecoms</a></li>
-              <li><a href="/industries/oil-gas/">Oil &amp; Gas</a></li>
-            </ul>
-          </div>
-          <div>
-            <div class="footer-col-head">Insights</div>
-            <ul class="footer-col-list">
-              <li><a href="/insights/blog/">Blog &amp; Articles</a></li>
-              <li><a href="/insights/case-studies/">Case Studies</a></li>
-              <li><a href="/insights/whitepapers/">Whitepapers</a></li>
-              <li><a href="/insights/webinars/">Webinars</a></li>
-            </ul>
-          </div>
-          <div>
-            <div class="footer-col-head">About</div>
-            <ul class="footer-col-list">
-              <li><a href="/about/">About Us</a></li>
-              <li><a href="/about/team/">Our Team</a></li>
-              <li><a href="/about/partners/">Partners</a></li>
-              <li><a href="/careers/">Careers</a></li>
-              <li><a href="/contact/">Contact</a></li>
-            </ul>
-          </div>
-          <div>
-            <div class="footer-col-head">Legal</div>
-            <ul class="footer-col-list">
-              <li><a href="/legal/privacy-policy/">Privacy Policy</a></li>
-              <li><a href="/legal/terms-of-service/">Terms of Service</a></li>
-              <li><a href="/legal/cookie-policy/">Cookie Policy</a></li>
-            </ul>
-          </div>
+      </div>
+      <div>
+        <div class="footer-resources-label">Resources &amp; Other Useful Links</div>
+        <div class="footer-resources-links">
+          <a href="/insights/blog">Blog and Articles</a><span class="sep">|</span>
+          <a href="/insights/events">Events, News &amp; Technologies</a><span class="sep">|</span>
+          <a href="/insights/white-papers">White Papers</a><span class="sep">|</span>
+          <a href="/insights/webinars">Webinar for Learning</a><span class="sep">|</span>
+          <a href="/insights/brochure">Brochure</a><span class="sep">|</span>
+          <a href="/insights/videos">Videos Articles for Learning</a><br>
+          <a href="/partners">Become a Partner</a><span class="sep">|</span>
+          <a href="/why-nigeria">Why Nigeria?</a><span class="sep">|</span>
+          <a href="/insights/faq">FAQs</a><span class="sep">|</span>
+          <a href="/legal/disclaimer">Disclaimer</a><span class="sep">|</span>
+          <a href="/legal/gdpr">GDPR Compliance</a>
         </div>
       </div>
     </div>
+  </div>
 
-    <div class="footer-lower">
-      <div class="wrap footer-lower-inner">
-        <div>
-          <div class="footer-follow-label">Follow Us</div>
-          <div class="footer-social-row">
-            <a href="https://www.facebook.com/greaterheighttech" target="_blank" rel="noopener" aria-label="Facebook">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
-            </a>
-            <a href="https://twitter.com/greaterheightng" target="_blank" rel="noopener" aria-label="X/Twitter">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
-            </a>
-            <a href="https://www.linkedin.com/company/greaterheight-tech" target="_blank" rel="noopener" aria-label="LinkedIn">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-            </a>
-            <a href="https://www.instagram.com/greaterheighttech" target="_blank" rel="noopener" aria-label="Instagram">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-            </a>
-          </div>
-        </div>
-        <div class="footer-legal">
-          <p>&copy; 2026 GreaterHeight Technologies Limited. All rights reserved.</p>
-          <div class="footer-legal-links">
-            <a href="/legal/privacy-policy/">Privacy Policy</a>
-            <a href="/legal/terms-of-service/">Terms</a>
-            <a href="/legal/cookie-policy/">Cookies</a>
-          </div>
-        </div>
+  <!-- Copyright bar -->
+  <div class="footer-copyright">
+    <div class="wrap footer-copyright-inner">
+      <span>&copy; 2026 GreaterHeight Technologies. All Rights Reserved.</span>
+      <div class="footer-copyright-policy">
+        <a href="/legal/privacy-policy">Privacy Policy</a>
+        <a href="/legal/terms">Terms of Use</a>
+        <a href="/legal/disclaimer">Disclaimer</a>
+        <a href="/legal/cookies">Cookie Policy</a>
       </div>
+      <span>Developed by <a href="/">GreaterHeight Technologies</a></span>
     </div>
-  </footer>
+  </div>
 
-  <!-- ══════════════════════════════════════════════
-       SCRIPTS
-  ══════════════════════════════════════════════ -->
-  <script>
-  (function(){
-    'use strict';
+</footer>
 
-    // ── Mobile drawer ──────────────────────────────
-    var hamburger   = document.getElementById('hamburger-btn');
-    var drawer      = document.getElementById('mobile-drawer');
-    var overlay     = document.getElementById('drawer-overlay');
-    var drawerClose = document.getElementById('drawer-close-btn');
-    function openDrawer(){
-      drawer.classList.add('open');
-      overlay.classList.add('open');
-      drawer.setAttribute('aria-hidden','false');
-      hamburger.setAttribute('aria-expanded','true');
-      document.body.style.overflow = 'hidden';
+<!-- Search overlay -->
+<div id="search-overlay" role="dialog" aria-modal="true" aria-label="Site search" aria-hidden="true">
+  <div class="search-modal">
+    <div class="search-input-row">
+      <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      <input type="search" placeholder="Search services, solutions, roles, pages..." autocomplete="off" spellcheck="false" aria-label="Search">
+      <button class="search-esc-badge" aria-label="Close search">esc</button>
+    </div>
+    <div class="search-results" role="listbox" aria-live="polite"></div>
+    <div class="search-kbd-bar" aria-hidden="true">
+      <span><kbd>↑</kbd><kbd>↓</kbd> navigate</span>
+      <span><kbd>↵</kbd> open</span>
+      <span><kbd>esc</kbd> close</span>
+      <span><kbd>/</kbd> or <kbd>Ctrl K</kbd> to open</span>
+    </div>
+  </div>
+</div>
+
+<!-- =============================================
+     JAVASCRIPT
+============================================= -->
+<script>
+(function(){
+'use strict';
+
+/* ---- PRELOADER ---- */
+var preloader = document.getElementById('preloader');
+function hidePreloader(){
+  if(preloader){preloader.classList.add('hidden');}
+}
+if(sessionStorage.getItem('gh_visited')||window.matchMedia('(prefers-reduced-motion:reduce)').matches){
+  hidePreloader();
+} else {
+  setTimeout(hidePreloader, 1100);
+  sessionStorage.setItem('gh_visited','1');
+}
+
+/* ---- SCROLL PROGRESS ---- */
+var prog = document.getElementById('scroll-progress');
+var backTop = document.getElementById('back-top');
+function onScroll(){
+  var total = document.documentElement.scrollHeight - window.innerHeight;
+  var pct = total > 0 ? (window.scrollY / total) * 100 : 0;
+  if(prog) prog.style.width = pct + '%';
+  if(backTop){
+    if(window.scrollY > 400) backTop.classList.add('visible');
+    else backTop.classList.remove('visible');
+  }
+}
+window.addEventListener('scroll', onScroll, {passive:true});
+if(backTop) backTop.addEventListener('click', function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+/* ---- COOKIE BANNER ---- */
+var cookieOverlay=document.getElementById('cookie-overlay');
+function closeCookie(){if(cookieOverlay)cookieOverlay.classList.remove('visible');}
+function cookieDecision(v){closeCookie();localStorage.setItem('gh_cookies',v);if(v==='accepted'&&typeof loadAnalytics==='function')loadAnalytics();}
+if(!localStorage.getItem('gh_cookies')&&cookieOverlay){setTimeout(function(){cookieOverlay.classList.add('visible');},2500);}
+var ghAccept=document.getElementById('cookie-accept');
+var ghNecessary=document.getElementById('cookie-necessary');
+var ghSettings=document.getElementById('cookie-settings');
+if(ghAccept)ghAccept.addEventListener('click',function(){cookieDecision('accepted');});
+if(ghNecessary)ghNecessary.addEventListener('click',function(){cookieDecision('necessary');});
+if(ghSettings)ghSettings.addEventListener('click',function(){closeCookie();window.location.href='/legal/cookies';});
+
+/* ---- MEGA MENU ---- */
+var navItems = document.querySelectorAll('.nav-item[id]');
+function closeAllPanels(){
+  navItems.forEach(function(ni){
+    ni.setAttribute('aria-expanded','false');
+    var b=ni.querySelector('button'); if(b) b.setAttribute('aria-expanded','false');
+    var p=ni.querySelector('.mega-panel'); if(p) p.style.transform='';
+  });
+}
+navItems.forEach(function(item){
+  var btn = item.querySelector('button');
+  var panel = item.querySelector('.mega-panel');
+  if(!btn || !panel) return;
+
+  function clampAndOpen(){
+    var btnRect = btn.getBoundingClientRect();
+    var btnCenter = btnRect.left + btnRect.width / 2;
+    var panelMin = parseFloat(getComputedStyle(panel).minWidth) || 280;
+    var vw = document.documentElement.clientWidth;
+    var margin = 16;
+    var leftEdge = btnCenter - panelMin / 2;
+    var rightEdge = btnCenter + panelMin / 2;
+    var shift = 0;
+    if(leftEdge < margin)            shift = margin - leftEdge;
+    else if(rightEdge > vw - margin) shift = (vw - margin) - rightEdge;
+    panel.style.transform = shift
+      ? 'translateX(calc(-50% + ' + Math.round(shift) + 'px)) translateY(0)'
+      : '';
+    item.setAttribute('aria-expanded','true');
+    btn.setAttribute('aria-expanded','true');
+  }
+  var _closeTimer;
+  function close(){
+    _closeTimer = setTimeout(function(){
+      item.setAttribute('aria-expanded','false');
+      btn.setAttribute('aria-expanded','false');
+      panel.style.transform = '';
+    }, 150);
+  }
+  item.addEventListener('mouseenter', function(){ clearTimeout(_closeTimer); clampAndOpen(); });
+  item.addEventListener('mouseleave', close);
+  panel.addEventListener('mouseenter', function(){ clearTimeout(_closeTimer); });
+  panel.addEventListener('mouseleave', close);
+  btn.addEventListener('click', function(){
+    var expanded = btn.getAttribute('aria-expanded')==='true';
+    closeAllPanels();
+    if(!expanded){ clampAndOpen(); }
+  });
+  btn.addEventListener('keydown', function(e){
+    if(e.key==='Escape'){close();btn.focus();}
+  });
+  panel.addEventListener('keydown', function(e){
+    if(e.key==='Escape'){close();btn.focus();}
+  });
+});
+document.addEventListener('click', function(e){
+  if(!e.target.closest('.nav-item')){ closeAllPanels(); }
+});
+
+/* ---- MOBILE NAV ---- */
+var hamBtn = document.getElementById('ham-btn');
+var mobileNav = document.getElementById('mobile-nav');
+var drawerClose = document.getElementById('drawer-close');
+function openMobile(){
+  mobileNav.classList.add('open');
+  hamBtn.setAttribute('aria-expanded','true');
+  document.body.style.overflow='hidden';
+}
+function closeMobile(){
+  mobileNav.classList.remove('open');
+  hamBtn.setAttribute('aria-expanded','false');
+  document.body.style.overflow='';
+}
+if(hamBtn) hamBtn.addEventListener('click', openMobile);
+if(drawerClose) drawerClose.addEventListener('click', closeMobile);
+if(mobileNav) mobileNav.addEventListener('click', function(e){
+  if(e.target===mobileNav) closeMobile();
+});
+document.addEventListener('keydown', function(e){
+  if(e.key==='Escape'&&mobileNav&&mobileNav.classList.contains('open')) closeMobile();
+});
+
+/* ---- MOBILE DRAWER TOGGLE ---- */
+window.toggleDrawer = function(btn){
+  var sub = btn.nextElementSibling;
+  var isOpen = sub.classList.contains('open');
+  document.querySelectorAll('.drawer-sub.open').forEach(function(s){s.classList.remove('open');});
+  if(!isOpen) sub.classList.add('open');
+};
+
+/* ---- SCROLL REVEAL ---- */
+if(window.matchMedia('(prefers-reduced-motion:reduce)').matches){
+  document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('visible');});
+} else {
+  var ro = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){e.target.classList.add('visible');ro.unobserve(e.target);}
+    });
+  },{threshold:0.1});
+  document.querySelectorAll('.reveal').forEach(function(el){ro.observe(el);});
+}
+
+/* ---- SITE SEARCH ---- */
+var SEARCH_INDEX = [
+  {title:'Who We Are',path:'/who-we-are/',group:'Company',category:'company'},
+  {title:'Our Story & History',path:'/who-we-are/#story',group:'Company',category:'company'},
+  {title:'Our Values',path:'/who-we-are/#values',group:'Company',category:'company'},
+  {title:'Our Approach',path:'/who-we-are/#approach',group:'Company',category:'company'},
+  {title:'Meet the Team',path:'/who-we-are/#team',group:'Company',category:'company'},
+  {title:'Careers & Culture',path:'/who-we-are/#careers',group:'Company',category:'company'},
+  {title:'What We Do',path:'/services/',group:'Services',category:'service'},
+  {title:'Software Engineering',path:'/services/software-engineering/',group:'Services',category:'service'},
+  {title:'Cloud & DevOps',path:'/services/cloud-devops/',group:'Services',category:'service'},
+  {title:'AI & Machine Learning',path:'/services/ai-ml/',group:'Services',category:'service'},
+  {title:'Mobile Development',path:'/services/mobile/',group:'Services',category:'service'},
+  {title:'QA & Testing',path:'/services/qa-testing/',group:'Services',category:'service'},
+  {title:'Product Design (UX/UI)',path:'/services/product-design/',group:'Services',category:'service'},
+  {title:'Data Engineering & Analytics',path:'/services/data-engineering/',group:'Services',category:'service'},
+  {title:'Embedded & IoT Systems',path:'/services/embedded-iot/',group:'Services',category:'service'},
+  {title:'Cybersecurity',path:'/services/cybersecurity/',group:'Services',category:'service'},
+  {title:'How We Do It',path:'/approach/',group:'Approach',category:'approach'},
+  {title:'Offsite Delivery',path:'/who-we-are/processes/delivery-models/',group:'Approach',category:'approach'},
+  {title:'Delivery Pods',path:'/approach/delivery-pods/',group:'Approach',category:'approach'},
+  {title:'Co-Development',path:'/who-we-are/processes/delivery-models/',group:'Approach',category:'approach'},
+  {title:'AI-Augmented Workflow',path:'/approach/ai-augmented/',group:'Approach',category:'approach'},
+  {title:'Who We Serve',path:'/clients/',group:'Clients',category:'client'},
+  {title:'Startups & Scale-ups',path:'/clients/startups/',group:'Clients',category:'client'},
+  {title:'Enterprise & Corporates',path:'/clients/enterprise/',group:'Clients',category:'client'},
+  {title:'Digital Agencies',path:'/clients/agencies/',group:'Clients',category:'client'},
+  {title:'NGOs & Public Sector',path:'/clients/ngo-public/',group:'Clients',category:'client'},
+  {title:'Industries Overview',path:'/industries/',group:'Industries',category:'industry'},
+  {title:'Fintech',path:'/industries/fintech/',group:'Industries',category:'industry'},
+  {title:'Healthtech',path:'/industries/healthtech/',group:'Industries',category:'industry'},
+  {title:'EdTech',path:'/industries/edtech/',group:'Industries',category:'industry'},
+  {title:'Logistics & Supply Chain',path:'/industries/logistics/',group:'Industries',category:'industry'},
+  {title:'Retail & E-commerce',path:'/industries/retail/',group:'Industries',category:'industry'},
+  {title:'Real Estate',path:'/industries/real-estate/',group:'Industries',category:'industry'},
+  {title:'Where We Are',path:'/contact/',group:'Contact',category:'contact'},
+  {title:'Lagos Office',path:'/contact/#lagos',group:'Contact',category:'contact'},
+  {title:'USA Office',path:'/contact/',group:'Contact',category:'contact'},
+  {title:'Start a Project',path:'/contact/',group:'Contact',category:'contact'},
+  {title:'Blog & Articles',path:'/insights/blog/',group:'Insights',category:'company'},
+  {title:'Case Studies',path:'/case-studies/',group:'Insights',category:'company'},
+  {title:'White Papers',path:'/insights/white-papers/',group:'Insights',category:'company'},
+  {title:'Webinars',path:'/insights/webinars/',group:'Insights',category:'company'},
+  {title:'AI Transforming African Tech',path:'/insights/blog/ai-transforming-african-tech/',group:'Blog',category:'company'},
+];
+
+var CATEGORY_ICONS = {
+  company:'<circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>',
+  service:'<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>',
+  approach:'<path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>',
+  client:'<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
+  industry:'<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>',
+  contact:'<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>',
+};
+
+(function(){
+  var overlay = document.getElementById('search-overlay');
+  var btn = document.getElementById('search-btn');
+  var input, results, activeIdx = -1;
+
+  function openSearch(){
+    overlay.classList.add('open');
+    overlay.setAttribute('aria-hidden','false');
+    if(input) input.focus();
+    document.body.style.overflow='hidden';
+  }
+  function closeSearch(){
+    overlay.classList.remove('open');
+    overlay.setAttribute('aria-hidden','true');
+    document.body.style.overflow='';
+    if(input) input.value='';
+    if(results) results.innerHTML='';
+    activeIdx=-1;
+  }
+
+  if(btn) btn.addEventListener('click',openSearch);
+
+  document.addEventListener('keydown',function(e){
+    if((e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA')||(e.ctrlKey&&e.key==='k')){
+      e.preventDefault();openSearch();
     }
-    function closeDrawer(){
-      drawer.classList.remove('open');
-      overlay.classList.remove('open');
-      drawer.setAttribute('aria-hidden','true');
-      hamburger.setAttribute('aria-expanded','false');
-      document.body.style.overflow = '';
-    }
-    if(hamburger)   hamburger.addEventListener('click', openDrawer);
-    if(drawerClose) drawerClose.addEventListener('click', closeDrawer);
-    if(overlay)     overlay.addEventListener('click', closeDrawer);
+    if(e.key==='Escape'&&overlay.classList.contains('open')) closeSearch();
+  });
 
-    // ── Search overlay ─────────────────────────────
-    var searchOpen  = document.getElementById('search-open-btn');
-    var searchClose = document.getElementById('search-close-btn');
-    var searchOverlay = document.getElementById('search-overlay');
-    var searchInput   = document.getElementById('search-input');
-    var searchResults = document.getElementById('search-results');
-    if(searchOpen) searchOpen.addEventListener('click', function(){
-      searchOverlay.classList.add('open');
-      searchOverlay.setAttribute('aria-hidden','false');
-      if(searchInput) searchInput.focus();
-    });
-    if(searchClose) searchClose.addEventListener('click', function(){
-      searchOverlay.classList.remove('open');
-      searchOverlay.setAttribute('aria-hidden','true');
-    });
-    document.addEventListener('keydown', function(e){
-      if(e.key === 'Escape' && searchOverlay && searchOverlay.classList.contains('open')){
-        searchOverlay.classList.remove('open');
-        searchOverlay.setAttribute('aria-hidden','true');
-      }
-    });
+  overlay.addEventListener('click',function(e){if(e.target===overlay)closeSearch();});
+  overlay.querySelector('.search-esc-badge').addEventListener('click',closeSearch);
+  input = overlay.querySelector('.search-input-row input');
+  results = overlay.querySelector('.search-results');
 
-    // ── Cookie banner ──────────────────────────────
-    var cookieBanner  = document.getElementById('cookie-banner');
-    var cookieAccept  = document.getElementById('cookie-accept');
-    var cookieDecline = document.getElementById('cookie-decline');
-    function dismissCookie(){
-      if(cookieBanner) cookieBanner.classList.remove('visible');
-    }
-    if(cookieAccept)  cookieAccept.addEventListener('click', dismissCookie);
-    if(cookieDecline) cookieDecline.addEventListener('click', dismissCookie);
-    if(cookieBanner && !localStorage.getItem('gh-cookie-choice')){
-      setTimeout(function(){ cookieBanner.classList.add('visible'); }, 1200);
-    }
-    if(cookieAccept) cookieAccept.addEventListener('click', function(){
-      localStorage.setItem('gh-cookie-choice','accepted');
+  function filter(q){
+    q=q.toLowerCase().trim();
+    results.innerHTML='';
+    activeIdx=-1;
+    if(!q) return;
+    var matched=SEARCH_INDEX.filter(function(item){
+      return item.title.toLowerCase().includes(q)||item.group.toLowerCase().includes(q)||item.path.toLowerCase().includes(q);
     });
-    if(cookieDecline) cookieDecline.addEventListener('click', function(){
-      localStorage.setItem('gh-cookie-choice','declined');
+    if(!matched.length){
+      results.innerHTML='<p style="padding:1.5rem 1.25rem;color:var(--txt-3);font-size:.9rem;">No results for <strong>'+escHtml(q)+'</strong></p>';
+      return;
+    }
+    var groups={};
+    matched.forEach(function(item){
+      if(!groups[item.group]) groups[item.group]=[];
+      groups[item.group].push(item);
     });
-
-    // ── TOC mobile toggle ──────────────────────────
-    var tocToggle = document.getElementById('toc-toggle-btn');
-    var tocList   = document.getElementById('toc-list');
-    if(tocToggle && tocList){
-      tocToggle.addEventListener('click', function(){
-        var open = tocList.classList.toggle('open');
-        tocToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    Object.keys(groups).forEach(function(grp){
+      var head=document.createElement('div');
+      head.className='search-result-group-head';
+      head.textContent=grp;
+      results.appendChild(head);
+      groups[grp].forEach(function(item){
+        var icon=CATEGORY_ICONS[item.category]||CATEGORY_ICONS.service;
+        var el=document.createElement('a');
+        el.className='search-result-item';
+        el.href=item.path;
+        el.innerHTML='<div class="search-result-icon"><svg viewBox="0 0 24 24" aria-hidden="true">'+icon+'</svg></div>'
+          +'<div class="search-result-text"><div class="search-result-title">'+escHtml(item.title)+'</div>'
+          +'<div class="search-result-path">greaterheight.tech'+escHtml(item.path)+'</div></div>'
+          +'<span class="search-result-enter">&#8629; open</span>';
+        el.addEventListener('click',closeSearch);
+        results.appendChild(el);
       });
-    }
-
-    // ── TOC active link on scroll ──────────────────
-    (function(){
-      var headings = document.querySelectorAll('.article-body h2[id]');
-      var tocLinks = document.querySelectorAll('.toc-link');
-      if(!headings.length || !tocLinks.length) return;
-      function updateToc(){
-        var scrollY = window.scrollY + 120;
-        var active  = null;
-        headings.forEach(function(h){
-          if(h.offsetTop <= scrollY) active = h.id;
-        });
-        tocLinks.forEach(function(a){
-          var href = a.getAttribute('href');
-          if(href === '#'+active) a.classList.add('active');
-          else a.classList.remove('active');
-        });
-      }
-      window.addEventListener('scroll', updateToc, {passive:true});
-      updateToc();
-    }());
-
-    // ── FAQ accordion ──────────────────────────────
-    document.querySelectorAll('.faq-q').forEach(function(btn){
-      btn.addEventListener('click', function(){
-        var item = btn.parentElement;
-        var open = item.classList.toggle('open');
-        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-      });
-    });
-
-    // ── Copy link button ───────────────────────────
-    var copyBtn = document.getElementById('copy-link-btn');
-    if(copyBtn){
-      copyBtn.addEventListener('click', function(){
-        navigator.clipboard.writeText(window.location.href).then(function(){
-          copyBtn.setAttribute('aria-label','Link copied!');
-          setTimeout(function(){ copyBtn.setAttribute('aria-label','Copy link'); }, 2000);
-        });
-      });
-    }
-
-  }());
-  </script>
-  <script>
-  if ('serviceWorker' in navigator) {
-    window.addEventListener('load', function () {
-      navigator.serviceWorker.register('/sw.js');
     });
   }
-  </script>
+
+  function escHtml(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+  function getItems(){return Array.from(results.querySelectorAll('.search-result-item'));}
+  function setActive(idx){
+    var items=getItems();
+    items.forEach(function(el,i){el.classList.toggle('active',i===idx);});
+    if(items[idx]) items[idx].scrollIntoView({block:'nearest'});
+    activeIdx=idx;
+  }
+
+  input.addEventListener('input',function(){filter(input.value);});
+  overlay.addEventListener('keydown',function(e){
+    var items=getItems();
+    if(e.key==='ArrowDown'){e.preventDefault();setActive(Math.min(activeIdx+1,items.length-1));}
+    else if(e.key==='ArrowUp'){e.preventDefault();setActive(Math.max(activeIdx-1,0));}
+    else if(e.key==='Enter'&&activeIdx>=0&&items[activeIdx]){closeSearch();items[activeIdx].click();}
+    else if(e.key==='Escape'){closeSearch();}
+  });
+})();
+
+})();
+</script>
+
+<!-- Article-specific scripts -->
+<script>
+(function(){
+'use strict';
+
+/* ---- TOC MOBILE TOGGLE ---- */
+var tocToggle = document.getElementById('toc-toggle-btn');
+var tocList   = document.getElementById('toc-list');
+if(tocToggle && tocList){
+  tocToggle.addEventListener('click', function(){
+    var open = tocList.classList.toggle('open');
+    tocToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+}
+
+/* ---- TOC ACTIVE LINK ON SCROLL ---- */
+(function(){
+  var headings = document.querySelectorAll('.article-body h2[id]');
+  var tocLinks = document.querySelectorAll('.toc-link');
+  if(!headings.length || !tocLinks.length) return;
+  function updateToc(){
+    var scrollY = window.scrollY + 120;
+    var active  = null;
+    headings.forEach(function(h){
+      if(h.offsetTop <= scrollY) active = h.id;
+    });
+    tocLinks.forEach(function(a){
+      var href = a.getAttribute('href');
+      if(href === '#'+active) a.classList.add('active');
+      else a.classList.remove('active');
+    });
+  }
+  window.addEventListener('scroll', updateToc, {passive:true});
+  updateToc();
+}());
+
+/* ---- FAQ ACCORDION ---- */
+document.querySelectorAll('.faq-q').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var item = btn.parentElement;
+    var open = item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+});
+
+/* ---- COPY LINK BUTTON ---- */
+var copyBtn = document.getElementById('copy-link-btn');
+if(copyBtn){
+  copyBtn.addEventListener('click', function(){
+    navigator.clipboard.writeText(window.location.href).then(function(){
+      copyBtn.setAttribute('aria-label','Link copied!');
+      setTimeout(function(){ copyBtn.setAttribute('aria-label','Copy link'); }, 2000);
+    });
+  });
+}
+
+}());
+</script>
+
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js');
+  });
+}
+</script>
 </body>
 </html>
