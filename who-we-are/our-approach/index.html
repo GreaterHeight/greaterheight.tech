@@ -3,10 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#003020">
   <title>Our Approach | GreaterHeight Technologies</title>
   <meta name="description" content="How GreaterHeight Technologies engages with client problems — from first conversation to final handover. A methodology built on candour, context, and knowledge transfer.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://greaterheight.tech/who-we-are/our-approach/">
+<link rel="manifest" href="/site.webmanifest">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://greaterheight.tech/who-we-are/our-approach/">
   <meta property="og:title" content="Our Approach | GreaterHeight Technologies">
@@ -14,7 +16,7 @@
   <meta property="og:image" content="https://greaterheight.tech/assets/images/og/og-our-approach.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="../../assets/images/logo/favicon.png">
-  <link rel="apple-touch-icon" href="../../assets/images/logo/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/images/icons/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
@@ -52,7 +54,7 @@
       --bg:#FDFAF4;--bg-alt:#F7F3EC;--bg-dark:#003020;--bg-card:#FFFFFF;
       --border:#E8E4DC;--txt:#2E2E2C;--txt-2:#6A6A64;--txt-3:#9A9A94;
       --font:"Lato",Arial,sans-serif;--r:12px;color-scheme:light;
-      --sp-3:12px;--sp-4:16px;--sp-5:24px;--sp-6:32px;--sp-7:48px;--sp-8:64px;--sp-9:96px;--sp-10:128px;
+      --sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-5:24px;--sp-6:32px;--sp-7:48px;--sp-8:64px;--sp-9:96px;--sp-10:128px;
       --ts-xs:.75rem;--ts-sm:.875rem;--ts-base:1rem;--ts-md:1.125rem;--ts-lg:1.25rem;--ts-xl:1.5rem;--ts-2xl:1.875rem;--ts-3xl:2.25rem;
       --sh-sm:0 1px 3px rgba(0,0,0,.06);--sh-md:0 4px 16px rgba(0,0,0,.07),0 2px 6px rgba(0,0,0,.04);--sh-lg:0 12px 40px rgba(0,0,0,.09),0 4px 12px rgba(0,0,0,.05);
       --ease-out:cubic-bezier(.16,1,.3,1);--dur-fast:220ms;--dur-med:380ms;--dur-slow:600ms;
@@ -868,7 +870,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
 
     <!-- HERO -->
     <section class="page-hero" aria-labelledby="hero-heading">
-      <img class="hero-bg" src="../../assets/images/who-we-are/approach/hero-bg.jpg" alt="" aria-hidden="true" width="1440" height="810" loading="eager">
+      <img class="hero-bg" src="../../assets/images/who-we-are/approach/hero-bg.jpg" alt="" aria-hidden="true" width="1440" height="810" loading="eager" fetchpriority="high">
       <div class="hero-overlay" aria-hidden="true"></div>
       <div class="hero-inner">
         <p class="hero-eyebrow">Our Approach</p>
@@ -1224,14 +1226,12 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
             </div>
           </div>
           <div class="handover-right">
-            <div class="handover-img-wrap reveal">
+            <div class="handover-img-wrap">
               <img src="../../assets/images/who-we-are/approach/handover-session.jpg" alt="GreaterHeight team conducting a knowledge transfer session with a client" width="800" height="600" loading="lazy">
             </div>
-            <div style="margin-top:var(--sp-5);">
-              <p>The handover package is not a courtesy gesture or a nice-to-have. It is a contractual commitment on every GreaterHeight engagement: defined during Scoping and delivered during Phase Five with its own timeline and sign-off criteria.</p>
-              <div class="handover-callout" style="margin-top:var(--sp-5);">
-                <p>"The job is not done when the code is shipped. The job is done when the client <strong>can operate what we built</strong> without us standing next to them."</p>
-              </div>
+            <p>The handover package is not a courtesy gesture or a nice-to-have. It is a contractual commitment on every GreaterHeight engagement: defined during Scoping and delivered during Phase Five with its own timeline and sign-off criteria.</p>
+            <div class="handover-callout">
+              <p>"The job is not done when the code is shipped. The job is done when the client <strong>can operate what we built</strong> without us standing next to them."</p>
             </div>
           </div>
         </div>
@@ -1794,5 +1794,12 @@ document.querySelectorAll('.faq-btn').forEach(function(btn){
 
     }());
   </script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js');
+  });
+}
+</script>
 </body>
 </html>

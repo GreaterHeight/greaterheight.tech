@@ -3,10 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#003020">
   <title>MatrimonyRoll | GreaterHeight Technologies</title>
   <meta name="description" content="MatrimonyRoll™ is GreaterHeight Technologies' enterprise platform for marriage registration management, digitising every step from pre-registration and ceremony scheduling to certificate issuance and cross-border verification for registries, LGAs, and government ministries.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://greaterheight.tech/products/matrimonyroll/">
+<link rel="manifest" href="/site.webmanifest">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
@@ -18,7 +20,7 @@
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="../../assets/images/logo/favicon.png">
-  <link rel="apple-touch-icon" href="../../assets/images/logo/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/images/icons/apple-touch-icon.png">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1967,5 +1969,12 @@
   });
 
   </script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js');
+  });
+}
+</script>
 </body>
 </html>

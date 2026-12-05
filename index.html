@@ -6,7 +6,7 @@
 <meta name="description" content="GreaterHeight Technologies — engineering the technology behind lasting businesses. Software engineering, data science, AI, consulting, and digital authority, in one team. 15+ years across Africa and the world.">
 <meta name="keywords" content="software development Nigeria, IT outsourcing Lagos, engineering teams Africa, AI development, mobile app development, web development Nigeria">
 <meta name="robots" content="index,follow">
-<meta name="theme-color" content="#0D3D28">
+<meta name="theme-color" content="#003020">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://greaterheight.tech/">
 <meta property="og:title" content="GreaterHeight Technologies — We Engineer Lasting Businesses">
@@ -18,9 +18,10 @@
 <meta name="twitter:title" content="GreaterHeight Technologies">
 <meta name="twitter:description" content="Engineering teams that ship production software. AI-augmented, human-governed.">
 <link rel="canonical" href="https://greaterheight.tech/">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="icon" href="assets/images/logo/favicon.png" type="image/png">
 <link rel="shortcut icon" href="assets/images/logo/favicon.png" type="image/png">
-<link rel="apple-touch-icon" href="assets/images/logo/favicon.png">
+<link rel="apple-touch-icon" href="/assets/images/icons/apple-touch-icon.png">
 <title>GreaterHeight Technologies | We Engineer the Technology Behind Lasting Businesses</title>
 
 <!-- Fonts -->
@@ -2807,5 +2808,12 @@ var CATEGORY_ICONS = {
 })();
 </script>
 
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js');
+  });
+}
+</script>
 </body>
 </html>

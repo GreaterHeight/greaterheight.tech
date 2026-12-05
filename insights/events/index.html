@@ -3,9 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#003020">
 <title>Events, News & Technologies | GreaterHeight Technologies</title>
 <meta name="description" content="GreaterHeight Technologies events — upcoming webinars, workshops, and conference appearances focused on AI, engineering, and technology strategy in Africa.">
 <link rel="canonical" href="https://greaterheight.tech/insights/events/">
+<link rel="manifest" href="/site.webmanifest">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://greaterheight.tech/insights/events/">
 <meta property="og:title" content="Events, News & Technologies | GreaterHeight Technologies">
@@ -13,7 +15,7 @@
 <meta property="og:image" content="https://greaterheight.tech/assets/images/og/insights.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="../../assets/images/logo/favicon.png">
-<link rel="apple-touch-icon" href="../../assets/images/logo/favicon.png">
+<link rel="apple-touch-icon" href="/assets/images/icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
@@ -1322,6 +1324,13 @@ if(searchInput){
   });
 }
 })();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js');
+  });
+}
 </script>
 </body>
 </html>

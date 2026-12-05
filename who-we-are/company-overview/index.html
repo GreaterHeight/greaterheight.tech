@@ -3,10 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#003020">
   <title>Company Overview | GreaterHeight Technologies</title>
   <meta name="description" content="Founded in Lagos in 2010, GreaterHeight Technologies is a leading African IT consultancy delivering software engineering, cloud, AI, and digital transformation services across Nigeria, the UK, USA, and Dubai.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://greaterheight.tech/who-we-are/company-overview/">
+<link rel="manifest" href="/site.webmanifest">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
@@ -18,7 +20,7 @@
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="../../assets/images/logo/favicon.png">
-  <link rel="apple-touch-icon" href="../../assets/images/logo/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/images/icons/apple-touch-icon.png">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -2112,5 +2114,12 @@ if(searchInput) searchInput.addEventListener('input', function(){
 
     }());
   </script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js');
+  });
+}
+</script>
 </body>
 </html>

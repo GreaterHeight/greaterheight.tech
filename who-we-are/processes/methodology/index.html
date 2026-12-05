@@ -3,10 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#003020">
   <title>Development Methodology | GreaterHeight Technologies</title>
   <meta name="description" content="GreaterHeight Technologies uses Agile and hybrid development methodologies tailored to each engagement — iterative, transparent, and designed for the outcomes your project requires.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://greaterheight.tech/who-we-are/processes/methodology/">
+<link rel="manifest" href="/site.webmanifest">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
@@ -18,7 +20,7 @@
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="../../../assets/images/logo/favicon.png">
-  <link rel="apple-touch-icon" href="../../../assets/images/logo/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/images/icons/apple-touch-icon.png">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -2218,5 +2220,12 @@ if(searchInput) searchInput.addEventListener('input', function(){
 
     }());
   </script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js');
+  });
+}
+</script>
 </body>
 </html>

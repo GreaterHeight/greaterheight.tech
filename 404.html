@@ -4,12 +4,13 @@
   <meta charset="UTF-8">
   <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#003020">
   <title>Page Not Found | GreaterHeight Technologies</title>
   <meta name="description" content="The page you requested could not be found. Return to the GreaterHeight Technologies homepage.">
   <meta name="robots" content="noindex, nofollow">
   <link rel="icon" href="assets/images/logo/favicon.png" type="image/png">
   <link rel="shortcut icon" href="assets/images/logo/favicon.png" type="image/png">
-  <link rel="apple-touch-icon" href="assets/images/logo/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/images/icons/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1247,5 +1248,12 @@ var CATEGORY_ICONS={
 })();
 </script>
 
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js');
+  });
+}
+</script>
 </body>
 </html>
