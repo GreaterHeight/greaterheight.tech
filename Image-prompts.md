@@ -2444,3 +2444,103 @@ Dimensions: 800 × 600 px minimum, 4:3
 Placement: Our Approach page — Handover section, right column, above the callout quote
 
 ---
+
+## Blog & Articles Listing Page
+
+## [blog/blog-hero-bg.jpg]
+Page Name: /insights/blog/
+Prompt: Wide editorial photograph of an open-plan tech office in Lagos, shot at 35mm on a full-frame DSLR. Five Nigerian software engineers are visible across a row of workstations: some are typing, one leans back reviewing code on a monitor, another confers with a colleague over a printed document. The monitors show code editors and dashboards with real-looking data, not stylised screens. The office has exposed concrete ceilings, acoustic panels, and large windows along the left wall admitting overcast morning daylight — the main and only light source. Shot wide, slightly elevated, looking down the row of workstations. The scene is ordinary and documentary: cables on desks, a coffee mug, a notepad with handwritten notes, a water bottle. No colour grade, no neon lighting, no dramatic shadows. The image must read clearly against a dark overlay at 70–80% opacity, so heads and monitors must be visible, not silhouetted. Colour accents: one monitor shows a teal (#1EB496) dashboard tile; a branded mug is forest green (#0D3D28); sticky notes on a monitor are crimson (#8C0D0C). The image should feel like it was taken inside GreaterHeight Technologies' actual Lagos office.
+
+Path: /assets/images/blog/blog-hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Blog & Articles listing page — full-bleed hero background, behind a dark forest-green gradient overlay
+
+---
+
+## [blog/ai-africa-featured.jpg]
+Page Name: /insights/blog/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR, available natural window light. Three Nigerian software engineers in their late 20s to mid-30s are working at adjacent workstations in a Lagos co-working office. The central engineer is pointing at his monitor showing a Python IDE or Jupyter notebook with model output — another engineer to his right leans in, interested. A third on the left is focused on her own screen, which shows a data dashboard. All three are dressed in business-casual attire: dark polos or plain shirts. The office has white walls with a green accent stripe, standard office overhead fluorescent light supplemented by window light from the right. The monitors show real code and charts, not stylised graphics. Shot from the side, capturing all three in one frame. One monitor has a sticky note with "GPT-4 / LLM" written in pen. No colour grade, no drama. Slight motion blur on typing hands is acceptable. Colour accents: one mug is forest green (#0D3D28); a printed report on the desk has a crimson (#8C0D0C) cover; a USB hub is teal (#005A3C).
+
+Path: /assets/images/blog/ai-africa-featured.jpg
+Dimensions: 740 × 416 px minimum, 16:9 landscape
+Placement: Blog listing page — featured article card (largest card, 54% width), and article-grid card
+
+---
+
+## [blog/cloud-migration-thumb.jpg]
+Page Name: /insights/blog/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian infrastructure engineer, man in his early 40s, wearing a plain dark polo shirt, stands at a whiteboard in a Lagos server room or IT department office. He is mid-draw, adding a cloud icon and arrows to an architecture diagram that already shows on-premise server boxes and a migration flow. The whiteboard is well-lit by standard overhead fluorescent light — the main light source. A rack of physical servers is partially visible in the background, slightly out of focus. On a small desk to his right: a laptop showing an AWS or Azure console. The image is horizontal and photographed from eye level. No colour grade. The engineer's expression is focused, mid-sentence. Colour accents: the cloud icon on the whiteboard uses a teal (#005A3C) marker; a sticky note on the server rack is crimson (#8C0D0C); a branded notebook on the desk is forest green (#0D3D28).
+
+Path: /assets/images/blog/cloud-migration-thumb.jpg
+Dimensions: 420 × 210 px minimum, 2:1 landscape
+Placement: Blog listing page — editorial lead recent-items thumbnail (100×67) and article-grid card (420×210)
+
+---
+
+## [blog/mobile-first-thumb.jpg]
+Page Name: /insights/blog/
+Prompt: Editorial photograph, 85mm lens, full-frame DSLR. A Nigerian developer in her late 20s, natural locs, wearing a dark top, is seated at a wooden desk in a compact home-office or small studio. She is holding an Android smartphone in her left hand while typing code on a laptop with her right. The laptop screen shows a React Native or Flutter IDE. The phone screen is visible and shows a mobile UI in development, with a few broken layouts and in-progress elements — not a polished app store screenshot. Natural window light from the left is the only light source. Shot over the developer's left shoulder, capturing both the phone and the laptop screen. On the desk: a half-eaten pack of biscuits, a small water bottle, a notebook. The scene is unglamorous, real, and focused. No colour grade. Colour accents: a teal (#1EB496) USB cable is on the desk; a crimson (#8C0D0C) sticky note is on the monitor edge; a forest-green (#0D3D28) paperback book is visible on a shelf behind.
+
+Path: /assets/images/blog/mobile-first-thumb.jpg
+Dimensions: 420 × 210 px minimum, 2:1 landscape
+Placement: Blog listing page — editorial lead recent-items thumbnail (100×67) and article-grid card (420×210)
+
+---
+
+## [blog/fintech-nigeria-thumb.jpg]
+Page Name: /insights/blog/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. Four Nigerian fintech professionals (two men, two women, ages 28–45) are seated at a rectangular conference table in a modern Lagos fintech office. One person is presenting a printed dashboard report, pointing at a column chart. The others are listening, one making handwritten notes. A large monitor on a wall behind shows a payment platform analytics interface with real-looking numbers. The room has standard overhead lighting and natural daylight from one window on the right, slightly overexposed. Business casual attire: some in blazers, one in an Ankara print shirt. Shot from the side of the table, capturing the full group. Papers on the table, water glasses, branded pens. No colour grade, no dramatic shadows. Colour accents: the printed report cover is crimson (#8C0D0C); a branded lanyard is teal (#005A3C); a chair cushion is forest green (#0D3D28).
+
+Path: /assets/images/blog/fintech-nigeria-thumb.jpg
+Dimensions: 420 × 210 px minimum, 2:1 landscape
+Placement: Blog listing page — editorial lead recent-items thumbnail (100×67) and article-grid card (420×210)
+
+---
+
+## [blog/rag-pipelines-thumb.jpg]
+Page Name: /insights/blog/
+Prompt: Editorial photograph, 85mm lens, full-frame DSLR, available office overhead light supplemented by mild window light. A Nigerian data scientist, man in his early 30s, is seated at a standing desk in a Lagos tech office, staring intently at two monitors. The left monitor shows a Jupyter notebook with retrieval results and embedding vectors — real-looking Python output with numbers, not stylised. The right monitor shows a pipeline graph or Dagster/Airflow DAG with real node names. His hands are on the keyboard, mid-typing. He wears reading glasses and a plain white shirt. The desk has a printed technical paper with handwritten annotations, a half-finished cup of tea, and sticky notes with pipeline stage names. Shot from behind and slightly to the left, capturing both screens and his profile. No colour grade. Colour accents: a teal (#1EB496) ceramic mug; a crimson (#8C0D0C) sticky note labelled "EMBED"; the printed paper has a forest-green (#0D3D28) highlighter trace.
+
+Path: /assets/images/blog/rag-pipelines-thumb.jpg
+Dimensions: 420 × 210 px minimum, 2:1 landscape
+Placement: Blog listing page — editorial lead recent-items thumbnail (100×67) and article-grid card (420×210)
+
+---
+
+## [blog/data-engineering-thumb.jpg]
+Page Name: /insights/blog/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A Nigerian data engineer, woman in her early 30s, natural afro, wearing a plain teal blouse, is working at a desktop computer in a standard Lagos corporate IT office. The monitor shows a data pipeline dashboard with table schemas, record counts, and a job status view — real-looking, not a stylised infographic. She is writing notes on a ruled notepad beside the keyboard, referencing the screen. The office is open-plan, two colleagues visible in the background, one on a phone call. Standard overhead fluorescent lighting — the main light source. The desk has a printed data model diagram, a branded coffee mug, a USB drive. Shot from eye-level, slightly to her right, capturing the monitor and her expression. No colour grade, no dramatic lighting. Colour accents: a crimson (#8C0D0C) branded notebook; a teal (#005A3C) USB hub; forest-green (#0D3D28) potted plant on a nearby desk.
+
+Path: /assets/images/blog/data-engineering-thumb.jpg
+Dimensions: 420 × 210 px minimum, 2:1 landscape
+Placement: Blog listing page — article-grid card
+
+---
+
+## [blog/legacy-systems-thumb.jpg]
+Page Name: /insights/blog/
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. Split environment: left side of the frame shows an older IT server room with rack-mounted servers, blinking status LEDs, and cable bundles — cool fluorescent light from above. Right side of the frame shows a modern open-plan tech office with a newer desktop setup: flat-screen monitor, clean desk, daylight from a window. A Nigerian IT manager, man in his late 40s, stands between the two environments, holding a printed migration plan in one hand and looking toward the modern office side. He wears a dark blazer over a collarless shirt. The image is wide and captures the contrast in a single frame. Shot at mid-height, capturing both the server room equipment and the modern desk clearly. No colour grade, no cinematic atmosphere. The server room shows real-looking rack equipment, not a futuristic data centre. Colour accents: a teal (#005A3C) ethernet cable bundle in the server room; a crimson (#8C0D0C) sticky note on a server panel; a forest-green (#0D3D28) branded folder in the IT manager's other hand.
+
+Path: /assets/images/blog/legacy-systems-thumb.jpg
+Dimensions: 420 × 210 px minimum, 2:1 landscape
+Placement: Blog listing page — article-grid card
+
+---
+
+## [blog/microservices-thumb.jpg]
+Page Name: /insights/blog/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian senior engineer, man in his late 30s, is standing at a whiteboard in a Lagos engineering office, drawing a system architecture diagram. The diagram shows a central API gateway box, four microservice boxes (Auth, Payment, Notifications, Users) connected by arrows, and a monolith box crossed out in the corner. The drawing is in black marker on a standard whiteboard, with no digital overlays. Two junior engineers are seated facing the whiteboard, one taking notes on a laptop, the other following along on a printed diagram. Standard office overhead lighting — the main light source. Shot from behind the seated engineers, looking toward the architect at the whiteboard. No colour grade. The whiteboard has real handwriting, real boxes and arrows. Colour accents: some service boxes are outlined in teal (#005A3C) marker; the monolith box is circled in crimson (#8C0D0C); a whiteboard eraser and a forest-green (#0D3D28) marker tray are visible.
+
+Path: /assets/images/blog/microservices-thumb.jpg
+Dimensions: 420 × 210 px minimum, 2:1 landscape
+Placement: Blog listing page — article-grid card
+
+---
+
+## [blog/15-years-lagos-thumb.jpg]
+Page Name: /insights/blog/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A Nigerian technology executive — man in his mid-to-late 40s, clean-shaven, wearing a well-fitted dark navy blazer over a plain white dress shirt — is standing at the front of a small conference room in a Mainland Lagos office, speaking to a team of eight professionals seated around a rectangular table. He is not using slides; instead he is gesturing, making a point directly to the team, who are listening attentively. Some have notebooks, some have printed materials, one has a laptop open but closed its lid for the conversation. The room has windows with natural afternoon daylight from the left as the primary light source; standard overhead lighting supplements. The wall behind the executive has a framed GreaterHeight Technologies brand poster or a plain white wall with a green accent. Shot from the far end of the table looking toward the speaker — the executive is sharp, the team slightly softer in depth of field. No colour grade, no dramatic shadows. Colour accents: a teal (#005A3C) branded water jug on the table; a crimson (#8C0D0C) folder in front of one team member; the executive's pocket square is mint (#97EFC9).
+
+Path: /assets/images/blog/15-years-lagos-thumb.jpg
+Dimensions: 420 × 210 px minimum, 2:1 landscape
+Placement: Blog listing page — article-grid card

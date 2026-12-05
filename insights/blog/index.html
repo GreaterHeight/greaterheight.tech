@@ -1015,10 +1015,60 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
 /* ============================================================
    BLOG LISTING — EDITORIAL HEADER
 ============================================================ */
-.blog-page-header{background:var(--white);border-bottom:1px solid var(--border);padding:var(--sp-7) 0 var(--sp-6);}
-.blog-eyebrow{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--cr);display:block;margin-bottom:var(--sp-2);}
-.blog-page-header h1{font-size:clamp(2rem,4vw,3rem);font-weight:700;color:var(--forest-deep);margin-bottom:var(--sp-3);}
-.blog-page-header .blog-subtitle{font-size:var(--ts-md);color:var(--txt-2);max-width:60ch;}
+/* Full-bleed hero */
+.blog-page-header{
+  position:relative;overflow:hidden;
+  background:var(--forest-deep);
+  min-height:420px;display:flex;align-items:center;
+  padding:var(--sp-10) 0 var(--sp-9);
+}
+.blog-hero-bg{
+  position:absolute;inset:0;width:100%;height:100%;
+  object-fit:cover;object-position:center 30%;
+  opacity:.38;pointer-events:none;
+  display:block;
+}
+.blog-hero-overlay{
+  position:absolute;inset:0;pointer-events:none;
+  background:
+    linear-gradient(100deg,rgba(0,48,32,.96) 0%,rgba(0,48,32,.78) 45%,rgba(0,90,60,.55) 100%),
+    linear-gradient(0deg,rgba(0,48,32,.85) 0%,transparent 55%);
+}
+.blog-hero-content{position:relative;z-index:1;}
+.blog-eyebrow{
+  font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.15em;
+  color:var(--teal-glow);display:inline-flex;align-items:center;gap:8px;
+  margin-bottom:var(--sp-3);
+}
+.blog-eyebrow::before{content:'';display:block;width:24px;height:2px;background:var(--teal-glow);}
+.blog-page-header h1{
+  font-size:clamp(2.2rem,4.5vw,3.4rem);font-weight:300;
+  color:var(--white);line-height:1.15;letter-spacing:-.02em;
+  margin-bottom:var(--sp-4);
+}
+.blog-page-header h1 strong{font-weight:700;color:var(--mint);}
+.blog-page-header .blog-subtitle{
+  font-size:var(--ts-md);color:rgba(255,255,255,.72);
+  max-width:56ch;line-height:1.7;margin-bottom:var(--sp-6);
+}
+.blog-hero-cta-row{display:flex;gap:var(--sp-3);flex-wrap:wrap;align-items:center;}
+.blog-hero-cta-row .btn-primary{
+  background:var(--cr);color:#fff;border:none;
+  padding:.75rem 1.75rem;border-radius:4px;font-weight:700;
+  font-size:var(--ts-sm);text-decoration:none;letter-spacing:.02em;
+  transition:background var(--dur-fast);display:inline-flex;align-items:center;gap:.4rem;
+}
+.blog-hero-cta-row .btn-primary:hover{background:var(--cr-mid);}
+.blog-hero-cta-row .btn-ghost{
+  color:rgba(255,255,255,.8);text-decoration:none;font-size:var(--ts-sm);font-weight:600;
+  letter-spacing:.03em;transition:color var(--dur-fast);
+  display:inline-flex;align-items:center;gap:.35rem;
+}
+.blog-hero-cta-row .btn-ghost:hover{color:var(--mint);}
+@media(max-width:600px){
+  .blog-page-header{min-height:340px;padding:var(--sp-8) 0;}
+  .blog-hero-cta-row{flex-direction:column;align-items:flex-start;}
+}
 
 /* ============================================================
    CATEGORY NAV
@@ -1518,12 +1568,20 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
   ============================================================ -->
   <main id="main-content">
 
-    <!-- EDITORIAL HEADER -->
-    <div class="blog-page-header">
-      <div class="container">
+    <!-- HERO -->
+    <div class="blog-page-header" role="banner">
+      <img src="/assets/images/blog/blog-hero-bg.jpg" alt="" role="presentation"
+           width="1920" height="1080" class="blog-hero-bg"
+           loading="eager" decoding="async">
+      <div class="blog-hero-overlay" aria-hidden="true"></div>
+      <div class="container blog-hero-content">
         <span class="blog-eyebrow">Insights</span>
-        <h1>Blog &amp; Articles</h1>
+        <h1>Blog &amp; <strong>Articles</strong></h1>
         <p class="blog-subtitle">Practical perspectives on technology from engineers and consultants building in real African and global conditions.</p>
+        <div class="blog-hero-cta-row">
+          <a href="#article-grid" class="btn-primary">Read Our Latest &darr;</a>
+          <a href="/insights/" class="btn-ghost">All Insights &rarr;</a>
+        </div>
       </div>
     </div>
 
@@ -1705,7 +1763,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
     </section>
 
     <!-- ARTICLE GRID -->
-    <section class="article-grid-section" aria-label="All articles">
+    <section id="article-grid" class="article-grid-section" aria-label="All articles">
       <div class="container">
         <div class="section-head">
           <h2>All Articles</h2>
