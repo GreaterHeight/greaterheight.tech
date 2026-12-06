@@ -17,6 +17,7 @@
   <meta property="og:image" content="https://greaterheight.tech/assets/images/digital-pr-blog/dpr-article-9.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="article:published_time" content="2026-11-06">
+    <meta name="article:modified_time" content="2026-11-06">
   <meta name="article:author" content="Segun Samuel">
 
   <!-- Favicon -->
@@ -736,6 +737,55 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 #back-top.visible{opacity:1;pointer-events:auto;}
 #back-top svg{width:16px;height:16px;stroke:#fff;fill:none;stroke-width:2.5;}
   </style>
+<style>
+/* ── Article subtitle ───────────────────────────────────── */
+.article-subtitle{font-size:1.15rem;line-height:1.65;color:rgba(255,255,255,.75);margin:.75rem 0 0;max-width:680px}
+
+/* ── Date meta icons ────────────────────────────────────── */
+.meta-icon{width:14px;height:14px;vertical-align:middle;margin-right:4px;stroke:currentColor;stroke-width:2;fill:none;flex-shrink:0}
+.article-date-published,.article-date-updated{display:inline-flex;align-items:center;gap:0}
+
+/* ── TLDR box ───────────────────────────────────────────── */
+.tldr-box{background:var(--forest-deep,#003020);border:1px solid var(--teal-mid,#1A7A5E);border-radius:12px;padding:1.5rem 1.75rem;margin:0 0 2.25rem}
+.tldr-head{display:flex;align-items:center;gap:.6rem;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mint,#97EFC9);margin-bottom:.9rem}
+.tldr-icon{width:18px;height:18px;stroke:var(--mint,#97EFC9);stroke-width:2.5;fill:none;flex-shrink:0}
+.tldr-list{margin:0;padding-left:1.25rem;display:flex;flex-direction:column;gap:.6rem}
+.tldr-list li{font-size:.97rem;line-height:1.6;color:var(--text,#e8f5ef)}
+
+/* ── Sources block ──────────────────────────────────────── */
+.sources-block{border-top:1px solid var(--border,rgba(255,255,255,.1));margin-top:2.5rem;padding-top:1.75rem}
+.sources-block h2{font-size:1.1rem;margin-bottom:.9rem;color:var(--heading,#fff)}
+.sources-block ul{list-style:disc;padding-left:1.3rem;display:flex;flex-direction:column;gap:.45rem}
+.sources-block a{color:var(--teal-glow,#1EB496);text-decoration:underline;font-size:.95rem}
+.sources-block a:hover{color:var(--mint,#97EFC9)}
+
+/* ── Methodology note ───────────────────────────────────── */
+.methodology-note{background:rgba(255,255,255,.04);border-left:3px solid var(--teal-mid,#1A7A5E);border-radius:0 8px 8px 0;padding:1.1rem 1.4rem;margin-top:2rem}
+.methodology-note h3{font-size:.8rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--mint,#97EFC9);margin:0 0 .5rem}
+.methodology-note p{font-size:.9rem;line-height:1.6;color:rgba(255,255,255,.65);margin:0}
+
+/* ── Related card blurb + CTA ───────────────────────────── */
+.related-card-blurb{font-size:.88rem;line-height:1.55;color:var(--text-muted,rgba(255,255,255,.6));margin:.35rem 0 .5rem}
+.related-card-cta{display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;font-weight:600;color:var(--teal-glow,#1EB496);text-decoration:none;margin-top:.4rem}
+.related-card-cta:hover{color:var(--mint,#97EFC9)}
+.related-card-thumb{display:block;overflow:hidden;border-radius:8px 8px 0 0;aspect-ratio:16/9}
+.related-card-img{width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
+.related-card-thumb:hover .related-card-img{transform:scale(1.04)}
+
+/* ── Author profile link ────────────────────────────────── */
+.author-avatar-link{display:block;flex-shrink:0;text-decoration:none}
+.author-profile-link{display:inline-flex;align-items:center;gap:.35rem;font-size:.85rem;font-weight:600;color:var(--teal-glow,#1EB496);text-decoration:none;margin-top:.6rem}
+.author-profile-link:hover{color:var(--mint,#97EFC9)}
+
+/* ── Responsive table wrapper ───────────────────────────── */
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.5rem 0;border-radius:8px;border:1px solid rgba(255,255,255,.1)}
+.table-wrap table{width:100%;border-collapse:collapse;min-width:480px;font-size:.91rem}
+.table-wrap caption{font-size:.82rem;font-style:italic;color:rgba(255,255,255,.55);padding:.5rem;text-align:left}
+.table-wrap th{background:var(--forest-deep,#003020);color:var(--mint,#97EFC9);font-weight:700;padding:.65rem 1rem;text-align:left;border-bottom:2px solid var(--teal-mid,#1A7A5E)}
+.table-wrap td{padding:.6rem 1rem;border-bottom:1px solid rgba(255,255,255,.07);vertical-align:top}
+.table-wrap tr:last-child td{border-bottom:none}
+.table-wrap tr:nth-child(even){background:rgba(255,255,255,.025)}
+</style>
 </head>
 <body>
 
@@ -1142,10 +1192,15 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
       <div class="article-hero-inner">
         <a href="/what-we-do/digital-pr-communication/blog/?cat=google-ai-visibility" class="article-category-link">Google & AI Visibility</a>
         <h1>GEO & AI Search: How to Ensure ChatGPT and Perplexity Recommend Your Brand</h1>
+        <p class="article-subtitle">AI answer engines recommend specific companies in response to buyer questions. Here is how to become one of those companies for your category in Nigeria.</p>
         <div class="article-hero-meta">
           <span>By <strong style="color:rgba(255,255,255,.85);">Segun Samuel</strong></span>
           <span class="meta-sep">&middot;</span>
-          <span>6 November 2026</span>
+          <span class="article-date-published">
+            <svg class="meta-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Published 6 November 2026
+          </span>
+          
           <span class="meta-sep">&middot;</span>
           <span>9 min read</span>
         </div>
@@ -1197,6 +1252,19 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 
         <!-- ARTICLE BODY -->
         <article class="article-body" id="article-body">
+<div class="tldr-box">
+  <div class="tldr-head">
+    <svg viewBox="0 0 24 24" aria-hidden="true" class="tldr-icon"><path d="M9 11l3 3 8-8"/><path d="M5 13l3 3 1-1"/></svg>
+    <span>The Short Version</span>
+  </div>
+  <ul class="tldr-list">
+<li>ChatGPT, Perplexity, and similar tools are now used by business buyers to shortlist vendors, making AI recommendation a commercial channel, not just a curiosity.</li>
+<li>AI tools recommend brands that appear frequently and consistently across credible third-party sources.</li>
+<li>The highest-leverage sources are: credible media mentions, authoritative directories, review platforms, and your own structured website content.</li>
+<li>Brands that answer specific, common buyer questions in their content are more frequently cited than those with generic service pages.</li>
+<li>AI recommendation is not static: it updates as new content is indexed, so a sustained content and PR programme builds compounding visibility.</li>
+  </ul>
+</div>
 
 <p>Search behaviour is shifting. A growing number of business professionals now type their research questions directly into AI-powered tools like ChatGPT, Perplexity, Gemini, and similar platforms. Rather than evaluating a list of links, they receive synthesised answers that may or may not include a reference to your company. The discipline of shaping those answers in your favour, to the extent that is possible, is called Generative Engine Optimisation (GEO). It is a newer and less codified field than traditional SEO, but its principles are grounded in the same fundamentals: clarity, credibility, and consistency of information.</p>
 
@@ -1266,45 +1334,74 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
     <a href="#" class="share-btn" aria-label="Share on X" onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(window.location.href),'_blank');return false;">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
     </a>
+    <a href="#" class="share-btn" aria-label="Share on WhatsApp" onclick="window.open('https://wa.me/?text='+encodeURIComponent(document.title+' '+window.location.href),'_blank');return false;">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.247-.694.247-1.289.173-1.413-.074-.125-.272-.199-.57-.347zm-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884zm8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
   </div>
 </div>
 <div class="author-byline">
-  <div class="author-avatar-placeholder" aria-hidden="true">SS</div>
+  <a href="/who-we-are/segun-samuel/" class="author-avatar-link" aria-label="View Segun Samuel's full profile">
+    <div class="author-avatar-placeholder" aria-hidden="true">SS</div>
+  </a>
   <div class="author-info">
-    <div class="author-name-line">Segun Samuel</div>
+    <div class="author-name-line"><a href="/who-we-are/segun-samuel/">Segun Samuel</a></div>
     <div class="author-title-line">Founder &amp; CEO, GreaterHeight Technologies</div>
     <p class="author-bio">Segun Samuel is the Founder and Chief Executive Officer of GreaterHeight Technologies Limited, a Lagos-based IT consulting and software development firm with over two decades of experience. He works at the intersection of technology strategy, digital communication, and business growth for founders and organisations across Nigeria and Africa.</p>
+    <a href="/who-we-are/segun-samuel/" class="author-profile-link">Read full profile <span aria-hidden="true">→</span></a>
   </div>
 </div>
 <section class="related-reads" aria-label="Related articles">
   <h2>Continue Reading</h2>
   <div class="related-grid">
   <article class="related-card">
-    <img src="/assets/images/digital-pr-blog/dpr-article-1.jpg" alt="Generative Engine Optimisation for Founders" class="related-card-img" loading="lazy" width="400" height="225">
+    <a href="/what-we-do/digital-pr-communication/blog/generative-engine-optimization-founders/" class="related-card-thumb" tabindex="-1" aria-hidden="true">
+      <img src="/assets/images/digital-pr-blog/dpr-article-1.jpg" alt="Generative Engine Optimisation for Founders" class="related-card-img" loading="lazy" width="400" height="225">
+    </a>
     <div class="related-card-body">
       <span class="related-card-cat">Google & AI Visibility</span>
       <h3 class="related-card-title"><a href="/what-we-do/digital-pr-communication/blog/generative-engine-optimization-founders/">Generative Engine Optimisation for Founders</a></h3>
+      <p class="related-card-blurb">Learn the four pillars that help AI tools understand, cite, and present your brand accurately to investors and corporate buyers.</p>
       <div class="related-card-meta">1 Dec 2026</div>
+      <a href="/what-we-do/digital-pr-communication/blog/generative-engine-optimization-founders/" class="related-card-cta" tabindex="-1">Read article <span aria-hidden="true">→</span></a>
     </div>
   </article>
   <article class="related-card">
-    <img src="/assets/images/digital-pr-blog/dpr-article-13.jpg" alt="What Nigerian Tech Brands Need to Know About AI Search" class="related-card-img" loading="lazy" width="400" height="225">
+    <a href="/what-we-do/digital-pr-communication/blog/nigerian-tech-brands-ai-search/" class="related-card-thumb" tabindex="-1" aria-hidden="true">
+      <img src="/assets/images/digital-pr-blog/dpr-article-13.jpg" alt="What Nigerian Tech Brands Need to Know About AI Search" class="related-card-img" loading="lazy" width="400" height="225">
+    </a>
     <div class="related-card-body">
       <span class="related-card-cat">Google & AI Visibility</span>
       <h3 class="related-card-title"><a href="/what-we-do/digital-pr-communication/blog/nigerian-tech-brands-ai-search/">What Nigerian Tech Brands Need to Know About AI Search</a></h3>
+      <p class="related-card-blurb">Why AI search tools often misrepresent or omit Nigerian tech brands, and the entity-building work that corrects this.</p>
       <div class="related-card-meta">24 Oct 2026</div>
+      <a href="/what-we-do/digital-pr-communication/blog/nigerian-tech-brands-ai-search/" class="related-card-cta" tabindex="-1">Read article <span aria-hidden="true">→</span></a>
     </div>
   </article>
   <article class="related-card">
-    <img src="/assets/images/digital-pr-blog/dpr-article-6.jpg" alt="Google Knowledge Panel Strategy for Executives" class="related-card-img" loading="lazy" width="400" height="225">
+    <a href="/what-we-do/digital-pr-communication/blog/knowledge-panel-executives/" class="related-card-thumb" tabindex="-1" aria-hidden="true">
+      <img src="/assets/images/digital-pr-blog/dpr-article-6.jpg" alt="Google Knowledge Panel Strategy for Executives" class="related-card-img" loading="lazy" width="400" height="225">
+    </a>
     <div class="related-card-body">
       <span class="related-card-cat">Google Knowledge Panel</span>
       <h3 class="related-card-title"><a href="/what-we-do/digital-pr-communication/blog/knowledge-panel-executives/">Google Knowledge Panel Strategy for Executives</a></h3>
+      <p class="related-card-blurb">How executives can establish the entity signals that lead to a Knowledge Panel, and what to do when the panel appears with wrong information.</p>
       <div class="related-card-meta">15 Nov 2026</div>
+      <a href="/what-we-do/digital-pr-communication/blog/knowledge-panel-executives/" class="related-card-cta" tabindex="-1">Read article <span aria-hidden="true">→</span></a>
     </div>
   </article>
   </div>
 </section>
+<div class="sources-block">
+  <h2>Sources &amp; Further Reading</h2>
+  <ul>
+  <li><a href="https://www.semrush.com/blog/ai-overviews/" target="_blank" rel="noopener noreferrer">Semrush, AI overviews and GEO research</a></li>
+  <li><a href="https://www.perplexity.ai/hub/faq" target="_blank" rel="noopener noreferrer">Perplexity AI, About the platform</a></li>
+  </ul>
+</div>
+<div class="methodology-note">
+  <h3>How this article was prepared</h3>
+  <p>This article draws on GreaterHeight Technologies' direct experience advising Nigerian founders, executives, and businesses on digital PR strategy. Where the article references platform behaviour, search patterns, or industry practice, those references reflect current conditions as of the date shown above. Platform policies, algorithm changes, and regulatory environments evolve: readers should verify time-sensitive details before making decisions. This article does not constitute legal, financial, or professional advice.</p>
+</div>
         </article>
 
       </div>
