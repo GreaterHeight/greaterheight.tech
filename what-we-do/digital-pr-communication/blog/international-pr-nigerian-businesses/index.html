@@ -738,53 +738,60 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 #back-top svg{width:16px;height:16px;stroke:#fff;fill:none;stroke-width:2.5;}
   </style>
 <style>
-/* ── Article subtitle ───────────────────────────────────── */
-.article-subtitle{font-size:1.15rem;line-height:1.65;color:rgba(255,255,255,.75);margin:.75rem 0 0;max-width:680px}
+/* ── Article subtitle (lives in HERO — dark background) ─── */
+.article-subtitle{font-size:1.1rem;line-height:1.65;color:rgba(255,255,255,.75);margin:.75rem 0 0;max-width:680px;font-weight:400}
 
-/* ── Date meta icons ────────────────────────────────────── */
+/* ── Date meta icons (in HERO — dark background) ─────────── */
 .meta-icon{width:14px;height:14px;vertical-align:middle;margin-right:4px;stroke:currentColor;stroke-width:2;fill:none;flex-shrink:0}
 .article-date-published,.article-date-updated{display:inline-flex;align-items:center;gap:0}
 
-/* ── TLDR box ───────────────────────────────────────────── */
-.tldr-box{background:var(--forest-deep,#003020);border:1px solid var(--teal-mid,#1A7A5E);border-radius:12px;padding:1.5rem 1.75rem;margin:0 0 2.25rem}
-.tldr-head{display:flex;align-items:center;gap:.6rem;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mint,#97EFC9);margin-bottom:.9rem}
+/* ── TLDR box — intentional dark callout on light article page */
+.tldr-box{background:var(--forest,#0D3D28);border-radius:var(--r-lg,12px);padding:1.5rem 1.75rem;margin:0 0 2.25rem}
+.tldr-head{display:flex;align-items:center;gap:.6rem;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mint,#97EFC9);margin-bottom:.9rem}
 .tldr-icon{width:18px;height:18px;stroke:var(--mint,#97EFC9);stroke-width:2.5;fill:none;flex-shrink:0}
-.tldr-list{margin:0;padding-left:1.25rem;display:flex;flex-direction:column;gap:.6rem}
-.tldr-list li{font-size:.97rem;line-height:1.6;color:var(--text,#e8f5ef)}
+.tldr-list{margin:0;padding-left:1.3rem;display:flex;flex-direction:column;gap:.6rem}
+.tldr-list li{font-size:.95rem;line-height:1.65;color:rgba(255,255,255,.88)}
 
-/* ── Sources block ──────────────────────────────────────── */
-.sources-block{border-top:1px solid var(--border,rgba(255,255,255,.1));margin-top:2.5rem;padding-top:1.75rem}
-.sources-block h2{font-size:1.1rem;margin-bottom:.9rem;color:var(--heading,#fff)}
-.sources-block ul{list-style:disc;padding-left:1.3rem;display:flex;flex-direction:column;gap:.45rem}
-.sources-block a{color:var(--teal-glow,#1EB496);text-decoration:underline;font-size:.95rem}
-.sources-block a:hover{color:var(--mint,#97EFC9)}
+/* ── Sources block — LIGHT page background ───────────────── */
+.sources-block{border-top:2px solid var(--border,rgba(0,0,0,.1));margin-top:3rem;padding-top:1.75rem}
+.sources-block h2{font-size:1.05rem;font-weight:700;margin-bottom:.9rem;color:var(--txt,#2E2E2C)}
+.sources-block ul{list-style:disc;padding-left:1.3rem;display:flex;flex-direction:column;gap:.5rem}
+.sources-block li{font-size:.93rem;color:var(--txt-2,#4A4A47);line-height:1.6}
+.sources-block a{color:var(--teal,#005A3C);text-decoration:underline}
+.sources-block a:hover{color:var(--forest,#0D3D28)}
 
-/* ── Methodology note ───────────────────────────────────── */
-.methodology-note{background:rgba(255,255,255,.04);border-left:3px solid var(--teal-mid,#1A7A5E);border-radius:0 8px 8px 0;padding:1.1rem 1.4rem;margin-top:2rem}
-.methodology-note h3{font-size:.8rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--mint,#97EFC9);margin:0 0 .5rem}
-.methodology-note p{font-size:.9rem;line-height:1.6;color:rgba(255,255,255,.65);margin:0}
+/* ── Methodology note — LIGHT page background ────────────── */
+.methodology-note{background:rgba(0,90,60,.05);border-left:3px solid var(--teal,#005A3C);border-radius:0 var(--r-md,8px) var(--r-md,8px) 0;padding:1.1rem 1.4rem;margin-top:2rem}
+.methodology-note h3{font-size:.75rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--forest,#0D3D28);margin:0 0 .5rem}
+.methodology-note p{font-size:.9rem;line-height:1.65;color:var(--txt-2,#4A4A47);margin:0}
 
-/* ── Related card blurb + CTA ───────────────────────────── */
-.related-card-blurb{font-size:.88rem;line-height:1.55;color:var(--text-muted,rgba(255,255,255,.6));margin:.35rem 0 .5rem}
-.related-card-cta{display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;font-weight:600;color:var(--teal-glow,#1EB496);text-decoration:none;margin-top:.4rem}
-.related-card-cta:hover{color:var(--mint,#97EFC9)}
+/* ── Related card blurb + CTA — LIGHT card background ───── */
+.related-card-blurb{font-size:.88rem;line-height:1.55;color:var(--txt-3,#6B6B67);margin:.35rem 0 .5rem}
+.related-card-cta{display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;font-weight:600;color:var(--teal,#005A3C);text-decoration:none;margin-top:.4rem}
+.related-card-cta:hover{color:var(--forest,#0D3D28)}
 .related-card-thumb{display:block;overflow:hidden;border-radius:8px 8px 0 0;aspect-ratio:16/9}
 .related-card-img{width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
 .related-card-thumb:hover .related-card-img{transform:scale(1.04)}
 
-/* ── Author profile link ────────────────────────────────── */
+/* ── Author profile link ─────────────────────────────────── */
 .author-avatar-link{display:block;flex-shrink:0;text-decoration:none}
-.author-profile-link{display:inline-flex;align-items:center;gap:.35rem;font-size:.85rem;font-weight:600;color:var(--teal-glow,#1EB496);text-decoration:none;margin-top:.6rem}
-.author-profile-link:hover{color:var(--mint,#97EFC9)}
+.author-profile-link{display:inline-flex;align-items:center;gap:.35rem;font-size:.85rem;font-weight:600;color:var(--teal,#005A3C);text-decoration:none;margin-top:.6rem}
+.author-profile-link:hover{color:var(--forest,#0D3D28)}
 
-/* ── Responsive table wrapper ───────────────────────────── */
-.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.5rem 0;border-radius:8px;border:1px solid rgba(255,255,255,.1)}
-.table-wrap table{width:100%;border-collapse:collapse;min-width:480px;font-size:.91rem}
-.table-wrap caption{font-size:.82rem;font-style:italic;color:rgba(255,255,255,.55);padding:.5rem;text-align:left}
-.table-wrap th{background:var(--forest-deep,#003020);color:var(--mint,#97EFC9);font-weight:700;padding:.65rem 1rem;text-align:left;border-bottom:2px solid var(--teal-mid,#1A7A5E)}
-.table-wrap td{padding:.6rem 1rem;border-bottom:1px solid rgba(255,255,255,.07);vertical-align:top}
+/* ── Inline article image ────────────────────────────────── */
+.inline-img{margin:2.25rem 0;border-radius:var(--r-lg,10px);overflow:hidden;border:1px solid var(--border,rgba(0,0,0,.08))}
+.inline-img img{width:100%;height:auto;display:block;min-height:220px;object-fit:cover;background:var(--bg-alt,#F7F3EC)}
+.inline-img figcaption{font-size:.8rem;color:var(--txt-3,#6B6B67);padding:.5rem .85rem;font-style:italic;border-top:1px solid var(--border,rgba(0,0,0,.08));background:var(--bg-alt,#F7F3EC);line-height:1.5}
+
+/* ── Responsive data table ───────────────────────────────── */
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.75rem 0;border-radius:var(--r-md,8px);border:1px solid var(--border,rgba(0,0,0,.1));background:var(--white,#fff)}
+.table-wrap table{width:100%;border-collapse:collapse;min-width:480px;font-size:.88rem}
+.table-wrap caption{font-size:.8rem;font-style:italic;color:var(--txt-3,#6B6B67);padding:.5rem 1rem;text-align:left;caption-side:bottom}
+.table-wrap th{background:var(--forest,#0D3D28);color:#fff;font-weight:700;padding:.7rem 1rem;text-align:left;border-bottom:2px solid var(--teal,#005A3C);font-size:.85rem}
+.table-wrap td{padding:.65rem 1rem;border-bottom:1px solid var(--border,rgba(0,0,0,.08));vertical-align:top;color:var(--txt-2,#4A4A47);line-height:1.55}
 .table-wrap tr:last-child td{border-bottom:none}
-.table-wrap tr:nth-child(even){background:rgba(255,255,255,.025)}
+.table-wrap tr:nth-child(even) td{background:var(--bg-alt,#F7F3EC)}
+.table-wrap td strong{color:var(--txt,#2E2E2C)}
 </style>
 </head>
 <body>
@@ -1267,6 +1274,11 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 </div>
 
 <p>International public relations is not simply Nigerian PR with a wider distribution list. The stories, angles, evidence, and language that work for Vanguard or TechCabal require significant adaptation before they will resonate with a journalist at the Financial Times, Rest of World, or TechCrunch. International audiences often need context that Nigerian audiences take for granted: the size of the Nigerian market, the specific infrastructure challenges that make a product category significant, the regulatory environment, and the economic conditions that shape business decisions. That context, carefully embedded, is what turns a local story into an internationally publishable one. And the difference between a story that travels and one that stays home often determines whether a Nigerian company can raise international capital, attract global customers, or build the category credibility that supports a larger ambition.</p>
+<figure class="inline-img">
+  <img src="/assets/images/digital-pr-blog/dpr-article-12-body-1.jpg" alt="A communications professional on a video call with an international contact, notes and coffee visible on the desk" width="800" height="450" loading="lazy">
+
+  <figcaption>International media requires a different credibility framing than the approach that works in the Nigerian domestic market.</figcaption>
+</figure>
 
 <h2 id="when-international-pr">When International PR Makes Sense</h2>
 <p>International PR requires significant investment of time, relationships, and often budget. It makes sense when it is directly connected to a business goal that requires international visibility: fundraising from international investors who look for companies they recognise in credible media, expanding into new markets where brand awareness does not yet exist, recruiting senior talent from outside Nigeria, or positioning a founder or company as a global voice in their category. It does not make sense as a prestige exercise. Coverage in an international publication that your actual customers and investors do not read does not advance your business goals.</p>

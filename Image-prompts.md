@@ -2544,3 +2544,379 @@ Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A Nigerian
 Path: /assets/images/blog/15-years-lagos-thumb.jpg
 Dimensions: 420 × 210 px minimum, 2:1 landscape
 Placement: Blog listing page — article-grid card
+
+---
+
+## Digital PR & Communication Blog — Article Images
+
+The images below cover all 18 Digital PR article detail pages. Each entry includes one **hero background** image and one **inline body** image. Hero images sit behind a dark overlay in the article hero section (the left side is lightest, the right third darkest). Body inline images are displayed at full column width inside the article body on a cream background (`#FDFAF4`), so subjects should be well-lit, natural, and readable at screen size.
+
+Photography direction for all DPR article images:
+- Lens: 35mm, 50mm, or 85mm prime on full-frame DSLR; no fisheye or wide-angle distortion
+- Lighting: Natural office daylight from one side (window), supplemented by standard overhead; colour temperature 5500–6000 K
+- Subject: Nigerian professionals in real Lagos office, conference room, or co-working environments; smart-casual or business formal dress; no staged studio backdrops
+- Imperfection allowed: a coffee cup, a stack of papers, a slightly rumpled sleeve — these make images credible
+- No: cinematic colour grades, dramatic neon, lens flares, artificial fog/smoke, stock-photo poses, or wide-open mouths
+- Brand colours appear naturally: a teal (#005A3C) plant, a forest-green (#0D3D28) notebook, a crimson (#8C0D0C) folder or pocket square, a mint (#97EFC9) screen highlight
+
+---
+
+## Article 1: Generative Engine Optimisation for Founders
+
+## [digital-pr-blog/dpr-article-1.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/generative-engine-optimization-founders/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian tech founder — man in his mid-30s, clean-shaven, wearing a navy slim-fit blazer over a plain light-grey dress shirt — is seated at a desk in a modern Lagos co-working space, working on a laptop. The screen shows a split view: Google search results on one side, a ChatGPT or Perplexity AI interface on the other. His attention is focused on the screen; he is leaning slightly forward. Natural window light from the left is the primary light source, casting a soft, clean shadow. A coffee cup and a small green succulent plant (teal accent) are on the desk. No dramatic lighting. Shot at three-quarter distance, slightly above eye level, with the desk and laptop filling the lower frame. No colour grade. Colour accents: forest-green (#0D3D28) notebook on the desk; a teal-green (#005A3C) accent in the plant.
+
+Path: /assets/images/digital-pr-blog/dpr-article-1.jpg
+Dimensions: 1600 × 900 px minimum, 16:9 landscape
+Placement: Article hero background — article 1
+
+## [digital-pr-blog/dpr-article-1-body-1.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/generative-engine-optimization-founders/
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A Nigerian tech founder — man in his mid-30s, in a smart navy blazer — is at a large monitor in a sunlit Lagos workspace, reviewing a detailed analytics dashboard and a Google search results page side by side. His right hand is on the mouse; he is reading carefully, slightly squinting at a detail. A printed worksheet on entity auditing is beside the keyboard, with handwritten notes in the margins. Standard office daylight from large windows on the left. Shot from just behind his right shoulder, pulling slightly wide so the workspace context is visible. No colour grade or vignette. Colour accents: a teal (#005A3C) branded coffee mug; a forest-green (#0D3D28) notebook propped at the back of the desk.
+
+Path: /assets/images/digital-pr-blog/dpr-article-1-body-1.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Inline body image — article 1, after the opening paragraph
+
+---
+
+## Article 2: What Investors See When They Google Your Name
+
+## [digital-pr-blog/dpr-article-2.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/executive-search-audit-investors-boards/
+Prompt: Editorial photograph, 85mm lens, full-frame DSLR. A Nigerian executive — man in his mid-to-late 40s, well-groomed, wearing a charcoal suit jacket over a white dress shirt, no tie — is seated at the head of a polished conference table in a Lagos boardroom, reviewing a printed document and a laptop screen simultaneously. The document on the table appears to be a due diligence checklist or executive profile summary. His expression is focused and composed. Afternoon window light from large glass panels on the left is the primary light source, balanced by recessed overhead lighting. The room is professional but lived-in: a half-finished glass of water, a black pen on the table. No dramatic shadows or colour grade. Shot from across the table, slightly below eye level. Colour accents: a crimson (#8C0D0C) folder at the edge of the table; a small teal (#005A3C) plant on the credenza in the background.
+
+Path: /assets/images/digital-pr-blog/dpr-article-2.jpg
+Dimensions: 1600 × 900 px minimum, 16:9 landscape
+Placement: Article hero background — article 2
+
+## [digital-pr-blog/dpr-article-2-body-1.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/executive-search-audit-investors-boards/
+Prompt: Editorial photograph, 85mm lens, full-frame DSLR. Two Nigerian professionals — a man and a woman, both in business formal, mid-30s to 40s — are seated across from each other at a conference table in a glass-walled Lagos meeting room. Between them on the table are printed documents that appear to be company profile sheets or executive summaries. The woman is making a note; the man is explaining something, gesturing toward the documents. Natural daylight through the glass walls is the primary light source. Shot from outside the glass looking in, slightly above eye level. Slight glass reflection visible — intentional. No colour grade. Colour accents: a crimson (#8C0D0C) branded folder on the table; forest-green (#0D3D28) screen visible through the glass on the far wall.
+
+Path: /assets/images/digital-pr-blog/dpr-article-2-body-1.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Inline body image — article 2, after the opening paragraph
+
+---
+
+## Article 3: Digital PR vs Traditional PR: Building Search Authority
+
+## [digital-pr-blog/dpr-article-3.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/digital-pr-vs-traditional-pr-search-authority/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian communications professional — woman in her early 30s, natural hair in a bun, wearing a teal-green blazer over a white blouse — is standing at a whiteboard in a Lagos agency meeting room, drawing a diagram that shows two columns: "Traditional PR" on the left with a newspaper icon, and "Digital PR" on the right with a link/chain icon. She is mid-motion, adding an arrow. A small group of three colleagues are seated at the table in the foreground, one taking notes. The room has natural daylight from a window on the right, and standard overhead lighting. The whiteboard is clean with real marker writing. Shot from behind the seated attendees. No colour grade. Colour accents: the "Digital PR" column heading is written in teal marker; a crimson (#8C0D0C) folder is in front of one seated attendee.
+
+Path: /assets/images/digital-pr-blog/dpr-article-3.jpg
+Dimensions: 1600 × 900 px minimum, 16:9 landscape
+Placement: Article hero background — article 3
+
+## [digital-pr-blog/dpr-article-3-body-1.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/digital-pr-vs-traditional-pr-search-authority/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian digital strategist — man in his late 30s, wearing a dark navy open-collar shirt — is at a standing desk in a modern Lagos office, reviewing a printed media plan spread out on the desk while also glancing at a monitor displaying a domain authority or link analytics dashboard. Post-it notes are on the wall behind him, some in teal, some in a neutral cream colour. Natural window light from the left. Shot at chest height, slightly to his left side. His posture is engaged but relaxed; there is a small coffee cup in one hand. No colour grade or vignette. Colour accents: teal (#005A3C) post-it notes; a forest-green (#0D3D28) plant on the shelf above the desk.
+
+Path: /assets/images/digital-pr-blog/dpr-article-3-body-1.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Inline body image — article 3, after the opening paragraph
+
+---
+
+## Article 4: Crisis Reputation Management: The First 24 Hours
+
+## [digital-pr-blog/dpr-article-4.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/crisis-reputation-first-24-hours/
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A Nigerian PR manager — woman in her early 40s, natural hair, wearing a smart dark blazer — is working at a desk with two monitors and a laptop open simultaneously. The main monitor shows a Twitter/X feed with mentions loading quickly; the laptop shows a draft holding statement in a word processor. Her expression is focused and controlled; she is not panicked. A printed checklist is on the desk beside her with some items ticked. Early morning or late-evening ambient light from the screens, supplemented by a desk lamp on the left. The desk is slightly busy but organised. Shot from slightly to her left, pulling back enough to show both screens. No colour grade. Colour accents: a teal (#005A3C) coffee mug; a crimson (#8C0D0C) sticky note on one monitor.
+
+Path: /assets/images/digital-pr-blog/dpr-article-4.jpg
+Dimensions: 1600 × 900 px minimum, 16:9 landscape
+Placement: Article hero background — article 4
+
+## [digital-pr-blog/dpr-article-4-body-1.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/crisis-reputation-first-24-hours/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian CEO — man in his late 40s, wearing a plain white dress shirt, collar open — is seated at the end of a conference table with two colleagues leaning in toward him. Papers are spread across the table including what appear to be drafted statements, a media monitoring printout, and a printed timeline. Everyone is focused on the same document; one colleague is pointing to a paragraph. Standard office daylight from large windows. The meeting room is professional but under clear pressure — empty coffee cups, slightly displaced chairs. Shot from behind one colleague, looking toward the CEO. No colour grade. Colour accents: a teal (#005A3C) water jug on the table; a forest-green (#0D3D28) notebook open in front of the CEO.
+
+Path: /assets/images/digital-pr-blog/dpr-article-4-body-1.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Inline body image — article 4, after the opening paragraph
+
+---
+
+## Article 5: Securing Google Knowledge Panels for African Founders
+
+## [digital-pr-blog/dpr-article-5.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/google-knowledge-panels-african-founders/
+Prompt: Editorial photograph, 85mm lens, full-frame DSLR. A Nigerian tech founder — woman in her early 30s, natural hair, wearing a smart forest-green blazer over a cream blouse — is seated at a desk, holding a laptop open and pointing at the screen. The screen shows a Google search results page with a Knowledge Panel sidebar for a company. Her expression is engaged and thoughtful, as if analysing the panel. Natural office daylight from a large window to the left. The background shows a tidy open-plan workspace with other desks softly out of focus. Shot at mid-distance, slightly above eye level. No colour grade. Colour accents: a small teal (#005A3C) plant on the desk; a crimson (#8C0D0C) pen in her hand.
+
+Path: /assets/images/digital-pr-blog/dpr-article-5.jpg
+Dimensions: 1600 × 900 px minimum, 16:9 landscape
+Placement: Article hero background — article 5
+
+## [digital-pr-blog/dpr-article-5-body-1.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/google-knowledge-panels-african-founders/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian startup founder — man in his late 20s, wearing a navy polo shirt — is standing beside a monitor at a co-working desk, pointing to a Google search results page with a prominent Knowledge Panel on the right side of the screen. The panel shows a company name, logo, description, and links. He is explaining something to a colleague seated beside him, who is making notes on a notepad. Natural office window light from the left. Shot from a slight angle, capturing both the screen and their engagement with it. No colour grade or vignette. Colour accents: a teal (#005A3C) branded mug on the desk; a forest-green (#0D3D28) notebook.
+
+Path: /assets/images/digital-pr-blog/dpr-article-5-body-1.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Inline body image — article 5, after the opening paragraph
+
+---
+
+## Article 6: Google Knowledge Panel Strategy for Executives
+
+## [digital-pr-blog/dpr-article-6.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/knowledge-panel-executives/
+Prompt: Editorial photograph, 85mm lens, full-frame DSLR. A Nigerian executive — man in his mid-40s, grey-flecked temples, wearing a dark charcoal blazer over a navy dress shirt — is seated at a wide desk in a private Lagos office, reviewing his LinkedIn profile page on a large monitor. The screen is clearly visible, showing a professional headshot, name, and headline in the standard LinkedIn format. A second, smaller laptop screen shows the company website's about page. His expression is analytical, slightly leaning forward. Natural afternoon daylight from a window behind him, with soft ambient office light as fill. The desk is executive-grade: minimal, clean, a few items. No colour grade. Shot from across the desk, slightly to his left. Colour accents: a teal (#005A3C) pen holder; a crimson (#8C0D0C) folder.
+
+Path: /assets/images/digital-pr-blog/dpr-article-6.jpg
+Dimensions: 1600 × 900 px minimum, 16:9 landscape
+Placement: Article hero background — article 6
+
+## [digital-pr-blog/dpr-article-6-body-1.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/knowledge-panel-executives/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian professional — woman in her late 30s, wearing a smart blouse, natural hair pinned back — is at a laptop in a tidy Lagos home office or private workspace, reviewing two tabs open on a browser: one is her LinkedIn profile, the other is a Wikipedia or Wikidata page. She is cross-referencing the two, holding a pen over a notepad where she has written a list of items. Warm natural daylight from a window to her left. Shot from just behind and to her right, so the screen and her note-taking are both visible. A forest-green (#0D3D28) succulent is on the windowsill. No colour grade or vignette.
+
+Path: /assets/images/digital-pr-blog/dpr-article-6-body-1.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Inline body image — article 6, after the opening paragraph
+
+---
+
+## Article 7: The 72-Hour Crisis Reputation Response Protocol
+
+## [digital-pr-blog/dpr-article-7.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/crisis-reputation-72-hour/
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A small Nigerian communications team — three people, mixed gender, 30s and 40s — are gathered around a conference table in a compact Lagos meeting room. Printed statements and media coverage printouts are spread across the table. One person is on a phone call; another is reviewing a printed timeline on a whiteboard behind them; the third is editing a document on a laptop. The room has an urgent but controlled atmosphere. Standard overhead lighting with a narrow window providing secondary daylight. Shot from one corner of the room, slightly elevated, pulling everyone into frame. No colour grade. Colour accents: a teal (#005A3C) branded water jug on the table; a crimson (#8C0D0C) sticky note on the whiteboard.
+
+Path: /assets/images/digital-pr-blog/dpr-article-7.jpg
+Dimensions: 1600 × 900 px minimum, 16:9 landscape
+Placement: Article hero background — article 7
+
+## [digital-pr-blog/dpr-article-7-body-1.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/crisis-reputation-72-hour/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian senior communications director — woman in her early 40s, wearing a navy blazer, natural hair, expression composed — is standing at a whiteboard in a Lagos office, adding items to a hand-drawn 72-hour timeline grid. The grid shows three phases with times across the top. Two colleagues are seated at a table nearby, one on a laptop and one reviewing printed notes. Natural daylight from one side. The whiteboard writing is real marker, clearly structured. Shot from behind the seated colleagues, looking toward her at the board. No colour grade. Colour accents: the phase headings on the whiteboard are written in teal marker; a forest-green (#0D3D28) plant in the corner of the room.
+
+Path: /assets/images/digital-pr-blog/dpr-article-7-body-1.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Inline body image — article 7, after the opening paragraph
+
+---
+
+## Article 8: Digital PR vs Traditional PR: Beyond Press Releases
+
+## [digital-pr-blog/dpr-article-8.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/digital-pr-vs-traditional-pr/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian digital PR strategist — man in his late 30s, wearing a dark navy open-collar shirt — is at a large monitor in a modern Lagos agency office, reviewing a detailed backlink analytics dashboard (showing referring domains, domain authority, and link graphs). He is pointing at a specific metric on the screen with a stylus or pen, while making a point to a colleague seated beside him who is looking at a printed report. Natural window light from the left is the primary source. The workspace has the character of a working digital agency: other desks visible in the background, plants, branded items. Shot from behind the colleague, capturing both the screen and the strategist. No colour grade. Colour accents: teal (#005A3C) branding elements on the monitor frame or agency signage; a crimson (#8C0D0C) folder.
+
+Path: /assets/images/digital-pr-blog/dpr-article-8.jpg
+Dimensions: 1600 × 900 px minimum, 16:9 landscape
+Placement: Article hero background — article 8
+
+## [digital-pr-blog/dpr-article-8-body-1.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/digital-pr-vs-traditional-pr/
+Prompt: Editorial photograph, 85mm lens, full-frame DSLR. A Nigerian agency director — woman in her mid-30s, wearing a crisp white blouse and dark blazer — is holding a printed press release in one hand and pointing to a monitor showing a list of backlinks in a Semrush or Ahrefs interface with the other. The comparison is deliberate: paper versus screen. She is looking at the camera slightly, as if mid-explanation. The office behind her is an active Lagos agency space, slightly busy. Natural daylight from the right, standard overhead fill light. Shot from a natural standing distance, eye level. No colour grade or dramatic shadows. Colour accents: a teal (#005A3C) branded mug on the desk; a forest-green (#0D3D28) plant in the background.
+
+Path: /assets/images/digital-pr-blog/dpr-article-8-body-1.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Inline body image — article 8, after the opening paragraph
+
+---
+
+## Article 9: GEO: Getting ChatGPT and Perplexity to Recommend You
+
+## [digital-pr-blog/dpr-article-9.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/geo-ai-search-recommendations/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian product manager — woman in her early 30s, smart casual, wearing a slim-fit teal-toned blouse — is seated at a co-working desk with natural light pouring in from large windows. Her laptop screen clearly shows a Perplexity AI or ChatGPT interface with a business query typed in and an answer being generated that cites a company name. She is reading the answer intently. A notebook beside the laptop has the heading "AI Search Audit" written at the top. No colour grade. Shot from slightly above and to her left side, capturing screen and her expression. Colour accents: a small forest-green (#0D3D28) plant on the desk; a teal (#005A3C) water bottle in the frame.
+
+Path: /assets/images/digital-pr-blog/dpr-article-9.jpg
+Dimensions: 1600 × 900 px minimum, 16:9 landscape
+Placement: Article hero background — article 9
+
+## [digital-pr-blog/dpr-article-9-body-1.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/geo-ai-search-recommendations/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. Close-mid shot of a Nigerian startup founder — man in his late 20s, wearing a plain navy T-shirt, relaxed professional — typing a query into an AI search interface (ChatGPT or Perplexity style) on a laptop in a Lagos co-working lounge. The query on screen is partially readable: "best [category] companies in Nigeria". He is leaning slightly forward, waiting for the response. Natural window light from the left. Around him is the visual texture of a co-working space: other people in soft focus, plants, branded items. Shot at mid-distance, capturing screen and the subject from a slight angle. No colour grade or vignette. Colour accents: a teal (#005A3C) branded mug on the table; a crimson (#8C0D0C) lanyard or ID holder around his neck.
+
+Path: /assets/images/digital-pr-blog/dpr-article-9-body-1.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Inline body image — article 9, after the opening paragraph
+
+---
+
+## Article 10: Executive Search Audit: Is Your Digital Footprint Hurting Valuation?
+
+## [digital-pr-blog/dpr-article-10.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/executive-search-audit-valuation/
+Prompt: Editorial photograph, 85mm lens, full-frame DSLR. A Nigerian investment professional — man in his mid-40s, in a formal charcoal suit and white dress shirt — is at a large desk in a Lagos private equity or consulting office, reviewing a printed executive profile document alongside a laptop screen showing Google search results for a person's name. He is using a pen to mark notes on the printed document. The desk is high-end: leather inlay, minimal clutter, professional. Afternoon window light from one side is primary; overhead ambient light fills shadows. No dramatic effect. Shot from across the desk, slightly to his right. Colour accents: a crimson (#8C0D0C) folder at the edge of the desk; a teal (#005A3C) plant in the background.
+
+Path: /assets/images/digital-pr-blog/dpr-article-10.jpg
+Dimensions: 1600 × 900 px minimum, 16:9 landscape
+Placement: Article hero background — article 10
+
+## [digital-pr-blog/dpr-article-10-body-1.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/executive-search-audit-valuation/
+Prompt: Editorial photograph, 85mm lens, full-frame DSLR. Two Nigerian professionals — one man, one woman, both in formal business attire, 40s — are seated at a rectangular table in a glass-walled Lagos conference room, reviewing printed due diligence documents side by side. The woman is making notes with a fountain pen; the man is leaning forward reading a dense page. Between them on the table are multiple printed reports, one of which has a person's professional summary visible at the top. Standard office daylight through the glass walls. Shot from just outside the room through the glass at an angle. Slight glass reflection adds depth. No colour grade. Colour accents: a crimson (#8C0D0C) folder; a teal (#005A3C) branded water jug.
+
+Path: /assets/images/digital-pr-blog/dpr-article-10-body-1.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Inline body image — article 10, after the opening paragraph
+
+---
+
+## Article 11: Product Launch PR in Nigeria: A Practical Guide
+
+## [digital-pr-blog/dpr-article-11.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/product-launch-pr-nigeria/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian startup founder — woman in her early 30s, wearing a smart forest-green blazer over a white blouse — is presenting her product at a small media briefing in a Lagos office. Three journalists are seated across from her, one holding a voice recorder (resting on the table, not thrust toward her), one making notes on a reporter's notepad, one looking attentively at the product demonstration on a laptop screen she has turned toward them. The atmosphere is professional and collaborative, not flashy. Natural window light from behind the journalists. Shot from behind the journalist group, over their shoulders, looking toward the founder and her product screen. No colour grade. Colour accents: a teal (#005A3C) branded table runner or water bottles on the table; a crimson (#8C0D0C) folder.
+
+Path: /assets/images/digital-pr-blog/dpr-article-11.jpg
+Dimensions: 1600 × 900 px minimum, 16:9 landscape
+Placement: Article hero background — article 11
+
+## [digital-pr-blog/dpr-article-11-body-1.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/product-launch-pr-nigeria/
+Prompt: Editorial photograph, 85mm lens, full-frame DSLR. A Nigerian journalist — man in his late 30s, in smart casual clothing, holding a reporter's notepad — is seated across a small table from a product founder in a Lagos office or hotel lobby setting. The journalist is writing notes while listening; the founder is leaning slightly forward, explaining. On the table is a printed one-pager about the product and two cups of coffee. The setting is intimate and professional: low-background-noise, natural. Window light is the primary source. Shot from a slight angle behind the founder, capturing the journalist's engagement. No colour grade or vignette. Colour accents: a teal (#005A3C) branded folder on the founder's side; a crimson (#8C0D0C) pen in the journalist's hand.
+
+Path: /assets/images/digital-pr-blog/dpr-article-11-body-1.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Inline body image — article 11, after the opening paragraph
+
+---
+
+## Article 12: International PR for Nigerian Businesses
+
+## [digital-pr-blog/dpr-article-12.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/international-pr-nigerian-businesses/
+Prompt: Editorial photograph, 85mm lens, full-frame DSLR. A Nigerian communications director — woman in her early 40s, natural locs pinned up, wearing a professional navy blazer — is on a video call at a desk in a Lagos office. The laptop screen shows a split-screen video call with two international colleagues (man and woman, faces visible on the screen). She is mid-conversation, making a measured gesture. On the desk beside the laptop are printed media outlet logos and a notepad with "UK Media Strategy" written at the top. Natural window light from the left is primary. Shot from behind and to the right of the laptop so both she and the screen are visible. No colour grade. Colour accents: a teal (#005A3C) plant in the background; a crimson (#8C0D0C) folder on the desk.
+
+Path: /assets/images/digital-pr-blog/dpr-article-12.jpg
+Dimensions: 1600 × 900 px minimum, 16:9 landscape
+Placement: Article hero background — article 12
+
+## [digital-pr-blog/dpr-article-12-body-1.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/international-pr-nigerian-businesses/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian business development professional — man in his mid-30s, in a smart blazer — is at a desk in a home office or private workspace, writing a media pitch in a plain-text editor on his laptop. Beside him is a printed list of UK and US publications with handwritten notes. His phone is on the desk showing what appears to be a LinkedIn or email app. Morning natural light from a large window fills the room softly. Shot from his right side, slightly above eye level, capturing the desk, screen, and his focused expression. No colour grade or vignette. Colour accents: a forest-green (#0D3D28) notebook; a teal (#005A3C) branded pen holder.
+
+Path: /assets/images/digital-pr-blog/dpr-article-12-body-1.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Inline body image — article 12, after the opening paragraph
+
+---
+
+## Article 13: What Nigerian Tech Brands Need to Know About AI Search
+
+## [digital-pr-blog/dpr-article-13.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/nigerian-tech-brands-ai-search/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian tech startup co-founder — man in his late 20s, wearing a slim-fit dark navy T-shirt and jeans, professional but startup casual — is at a standing desk in a Lagos tech office, typing his company name into a ChatGPT or Perplexity interface on a large desktop monitor. The screen is visible and shows a response that includes incomplete or slightly inaccurate information about the company. His expression is focused and slightly concerned as he reads. The office background shows a modern tech workspace: other desks, plants, branded items on the walls. Standard office daylight. Shot from his left side, capturing screen and expression. No colour grade. Colour accents: a teal (#005A3C) plant on the desk; branded company colours visible on the wall (using forest green #0D3D28 as a palette reference).
+
+Path: /assets/images/digital-pr-blog/dpr-article-13.jpg
+Dimensions: 1600 × 900 px minimum, 16:9 landscape
+Placement: Article hero background — article 13
+
+## [digital-pr-blog/dpr-article-13-body-1.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/nigerian-tech-brands-ai-search/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. Close-mid shot of a laptop screen in a Lagos office showing a Schema.org structured data JSON-LD snippet open in a code editor. In the background, slightly out of focus, is a Nigerian tech developer — man in his early 30s, wearing a plain grey top — reviewing a checklist on printed paper. The code on the screen is readable: it shows @context, @type: Organization, name, url, logo fields. The scene suggests careful technical work, not an emergency. Standard overhead lighting. Shot from just behind the developer's right shoulder. No colour grade or vignette. Colour accents: a teal (#005A3C) plant behind the monitor; a forest-green (#0D3D28) notebook on the desk.
+
+Path: /assets/images/digital-pr-blog/dpr-article-13-body-1.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Inline body image — article 13, after the opening paragraph
+
+---
+
+## Article 14: Tech Startup PR in Nigeria: Getting Media Attention
+
+## [digital-pr-blog/dpr-article-14.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/tech-startup-pr-nigeria/
+Prompt: Editorial photograph, 85mm lens, full-frame DSLR. A Nigerian startup founder — man in his late 20s, wearing a slim-fit navy blazer over a white t-shirt, smart casual — is seated across a small table from a Nigerian tech journalist — woman in her early 30s, holding a reporter's notepad — in a Lagos co-working lounge or upscale café. The founder is explaining his startup's mission; the journalist is engaged, pen in hand, writing notes. On the table between them: a laptop with a product demo page, two cups of coffee, a voice recorder (small, sitting on the table, not intrusive). Warm natural light from large windows. Shot from slightly above eye level at an angle behind the journalist. No colour grade. Colour accents: a teal (#005A3C) branded folder in the founder's bag strap visible at the edge; a crimson (#8C0D0C) pen in the journalist's hand.
+
+Path: /assets/images/digital-pr-blog/dpr-article-14.jpg
+Dimensions: 1600 × 900 px minimum, 16:9 landscape
+Placement: Article hero background — article 14
+
+## [digital-pr-blog/dpr-article-14-body-1.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/tech-startup-pr-nigeria/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian startup marketing lead — woman in her late 20s, in smart casual clothing — is at a laptop in a bright Lagos co-working space, drafting a media pitch email. The subject line is visible on screen: "Exclusive: [Startup Name] launches [Product] — first of its kind in Nigeria". A notepad beside the laptop has a list of journalist names with TechCabal, Techpoint, and Nairametrics written as column headers. The workspace is energetic: other startup team members are visible in soft focus in the background. Natural light. No colour grade or vignette. Colour accents: a teal (#005A3C) plant on the desk; a forest-green (#0D3D28) laptop bag under the desk.
+
+Path: /assets/images/digital-pr-blog/dpr-article-14-body-1.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Inline body image — article 14, after the opening paragraph
+
+---
+
+## Article 15: Personal Branding for Nigerian CEOs
+
+## [digital-pr-blog/dpr-article-15.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/personal-branding-nigerian-ceos/
+Prompt: Editorial photograph, 85mm lens, full-frame DSLR. A Nigerian CEO — man in his mid-40s, grey-flecked hair, wearing a well-fitted charcoal blazer over a plain dark dress shirt — is seated at an executive desk, reviewing his company's LinkedIn company page and his personal profile page side by side on a split-monitor setup. His expression is composed and analytical. The desk is executive-grade: minimal clutter, high quality, one framed photo, a professional pen set. Afternoon window light from the right is primary. Shot from across the desk, slightly to his left, so both screens are visible. No colour grade or dramatic shadows. Colour accents: a teal (#005A3C) plant on a credenza visible behind him; a crimson (#8C0D0C) folder.
+
+Path: /assets/images/digital-pr-blog/dpr-article-15.jpg
+Dimensions: 1600 × 900 px minimum, 16:9 landscape
+Placement: Article hero background — article 15
+
+## [digital-pr-blog/dpr-article-15-body-1.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/personal-branding-nigerian-ceos/
+Prompt: Editorial photograph, 85mm lens, full-frame DSLR. A Nigerian CEO — woman in her late 40s, natural hair in a neat updo, wearing a forest-green blazer — is editing her professional biography in a plain text document on a laptop in a modern Lagos office. The visible section of the text begins "I am a..." and she has selected a word and appears to be rewriting it. A branded notebook beside the laptop has headers like "Core Message" and "Audience" with handwritten notes. The office light is clean, professional, and natural. Shot from her right side slightly above eye level. No colour grade. Colour accents: a teal (#005A3C) plant behind her; a crimson (#8C0D0C) pen on the desk.
+
+Path: /assets/images/digital-pr-blog/dpr-article-15-body-1.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Inline body image — article 15, after the opening paragraph
+
+---
+
+## Article 16: How to Delete False Google Reviews
+
+## [digital-pr-blog/dpr-article-16.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/delete-false-google-reviews/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian business owner — woman in her mid-30s, wearing a smart blouse, seated at a desk in her retail or professional services office — is holding a smartphone displaying her Google Business Profile page, showing three or four customer reviews, including one with a one-star rating at the top. She is reading the negative review with a focused, steady expression (not distressed). Her laptop on the desk behind her shows the Google Business Profile dashboard in a web browser. Standard office and shop daylight from the front. Shot at mid-distance, capturing the phone, her expression, and the laptop behind. No colour grade. Colour accents: a teal (#005A3C) branded mug on the desk; a forest-green (#0D3D28) plant in the background.
+
+Path: /assets/images/digital-pr-blog/dpr-article-16.jpg
+Dimensions: 1600 × 900 px minimum, 16:9 landscape
+Placement: Article hero background — article 16
+
+## [digital-pr-blog/dpr-article-16-body-1.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/delete-false-google-reviews/
+Prompt: Editorial photograph, 85mm lens, full-frame DSLR. Close-mid shot of a smartphone screen showing Google Maps or Google Business Profile, with a one-star review visible. The review text shows "This company never..." and three dots indicating it continues. A "Flag as inappropriate" link is visible or a Report button. In the background, slightly out of focus, a Nigerian professional — man in his early 40s, in smart casual — is sitting at a desk, watching the screen. He is not panicked; his posture suggests problem-solving. Natural office light from the left. Shot from above and slightly in front. No colour grade or vignette. Colour accents: a crimson (#8C0D0C) folder visible on the desk in background; a teal (#005A3C) mug.
+
+Path: /assets/images/digital-pr-blog/dpr-article-16-body-1.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Inline body image — article 16, after the opening paragraph
+
+---
+
+## Article 17: SEO vs Reputation Management
+
+## [digital-pr-blog/dpr-article-17.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/seo-vs-reputation-management/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian digital strategist — man in his early 40s, wearing a dark navy blazer over a plain grey dress shirt — is standing at a large wall-mounted monitor in a Lagos agency office, displaying a Google SERP (search engine results page) for a branded search term. The results show a mix of positive company pages and one result that is highlighted (a news article). He is pointing to the highlighted result, explaining something to two colleagues seated at a table in front of him. The room is a professional agency setting. Natural office light. Shot from behind one of the seated colleagues. No colour grade. Colour accents: a teal (#005A3C) plant in the corner; a crimson (#8C0D0C) folder on the table.
+
+Path: /assets/images/digital-pr-blog/dpr-article-17.jpg
+Dimensions: 1600 × 900 px minimum, 16:9 landscape
+Placement: Article hero background — article 17
+
+## [digital-pr-blog/dpr-article-17-body-1.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/seo-vs-reputation-management/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian digital marketing manager — woman in her mid-30s, natural hair, in a smart blouse — is at a desk with a large monitor showing a split view: one panel showing a keyword rankings chart in Semrush or similar; the other panel showing a Google branded SERP with mixed result sentiment. She is making notes in a notebook, switching her gaze between the two panels. Standard Lagos office daylight from the left. Shot from behind and to her right side, pulling wide enough to show the full monitor and her workspace. No colour grade. Colour accents: a teal (#005A3C) plant on the desk; a forest-green (#0D3D28) notebook.
+
+Path: /assets/images/digital-pr-blog/dpr-article-17-body-1.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Inline body image — article 17, after the opening paragraph
+
+---
+
+## Article 18: 7 DIY Reputation Monitoring Tools
+
+## [digital-pr-blog/dpr-article-18.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/diy-reputation-monitoring-tools/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian marketing manager — woman in her mid-30s, wearing a smart grey blazer — is seated at a home office desk in Lagos, working on a laptop. The screen shows the Google Alerts settings page with a search term in the alert creation field. On the desk beside the laptop: a coffee mug, a printed monitoring checklist with some items ticked, and a small teal plant. The home office is tidy and well-lit by morning natural light from a window directly ahead. She is carefully filling in the alert form, expression focused. Shot from slightly to her right and above eye level, capturing the screen and her workspace. No colour grade or vignette. Colour accents: a teal (#005A3C) mug; a forest-green (#0D3D28) succulent plant; a crimson (#8C0D0C) pen on the checklist.
+
+Path: /assets/images/digital-pr-blog/dpr-article-18.jpg
+Dimensions: 1600 × 900 px minimum, 16:9 landscape
+Placement: Article hero background — article 18
+
+## [digital-pr-blog/dpr-article-18-body-1.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/diy-reputation-monitoring-tools/
+Prompt: Editorial photograph, 85mm lens, full-frame DSLR. A Nigerian small business owner — man in his early 40s, in smart casual clothing, seated at a desk in a Lagos professional services office — is using a laptop showing a monitoring dashboard (Brand24 or Mention interface) with several alerts listed. Beside the laptop is a printed "weekly monitoring log" sheet with columns for Date, Source, Mention, and Action Required. He is marking one row with a pen. A coffee mug sits to his left. Standard office daylight from behind him. Shot from just to his side, capturing the screen and the printed log simultaneously. No colour grade. Colour accents: a teal (#005A3C) branded mug; a forest-green (#0D3D28) plant on the shelf above the desk.
+
+Path: /assets/images/digital-pr-blog/dpr-article-18-body-1.jpg
+Dimensions: 800 × 450 px minimum, 16:9 landscape
+Placement: Inline body image — article 18, after the opening paragraph
+
+---
