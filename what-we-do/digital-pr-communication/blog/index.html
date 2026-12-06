@@ -423,6 +423,34 @@
     @media(max-width:900px){.footer-offices-inner{grid-template-columns:repeat(2,1fr);}.footer-grid{grid-template-columns:1fr 1fr;}.footer-lower-inner{grid-template-columns:1fr;}}
     @media(max-width:540px){.footer-offices-inner{grid-template-columns:1fr 1fr;}.footer-grid{grid-template-columns:1fr;}.footer-copyright-inner{flex-direction:column;text-align:center;}}
     footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-area-inset-left,0px));padding-right:max(1.5rem,env(safe-area-inset-right,0px));}
+  
+    /* ============================================================
+       FILTER BAR: search, topic chips, sort
+    ============================================================ */
+    .filter-bar{background:var(--forest,#0D3D28);padding:1.75rem 0;position:relative;z-index:1;}
+    .filter-bar .container{display:flex;align-items:flex-start;gap:2.5rem;flex-wrap:wrap;}
+    .filter-group{display:flex;flex-direction:column;gap:.45rem;}
+    .filter-label{font-size:.65rem;letter-spacing:.14em;font-weight:700;color:var(--teal-glow,#1EB496);text-transform:uppercase;}
+    .filter-search-wrap{position:relative;}
+    .filter-search-wrap svg{position:absolute;left:.7rem;top:50%;transform:translateY(-50%);stroke:var(--teal-glow,#1EB496);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none;}
+    #filter-search{background:transparent;border:1.5px solid var(--cr,#8C0D0C);border-radius:4px;color:var(--mint,#97EFC9);padding:.5rem 1rem .5rem 2.3rem;font-family:var(--font,sans-serif);font-size:.82rem;width:230px;outline:none;transition:border-color .15s;}
+    #filter-search:focus{border-color:var(--teal-glow,#1EB496);}
+    #filter-search::placeholder{color:rgba(151,239,201,.4);}
+    .filter-chips{display:flex;flex-wrap:wrap;gap:.35rem;max-width:720px;}
+    .filter-chip{font-family:var(--font,sans-serif);background:transparent;border:1.5px solid var(--cr,#8C0D0C);border-radius:3px;color:var(--mint,#97EFC9);font-size:.68rem;font-weight:700;letter-spacing:.09em;padding:.32rem .7rem;cursor:pointer;text-transform:uppercase;transition:background .14s,color .14s;white-space:nowrap;line-height:1;}
+    .filter-chip:hover,.filter-chip[aria-pressed="true"]{background:var(--cr,#8C0D0C);color:#fff;}
+    .filter-sort-col{display:flex;flex-direction:column;gap:.35rem;margin-left:auto;}
+    #filter-sort{font-family:var(--font,sans-serif);background:transparent;border:1.5px solid var(--cr,#8C0D0C);border-radius:3px;color:var(--mint,#97EFC9);font-size:.68rem;font-weight:700;letter-spacing:.09em;padding:.32rem 1.6rem .32rem .7rem;cursor:pointer;text-transform:uppercase;outline:none;appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%2397EFC9' fill='none' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .5rem center;min-width:140px;}
+    .filter-clear-btn{background:none;border:none;color:var(--teal-glow,#1EB496);font-size:.68rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;cursor:pointer;text-align:left;padding:0;text-decoration:underline;text-underline-offset:2px;}
+    .filter-count{color:rgba(151,239,201,.55);font-size:.68rem;letter-spacing:.09em;text-transform:uppercase;}
+    .filter-empty{display:none;padding:4rem 0;text-align:center;color:var(--txt-3);}
+    .filter-empty.visible{display:block;}
+    @media(max-width:900px){
+      .filter-bar .container{flex-direction:column;gap:1.25rem;}
+      .filter-sort-col{margin-left:0;}
+      #filter-search{width:100%;max-width:360px;}
+      .filter-chips{max-width:100%;}
+    }
   </style>
 </head>
 <body>
@@ -735,56 +763,46 @@
       </div>
     </div>
 
-    <!-- CATEGORY NAV -->
-    <div class="cat-nav-wrap" role="navigation" aria-label="Article categories">
+        <!-- FILTER BAR -->
+    <div class="filter-bar" id="filter-bar" aria-label="Filter and search articles">
       <div class="container">
-        <div class="cat-nav">
-          <button class="cat-arrow cat-arrow-left" aria-label="Scroll categories left">&#8249;</button>
-          <div class="cat-pills-track" role="list">
-            <a href="/what-we-do/digital-pr-communication/blog/" class="cat-pill active" role="listitem" aria-current="true">All Articles</a>
-            <a href="/what-we-do/digital-pr-communication/blog/?cat=personal-brand" class="cat-pill" role="listitem">Personal Brand</a>
-            <a href="/what-we-do/digital-pr-communication/blog/?cat=insight-clarity" class="cat-pill" role="listitem">Insight &amp; Clarity</a>
-            <a href="/what-we-do/digital-pr-communication/blog/?cat=digital-reputation" class="cat-pill" role="listitem">Digital Reputation Management</a>
-            <a href="/what-we-do/digital-pr-communication/blog/?cat=pr-media" class="cat-pill" role="listitem">PR &amp; Media Relations</a>
-            <a href="/what-we-do/digital-pr-communication/blog/?cat=review-ratings" class="cat-pill" role="listitem">Review &amp; Rating Management</a>
-            <a href="/what-we-do/digital-pr-communication/blog/?cat=crisis-risk" class="cat-pill" role="listitem">Crisis &amp; Risk Management</a>
-            <a href="/what-we-do/digital-pr-communication/blog/?cat=thought-leadership" class="cat-pill" role="listitem">Thought Leadership</a>
-            <a href="/what-we-do/digital-pr-communication/blog/?cat=social-media-pr" class="cat-pill" role="listitem">Social Media PR &amp; Marketing</a>
-            <a href="/what-we-do/digital-pr-communication/blog/?cat=google-ai" class="cat-pill" role="listitem">Google &amp; AI Visibility</a>
-            <a href="/what-we-do/digital-pr-communication/blog/?cat=founder-executive" class="cat-pill" role="listitem">Founder &amp; Executive Visibility</a>
-            <a href="/what-we-do/digital-pr-communication/blog/?cat=event-pr" class="cat-pill" role="listitem">Event PR &amp; TV Coverage</a>
-            <a href="/what-we-do/digital-pr-communication/blog/?cat=knowledge-panel" class="cat-pill" role="listitem">Google Knowledge Panel</a>
-            <a href="/what-we-do/digital-pr-communication/blog/?cat=industry-news" class="cat-pill" role="listitem">Industry News</a>
-            <a href="/what-we-do/digital-pr-communication/blog/?cat=press-releases" class="cat-pill" role="listitem">Press Releases</a>
-            <a href="/what-we-do/digital-pr-communication/blog/?cat=success-stories" class="cat-pill" role="listitem">Success Stories</a>
+        <!-- Search -->
+        <div class="filter-group">
+          <span class="filter-label">Search</span>
+          <div class="filter-search-wrap">
+            <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="search" id="filter-search" placeholder="Search by title or keyword" aria-label="Search articles">
           </div>
-          <button class="cat-arrow cat-arrow-right" aria-label="Scroll categories right">&#8250;</button>
-          <div class="cat-picker-wrap">
-            <button class="cat-picker-btn" id="cat-picker-btn" aria-haspopup="listbox" aria-expanded="false">
-              Browse &#8964;
-            </button>
-            <ul class="cat-picker-dropdown" id="cat-picker-list" role="listbox" aria-label="Select a category">
-              <li><a href="/what-we-do/digital-pr-communication/blog/">All Articles</a></li>
-              <li><a href="/what-we-do/digital-pr-communication/blog/?cat=personal-brand">Personal Brand</a></li>
-              <li><a href="/what-we-do/digital-pr-communication/blog/?cat=insight-clarity">Insight &amp; Clarity</a></li>
-              <li><a href="/what-we-do/digital-pr-communication/blog/?cat=digital-reputation">Digital Reputation Management</a></li>
-              <li><a href="/what-we-do/digital-pr-communication/blog/?cat=pr-media">PR &amp; Media Relations</a></li>
-              <li><a href="/what-we-do/digital-pr-communication/blog/?cat=review-ratings">Review &amp; Rating Management</a></li>
-              <li><a href="/what-we-do/digital-pr-communication/blog/?cat=crisis-risk">Crisis &amp; Risk Management</a></li>
-              <li><a href="/what-we-do/digital-pr-communication/blog/?cat=thought-leadership">Thought Leadership</a></li>
-              <li><a href="/what-we-do/digital-pr-communication/blog/?cat=social-media-pr">Social Media PR &amp; Marketing</a></li>
-              <li><a href="/what-we-do/digital-pr-communication/blog/?cat=google-ai">Google &amp; AI Visibility</a></li>
-              <li><a href="/what-we-do/digital-pr-communication/blog/?cat=founder-executive">Founder &amp; Executive Visibility</a></li>
-              <li><a href="/what-we-do/digital-pr-communication/blog/?cat=event-pr">Event PR &amp; TV Coverage</a></li>
-              <li><a href="/what-we-do/digital-pr-communication/blog/?cat=knowledge-panel">Google Knowledge Panel</a></li>
-              <li><a href="/what-we-do/digital-pr-communication/blog/?cat=industry-news">Industry News</a></li>
-              <li><a href="/what-we-do/digital-pr-communication/blog/?cat=press-releases">Press Releases</a></li>
-              <li><a href="/what-we-do/digital-pr-communication/blog/?cat=success-stories">Success Stories</a></li>
-            </ul>
+        </div>
+        <!-- Topic -->
+        <div class="filter-group">
+          <span class="filter-label">Topic</span>
+          <div class="filter-chips" role="group" aria-label="Filter by topic">
+            <button class="filter-chip" data-cat="all" aria-pressed="true">All Articles</button>
+            <button class="filter-chip" data-cat="google-ai" aria-pressed="false">Google &amp; AI</button>
+            <button class="filter-chip" data-cat="founder-executive" aria-pressed="false">Founder &amp; Executive</button>
+            <button class="filter-chip" data-cat="pr-media" aria-pressed="false">PR &amp; Media</button>
+            <button class="filter-chip" data-cat="crisis-risk" aria-pressed="false">Crisis &amp; Risk</button>
+            <button class="filter-chip" data-cat="knowledge-panel" aria-pressed="false">Knowledge Panel</button>
+            <button class="filter-chip" data-cat="digital-reputation" aria-pressed="false">Digital Reputation</button>
+            <button class="filter-chip" data-cat="review-ratings" aria-pressed="false">Reviews &amp; Ratings</button>
+            <button class="filter-chip" data-cat="personal-brand" aria-pressed="false">Personal Brand</button>
           </div>
+        </div>
+        <!-- Sort + meta -->
+        <div class="filter-sort-col">
+          <span class="filter-label">Sort</span>
+          <select id="filter-sort" aria-label="Sort articles">
+            <option value="newest">Newest First</option>
+            <option value="oldest">Oldest First</option>
+          </select>
+          <button class="filter-clear-btn" id="filter-clear">Clear All Filters</button>
+          <span class="filter-count" id="filter-count">18 Articles</span>
         </div>
       </div>
     </div>
+
+
 
     <!-- EDITORIAL LEAD -->
     <section class="editorial-lead-section" aria-label="Featured and recent articles">
@@ -1019,12 +1037,12 @@
       <div class="container">
         <div class="section-head">
           <h2 id="articles-heading">All Articles</h2>
-          <span style="font-size:var(--ts-sm);color:var(--txt-3);">18 articles</span>
+          
         </div>
         <div class="article-grid" id="article-grid">
 
           <!-- Article 1: GEO AI -->
-          <article class="article-card" data-cat="google-ai">
+          <article class="article-card" data-cat="google-ai" data-date="2026-12-01">
             <div class="article-card-media">
               <a href="/what-we-do/digital-pr-communication/blog/generative-engine-optimization-founders/">
                 <img src="/assets/images/digital-pr-blog/dpr-article-1.jpg" alt="AI dashboard visualising GEO query patterns for founders" width="420" height="210" loading="lazy">
@@ -1043,7 +1061,7 @@
           </article>
 
           <!-- Article 2: Executive Search Audit (Investors) -->
-          <article class="article-card" data-cat="founder-executive">
+          <article class="article-card" data-cat="founder-executive" data-date="2026-11-28">
             <div class="article-card-media">
               <a href="/what-we-do/digital-pr-communication/blog/executive-search-audit-investors-boards/">
                 <img src="/assets/images/digital-pr-blog/dpr-article-2.jpg" alt="Executive reviewing digital footprint on a laptop before an investor meeting" width="420" height="210" loading="lazy">
@@ -1062,7 +1080,7 @@
           </article>
 
           <!-- Article 3: Digital PR vs Traditional PR (Search Authority) -->
-          <article class="article-card" data-cat="pr-media">
+          <article class="article-card" data-cat="pr-media" data-date="2026-11-25">
             <div class="article-card-media">
               <a href="/what-we-do/digital-pr-communication/blog/digital-pr-vs-traditional-pr-search-authority/">
                 <img src="/assets/images/digital-pr-blog/dpr-article-3.jpg" alt="Comparison graphic showing digital PR editorial links vs. traditional press releases" width="420" height="210" loading="lazy">
@@ -1081,7 +1099,7 @@
           </article>
 
           <!-- Article 4: Crisis 24-Hour -->
-          <article class="article-card" data-cat="crisis-risk">
+          <article class="article-card" data-cat="crisis-risk" data-date="2026-11-22">
             <div class="article-card-media">
               <a href="/what-we-do/digital-pr-communication/blog/crisis-reputation-first-24-hours/">
                 <img src="/assets/images/digital-pr-blog/dpr-article-4.jpg" alt="PR team managing a reputational crisis response on social media channels" width="420" height="210" loading="lazy">
@@ -1100,7 +1118,7 @@
           </article>
 
           <!-- Article 5: Knowledge Panels African Founders -->
-          <article class="article-card" data-cat="knowledge-panel">
+          <article class="article-card" data-cat="knowledge-panel" data-date="2026-11-18">
             <div class="article-card-media">
               <a href="/what-we-do/digital-pr-communication/blog/google-knowledge-panels-african-founders/">
                 <img src="/assets/images/digital-pr-blog/dpr-article-5.jpg" alt="Google search results showing a Knowledge Panel for an African founder" width="420" height="210" loading="lazy">
@@ -1119,7 +1137,7 @@
           </article>
 
           <!-- Article 6: Knowledge Panel HNW Executives -->
-          <article class="article-card" data-cat="knowledge-panel">
+          <article class="article-card" data-cat="knowledge-panel" data-date="2026-11-15">
             <div class="article-card-media">
               <a href="/what-we-do/digital-pr-communication/blog/knowledge-panel-executives/">
                 <img src="/assets/images/digital-pr-blog/dpr-article-6.jpg" alt="Premium executive Google search result showing Knowledge Panel identity card" width="420" height="210" loading="lazy">
@@ -1138,7 +1156,7 @@
           </article>
 
           <!-- Article 7: Crisis 72-Hour -->
-          <article class="article-card" data-cat="crisis-risk">
+          <article class="article-card" data-cat="crisis-risk" data-date="2026-11-12">
             <div class="article-card-media">
               <a href="/what-we-do/digital-pr-communication/blog/crisis-reputation-72-hour/">
                 <img src="/assets/images/digital-pr-blog/dpr-article-7.jpg" alt="Crisis response timeline showing 72-hour reputational recovery protocol steps" width="420" height="210" loading="lazy">
@@ -1157,7 +1175,7 @@
           </article>
 
           <!-- Article 8: Digital PR vs Traditional (Press Releases) -->
-          <article class="article-card" data-cat="pr-media">
+          <article class="article-card" data-cat="pr-media" data-date="2026-11-08">
             <div class="article-card-media">
               <a href="/what-we-do/digital-pr-communication/blog/digital-pr-vs-traditional-pr/">
                 <img src="/assets/images/digital-pr-blog/dpr-article-8.jpg" alt="Editorial publication placements compared with traditional press release distribution" width="420" height="210" loading="lazy">
@@ -1176,7 +1194,7 @@
           </article>
 
           <!-- Article 9: GEO AI Search ChatGPT -->
-          <article class="article-card" data-cat="google-ai">
+          <article class="article-card" data-cat="google-ai" data-date="2026-11-05">
             <div class="article-card-media">
               <a href="/what-we-do/digital-pr-communication/blog/geo-ai-search-recommendations/">
                 <img src="/assets/images/digital-pr-blog/dpr-article-9.jpg" alt="Brand being cited by ChatGPT and Perplexity based on structured digital footprint" width="420" height="210" loading="lazy">
@@ -1195,7 +1213,7 @@
           </article>
 
           <!-- Article 10: Executive Search Audit (Valuation) -->
-          <article class="article-card" data-cat="founder-executive">
+          <article class="article-card" data-cat="founder-executive" data-date="2026-11-01">
             <div class="article-card-media">
               <a href="/what-we-do/digital-pr-communication/blog/executive-search-audit-valuation/">
                 <img src="/assets/images/digital-pr-blog/dpr-article-10.jpg" alt="Investor performing a digital search audit on an executive before a valuation meeting" width="420" height="210" loading="lazy">
@@ -1214,7 +1232,7 @@
           </article>
 
           <!-- Article 11: Product Launch PR Nigeria -->
-          <article class="article-card" data-cat="pr-media">
+          <article class="article-card" data-cat="pr-media" data-date="2026-10-28">
             <div class="article-card-media">
               <a href="/what-we-do/digital-pr-communication/blog/product-launch-pr-nigeria/">
                 <img src="/assets/images/digital-pr-blog/dpr-article-11.jpg" alt="Nigerian product launch event with press and media in attendance" width="420" height="210" loading="lazy">
@@ -1233,7 +1251,7 @@
           </article>
 
           <!-- Article 12: International PR Nigerian Businesses -->
-          <article class="article-card" data-cat="pr-media">
+          <article class="article-card" data-cat="pr-media" data-date="2026-10-24">
             <div class="article-card-media">
               <a href="/what-we-do/digital-pr-communication/blog/international-pr-nigerian-businesses/">
                 <img src="/assets/images/digital-pr-blog/dpr-article-12.jpg" alt="Nigerian business executive presenting to an international audience in London" width="420" height="210" loading="lazy">
@@ -1252,7 +1270,7 @@
           </article>
 
           <!-- Article 13: AI Search Visibility Nigerian Tech -->
-          <article class="article-card" data-cat="google-ai">
+          <article class="article-card" data-cat="google-ai" data-date="2026-10-20">
             <div class="article-card-media">
               <a href="/what-we-do/digital-pr-communication/blog/nigerian-tech-brands-ai-search/">
                 <img src="/assets/images/digital-pr-blog/dpr-article-13.jpg" alt="Nigerian tech brand appearing in AI-generated search recommendation results" width="420" height="210" loading="lazy">
@@ -1271,7 +1289,7 @@
           </article>
 
           <!-- Article 14: Tech Startup PR Nigeria -->
-          <article class="article-card" data-cat="pr-media">
+          <article class="article-card" data-cat="pr-media" data-date="2026-10-16">
             <div class="article-card-media">
               <a href="/what-we-do/digital-pr-communication/blog/tech-startup-pr-nigeria/">
                 <img src="/assets/images/digital-pr-blog/dpr-article-14.jpg" alt="Nigerian tech startup founder pitching to media at a Lagos press event" width="420" height="210" loading="lazy">
@@ -1290,7 +1308,7 @@
           </article>
 
           <!-- Article 15: Personal Branding Nigerian CEOs -->
-          <article class="article-card" data-cat="personal-brand">
+          <article class="article-card" data-cat="personal-brand" data-date="2026-10-12">
             <div class="article-card-media">
               <a href="/what-we-do/digital-pr-communication/blog/personal-branding-nigerian-ceos/">
                 <img src="/assets/images/digital-pr-blog/dpr-article-15.jpg" alt="Nigerian CEO professional photograph and curated online brand presence" width="420" height="210" loading="lazy">
@@ -1309,7 +1327,7 @@
           </article>
 
           <!-- Article 16: Delete False Google Reviews -->
-          <article class="article-card" data-cat="review-ratings">
+          <article class="article-card" data-cat="review-ratings" data-date="2026-10-08">
             <div class="article-card-media">
               <a href="/what-we-do/digital-pr-communication/blog/delete-false-google-reviews/">
                 <img src="/assets/images/digital-pr-blog/dpr-article-16.jpg" alt="Business owner flagging a false Google review using the reporting interface" width="420" height="210" loading="lazy">
@@ -1328,7 +1346,7 @@
           </article>
 
           <!-- Article 17: SEO vs Reputation Management -->
-          <article class="article-card" data-cat="digital-reputation">
+          <article class="article-card" data-cat="digital-reputation" data-date="2026-10-04">
             <div class="article-card-media">
               <a href="/what-we-do/digital-pr-communication/blog/seo-vs-reputation-management/">
                 <img src="/assets/images/digital-pr-blog/dpr-article-17.jpg" alt="Split diagram illustrating the difference between SEO and reputation management strategies" width="420" height="210" loading="lazy">
@@ -1347,7 +1365,7 @@
           </article>
 
           <!-- Article 18: 7 DIY Reputation Monitoring Tools -->
-          <article class="article-card" data-cat="digital-reputation">
+          <article class="article-card" data-cat="digital-reputation" data-date="2026-09-30">
             <div class="article-card-media">
               <a href="/what-we-do/digital-pr-communication/blog/diy-reputation-monitoring-tools/">
                 <img src="/assets/images/digital-pr-blog/dpr-article-18.jpg" alt="Dashboard view of seven free reputation monitoring tools in use" width="420" height="210" loading="lazy">
@@ -1365,7 +1383,9 @@
             </div>
           </article>
 
-        </div><!-- /article-grid -->
+        
+
+          <p class="filter-empty">No articles match your current filters. <button class="filter-clear-btn" onclick="document.getElementById('filter-clear').click()">Clear filters</button></p></div><!-- /article-grid -->
       </div>
     </section>
 
@@ -1851,6 +1871,69 @@
       navigator.serviceWorker.register('/sw.js');
     });
   }
+  </script>
+  <script>
+  (function(){
+    var grid = document.getElementById('article-grid');
+    if(!grid) return;
+    var cards = Array.from(grid.querySelectorAll('.article-card'));
+    var chips = Array.from(document.querySelectorAll('.filter-chip'));
+    var searchInput = document.getElementById('filter-search');
+    var sortSel = document.getElementById('filter-sort');
+    var clearBtn = document.getElementById('filter-clear');
+    var countEl = document.getElementById('filter-count');
+
+    var activeCat = 'all';
+    var activeSearch = '';
+
+    function run(){
+      var q = activeSearch;
+      var visible = cards.filter(function(c){
+        var catOk = activeCat === 'all' || c.dataset.cat === activeCat;
+        var title = (c.querySelector('h2') || {}).textContent || '';
+        var desc  = (c.querySelector('p')  || {}).textContent || '';
+        var searchOk = !q || title.toLowerCase().indexOf(q) !== -1 || desc.toLowerCase().indexOf(q) !== -1;
+        return catOk && searchOk;
+      });
+      var order = sortSel ? sortSel.value : 'newest';
+      visible.sort(function(a,b){
+        var da = a.dataset.date || '', db = b.dataset.date || '';
+        return order === 'newest'
+          ? (db < da ? -1 : db > da ?  1 : 0)
+          : (da < db ? -1 : da > db ?  1 : 0);
+      });
+      cards.forEach(function(c){ c.style.display = 'none'; });
+      visible.forEach(function(c){ c.style.display = ''; grid.appendChild(c); });
+      if(countEl) countEl.textContent = visible.length + (visible.length === 1 ? ' Article' : ' Articles');
+      var emptyEl = grid.querySelector('.filter-empty');
+      if(emptyEl) emptyEl.classList.toggle('visible', visible.length === 0);
+    }
+
+    chips.forEach(function(chip){
+      chip.addEventListener('click', function(){
+        chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+        chip.setAttribute('aria-pressed','true');
+        activeCat = chip.dataset.cat;
+        run();
+      });
+    });
+
+    if(searchInput) searchInput.addEventListener('input', function(){
+      activeSearch = searchInput.value.trim().toLowerCase();
+      run();
+    });
+
+    if(sortSel) sortSel.addEventListener('change', run);
+
+    if(clearBtn) clearBtn.addEventListener('click', function(){
+      activeCat = 'all'; activeSearch = '';
+      if(searchInput) searchInput.value = '';
+      if(sortSel) sortSel.value = 'newest';
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      if(chips[0]) chips[0].setAttribute('aria-pressed','true');
+      run();
+    });
+  })();
   </script>
 </body>
 </html>
