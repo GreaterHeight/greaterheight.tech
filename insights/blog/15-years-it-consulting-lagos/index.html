@@ -1864,6 +1864,7 @@ var CATEGORY_ICONS = {
 })();
 </script>
 
+
 <!-- Article-specific scripts -->
 <script>
 (function(){
@@ -1930,73 +1931,5 @@ if ('serviceWorker' in navigator) {
   });
 }
 </script>
-<script>
-(function(){
-  var row = document.getElementById("article-tags");
-  if(row) row.innerHTML = '<span class="tag-label">Tags:</span><a href="/what-we-do/digital-pr-communication/blog/?tag=digital-pr" class="tag-pill">Digital PR</a><a href="/what-we-do/digital-pr-communication/blog/?tag=traditional-pr" class="tag-pill">Traditional PR</a><a href="/what-we-do/digital-pr-communication/blog/?tag=media-relations" class="tag-pill">Media Relations</a><a href="/what-we-do/digital-pr-communication/blog/?tag=nigerian-business" class="tag-pill">Nigerian Business</a>';
-})();
-</script>
-
-<!-- Article-specific scripts -->
-<script>
-(function(){
-'use strict';
-
-/* ---- TOC MOBILE TOGGLE ---- */
-var tocToggle = document.getElementById('toc-toggle-btn');
-var tocList   = document.getElementById('toc-list');
-if(tocToggle && tocList){
-  tocToggle.addEventListener('click', function(){
-    var open = tocList.classList.toggle('open');
-    tocToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-  });
-}
-
-/* ---- TOC ACTIVE LINK ON SCROLL ---- */
-(function(){
-  var headings = document.querySelectorAll('.article-body h2[id]');
-  var tocLinks = document.querySelectorAll('.toc-link');
-  if(!headings.length || !tocLinks.length) return;
-  function updateToc(){
-    var scrollY = window.scrollY + 120;
-    var active  = null;
-    headings.forEach(function(h){
-      if(h.offsetTop <= scrollY) active = h.id;
-    });
-    tocLinks.forEach(function(a){
-      var href = a.getAttribute('href');
-      if(href === '#'+active) a.classList.add('active');
-      else a.classList.remove('active');
-    });
-  }
-  window.addEventListener('scroll', updateToc, {passive:true});
-  updateToc();
-}());
-
-/* ---- FAQ ACCORDION ---- */
-document.querySelectorAll('.faq-q').forEach(function(btn){
-  btn.addEventListener('click', function(){
-    var item = btn.parentElement;
-    var open = item.classList.toggle('open');
-    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-  });
-});
-
-/* ---- COPY LINK BUTTON ---- */
-var copyBtn = document.getElementById('copy-link-btn');
-if(copyBtn){
-  copyBtn.addEventListener('click', function(e){
-    e.preventDefault();
-    navigator.clipboard.writeText(window.location.href).then(function(){
-      var orig = copyBtn.getAttribute('aria-label');
-      copyBtn.setAttribute('aria-label','Link copied!');
-      setTimeout(function(){copyBtn.setAttribute('aria-label',orig);},2000);
-    });
-  });
-}
-
-})();
-</script>
-
 </body>
 </html>
