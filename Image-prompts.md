@@ -2920,3 +2920,156 @@ Dimensions: 800 × 450 px minimum, 16:9 landscape
 Placement: Inline body image — article 18, after the opening paragraph
 
 ---
+
+---
+
+# Insight Sub-pages
+
+---
+
+## Page: /insights/faq/
+
+## [insights/faq/hero-bg.jpg]
+Page Name: /insights/faq/
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A wide reception and meeting area of a modern Lagos IT consulting office. A client — Nigerian man in his early 40s, wearing a well-fitted navy suit — sits across a low table from two GreaterHeight consultants (one man, one woman, both in smart business attire, mid-30s). The consultants are answering questions: the woman is pointing to a printed FAQ sheet on the table while the man is leaning forward in engaged conversation. All three are relaxed, expressions open. The office has large windows with morning light from the right side of frame, greenery visible outside. Shot from a low angle, capturing all three and the printed document. No colour grade. Colour accents: forest-green (#0D3D28) branding panel on the wall; teal (#005A3C) accent chair cushions; a crimson (#8C0D0C) folder on the table.
+
+Path: /assets/images/insights/faq/hero-bg.jpg
+Dimensions: 1920 × 800 px minimum, 12:5 landscape
+Placement: FAQ page hero background
+
+## [insights/faq/team-discussion.jpg]
+Page Name: /insights/faq/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A GreaterHeight Technologies team onboarding session in a bright Lagos office meeting room. Five Nigerian professionals seated around a rectangular table: a client (man, late 30s, in a light-blue shirt) is reviewing a printed onboarding checklist while two GreaterHeight engineers (one man, one woman, both in smart casual) look on and annotate their own copies. A laptop is open at the head of the table showing a Jira board. Notebooks and pens on the table. Natural light from a window to the left. Shot from the end of the table, pulling wide enough to include all five. Expression: focused, collaborative, businesslike. No colour grade. Colour accents: teal (#005A3C) branded notebook covers; a crimson (#8C0D0C) GreaterHeight pen.
+
+Path: /assets/images/insights/faq/team-discussion.jpg
+Dimensions: 900 × 400 px minimum, 9:4 landscape
+Placement: Inline image in the Getting Started FAQ section
+
+## [insights/faq/delivery-process.jpg]
+Page Name: /insights/faq/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A GreaterHeight sprint review session in a Lagos tech office. Two Nigerian engineers (one man, one woman, both late 20s, smart casual) stand before a wall-mounted screen showing a Jira sprint board with completed tickets in green. A client (Nigerian woman, early 40s, in a corporate blazer) sits at a round table with an open laptop and a printed sprint report, reviewing items while pointing to something on the printed sheet. She is asking a question; the engineers are responding. Standard Lagos office daylight from above-left. Shot from behind and to the side of the client, showing the sprint board and her clearly. No colour grade. Colour accents: teal (#1A7A5E) accent wall; green (#0D3D28) succulent on the meeting room table.
+
+Path: /assets/images/insights/faq/delivery-process.jpg
+Dimensions: 900 × 400 px minimum, 9:4 landscape
+Placement: Inline image in the Delivery & Timelines FAQ section
+
+---
+
+## Page: /insights/white-papers/
+
+## [insights/white-papers/hero-bg.jpg]
+Page Name: /insights/white-papers/
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A research and writing environment in a modern Nigerian university or consulting office. A Nigerian academic or analyst (man, late 40s, in a white collarless shirt and spectacles) sits at a wide desk covered with printed research papers, annotated charts, and two open academic journals. He is writing in a ruled notebook, mid-sentence, expression concentrated. On a second monitor beside him: a data dashboard with bar charts and a network diagram. Afternoon natural light from a large window to his left, casting a soft shadow across the desk. Shot from a slight overhead angle showing the full desk spread. No colour grade. Colour accents: a teal (#005A3C) portfolio case; forest-green (#0D3D28) succulent on the windowsill.
+
+Path: /assets/images/insights/white-papers/hero-bg.jpg
+Dimensions: 1920 × 800 px minimum, 12:5 landscape
+Placement: White Papers page hero background
+
+## [insights/white-papers/featured-paper-cover.jpg]
+Page Name: /insights/white-papers/
+Prompt: Editorial photograph, 85mm lens, full-frame DSLR. A single white paper document lying on a clean dark-green (#003020) desk surface. The cover page is visible: crisp typography reading "GreaterHeight Technologies" at the top, followed by a headline in a large serif font. A silver pen rests diagonally across the bottom-right corner of the document. On the left edge of the frame: a coffee mug out of focus. Shot from directly overhead (top-down flatlay), slightly off-centre. Warm natural sidelight from the left. No colour grade or vignette. Colour accent: crimson (#8C0D0C) title bar printed on the document cover.
+
+Path: /assets/images/insights/white-papers/featured-paper-cover.jpg
+Dimensions: 600 × 800 px minimum, 3:4 portrait
+Placement: Featured white paper cover preview
+
+## [insights/white-papers/research-team.jpg]
+Page Name: /insights/white-papers/
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A research review session at GreaterHeight Technologies: three Nigerian professionals (two women, one man, all in their 30s, smart business attire) are gathered around a wide conference table, each with a printed research document. One woman is highlighting a paragraph; the man is pointing to a chart on a laptop screen at the centre of the table; the second woman is taking notes. Documents, coffee mugs, and printed charts cover the table. Standard Lagos office daylight from large windows behind them. Shot from across the table, pulling wide enough to include all three and the laptop screen. Expression: engaged, rigorous, mid-analysis. No colour grade. Colour accents: teal (#005A3C) folders; forest-green (#0D3D28) plant in the corner.
+
+Path: /assets/images/insights/white-papers/research-team.jpg
+Dimensions: 1200 × 480 px minimum, 5:2 landscape
+Placement: Inline image above the white paper filter row
+
+---
+
+## Page: /insights/webinars/
+
+## [insights/webinars/hero-bg.jpg]
+Page Name: /insights/webinars/
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A professional podcast and webinar studio in a Lagos tech office. A Nigerian presenter (man, mid-40s, in a smart open-collar shirt) stands at a standing desk in front of a camera-facing setup: ring light off to one side, a laptop with a presentation slide visible on the screen behind him, a professional microphone on an arm at desk height. He is mid-sentence, animated, gesturing with one hand toward the camera. Studio lighting from above with a warm accent from the ring light. Shot from the camera position, slightly low angle. No colour grade or artificial vignette. Colour accents: teal (#005A3C) acoustic panel on the wall to the left; a forest-green (#0D3D28) plant in the background.
+
+Path: /assets/images/insights/webinars/hero-bg.jpg
+Dimensions: 1920 × 800 px minimum, 12:5 landscape
+Placement: Webinars page hero background
+
+## [insights/webinars/featured-webinar.jpg]
+Page Name: /insights/webinars/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A two-person webinar panel in a Lagos professional studio. Two Nigerian experts (a man in his 50s and a woman in her 40s, both in smart business attire) are seated at a curved desk, each with a microphone and a laptop in front of them. The man is speaking; the woman is listening attentively with a pen in hand. Behind them: a large screen showing the webinar title slide "AI Governance in African Enterprises". Soft studio overhead lighting with a warm fill from the right. Shot from a low angle, capturing both panellists and the screen behind them. Expression: serious, authoritative, engaged. No colour grade. Colour accents: teal (#005A3C) branding on the title slide; a crimson (#8C0D0C) GreaterHeight logo watermark bottom-left of the screen.
+
+Path: /assets/images/insights/webinars/featured-webinar.jpg
+Dimensions: 1200 × 675 px minimum, 16:9 landscape
+Placement: Featured webinar preview thumbnail
+
+## [insights/webinars/presenter-panel.jpg]
+Page Name: /insights/webinars/
+Prompt: Editorial photograph, 85mm lens, full-frame DSLR. Behind-the-scenes view of a webinar recording session. A Nigerian video producer (woman, late 20s, in casual smart attire) sits at a production desk with two monitors showing the live feed, recording software, and a preview of the presenter in the adjacent room (visible through a glass partition). On the desk: a production runsheet with timing notes, a headset, and a coffee mug. She is monitoring the feed, one hand on the mouse, expression focused and calm. Standard office daylight plus monitor glow. Shot from the side, capturing both her workspace and the presenter visible through the glass. No colour grade. Colour accents: teal (#005A3C) branded mug; a crimson (#8C0D0C) sticky note on the monitor.
+
+Path: /assets/images/insights/webinars/presenter-panel.jpg
+Dimensions: 1200 × 480 px minimum, 5:2 landscape
+Placement: Inline image above the webinar library tabs
+
+---
+
+## Page: /insights/brochure/
+
+## [insights/brochure/hero-bg.jpg]
+Page Name: /insights/brochure/
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A polished Lagos boardroom. The GreaterHeight Technologies company brochure — a thick, well-designed booklet with a dark forest-green cover and a crimson title bar — is placed at the centre of a large oval conference table. Around it: two printed proposal packs, two water glasses, and a pen. No people. Shot from just above table height, slightly off-axis, capturing the brochure cover clearly and the full length of the table receding into soft focus behind it. Natural light from floor-to-ceiling windows to the left, filling the room. No colour grade or vignette. Colour accents: the brochure's forest-green (#003020) cover; crimson (#8C0D0C) title stripe; teal (#005A3C) branded water glasses.
+
+Path: /assets/images/insights/brochure/hero-bg.jpg
+Dimensions: 1920 × 800 px minimum, 12:5 landscape
+Placement: Brochure page hero background
+
+## [insights/brochure/cover.jpg]
+Page Name: /insights/brochure/
+Prompt: Editorial photograph, 85mm lens, full-frame DSLR. Close-up flatlay of the GreaterHeight Technologies 2026 corporate brochure. The brochure is a substantial A4 booklet, lying on a dark-green (#003020) textured desk surface. The cover shows: the GreaterHeight logo top-left, a full-bleed cityscape photograph of Lagos at dusk below the top-third band, and the headline "Engineering the Technology Behind Lasting Businesses" in a clean sans-serif. The spine is visible at an angle. Beside the brochure: a silver pen, a business card face-up, and a simple watch. Shot from 45 degrees overhead, slightly to the right of centre. Warm sidelight from the left. No colour grade. Colour accents: the cover's teal (#005A3C) accent strip and crimson (#8C0D0C) GreaterHeight logo.
+
+Path: /assets/images/insights/brochure/cover.jpg
+Dimensions: 600 × 800 px minimum, 3:4 portrait
+Placement: Brochure cover preview image
+
+## [insights/brochure/inside-spread.jpg]
+Page Name: /insights/brochure/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. An open double-page spread of the GreaterHeight Technologies brochure lying on a dark-green (#003020) leather-effect desk mat. The left page shows a case study with a portrait photograph of a Nigerian business professional, a pull quote in large type, and body text in columns. The right page shows a full-bleed chart or diagram with a teal (#005A3C) colour scheme. The brochure is open flat, pages crisp and unfolded. Beside it: a silver pen and a closed laptop partially in frame at the right edge. Shot from directly overhead, centred on the spread. Even natural light from above. No colour grade. The brochure pages should look designed and high-quality, not like a draft.
+
+Path: /assets/images/insights/brochure/inside-spread.jpg
+Dimensions: 800 × 400 px minimum, 2:1 landscape
+Placement: Inline image inside the brochure download section
+
+---
+
+## Page: /insights/testimonials/
+
+## [insights/testimonials/hero-bg.jpg]
+Page Name: /insights/testimonials/
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A professional handshake in a bright Lagos boardroom. A Nigerian client (man, early 50s, in a dark navy suit) shakes hands with a GreaterHeight Technologies representative (man, late 40s, in a smart grey blazer). Both are smiling, expression genuine and warm. Behind them: a large window with Lagos skyline visible in the distance. On the conference table in the foreground (out of focus): a signed contract document and a branded GreaterHeight folder. Shot from eye level, side-on, capturing both men and the Lagos view through the window. Natural daylight from the window behind them. No colour grade. Colour accents: a teal (#005A3C) GreaterHeight folder on the table; a crimson (#8C0D0C) branded pen clipped to the contract.
+
+Path: /assets/images/insights/testimonials/hero-bg.jpg
+Dimensions: 1920 × 800 px minimum, 12:5 landscape
+Placement: Testimonials page hero background
+
+## [insights/testimonials/client-featured.jpg]
+Page Name: /insights/testimonials/
+Prompt: Editorial portrait photograph, 85mm lens, full-frame DSLR, f/2.0. A Nigerian technology executive (man, mid-40s, in a well-fitted dark suit with an open-collar white shirt) photographed in a modern Lagos office. He is seated slightly turned to camera, with a confident, thoughtful expression. Behind him, out of focus: a floor-to-ceiling bookshelf and a large monitor showing a software dashboard. Natural light from a window to his left. Shot from slightly below eye level, capturing head and shoulders with space on either side. No retouching beyond minor exposure correction. No colour grade. Colour accents: a small teal (#005A3C) lapel pin; a forest-green (#0D3D28) plant on the bookshelf behind him.
+
+Path: /assets/images/insights/testimonials/client-featured.jpg
+Dimensions: 400 × 400 px minimum, 1:1 square
+Placement: Featured testimonial client avatar
+
+## [insights/testimonials/client-team.jpg]
+Page Name: /insights/testimonials/
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A joint team photograph: three GreaterHeight Technologies engineers (two men and one woman, all Nigerian, late 20s to early 40s, smart casual) stand alongside four members of a client team (mixed gender, also Nigerian, in business attire) in a modern Lagos office lobby. All eight are smiling and relaxed, clearly at ease with one another. On the wall behind them: the client company's logo (shown as a placeholder rectangular panel) and a framed quote. Shot from a slight low angle, pulling wide enough to include all eight and the wall behind them. Even overhead fluorescent plus natural light from an atrium. No colour grade. No styled poses; they should look natural, mid-conversation. Colour accents: teal (#005A3C) GreaterHeight branded lanyards; a crimson (#8C0D0C) welcome sign at reception.
+
+Path: /assets/images/insights/testimonials/client-team.jpg
+Dimensions: 1200 × 675 px minimum, 16:9 landscape
+Placement: Featured testimonial section paired image
+
+## [insights/testimonials/team-handshake.jpg]
+Page Name: /insights/testimonials/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. Project completion moment in a Lagos office meeting room. A Nigerian project manager (woman, mid-30s, in a smart blazer) is shaking hands with a client (man, late 40s, in a corporate suit) over a conference table that has a laptop showing a "Go Live" notification on screen, a printed project summary document, and a GreaterHeight-branded notebook. Two other team members are visible in the background, applauding. The room is well-lit with natural daylight from a side window. Shot from slightly to the side, capturing the handshake, the laptop screen, and the background colleagues. Expression: relief, pride, genuine satisfaction. No colour grade. Colour accents: forest-green (#0D3D28) branded notebook; teal (#005A3C) accent wall panel behind the background colleagues.
+
+Path: /assets/images/insights/testimonials/team-handshake.jpg
+Dimensions: 1200 × 480 px minimum, 5:2 landscape
+Placement: Inline image above the testimonials filter row
+
