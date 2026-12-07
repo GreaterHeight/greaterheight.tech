@@ -173,7 +173,30 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 .rel-icon{font-size:1.6rem;margin-bottom:var(--sp-3);}
 .rel-title{font-size:var(--ts-md);font-weight:700;color:var(--txt);margin-bottom:var(--sp-3);line-height:1.4;}
 .rel-link{font-size:var(--ts-sm);font-weight:700;color:var(--cr);}
-  
+.stat-row{display:flex;flex-wrap:wrap;gap:var(--sp-4);margin:var(--sp-6) 0;}
+.stat-tile{flex:1;min-width:140px;background:var(--teal-pale);border:1px solid var(--teal-lite);border-radius:var(--r);padding:var(--sp-5);text-align:center;}
+.stat-tile-value{display:block;font-size:var(--ts-2xl);font-weight:700;color:var(--forest);line-height:1.2;margin-bottom:var(--sp-2);}
+.stat-tile-label{display:block;font-size:var(--ts-sm);color:var(--txt-2);line-height:1.4;}
+.table-wrap{overflow-x:auto;margin:var(--sp-6) 0;border-radius:var(--r);border:1px solid var(--border);}
+.table-wrap table{width:100%;border-collapse:collapse;}
+.table-wrap th{background:var(--forest);color:var(--white);text-align:left;padding:var(--sp-3) var(--sp-4);font-size:var(--ts-sm);font-weight:700;}
+.table-wrap td{padding:var(--sp-3) var(--sp-4);font-size:var(--ts-sm);color:var(--txt-2);border-bottom:1px solid var(--border);}
+.table-wrap tr:nth-child(even) td{background:var(--bg-alt);}
+.box{border-radius:var(--r);padding:var(--sp-5) var(--sp-6);margin:var(--sp-6) 0;}
+.box-label{display:block;font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-bottom:var(--sp-3);}
+.box.note{background:var(--teal-pale);border-left:4px solid var(--teal-glow);}
+.box.note .box-label{color:var(--teal);}
+.box.ok{background:#F0FBF4;border-left:4px solid #27AE60;}
+.box.ok .box-label{color:#1E8449;}
+.box.warn{background:#FEF9E7;border-left:4px solid var(--amber);}
+.box.warn .box-label{color:var(--amber);}
+.box p{margin-bottom:0;color:var(--txt);}
+.steps-list{margin:var(--sp-6) 0;display:flex;flex-direction:column;gap:var(--sp-4);}
+.step-item{display:flex;gap:var(--sp-4);align-items:flex-start;}
+.step-num{flex-shrink:0;width:36px;height:36px;background:var(--forest);color:var(--white);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:var(--ts-sm);}
+.step-body h3{font-size:var(--ts-md);font-weight:700;color:var(--txt);margin-bottom:var(--sp-2);}
+.step-body p{font-size:var(--ts-md);color:var(--txt-2);line-height:1.8;margin-bottom:0;}
+
 /* Search overlay */
 #search-overlay{position:fixed;inset:0;z-index:8000;background:rgba(10,20,40,.88);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:flex;align-items:flex-start;justify-content:center;padding-top:8vh;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s;}
 #search-overlay.open{opacity:1;visibility:visible;}
@@ -311,6 +334,361 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 
 <h2>How to Choose the Right Package for Your Budget</h2>
 <p>If you are placing for the first time, start with the Essential bundle ,  writing is included, the outlet mix is solid, and the analytics give you a baseline for future placements. If you are working with a specific budget, use our <a href="/what-we-do/digital-pr-communication/media-placement/">per-outlet selection tool</a> to build a custom placement that fits what you have to spend.</p>
+
+<h2>Understanding What You Are Paying For</h2>
+<p>Many brands price-shop press release distribution without understanding what actually varies between providers. The difference between a ₦50,000 package and a ₦200,000 package is not simply margin. It reflects fundamentally different levels of service, outlet quality, and outcome accountability.</p>
+
+<div class="stat-row">
+  <div class="stat-tile">
+    <span class="stat-tile-value">₦20,000</span>
+    <span class="stat-tile-label">Starting price per micro-blog placement</span>
+  </div>
+  <div class="stat-tile">
+    <span class="stat-tile-value">100+</span>
+    <span class="stat-tile-label">Verified outlets in the GreaterHeight network</span>
+  </div>
+  <div class="stat-tile">
+    <span class="stat-tile-value">24–48h</span>
+    <span class="stat-tile-label">Standard publication turnaround</span>
+  </div>
+  <div class="stat-tile">
+    <span class="stat-tile-value">100%</span>
+    <span class="stat-tile-label">Placements tracked with live links</span>
+  </div>
+</div>
+
+<p>When a provider charges very little, something is usually missing from the service chain. The most common omissions are: writing and editorial review, confirmed submission through real editorial relationships (rather than a bulk email blast), post-publication indexing verification, and a completion report with live links. Each of those omissions has a cost to you, even if the invoice price looks low.</p>
+
+<div class="box note">
+  <span class="box-label">Important</span>
+  <p>A placement that is not indexed by Google delivers almost no SEO benefit. Always confirm whether indexing verification is included before you pay for any distribution package.</p>
+</div>
+
+<h2>Press Release Distribution: Nigerian Outlet Pricing Tiers</h2>
+<p>The Nigerian media landscape has distinct pricing tiers based on audience size, editorial credibility, and the competitive demand for placement. Understanding these tiers helps you allocate your budget intelligently rather than simply choosing by price.</p>
+
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th>Tier</th>
+        <th>Example Outlets</th>
+        <th>Audience Profile</th>
+        <th>Relative Price</th>
+        <th>Best For</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Tier 1: National Newspapers</strong></td>
+        <td>Vanguard, Punch, Guardian, The Nation, THISDAY</td>
+        <td>Broad national, all demographics</td>
+        <td>Premium</td>
+        <td>High-reach announcements, public affairs, investor relations</td>
+      </tr>
+      <tr>
+        <td><strong>Tier 2: Business and Finance</strong></td>
+        <td>BusinessDay, Nairametrics, Business Insider Africa</td>
+        <td>Business owners, executives, finance professionals</td>
+        <td>Mid-to-premium</td>
+        <td>Financial results, B2B launches, partnerships, funding</td>
+      </tr>
+      <tr>
+        <td><strong>Tier 3: Digital and Tech</strong></td>
+        <td>TechCabal, TechPoint Africa, Disrupt Africa</td>
+        <td>Digital-native, tech-savvy, startup ecosystem</td>
+        <td>Mid-range</td>
+        <td>Product launches, startup funding, tech partnerships</td>
+      </tr>
+      <tr>
+        <td><strong>Tier 4: Lifestyle and Consumer</strong></td>
+        <td>BellaNaija, Pulse Nigeria, YNaija</td>
+        <td>Urban consumers, social media–active</td>
+        <td>Variable</td>
+        <td>Consumer product launches, brand awareness, events</td>
+      </tr>
+      <tr>
+        <td><strong>Micro-Blog Network</strong></td>
+        <td>Independent niche blogs across categories</td>
+        <td>Niche audiences, search-driven traffic</td>
+        <td>Starting ₦20,000 per site</td>
+        <td>SEO backlinks, volume coverage, keyword targeting</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<p>Most effective distribution strategies combine tiers rather than focusing on a single one. A product launch might use two Tier 2 outlets for business credibility, one Tier 4 outlet for consumer reach, and a cluster of micro-blog placements for SEO value. That layered approach is exactly what the GreaterHeight bundle packages are designed to deliver.</p>
+
+<h2>What "Wire Distribution" Actually Means</h2>
+<p>Some providers advertise "wire distribution," implying that your press release will be syndicated automatically to dozens or hundreds of outlets. This is a term worth examining carefully before you pay for it.</p>
+
+<p>Wire distribution, as it originated in markets like the United States, involves services such as PR Newswire or Business Wire, which push press releases to newsrooms that have subscribed to receive them. In the Nigerian context, there is no equivalent infrastructure. What some providers call "wire distribution" is actually one of the following:</p>
+
+<ul>
+  <li><strong>A bulk email blast:</strong> Your release is emailed to a list of journalists or editors. Whether it is opened, read, or published is uncertain and largely untracked.</li>
+  <li><strong>A content syndication feed:</strong> Your release is published on a central site and potentially picked up by partner blogs. The partner blogs may not be verified, and the audience quality is variable.</li>
+  <li><strong>Direct relationship placement:</strong> This is what reputable distribution services actually do. Each outlet is contacted through an established relationship, and publication is confirmed individually.</li>
+</ul>
+
+<div class="box warn">
+  <span class="box-label">Watch Out For</span>
+  <p>Providers that promise to distribute your press release to "50 or more outlets" for ₦30,000 or less are almost certainly using bulk email blasts rather than confirmed placements. Ask for a list of specific outlets and proof of past publication before paying.</p>
+</div>
+
+<h2>Direct Pitch vs. Wire Distribution: Which Gives Better Value?</h2>
+<p>For the Nigerian market specifically, direct pitch distribution consistently outperforms wire-style bulk distribution on the metrics that matter most to brands. Here is a comparison of the two approaches across key dimensions:</p>
+
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th>Dimension</th>
+        <th>Direct Pitch Distribution</th>
+        <th>Wire/Bulk Distribution</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Outlet quality</strong></td>
+        <td>Pre-selected, verified outlets with known audience metrics</td>
+        <td>Variable; may include low-authority or inactive sites</td>
+      </tr>
+      <tr>
+        <td><strong>Publication confirmation</strong></td>
+        <td>Each placement confirmed individually</td>
+        <td>Often unconfirmed; relies on monitoring tools</td>
+      </tr>
+      <tr>
+        <td><strong>Editorial relationship</strong></td>
+        <td>Submission through established contacts; better placement</td>
+        <td>Cold submission; lower open and publish rates</td>
+      </tr>
+      <tr>
+        <td><strong>Indexing verification</strong></td>
+        <td>Checked per placement; documented in report</td>
+        <td>Rarely verified; indexing not guaranteed</td>
+      </tr>
+      <tr>
+        <td><strong>Backlink quality</strong></td>
+        <td>Dofollow links from real editorial pages</td>
+        <td>Mixed; may include nofollow or low-DA sites</td>
+      </tr>
+      <tr>
+        <td><strong>Cost transparency</strong></td>
+        <td>Price per outlet is known in advance</td>
+        <td>Flat-fee "bundle" with unknown outlet breakdown</td>
+      </tr>
+      <tr>
+        <td><strong>Reporting</strong></td>
+        <td>Live links, reach estimates, indexing status</td>
+        <td>Often a simple list of "distributed to" with no verification</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<p>The implication is straightforward: for Nigerian media, direct placement through verified relationships delivers measurably better outcomes than bulk distribution, even when the per-outlet cost is higher. The right comparison is not price per placement; it is verified result per naira spent.</p>
+
+<h2>The True Cost of Getting Published: A Full Cost Breakdown</h2>
+<p>The invoice price of a press release package is only part of the cost. A more complete picture includes the time cost and opportunity cost of the activities that surround distribution.</p>
+
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th>Cost Component</th>
+        <th>DIY Approach</th>
+        <th>GreaterHeight Managed Service</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Press release writing</strong></td>
+        <td>Internal staff time (2–4 hours minimum for a competent draft)</td>
+        <td>Included in Essential, Authority, and Executive bundles</td>
+      </tr>
+      <tr>
+        <td><strong>Outlet research</strong></td>
+        <td>Hours of research; often incomplete or outdated</td>
+        <td>Pre-verified network of 100+ outlets with current contacts</td>
+      </tr>
+      <tr>
+        <td><strong>Editorial relationship building</strong></td>
+        <td>Months of outreach before reliable publication</td>
+        <td>Existing relationships; immediate access</td>
+      </tr>
+      <tr>
+        <td><strong>Submission and follow-up</strong></td>
+        <td>Individual emails to each outlet; chasing for confirmation</td>
+        <td>Handled; publication confirmed before billing</td>
+      </tr>
+      <tr>
+        <td><strong>Indexing verification</strong></td>
+        <td>Manual Google checks for each URL</td>
+        <td>Automated tracking; documented in completion report</td>
+      </tr>
+      <tr>
+        <td><strong>Completion reporting</strong></td>
+        <td>Self-compiled; time-consuming</td>
+        <td>Delivered with live links and reach estimates</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<p>When you account for the full cost, managed distribution services typically represent better value for most Nigerian organisations than a DIY approach, particularly when the opportunity cost of senior staff time is factored in.</p>
+
+<h2>How to Get Better Value From Your Distribution Budget</h2>
+<p>Regardless of which package or pricing model you choose, these practices will help you extract more value from every naira you spend on press release distribution.</p>
+
+<div class="steps-list">
+  <div class="step-item">
+    <div class="step-num">1</div>
+    <div class="step-body">
+      <h3>Supply a ready-to-publish draft</h3>
+      <p>Even if writing is included in your package, providing a detailed brief or a first draft gives your editor better material to work with. The closer your input is to publication-ready, the better the final placement quality. Well-structured source material also reduces revision cycles.</p>
+    </div>
+  </div>
+  <div class="step-item">
+    <div class="step-num">2</div>
+    <div class="step-body">
+      <h3>Choose outlets by audience, not by name recognition</h3>
+      <p>Vanguard and Punch are prestigious, but if your target audience is fintech investors, BusinessDay or Nairametrics will deliver better-qualified readers. Prioritise audience fit over headline prestige, particularly when working with a constrained budget.</p>
+    </div>
+  </div>
+  <div class="step-item">
+    <div class="step-num">3</div>
+    <div class="step-body">
+      <h3>Include a micro-blog cluster for SEO value</h3>
+      <p>Even a small cluster of four to six micro-blog placements at ₦20,000 each adds meaningful backlink value to a placement strategy. These sites index quickly, pass link equity, and can sustain search visibility for months after publication. Do not neglect this layer in favour of prestige placements alone.</p>
+    </div>
+  </div>
+  <div class="step-item">
+    <div class="step-num">4</div>
+    <div class="step-body">
+      <h3>Ask for a completion report with live links</h3>
+      <p>Any reputable distribution service should provide a completion report showing every published URL, the indexing status, and estimated reach. If a provider cannot supply this, the placement quality cannot be verified and the investment cannot be justified against future campaigns.</p>
+    </div>
+  </div>
+  <div class="step-item">
+    <div class="step-num">5</div>
+    <div class="step-body">
+      <h3>Repurpose published links for social proof</h3>
+      <p>Once your press release is published across a set of outlets, the coverage itself becomes an asset. Share the links on LinkedIn, embed them in pitch decks, and reference them on your website's "As Seen In" section. The distribution fee has already been paid; the ongoing value of that coverage is free to amplify.</p>
+    </div>
+  </div>
+  <div class="step-item">
+    <div class="step-num">6</div>
+    <div class="step-body">
+      <h3>Build a placement calendar rather than reacting to events</h3>
+      <p>Brands that place press releases on a consistent schedule, whether quarterly, monthly, or around key milestones, build cumulative search authority and editorial familiarity. Reactive-only placements produce spikes; consistent placements produce a growing baseline of organic visibility. The per-placement cost is the same; the compound value of consistent placement is significantly higher.</p>
+    </div>
+  </div>
+</div>
+
+<div class="box ok">
+  <span class="box-label">Budget Guidance</span>
+  <p>For a first placement, the Essential bundle at ₦200,000 provides the best balance of reach, quality assurance, and value. It includes writing, three national outlets, ten micro-blog placements, and a full analytics report. This gives you a verifiable baseline for evaluating future distribution spend.</p>
+</div>
+
+<h2>Press Release Pricing Mistakes That Cost Nigerian Brands Money</h2>
+<p>Understanding what press release distribution should cost is only half the picture. Understanding the specific decisions that cause brands to overspend or underspend, and get poor results either way, is equally important. These are the most common and costly pricing mistakes in the Nigerian market.</p>
+
+<p><strong>Choosing by price alone.</strong> Selecting the cheapest available option without understanding what is included is the most common mistake. A ₦30,000 "distribution package" that sends your release to 20 unverified blogs you have never heard of is not press release distribution; it is content dumping. The placements will not index reliably, the audience quality will be low, and there will be no editorial credibility attached. The cost is low because the value delivered is minimal.</p>
+
+<p><strong>Ordering without a strategy.</strong> Many brands place a single press release when their budget allows and then wait to see what happens. A single placement rarely builds lasting media authority. The brands that consistently appear in Nigerian business and national media do so because they place on a schedule, not because they respond to crises. Building a quarterly or monthly placement calendar is significantly more cost-effective per naira of cumulative value than episodic placements.</p>
+
+<p><strong>Ignoring the micro-blog tier.</strong> Many brands skip the micro-blog network because the outlet names are unfamiliar. This is a strategic error. Micro-blog placements at ₦20,000 per site provide dofollow backlinks that accumulate domain authority for your website over time. A cluster of ten micro-blog placements costs ₦200,000 and can produce measurable SEO movement over a three to six month period. This is a different kind of return on investment from national newspaper placement, but it is real and compounding.</p>
+
+<p><strong>Not verifying indexing after publication.</strong> A press release that is published but not indexed by Google delivers almost no SEO benefit. Indexing is not automatic; some outlets are slow to submit new content to search engines, and some have technical issues that prevent reliable indexing. Any distribution service worth using should verify indexing for each placement and document it in the completion report. If this is not offered, the full value of the placement cannot be confirmed.</p>
+
+<p><strong>Conflating distribution with writing.</strong> Some brands pay for distribution and assume writing is included. Others pay for writing and assume distribution is included. These are separate services with separate costs. The GreaterHeight Essential, Authority, and Executive bundles include both. The Basic bundle and per-outlet pricing assume client-supplied content. Knowing which service you are buying before you pay avoids unpleasant surprises when the invoice arrives.</p>
+
+<div class="box warn">
+  <span class="box-label">Red Flags</span>
+  <p>Be cautious of any distribution provider that cannot give you: (a) a specific list of outlets where your release will appear; (b) a confirmed publication guarantee rather than a "distribution guarantee"; (c) a completion report with live links. These are baseline expectations, not premium features.</p>
+</div>
+
+<h2>Measuring Return on Investment from Press Release Distribution in Nigeria</h2>
+<p>Press release distribution in Nigeria produces multiple types of return, and measuring only one of them gives an incomplete picture of value. Here is how to assess ROI across the dimensions that matter most to Nigerian organisations.</p>
+
+<p><strong>Direct referral traffic.</strong> Published articles on major Nigerian outlets drive direct referral traffic to your website. Install Google Analytics or a similar tool and create a custom segment for traffic from media outlet domains. For placements on Vanguard, Punch, or BusinessDay, referral traffic spikes are typically visible within 24 to 48 hours of publication. Measure the volume of this traffic and the conversion rate of referred visitors to leads or sales.</p>
+
+<p><strong>Search engine ranking improvement.</strong> Dofollow backlinks from high-authority Nigerian media outlets are among the most valuable SEO signals a website can receive. Track your domain authority (via Ahrefs, Moz, or Semrush) and your keyword rankings for target terms before and after a placement campaign. The SEO benefit of a well-placed cluster of media articles compounds over three to twelve months, so the measurement window should extend well past the publication date.</p>
+
+<p><strong>Brand search volume.</strong> As media coverage increases, so does the volume of people searching for your brand name directly. Monitor branded search impressions in Google Search Console. Rising branded search volume after a media campaign is a reliable indicator that the coverage is driving awareness among people who then independently seek out your brand.</p>
+
+<p><strong>Credibility conversion in sales processes.</strong> This is harder to measure but commercially significant. Many Nigerian brands report that sales cycles shorten and conversion rates improve after a media campaign because prospects arrive having seen the brand mentioned in outlets they trust. Survey your sales team after a distribution campaign to understand whether media coverage is influencing prospect behaviour.</p>
+
+<p><strong>Media coverage as leverage for other opportunities.</strong> Published articles on credible outlets open doors that cold outreach cannot. Investors, speakers' bureau bookers, conference organisers, and potential partners all use media coverage as a credibility filter. A portfolio of placements across BusinessDay, Nairametrics, and two or three national newspapers is a material asset for any organisation seeking to position itself as a credible sector voice.</p>
+
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th>ROI Metric</th>
+        <th>Measurement Tool</th>
+        <th>Measurement Window</th>
+        <th>What Good Looks Like</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Referral traffic</strong></td>
+        <td>Google Analytics</td>
+        <td>7 days post-publication</td>
+        <td>Measurable spike in sessions from outlet domain</td>
+      </tr>
+      <tr>
+        <td><strong>Backlink authority</strong></td>
+        <td>Ahrefs, Moz, Semrush</td>
+        <td>3–6 months post-campaign</td>
+        <td>Domain Authority increase; new referring domains</td>
+      </tr>
+      <tr>
+        <td><strong>Keyword rankings</strong></td>
+        <td>Google Search Console</td>
+        <td>3–12 months</td>
+        <td>Target keywords moving up; branded terms appearing</td>
+      </tr>
+      <tr>
+        <td><strong>Branded search volume</strong></td>
+        <td>Google Search Console</td>
+        <td>30 days post-placement</td>
+        <td>Branded impressions increasing month-over-month</td>
+      </tr>
+      <tr>
+        <td><strong>Sales cycle length</strong></td>
+        <td>CRM data</td>
+        <td>Quarterly</td>
+        <td>Average days-to-close decreasing post-campaign</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<p>Tracking these metrics across placements allows you to build a credible cost-per-outcome figure for press release distribution in your specific context. Most Nigerian brands that measure carefully find that the cost per qualified lead attributed to media coverage is significantly lower than the cost per lead from paid digital advertising, particularly over a 12-month horizon.</p>
+
+<h2>Frequently Asked Questions About Press Release Distribution Pricing in Nigeria</h2>
+
+<p><strong>What is the minimum I should expect to pay for a credible press release placement in Nigeria?</strong><br>
+For a single verified placement on a credible outlet with editorial review, confirmed indexing, and a completion report, you should expect to pay at least ₦80,000 to ₦120,000. Any quote significantly below this for a named Tier 2 or Tier 3 outlet should prompt you to ask what is being omitted from the service.</p>
+
+<p><strong>Can I negotiate press release distribution pricing with Nigerian outlets?</strong><br>
+Directly with outlets, negotiation is rarely successful for one-off placements because the outlet's commercial team will typically hold to a rate card. Through a distribution service like GreaterHeight, you benefit from negotiated rate structures that come from volume relationships. This is one of the practical advantages of using a managed service rather than approaching outlets directly.</p>
+
+<p><strong>Is it worth paying for placement on a micro-blog if I am not familiar with the site?</strong><br>
+Yes, with an important qualification. The value of a micro-blog placement is primarily in the dofollow backlink it provides, not in the direct audience it delivers. If the blog has a real domain authority (check using a free tool like Moz's Domain Authority Checker), is indexed by Google, and publishes regularly, the backlink from your placement will contribute to your website's SEO whether the blog's own audience is large or small. GreaterHeight's micro-blog network consists only of verified, indexed sites.</p>
+
+<p><strong>How long do published press releases stay online?</strong><br>
+Major Nigerian outlets like Vanguard, BusinessDay, and Punch maintain their online archives indefinitely. Articles published on these outlets in 2018 are still indexed and accessible today. This permanent availability is a significant part of the value: a press release placed today continues to generate organic search traffic, backlink authority, and credibility for your brand for years after publication.</p>
+
+<p><strong>What happens if my press release is not published after I pay for distribution?</strong><br>
+Reputable distribution services, including GreaterHeight, guarantee publication on the specific outlets in the package or offer a replacement placement on an equivalent outlet. Any service that takes payment without offering a confirmed placement guarantee should be approached with caution. Ask about the guarantee terms before you pay.</p>
+
+<p><strong>Should I pay for writing or supply my own press release?</strong><br>
+If you have in-house marketing or PR staff who understand the inverted pyramid structure, Nigerian English conventions, and what makes a story appealing to Nigerian editors, writing the release in-house and paying only for distribution is cost-effective. If writing is not a core competency, the ₦30,000 to ₦50,000 cost of professional press release writing is worth paying: a poorly structured release reduces placement rates across all outlets in the distribution, making the total investment less efficient.</p>
   </div>
 
   <section style="background:var(--bg-alt);padding:var(--sp-10) 0;">

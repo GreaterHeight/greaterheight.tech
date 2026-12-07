@@ -173,7 +173,30 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 .rel-icon{font-size:1.6rem;margin-bottom:var(--sp-3);}
 .rel-title{font-size:var(--ts-md);font-weight:700;color:var(--txt);margin-bottom:var(--sp-3);line-height:1.4;}
 .rel-link{font-size:var(--ts-sm);font-weight:700;color:var(--cr);}
-  
+.stat-row{display:flex;flex-wrap:wrap;gap:var(--sp-4);margin:var(--sp-6) 0;}
+.stat-tile{flex:1;min-width:140px;background:var(--teal-pale);border:1px solid var(--teal-lite);border-radius:var(--r);padding:var(--sp-5);text-align:center;}
+.stat-tile-value{display:block;font-size:var(--ts-2xl);font-weight:700;color:var(--forest);line-height:1.2;margin-bottom:var(--sp-2);}
+.stat-tile-label{display:block;font-size:var(--ts-sm);color:var(--txt-2);line-height:1.4;}
+.table-wrap{overflow-x:auto;margin:var(--sp-6) 0;border-radius:var(--r);border:1px solid var(--border);}
+.table-wrap table{width:100%;border-collapse:collapse;}
+.table-wrap th{background:var(--forest);color:var(--white);text-align:left;padding:var(--sp-3) var(--sp-4);font-size:var(--ts-sm);font-weight:700;}
+.table-wrap td{padding:var(--sp-3) var(--sp-4);font-size:var(--ts-sm);color:var(--txt-2);border-bottom:1px solid var(--border);}
+.table-wrap tr:nth-child(even) td{background:var(--bg-alt);}
+.box{border-radius:var(--r);padding:var(--sp-5) var(--sp-6);margin:var(--sp-6) 0;}
+.box-label{display:block;font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-bottom:var(--sp-3);}
+.box.note{background:var(--teal-pale);border-left:4px solid var(--teal-glow);}
+.box.note .box-label{color:var(--teal);}
+.box.ok{background:#F0FBF4;border-left:4px solid #27AE60;}
+.box.ok .box-label{color:#1E8449;}
+.box.warn{background:#FEF9E7;border-left:4px solid var(--amber);}
+.box.warn .box-label{color:var(--amber);}
+.box p{margin-bottom:0;color:var(--txt);}
+.steps-list{margin:var(--sp-6) 0;display:flex;flex-direction:column;gap:var(--sp-4);}
+.step-item{display:flex;gap:var(--sp-4);align-items:flex-start;}
+.step-num{flex-shrink:0;width:36px;height:36px;background:var(--forest);color:var(--white);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:var(--ts-sm);}
+.step-body h3{font-size:var(--ts-md);font-weight:700;color:var(--txt);margin-bottom:var(--sp-2);}
+.step-body p{font-size:var(--ts-md);color:var(--txt-2);line-height:1.8;margin-bottom:0;}
+
 /* Search overlay */
 #search-overlay{position:fixed;inset:0;z-index:8000;background:rgba(10,20,40,.88);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:flex;align-items:flex-start;justify-content:center;padding-top:8vh;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s;}
 #search-overlay.open{opacity:1;visibility:visible;}
@@ -319,6 +342,300 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 
 <h2>Start with a Single Placement</h2>
 <p>If you have never placed a story in Nigerian media before, the best approach is to start with one outlet and one story. See how it performs. Build from there. Our <a href="/what-we-do/digital-pr-communication/media-placement/">Media Placement</a> page shows the full list of outlets we work with and the per-placement pricing. You can select a single outlet and proceed directly to order.</p>
+
+<h2>Understanding the Nigerian News Ecosystem</h2>
+<p>Nigeria has one of Africa's most active media landscapes, with a mix of legacy print institutions, digital-native news platforms, business publications, and a growing network of niche blogs. For any brand seeking coverage, understanding how this ecosystem is structured is the essential starting point.</p>
+
+<div class="stat-row">
+  <div class="stat-tile">
+    <span class="stat-tile-value">200M+</span>
+    <span class="stat-tile-label">Nigeria's population, Africa's largest</span>
+  </div>
+  <div class="stat-tile">
+    <span class="stat-tile-value">Top 5</span>
+    <span class="stat-tile-label">Nigeria ranks among Africa's largest internet markets</span>
+  </div>
+  <div class="stat-tile">
+    <span class="stat-tile-value">100+</span>
+    <span class="stat-tile-label">Verified outlets in the GreaterHeight placement network</span>
+  </div>
+  <div class="stat-tile">
+    <span class="stat-tile-value">24–48h</span>
+    <span class="stat-tile-label">Typical turnaround from submission to publication</span>
+  </div>
+</div>
+
+<p>The key segments of the Nigerian media ecosystem are:</p>
+
+<ul>
+  <li><strong>National daily newspapers:</strong> Vanguard, Punch, Guardian, The Nation, THISDAY, and Daily Trust. These carry the highest editorial authority and reach the broadest demographics. They maintain traditional editorial structures with section editors, beat reporters, and formal submission processes.</li>
+  <li><strong>Business and financial outlets:</strong> BusinessDay, Nairametrics, and Business Insider Africa serve professional and investor audiences. Editorial standards are high and stories must demonstrate clear business relevance or economic significance to be accepted.</li>
+  <li><strong>Digital-native and tech outlets:</strong> TechCabal, TechPoint Africa, and Disrupt Africa have significant influence within Nigeria's startup and tech ecosystem. They publish fast and are highly active on social media, which amplifies editorial reach considerably.</li>
+  <li><strong>Lifestyle and consumer platforms:</strong> BellaNaija, Pulse Nigeria, and YNaija have large, engaged social followings and cover consumer brands, entertainment, and culture. Coverage here drives significant social amplification.</li>
+  <li><strong>Independent niche blogs:</strong> Hundreds of independent blogs cover specific niches including finance, real estate, healthcare, agriculture, and education. These are valuable for SEO-driven coverage and often index faster than national outlets.</li>
+</ul>
+
+<div class="box note">
+  <span class="box-label">Editorial Reality</span>
+  <p>Nigerian journalists receive a high volume of unsolicited press releases daily. Without a clear news angle, a credible sender, and a well-structured submission, most releases go unpublished regardless of how significant the story seems to the sender.</p>
+</div>
+
+<h2>What Nigerian Editors Are Looking For</h2>
+<p>Understanding the editorial mindset of Nigerian journalists and editors is the most direct route to improving your placement rate. Editors are not obstacles to coverage; they are gatekeepers whose decisions are based on predictable criteria.</p>
+
+<p>The core questions every Nigerian editor asks before publishing a press release are:</p>
+
+<ul>
+  <li><strong>Is this news?</strong> An announcement must mark something genuinely new: a product launch, a funding round, a partnership, a leadership change, an event, or a significant development. Reaffirming an existing position or describing general company values without a specific hook is not news.</li>
+  <li><strong>Is this relevant to my audience?</strong> A story about a Lagos-based fintech will be relevant to BusinessDay readers but may not interest a lifestyle outlet's audience. Matching the story angle to the outlet's audience dramatically increases placement likelihood.</li>
+  <li><strong>Is this credible?</strong> Details matter. Named spokespeople, verifiable data, specific numbers, and institutional affiliations signal credibility. Vague claims and superlatives without substantiation signal inexperience or unreliability.</li>
+  <li><strong>Is this exclusive or widely distributed?</strong> Some editors prefer to know if the story has been pitched elsewhere. Exclusivity can increase the attractiveness of a story, but it limits your distribution. Understand the trade-off before you decide.</li>
+</ul>
+
+<div class="box warn">
+  <span class="box-label">Common Mistake</span>
+  <p>Pitching the same angle to every outlet regardless of their beat or audience is one of the fastest ways to build a reputation for irrelevance with Nigerian editors. Customise at least the angle and opening line of each pitch to the specific outlet and reporter you are targeting.</p>
+</div>
+
+<h2>Mapping Nigerian Journalists by Beat</h2>
+<p>Nigerian newsrooms are organised around beats, and placing your story with the right beat journalist significantly increases the chance of publication. The major beats and the types of stories they cover are as follows:</p>
+
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th>Beat</th>
+        <th>Story Types</th>
+        <th>Key Outlets</th>
+        <th>Pitch Angle</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Business and Economy</strong></td>
+        <td>Company news, market trends, economic data, sector analysis</td>
+        <td>BusinessDay, Vanguard Business, Punch Business</td>
+        <td>Economic impact, market share, growth metrics</td>
+      </tr>
+      <tr>
+        <td><strong>Technology</strong></td>
+        <td>Product launches, startup funding, tech partnerships, digital innovation</td>
+        <td>TechCabal, TechPoint Africa, Nairametrics Tech</td>
+        <td>Problem being solved, scale, ecosystem impact</td>
+      </tr>
+      <tr>
+        <td><strong>Finance and Investment</strong></td>
+        <td>Funding rounds, IPOs, financial results, investment deals</td>
+        <td>Nairametrics, BusinessDay, Business Insider Africa</td>
+        <td>Investor details, valuation, use of funds</td>
+      </tr>
+      <tr>
+        <td><strong>Lifestyle and Entertainment</strong></td>
+        <td>Consumer brands, events, celebrity partnerships, lifestyle products</td>
+        <td>BellaNaija, Pulse Nigeria, YNaija</td>
+        <td>Human interest, social relevance, visual assets</td>
+      </tr>
+      <tr>
+        <td><strong>Energy and Infrastructure</strong></td>
+        <td>Power sector, oil and gas, construction, real estate</td>
+        <td>Vanguard Energy, Guardian Environment, Businessday</td>
+        <td>Output numbers, job creation, national significance</td>
+      </tr>
+      <tr>
+        <td><strong>Health</strong></td>
+        <td>Healthcare services, pharmaceutical launches, public health</td>
+        <td>Guardian Health, Vanguard Health, The Nation</td>
+        <td>Patient outcomes, accessibility, regulatory approval</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<p>Identifying the specific reporter who covers your beat at a target outlet and addressing your submission to that person directly will typically yield better results than submitting to a general editorial inbox.</p>
+
+<h2>The Structure of a Winning Media Pitch</h2>
+<p>A press release submitted to a Nigerian outlet is not the same as a media pitch. The press release is the content; the pitch is the brief communication that accompanies it and persuades the editor to open and read it. Getting the pitch structure right is a distinct skill from getting the press release structure right.</p>
+
+<div class="steps-list">
+  <div class="step-item">
+    <div class="step-num">1</div>
+    <div class="step-body">
+      <h3>Write a subject line that states the news</h3>
+      <p>Avoid clever or vague subject lines. State the news directly: "Lagos Fintech Raises $4M Series A to Expand to Francophone Africa" is more effective than "Exciting News from [Company Name]." Editors scan inboxes quickly; a clear news statement gets opened, a clever subject line gets ignored.</p>
+    </div>
+  </div>
+  <div class="step-item">
+    <div class="step-num">2</div>
+    <div class="step-body">
+      <h3>Open with the most newsworthy sentence</h3>
+      <p>Your email body should open with one sentence that answers: who, what, where, when, and why it matters. This is your news hook. If the editor reads nothing else, this sentence should tell them whether the story is worth pursuing. Do not open with background about your company.</p>
+    </div>
+  </div>
+  <div class="step-item">
+    <div class="step-num">3</div>
+    <div class="step-body">
+      <h3>Provide three to four lines of context</h3>
+      <p>After the hook, give just enough context for the editor to understand the significance: the company involved, the specific development, any relevant data points, and the audience that would care. Keep this to a short paragraph. If the editor is interested, they will read the full press release you have attached.</p>
+    </div>
+  </div>
+  <div class="step-item">
+    <div class="step-num">4</div>
+    <div class="step-body">
+      <h3>State what assets are available</h3>
+      <p>List any additional assets you can provide: high-resolution images, a quote from the CEO, a data set, a case study, or access to a spokesperson for a brief interview. This signals that you are prepared to support the story, which increases the chance of a positive response.</p>
+    </div>
+  </div>
+  <div class="step-item">
+    <div class="step-num">5</div>
+    <div class="step-body">
+      <h3>Include a clear contact and response window</h3>
+      <p>End with your name, phone number, and the deadline by which the story is relevant. If the announcement is for a product launching on a specific date, say so. Editors who know a story has a time sensitivity are more likely to act promptly if they are interested.</p>
+    </div>
+  </div>
+</div>
+
+<h2>Following Up Without Being Annoying</h2>
+<p>The question of follow-up is one that many brands get wrong. Too little follow-up and you assume silence means rejection when it may simply mean the editor is busy. Too much follow-up and you become a nuisance, which damages your chances not just on this story but on future ones.</p>
+
+<p>The practical approach for the Nigerian media context:</p>
+
+<ul>
+  <li><strong>Wait 48 hours after the initial submission before following up.</strong> Nigerian newsrooms are busy and inboxes fill quickly. A same-day chase is premature and signals impatience.</li>
+  <li><strong>Send one follow-up email, not a phone call.</strong> Calling an editor's desk to ask if they received your press release is generally unwelcome. A brief, polite email referencing your original subject line and asking if they need any additional information is appropriate.</li>
+  <li><strong>Do not follow up more than twice.</strong> If you have submitted, followed up once, and followed up a second time with no response, the editor has made a silent decision. Move on to other outlets.</li>
+  <li><strong>Keep each follow-up substantive.</strong> Do not send an email that only asks "did you see my release?" Add something: a new data point, a quote you can offer, or a note that you are available for a brief interview. Give the editor a reason to respond.</li>
+</ul>
+
+<div class="box ok">
+  <span class="box-label">Best Practice</span>
+  <p>When working through a distribution service like GreaterHeight, the follow-up process is managed on your behalf through existing editorial relationships. This typically results in faster responses and higher publication rates than individual cold follow-up by the brand.</p>
+</div>
+
+<h2>Building Long-Term Media Relationships</h2>
+<p>Brands that earn consistent coverage in Nigerian media are not simply placing more press releases. They are building the kind of relationships with journalists and editors that make them a go-to source when a reporter needs a comment, a data point, or a case study for a story they are already writing.</p>
+
+<p>Long-term relationship building in Nigerian media involves several disciplines:</p>
+
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th>Relationship Activity</th>
+        <th>What It Involves</th>
+        <th>Benefit</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Consistent placement</strong></td>
+        <td>Placing credible, newsworthy stories regularly through the same outlets</td>
+        <td>Editors begin to recognise and trust your brand as a reliable source</td>
+      </tr>
+      <tr>
+        <td><strong>Responding to media requests</strong></td>
+        <td>When a journalist asks for a quote or comment, responding promptly and substantively</td>
+        <td>Establishes your spokesperson as a reliable, accessible expert source</td>
+      </tr>
+      <tr>
+        <td><strong>Providing data and research</strong></td>
+        <td>Sharing original data, surveys, or research that is useful to journalists covering your sector</td>
+        <td>Creates an ongoing reason for journalists to contact you for comment and attribution</td>
+      </tr>
+      <tr>
+        <td><strong>Respecting editorial boundaries</strong></td>
+        <td>Not pressuring editors to change coverage, not complaining about angles you dislike</td>
+        <td>Preserves the relationship for future positive coverage</td>
+      </tr>
+      <tr>
+        <td><strong>Briefing ahead of announcements</strong></td>
+        <td>Giving a trusted journalist advance notice of a major story under embargo</td>
+        <td>Earns deeper, more considered coverage and positions you as a preferred source</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<p>Relationship-based media access is an asset that compounds over time. The first placement is the hardest. By the tenth, you have an editorial record that makes the next submission easier to accept. This is why brands that commit to consistent placement strategies derive substantially more value per naira than those that place sporadically around crises or major events.</p>
+
+<div class="box note">
+  <span class="box-label">Long Game</span>
+  <p>If you do not yet have established relationships with Nigerian journalists, working with a distribution service that does is the fastest route to consistent coverage. The relationships GreaterHeight has built with over 100 verified outlets provide immediate access that would take months or years to replicate from scratch.</p>
+</div>
+
+<h2>Understanding Nigerian Media Cycles and Timing</h2>
+<p>Timing is not simply about avoiding bad news days or submitting on the right day of the week. It is about understanding how Nigerian newsrooms work, what their editorial rhythms are, and how to position your story so it arrives at the right moment in the right cycle.</p>
+
+<p><strong>The weekly cycle.</strong> Nigerian business and national newspapers plan their major features over the course of the week, with Mondays and Tuesdays typically focused on planning and editorial review, Wednesdays and Thursdays on production, and Fridays on finalising content for Saturday and Sunday editions. For daily news items, the best submission window is early in the morning, before 9am, so editors see your story before their daily news meeting. Stories submitted after midday compete with stories already in the queue for that day's edition.</p>
+
+<p><strong>The monthly cycle.</strong> Business publications often run themed issues or special supplements tied to sector calendars. Knowing when a business outlet is planning a fintech supplement, a healthcare feature, or an infrastructure edition can allow you to time a press release to align with that theme. This dramatically increases placement likelihood because your story fills an editorial need rather than competing against unrelated stories for general news space. Enquire with the outlet's advertising or editorial team about upcoming supplements or themed issues.</p>
+
+<p><strong>News avoidance windows.</strong> Nigerian public holidays, election periods, and major national events create windows in which newsrooms are understaffed, editorial priorities shift to breaking news, and commercial press releases are unlikely to receive attention. The most significant of these windows include major political campaigns in the months before a general election, the Christmas-to-New-Year fortnight in December, and the days surrounding major national events such as Independence Day. Submissions during these windows typically receive lower placement rates.</p>
+
+<p><strong>News leverage windows.</strong> Conversely, some external events create ideal conditions for placement. When a major international report on Africa is published and your business operates in the sector it covers, that is an opportunity to place a story that contextualises your work in relation to the report. When a regulatory change affects your industry, a timely press release responding to that change can ride the wave of related editorial coverage. These are the moments when proactive brands gain disproportionate media attention relative to what their announcement would achieve on a neutral day.</p>
+
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th>Timing Factor</th>
+        <th>Recommendation</th>
+        <th>Impact on Placement</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Day of week</strong></td>
+        <td>Submit Tuesday to Thursday for best editorial attention</td>
+        <td>High: editors are most receptive mid-week</td>
+      </tr>
+      <tr>
+        <td><strong>Time of day</strong></td>
+        <td>Submit before 9am for same-day consideration</td>
+        <td>High: early submissions make the morning editorial meeting</td>
+      </tr>
+      <tr>
+        <td><strong>Public holidays</strong></td>
+        <td>Avoid submission in the week before and after major holidays</td>
+        <td>High: reduced newsroom staffing lowers response rates</td>
+      </tr>
+      <tr>
+        <td><strong>Thematic supplements</strong></td>
+        <td>Enquire about upcoming themed editions and align submissions</td>
+        <td>Very high: editorial need increases acceptance probability</td>
+      </tr>
+      <tr>
+        <td><strong>News leverage</strong></td>
+        <td>Respond quickly to relevant national or sector events</td>
+        <td>Very high: timeliness dramatically increases editorial interest</td>
+      </tr>
+      <tr>
+        <td><strong>Election periods</strong></td>
+        <td>Pause or reduce commercial submissions during active campaign seasons</td>
+        <td>High negative: newsrooms deprioritise commercial content</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<h2>Common Pitfalls When Pitching Nigerian Media</h2>
+<p>Many Nigerian organisations with genuinely newsworthy stories fail to achieve media coverage because of avoidable mistakes in how they approach the pitch process. These are the pitfalls that experienced PR professionals in Nigeria consistently identify as the most damaging to placement rates.</p>
+
+<p><strong>Writing a press release that reads like an advertisement.</strong> The most common reason Nigerian press releases are rejected or ignored is that they read as promotional content rather than news. Words like "leading," "premier," "best-in-class," "innovative," and "world-class" are editorial red flags. Editors see them as signals that the sender does not understand the difference between marketing copy and journalism. Replace superlatives with specifics: not "a leading fintech company" but "a Lagos-based fintech that processed ₦45 billion in transactions in 2025."</p>
+
+<p><strong>Burying the news in background.</strong> Many Nigerian press releases open with three or four paragraphs of company history before reaching the actual announcement. By that point, an editor has already stopped reading. The news must be in the first sentence of the press release and the first sentence of the pitch email. Everything else is supporting context that the editor will read if the hook is compelling enough to earn their attention.</p>
+
+<p><strong>Sending to the wrong person.</strong> Submitting a healthcare story to a technology editor, or a startup funding announcement to a lifestyle journalist, is not just inefficient; it creates a negative impression. The editor who receives a mismatched story concludes that the sender is either uninformed about the outlet or broadcasting widely without regard for relevance. This reduces the chance that the same sender's future submissions will be opened, even if those submissions are well-targeted.</p>
+
+<p><strong>Failing to include a quote from a named spokesperson.</strong> Nigerian editors use quotes to bring stories to life and to attribute claims without taking editorial responsibility for them. A press release without a usable quote from a named, credible person at the organisation places the burden of sourcing a quote back on the journalist, who may simply decline to run the story rather than chase one. Every press release should include at least one quote from a named spokesperson with their title and organisation clearly stated.</p>
+
+<p><strong>Sending attachments without asking.</strong> Many Nigerian newsroom email systems are configured to quarantine or block emails with large attachments. Sending a press release as a PDF attachment, particularly a large one with embedded images, frequently means your email never reaches the editor's inbox. Submit the press release body in the email text with images available as a link to a shared folder or available on request. This is a small technical adjustment that significantly improves open and read rates.</p>
+
+<div class="box warn">
+  <span class="box-label">Avoid This</span>
+  <p>Never follow up a media pitch with a phone call asking "Did you see my email?" It is the single most effective way to irritate Nigerian journalists and ensure your future submissions go directly to their spam folder. If you need to follow up, do so by email, once, 48 hours after the original submission.</p>
+</div>
+
+<p><strong>Expecting coverage to appear immediately.</strong> Nigerian newspapers have editorial lead times that vary by outlet and section. A press release submitted on Monday may not appear until Thursday. A submission to a weekly supplement may wait two weeks for the next edition. Following up after 24 hours to ask why the story has not appeared suggests inexperience and places pressure on editors who may respond by deprioritising future submissions from the same sender. Understand the outlet's typical lead times before you follow up.</p>
   </div>
 
   <section style="background:var(--bg-alt);padding:var(--sp-10) 0;">
