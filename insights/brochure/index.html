@@ -341,6 +341,20 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 @media(max-width:820px){.inside-grid{grid-template-columns:1fr 1fr;}}
 @media(max-width:480px){.inside-grid{grid-template-columns:1fr;}}
 
+
+/* Brochure audience section */
+.bro-who{padding:4rem 0;background:var(--bg);}
+.bro-who .sec-head{margin-bottom:2.5rem;}
+.bro-who-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;}
+.bro-who-card{border:1px solid var(--border);border-radius:var(--r);padding:2rem 1.75rem;position:relative;overflow:hidden;}
+.bro-who-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--teal),var(--teal-glow));}
+.bro-who-card h4{font-family:var(--font);font-size:1.05rem;font-weight:400;margin:0 0 .75rem;color:var(--txt);}
+.bro-who-role{font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--teal-mid);margin-bottom:.75rem;display:block;}
+.bro-who-card p{font-size:.88rem;color:var(--txt-2);line-height:1.65;margin:0 0 1rem;}
+.bro-who-card ul{list-style:none;padding:0;margin:0;}
+.bro-who-card ul li{font-size:.82rem;color:var(--txt-2);padding:.35rem 0;border-top:1px solid var(--border);}
+.bro-who-card ul li::before{content:"\2192  ";color:var(--teal-glow);}
+
 </style>
 </head>
 <body>
@@ -748,6 +762,48 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 </section>
 
 <!-- What's Inside strip -->
+<section class="bro-who">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Who Downloads This</span>
+      <h2>Built for Three Different Readers</h2>
+      <p>The brochure is structured to answer different questions depending on where you sit in a decision. Here is what each audience typically looks for.</p>
+    </div>
+    <div class="bro-who-grid">
+      <div class="bro-who-card reveal">
+        <span class="bro-who-role">Technology Leaders</span>
+        <h4>CTOs, Heads of Engineering, IT Directors</h4>
+        <p>You need to evaluate whether GreaterHeight's capability matches your technical requirements. The brochure gives you our full stack, delivery methodology, engineering standards, and case evidence from projects comparable to yours.</p>
+        <ul>
+          <li>Service capabilities and technology stack</li>
+          <li>Engineering quality standards and SLAs</li>
+          <li>AI and cloud delivery case studies</li>
+        </ul>
+      </div>
+      <div class="bro-who-card reveal">
+        <span class="bro-who-role">Business Owners and Founders</span>
+        <h4>CEOs, MDs, Founders, Investors</h4>
+        <p>You need to understand what partnering with GreaterHeight means for your business: how we engage, what it costs, what you are accountable for, and what happens when something goes wrong. The brochure addresses all of that directly.</p>
+        <ul>
+          <li>Engagement models and pricing philosophy</li>
+          <li>Founding story and 15-year track record</li>
+          <li>Guarantees, escalation paths, and terms</li>
+        </ul>
+      </div>
+      <div class="bro-who-card reveal">
+        <span class="bro-who-role">Procurement and Legal</span>
+        <h4>Procurement Officers, Legal Teams, Boards</h4>
+        <p>You need documentation you can present to a committee or use in a due diligence process. The brochure includes our company registration details, security and compliance approach, data protection commitments, and reference information for formal evaluation.</p>
+        <ul>
+          <li>Company registration and legal structure</li>
+          <li>Data protection and compliance approach</li>
+          <li>Client reference contacts available on request</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="brochure-inside">
   <div class="wrap">
     <h2>What You'll Discover Inside</h2>

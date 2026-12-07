@@ -350,6 +350,20 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 @media(max-width:900px){.web-cards{grid-template-columns:1fr 1fr;}}
 @media(max-width:580px){.web-cards{grid-template-columns:1fr;}}
 
+
+/* Webinar format section */
+.web-format{padding:4rem 0;background:var(--bg-alt);}
+.web-format .sec-head{margin-bottom:2.5rem;}
+.web-format-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;}
+.web-format-card{background:var(--bg);border:1px solid var(--border);border-radius:var(--r);padding:1.75rem 1.5rem;}
+.web-format-icon{width:44px;height:44px;border-radius:10px;background:rgba(0,90,60,.12);display:flex;align-items:center;justify-content:center;margin-bottom:1rem;}
+.web-format-icon svg{width:22px;height:22px;stroke:var(--teal);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;}
+.web-format-card h4{font-family:var(--font);font-size:.95rem;font-weight:400;margin:0 0 .5rem;color:var(--txt);}
+.web-format-card p{font-size:.85rem;color:var(--txt-2);line-height:1.65;margin:0;}
+.web-host-strip{margin-top:3rem;padding:2rem;background:var(--forest-deep);border-radius:var(--r);display:flex;gap:2rem;align-items:center;flex-wrap:wrap;}
+.web-host-strip p{color:rgba(255,255,255,.75);font-size:.9rem;line-height:1.65;margin:0;flex:1;}
+@media(max-width:640px){.web-host-strip{flex-direction:column;}.web-host-strip p{flex:unset;}}
+
 </style>
 </head>
 <body>
@@ -730,6 +744,50 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 </section>
 
 <!-- Library -->
+<section class="web-format">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Session Format</span>
+      <h2>What to Expect From Every Session</h2>
+      <p>Every GreaterHeight webinar is designed to leave you with something you can act on. Here is how each session is structured.</p>
+    </div>
+    <div class="web-format-grid">
+      <div class="web-format-card reveal">
+        <div class="web-format-icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <h4>45 to 75 Minutes</h4>
+        <p>Sessions run long enough to go deep but short enough to hold your attention. No filler segments, no sponsor pitches, no ceremonial introductions that eat 15 minutes.</p>
+      </div>
+      <div class="web-format-card reveal">
+        <div class="web-format-icon">
+          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <h4>Live Q&amp;A</h4>
+        <p>The final 20 minutes of every live session is reserved for direct questions to the presenter. No question is off-limits if it is relevant to the topic at hand.</p>
+      </div>
+      <div class="web-format-card reveal">
+        <div class="web-format-icon">
+          <svg viewBox="0 0 24 24"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+        </div>
+        <h4>Full Recording Access</h4>
+        <p>Every session is recorded in a professional setup and edited for clarity. On-demand viewers receive the same quality as live attendees: clean audio, readable slides, no dead time.</p>
+      </div>
+      <div class="web-format-card reveal">
+        <div class="web-format-icon">
+          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+        </div>
+        <h4>Session Resources</h4>
+        <p>Registered attendees receive the slide deck, any referenced frameworks, and a written summary within 48 hours of the session. Learning that continues after the call ends.</p>
+      </div>
+    </div>
+    <div class="web-host-strip reveal">
+      <p>All sessions are hosted by practising engineers, architects, and technology leaders at GreaterHeight Technologies, alongside invited experts from across Africa's technology industry. Nobody on our webinar panel speaks from a theoretical perspective.</p>
+      <a href="/contact/" class="btn btn-primary">Propose a Topic</a>
+    </div>
+  </div>
+</section>
+
 <section class="webinar-library" id="webinar-library">
   <div class="wrap">
     <div class="sec-head">

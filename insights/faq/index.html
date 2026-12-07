@@ -327,6 +327,18 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 .faq-item.open .faq-body{max-height:300px;}
 @media(max-width:820px){.faq-layout{grid-template-columns:1fr;}.faq-sidebar{position:static;}}
 
+
+/* FAQ process strip */
+.faq-process{padding:4rem 0;background:var(--bg-alt);}
+.faq-process .sec-head{margin-bottom:2.5rem;}
+.faq-process-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;counter-reset:step;}
+.faq-step{position:relative;padding:2rem 2rem 2rem 1.5rem;border-left:3px solid var(--border);}
+.faq-step::before{counter-increment:step;content:counter(step,decimal-leading-zero);position:absolute;top:1.8rem;left:-1px;transform:translateX(-50%);width:2rem;height:2rem;border-radius:50%;background:var(--teal);color:#fff;font-size:.65rem;font-weight:700;display:flex;align-items:center;justify-content:center;border:3px solid var(--bg-alt);}
+.faq-step h4{font-family:var(--font);font-size:1rem;font-weight:400;margin:0 0 .6rem;color:var(--txt);}
+.faq-step p{font-size:.88rem;color:var(--txt-2);line-height:1.65;margin:0;}
+.faq-step-note{font-size:.78rem;color:var(--teal-mid);margin-top:.5rem;font-style:italic;}
+@media(max-width:640px){.faq-process-steps{grid-template-columns:1fr;}}
+
 </style>
 </head>
 <body>
@@ -654,6 +666,43 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
     <div class="stat-item"><strong>15+</strong><span>Years of Expertise</span></div>
   </div>
 </div>
+
+<section class="faq-process">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">How It Works</span>
+      <h2>From First Contact to Live Delivery</h2>
+      <p>Every client engagement follows a consistent, transparent process. Here is what to expect from the moment you get in touch.</p>
+    </div>
+    <div class="faq-process-steps">
+      <div class="faq-step reveal">
+        <h4>Discovery Call</h4>
+        <p>A free 45-minute conversation to understand your challenge, your team, and your constraints. We come prepared with questions, not a sales deck.</p>
+        <div class="faq-step-note">Usually within 24 hours of your enquiry</div>
+      </div>
+      <div class="faq-step reveal">
+        <h4>Project Scoping</h4>
+        <p>A fixed-fee 2 to 4 week engagement that produces a full technical specification, risk register, architecture decision record, and an accurate build estimate.</p>
+        <div class="faq-step-note">The document that prevents scope creep</div>
+      </div>
+      <div class="faq-step reveal">
+        <h4>Team Assembly</h4>
+        <p>We match engineers to your project from our bench of pre-vetted specialists. You receive profiles within 48 hours and can interview before onboarding begins.</p>
+        <div class="faq-step-note">Covered by our 10-day replacement guarantee</div>
+      </div>
+      <div class="faq-step reveal">
+        <h4>Sprint Delivery</h4>
+        <p>Two-week sprints with daily standups, fortnightly reviews, and a sprint report you can read without being a developer. Progress is visible from week one.</p>
+        <div class="faq-step-note">94% of engagements meet or beat milestones</div>
+      </div>
+      <div class="faq-step reveal">
+        <h4>Handover and Beyond</h4>
+        <p>Full code documentation, infrastructure runbooks, and a knowledge transfer session for your internal team. We also offer a 90-day post-launch support retainer.</p>
+        <div class="faq-step-note">Because good software needs to be maintainable</div>
+      </div>
+    </div>
+  </div>
+</section>
 
 
 <main>

@@ -339,6 +339,20 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 @media(max-width:900px){.wp-cards{grid-template-columns:1fr 1fr;}}
 @media(max-width:580px){.wp-cards{grid-template-columns:1fr;}}
 
+
+/* White papers research philosophy */
+.wp-philosophy{padding:4rem 0;background:var(--bg-alt);}
+.wp-philosophy-inner{display:grid;grid-template-columns:1fr 1.6fr;gap:4rem;align-items:start;}
+.wp-philosophy-left h2{font-family:var(--font);font-size:clamp(1.6rem,3vw,2.2rem);font-weight:300;line-height:1.2;margin-bottom:1rem;}
+.wp-philosophy-left .eyebrow{margin-bottom:1rem;}
+.wp-philosophy-left p{color:var(--txt-2);font-size:1rem;line-height:1.75;margin-bottom:1.2rem;}
+.wp-pillars{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;}
+.wp-pillar{background:var(--bg);border:1px solid var(--border);border-radius:var(--r);padding:1.5rem;}
+.wp-pillar-num{font-family:var(--font);font-size:2.5rem;font-weight:200;color:var(--teal-glow);line-height:1;margin-bottom:.5rem;}
+.wp-pillar h4{font-family:var(--font);font-size:.95rem;font-weight:400;margin:0 0 .5rem;color:var(--txt);}
+.wp-pillar p{font-size:.85rem;color:var(--txt-2);line-height:1.6;margin:0;}
+@media(max-width:768px){.wp-philosophy-inner{grid-template-columns:1fr;gap:2rem;}.wp-pillars{grid-template-columns:1fr;}}
+
 </style>
 </head>
 <body>
@@ -708,6 +722,42 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 </section>
 
 <!-- White Paper Grid -->
+<section class="wp-philosophy">
+  <div class="wrap">
+    <div class="wp-philosophy-inner">
+      <div class="wp-philosophy-left reveal">
+        <span class="eyebrow">Research Philosophy</span>
+        <h2>We Publish What We Have Actually Done</h2>
+        <p>Most technology white papers are assembled from secondary sources, analyst reports, and vendor literature. Ours are not. Every paper published under the GreaterHeight name is rooted in direct delivery experience: projects we have led, failures we have worked through, and patterns we have observed across more than 15 years of building production software across Africa.</p>
+        <p>We write for practitioners, not for procurement committees. The audience we have in mind when drafting a paper is a CTO who needs a decision framework by Thursday, a data engineer choosing between two pipeline architectures, or a founder who needs to explain a technology choice to their board without getting it wrong.</p>
+        <a href="/contact/" class="btn btn-outline">Suggest a Research Topic</a>
+      </div>
+      <div class="wp-pillars reveal">
+        <div class="wp-pillar">
+          <div class="wp-pillar-num">01</div>
+          <h4>Practitioner-Grounded</h4>
+          <p>Every claim is traceable to a real project outcome. We cite production metrics, failure post-mortems, and delivery data, not theoretical models.</p>
+        </div>
+        <div class="wp-pillar">
+          <div class="wp-pillar-num">02</div>
+          <h4>Africa-Specific</h4>
+          <p>Infrastructure constraints, regulatory environments, and talent realities in Nigeria and across Africa differ materially from Silicon Valley assumptions. Our papers account for that.</p>
+        </div>
+        <div class="wp-pillar">
+          <div class="wp-pillar-num">03</div>
+          <h4>Decision-Ready</h4>
+          <p>Each paper ends with a decision framework, a checklist, or a roadmap the reader can act on immediately, not a list of recommendations to "consider".</p>
+        </div>
+        <div class="wp-pillar">
+          <div class="wp-pillar-num">04</div>
+          <h4>Independently Reviewed</h4>
+          <p>All papers are reviewed by at least one external practitioner before publication. We publish 1 to 2 papers per quarter, not weekly filler.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="wp-grid-section" id="wp-library">
   <div class="wrap">
     <div class="sec-head">
