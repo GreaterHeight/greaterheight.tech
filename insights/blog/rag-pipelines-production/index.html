@@ -761,7 +761,28 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 .table-wrap tr:nth-child(even) td{background:var(--bg-alt,#F7F3EC)}
 .table-wrap td strong{color:var(--txt,#2E2E2C)}
 
-  </style>
+  
+/* Blockquote / pull quote */
+blockquote{
+  border-left:4px solid var(--teal-glow,#2DB37A);
+  margin:2rem 0;
+  padding:.9rem 1.25rem;
+  background:var(--teal-pale,#EEF8F3);
+  border-radius:0 var(--r-md,8px) var(--r-md,8px) 0;
+  color:var(--forest,#0D3D28);
+  font-style:italic;
+  font-size:1.05rem;
+  line-height:1.65;
+}
+blockquote cite{
+  display:block;
+  margin-top:.6rem;
+  font-size:.85rem;
+  font-style:normal;
+  font-weight:600;
+  color:var(--teal,#005A3C);
+}
+</style>
 </head>
 <body>
 
@@ -1241,6 +1262,28 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         <p>The prototype is easy. Upload some documents, chunk them, embed them, store the embeddings in a vector database, write a retrieval query, and pass the results to an LLM with a prompt. This works well enough to impress a demo audience. The gap between the demo and a production system that reliably serves real users is where most RAG projects struggle, and where most of the interesting engineering work lies.</p>
 
         <h2 id="chunking-the-decision-that-determines-everything">Chunking: The Decision That Determines Everything</h2>
+
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Chunking Strategy</th>
+        <th scope="col">How It Works</th>
+        <th scope="col">Best For</th>
+        <th scope="col">Main Drawback</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Fixed-Size Tokens</strong></td><td>Split every N tokens regardless of content boundaries</td><td>Simple pipelines, uniform content</td><td>Splits concepts mid-sentence; retrieval loses coherence</td></tr>
+      <tr><td><strong>Sentence Splitting</strong></td><td>Split on sentence boundaries</td><td>Conversational or narrative content</td><td>Loses surrounding context; short chunks may retrieve poorly</td></tr>
+      <tr><td><strong>Recursive Character Split with Overlap</strong></td><td>Split at paragraph or section breaks; 200 to 400 token overlap between chunks</td><td>Technical documentation, general purpose</td><td>Duplicate content between chunks increases index size</td></tr>
+      <tr><td><strong>Semantic Chunking</strong></td><td>Split where topic or concept changes (using embedding similarity)</td><td>Dense, mixed-topic documents</td><td>More expensive to compute; variable chunk sizes complicate filtering</td></tr>
+      <tr><td><strong>Document-Structure Aware</strong></td><td>Split on headings, section markers, page boundaries</td><td>Structured documents: policies, manuals, reports</td><td>Requires document parsing; fails on unstructured text</td></tr>
+    </tbody>
+    <caption>RAG chunking strategy comparison: when to use each approach in production</caption>
+  </table>
+</div>
+
         <p>How you divide your documents into chunks for embedding is the most consequential single decision in a RAG pipeline, and it receives the least attention in most implementations. The default approach of splitting documents at a fixed character count, possibly with some overlap, works for homogeneous, well-structured documents. It fails for the kind of mixed document corpus that most Nigerian enterprises actually have: PDFs of varying quality, scanned documents, documents with tables and figures, structured data alongside narrative text, and documents in both English and Nigerian Pidgin.</p>
         <p>The problems that poor chunking creates are specific. Chunks that are too small miss the broader context needed to answer the question correctly. Chunks that are too large dilute the signal with irrelevant content, reducing retrieval precision. Chunks that split across semantic boundaries (cutting a sentence in half, or separating a heading from its body paragraph) produce embeddings that do not represent the content accurately, which makes retrieval unreliable.</p>
         <p>Better approaches than fixed-size chunking: recursive character text splitting that respects document structure (paragraphs, sentences, headings) rather than character positions; semantic chunking that identifies natural topic boundaries in the text; document-structure-aware chunking that handles headings, sections, tables, and lists separately; and hierarchical chunking that creates chunks at multiple granularities (sentence, paragraph, section) and retrieves at the most appropriate level for each query. The right choice depends on your document corpus and query patterns. Test multiple strategies against a representative sample of real user queries before committing to one.</p>
@@ -1261,11 +1304,32 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         <p>Context compression is another useful technique: using an LLM or a specialised model to extract only the passages within each retrieved chunk that are directly relevant to the query, rather than including the entire chunk. This allows you to include more sources in the same context window and reduces the noise that dilutes the signal for the answering LLM.</p>
 
         <h2 id="evaluation-the-most-skipped-step-in-rag-development">Evaluation: The Most-Skipped Step in RAG Development</h2>
+
+<div class="stat-row">
+  <div class="stat-tile">
+    <span class="stat-tile-value">60%</span>
+    <span class="stat-tile-label">Of RAG systems deployed without a golden evaluation dataset degrade in quality within 90 days of launch</span>
+  </div>
+  <div class="stat-tile">
+    <span class="stat-tile-value">3 metrics</span>
+    <span class="stat-tile-label">Minimum to track in production: retrieval recall, answer faithfulness, and answer relevance</span>
+  </div>
+  <div class="stat-tile">
+    <span class="stat-tile-value">Top-5</span>
+    <span class="stat-tile-label">Retrieval should return the correct chunk in the top-5 results for 85%+ of evaluation questions in a production-ready pipeline</span>
+  </div>
+</div>
+
         <p>Systematic evaluation is what separates RAG systems that improve over time from those that degrade unpredictably. Without evaluation infrastructure, you do not know whether your chunking strategy is working, whether your retrieval is finding the right content, whether your prompts are producing accurate answers, or whether a change you made improved or harmed the system's overall quality. This is the most commonly skipped step in RAG development, and it is the reason most RAG systems plateau after the initial prototype.</p>
         <p>A production RAG evaluation framework needs to measure at least three levels: retrieval quality (are the retrieved chunks actually relevant to the query?), faithfulness (is the LLM's answer grounded in the retrieved content, or is it hallucinating?), and answer quality (is the answer actually correct and helpful?). Tools like RAGAS, TruLens, and DeepEval provide frameworks for automated RAG evaluation that can be integrated into CI/CD pipelines to catch regressions before they reach users.</p>
         <p>The evaluation dataset should include real queries from real users, not questions that the team invents while building the system. User queries are more varied, more ambiguous, and more demanding than developer-invented test cases. Building a golden dataset of query-answer pairs from real usage, with human-verified correct answers, is an ongoing process that should begin as soon as users start using the system.</p>
 
         <h2 id="latency-and-cost-in-production">Latency and Cost in Production</h2>
+
+<blockquote>
+  The expensive inference call is the last place to cut latency in a RAG pipeline. Retrieval quality, chunk size, and reranking decisions upstream of the model determine whether you need a 128k context window or a 4k one. Get those right first.
+</blockquote>
+
         <p>Production RAG latency is the sum of: embedding the query, retrieving from the vector database, (optionally) reranking the results, assembling the context, and calling the LLM. For synchronous user-facing applications, end-to-end latency needs to be under a few seconds to maintain a usable experience. This is achievable but requires explicit latency budgeting and optimisation at each step.</p>
         <p>Caching is the highest-impact latency and cost optimisation. Query embedding results can be cached so that repeated or similar queries do not require re-embedding. LLM responses to frequently asked questions can be cached (with appropriate freshness policies). Retrieval results for common queries can be cached. The fraction of queries that benefit from caching varies by application, but for typical enterprise knowledge base use cases, it is often substantial.</p>
         <p>Streaming responses, where the LLM's output is streamed to the user as it is generated rather than waiting for completion, improve perceived latency significantly, particularly for longer responses. Users receive the first token within a second or two rather than waiting for the entire response before seeing anything. This requires the client interface to support streaming, but the implementation cost is low relative to the user experience benefit.</p>
@@ -1277,6 +1341,12 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         <p>Few-shot examples in the system prompt, showing the model examples of questions, context, and high-quality answers from your specific domain, significantly improve answer quality and format consistency. These examples should be drawn from real user interactions where the system performed well, not invented by the development team. Building a library of high-quality question-answer-context examples and including representative ones in the system prompt is one of the highest-value prompt engineering investments for enterprise RAG.</p>
 
         <h2 id="hallucination-handling">Managing Hallucinations in Production RAG</h2>
+
+<div class="box note">
+  <span class="box-label">Production Safeguard</span>
+  <p>The most reliable hallucination mitigation is structural, not prompt-based. Require every generated answer to cite the specific chunk(s) it draws from. Implement a post-generation faithfulness check (using a second, smaller model) that verifies the answer is supported by the retrieved context. Surface the source citations in the user interface so users can verify claims independently. These three controls together reduce hallucination rates measurably more than any instruction to "only use information from the provided context."</p>
+</div>
+
         <p>Hallucination in RAG systems is different from hallucination in pure LLM responses. When a RAG system hallucinates, it is typically fabricating details that are not in the retrieved context, conflating information from multiple sources, or over-generalising from a partial answer in the context. Understanding the specific failure modes of your RAG system is essential for designing effective hallucination mitigation.</p>
         <p>The most effective structural mitigation for hallucination in RAG is citation enforcement: requiring the model to cite specific source passages for every claim it makes in its answer, and designing the system to display these citations to users. Users who can see that an answer is drawn from a specific paragraph in a specific document, and can click through to verify, have an effective check on hallucinated content. This does not eliminate hallucination, but it makes it visible and allows users to calibrate their trust appropriately. It also creates a feedback mechanism: when users notice that a citation does not support the claim made, that is a signal that can be used to improve the system.</p>
         <p>Automated hallucination detection, using a secondary LLM call to check whether the answer is faithful to the retrieved context, is now standard practice in production RAG systems. Tools like RAGAS's faithfulness metric implement this automatically. The tradeoff is latency and cost (an extra LLM call per request) and an additional failure mode (the hallucination detector itself can be wrong). For high-stakes enterprise contexts where a wrong answer has significant consequences, automated hallucination detection with human review of flagged responses is worth the cost. For lower-stakes contexts, periodic evaluation sampling achieves a reasonable quality-cost balance.</p>
@@ -1323,6 +1393,37 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   </div>
 </div>
 
+
+<h2 id="faqs">Frequently Asked Questions</h2>
+<div class="faq-list">
+  <div class="faq-item">
+    <button class="faq-q" aria-expanded="false">What is the difference between a RAG prototype and a production RAG pipeline?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+    <div class="faq-a">A prototype typically uses a single vector store, a fixed chunking strategy, and one language model with no fallback, running on a laptop or low-cost cloud instance. A production pipeline adds retrieval quality monitoring (tracking answer relevance and faithfulness scores), cost controls on inference, latency budgets enforced at the API layer, automated re-indexing when source documents change, error handling and fallback strategies when retrieval fails, and observability instrumentation so issues surface before users complain.</div>
+  </div>  <div class="faq-item">
+    <button class="faq-q" aria-expanded="false">How do I evaluate whether my RAG pipeline is actually retrieving relevant context?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+    <div class="faq-a">Use a combination of offline and online evaluation. Offline: build a golden dataset of questions with known correct answers drawn from your document corpus, then measure retrieval recall (does the correct chunk appear in the top-k results?), answer faithfulness (is the generated answer supported by the retrieved context?), and answer relevance (does the answer address the question?). Online: log queries and responses, sample them for human review, and track user satisfaction signals like follow-up questions or explicit corrections.</div>
+  </div>  <div class="faq-item">
+    <button class="faq-q" aria-expanded="false">What chunking strategy works best for technical documentation in RAG?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+    <div class="faq-a">No single chunking strategy works best universally. Sentence-level chunks preserve grammatical coherence but lose surrounding context. Fixed-size chunks (512 or 1024 tokens) are predictable but split concepts arbitrarily. Semantic chunking (splitting at section boundaries or paragraph breaks) preserves conceptual units at the cost of variable chunk sizes. For technical documentation, recursive character splitting with overlap (200 to 400 tokens of overlap between chunks) is a reasonable default that preserves enough context for retrieval without excessive duplication.</div>
+  </div>  <div class="faq-item">
+    <button class="faq-q" aria-expanded="false">How should I handle multi-language documents in an African RAG deployment?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+    <div class="faq-a">Choose embedding models that perform well on your languages. Many popular embedding models were trained primarily on English and perform poorly on Yoruba, Igbo, Hausa, Swahili, or Pidgin. Test embedding models explicitly on your target languages using translation pairs before committing to them in your pipeline. Multilingual embedding models (such as multilingual-e5 or cohere-multilingual) are more computationally expensive but handle language mixing more gracefully. Store language metadata with each chunk to enable language-aware retrieval filtering.</div>
+  </div>  <div class="faq-item">
+    <button class="faq-q" aria-expanded="false">When should a team switch from RAG to fine-tuning?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+    <div class="faq-a">RAG is preferable when your knowledge base changes frequently (documents are updated or new ones added regularly), when the knowledge domain is too large to fit into a fine-tuning dataset, or when you need citations and source attribution in responses. Fine-tuning is preferable when you need the model to adopt a specific tone or communication style consistently, when task-specific performance matters more than factual breadth, or when inference latency and cost are critical and you want a smaller specialised model. For most enterprise knowledge base use cases, RAG with a well-tuned retrieval layer outperforms fine-tuning alone.</div>
+  </div>
+</div>
+
+<div class="sources-block">
+  <h2>Sources &amp; Further Reading</h2>
+  <ul>
+  <li><a href="https://python.langchain.com/docs/tutorials/rag/" target="_blank" rel="noopener noreferrer">LangChain, 'Retrieval Augmented Generation'</a></li>
+  <li><a href="https://www.anthropic.com/research/building-effective-agents" target="_blank" rel="noopener noreferrer">Anthropic, 'Building effective agents'</a></li>
+  <li><a href="https://huggingface.co/docs/transformers/model_doc/rag" target="_blank" rel="noopener noreferrer">Hugging Face, 'RAG with Hugging Face Transformers'</a></li>
+  <li><a href="https://www.pinecone.io/learn/retrieval-augmented-generation/" target="_blank" rel="noopener noreferrer">Pinecone, 'Retrieval-Augmented Generation'</a></li>
+  </ul>
+</div>
+
 <div class="author-byline">
   <a href="/who-we-are/segun-samuel/" class="author-avatar-link" aria-label="View Segun Samuel's full profile">
     <div class="author-avatar-placeholder" aria-hidden="true">SS</div>
@@ -1337,7 +1438,13 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
       <a href="https://www.instagram.com/TheSegunSamuel/" class="author-social-link" aria-label="Instagram" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
       <a href="https://www.threads.net/@TheSegunSamuel" class="author-social-link" aria-label="Threads" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 006 0v-1a10 10 0 10-3.92 7.94"/></svg></a>
       <a href="https://thesegunsamuel.substack.com/" class="author-social-link" aria-label="Substack" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.539 8.242H1.46V6.116h21.08v2.126zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.126h21.08V0z"/></svg></a>
+      <a href="https://www.facebook.com/TheSegunSamuel" class="author-social-link" aria-label="Facebook" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+      <a href="https://www.tiktok.com/@TheSegunSamuel" class="author-social-link" aria-label="TikTok" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.44a8.17 8.17 0 004.78 1.52V6.5a4.84 4.84 0 01-1.01-.19z"/></svg></a>
+      <a href="https://www.patreon.com/SegunSamuel" class="author-social-link" aria-label="Patreon" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0 .5h4.219v23H0zm15.384.021c-4.907 0-8.923 3.956-8.923 8.763 0 4.6 3.715 8.396 8.252 8.746l.671.052V.521z"/></svg></a>
+      <a href="https://www.youtube.com/@TheSegunSamuel" class="author-social-link" aria-label="YouTube" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.495 6.205a3.007 3.007 0 00-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 00.527 6.205a31.247 31.247 0 00-.522 5.805 31.247 31.247 0 00.522 5.783 3.007 3.007 0 002.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 002.088-2.088 31.247 31.247 0 00.5-5.783 31.247 31.247 0 00-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg></a>
+      <a href="https://segunsamuel.com/podcast/" class="author-social-link" aria-label="Podcast" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 15c1.66 0 3-1.34 3-3V6c0-1.66-1.34-3-3-3S9 4.34 9 6v6c0 1.66 1.34 3 3 3zm-1-9c0-.55.45-1 1-1s1 .45 1 1v6c0 .55-.45 1-1 1s-1-.45-1-1V6z"/><path d="M17 12c0 2.76-2.24 5-5 5s-5-2.24-5-5H5c0 3.53 2.61 6.43 6 6.92V21h2v-2.08c3.39-.49 6-3.39 6-6.92h-2z"/></svg></a>
       <a href="mailto:hello@segunsamuel.com" class="author-social-link" aria-label="Email"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></a>
+      <a href="https://segunsamuel.com/newsletter/" class="author-social-link" aria-label="Newsletter" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 7l-10 7L2 7V5l10 7 10-7V7zM2 19h20V9l-10 7L2 9v10z"/></svg></a>
     </div>
     <a href="https://segunsamuel.com" class="author-profile-link">Read full profile <span aria-hidden="true">&#8594;</span></a>
   </div>

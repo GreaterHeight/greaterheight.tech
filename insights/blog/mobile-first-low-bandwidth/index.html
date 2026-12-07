@@ -761,7 +761,28 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 .table-wrap tr:nth-child(even) td{background:var(--bg-alt,#F7F3EC)}
 .table-wrap td strong{color:var(--txt,#2E2E2C)}
 
-  </style>
+  
+/* Blockquote / pull quote */
+blockquote{
+  border-left:4px solid var(--teal-glow,#2DB37A);
+  margin:2rem 0;
+  padding:.9rem 1.25rem;
+  background:var(--teal-pale,#EEF8F3);
+  border-radius:0 var(--r-md,8px) var(--r-md,8px) 0;
+  color:var(--forest,#0D3D28);
+  font-style:italic;
+  font-size:1.05rem;
+  line-height:1.65;
+}
+blockquote cite{
+  display:block;
+  margin-top:.6rem;
+  font-size:.85rem;
+  font-style:normal;
+  font-weight:600;
+  color:var(--teal,#005A3C);
+}
+</style>
 </head>
 <body>
 
@@ -1247,21 +1268,69 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         <p>Tools like WebPageTest, Lighthouse, and Chrome's performance panel make it straightforward to measure and track performance against realistic Nigerian network conditions. Making these measurements a regular part of your development process, not an afterthought during QA, is what produces applications that actually perform.</p>
 
         <h2 id="optimise-for-data-cost-not-just-speed">Optimise for Data Cost, Not Just Speed</h2>
+
+<div class="stat-row">
+  <div class="stat-tile">
+    <span class="stat-tile-value">1 GB</span>
+    <span class="stat-tile-label">Average Nigerian mobile data plan: 1GB costs between N500 and N2,000 depending on network and bundle</span>
+  </div>
+  <div class="stat-tile">
+    <span class="stat-tile-value">72%</span>
+    <span class="stat-tile-label">Of Nigerians access the internet primarily via mobile, not desktop or laptop</span>
+  </div>
+  <div class="stat-tile">
+    <span class="stat-tile-value">3s</span>
+    <span class="stat-tile-label">Load time threshold: each second of delay above 3 seconds reduces conversion by an estimated 20% on mobile</span>
+  </div>
+</div>
+
         <p>In Nigeria, mobile data is purchased in bundles, and data cost is a real consideration for most users. An application that consumes 5MB of data loading its home screen is not just slow; it is expensive for users who may be on a 100MB daily bundle. Data efficiency is not a luxury feature; it is a core user experience requirement for the Nigerian market.</p>
         <p>The practical implications are significant. Images should be served in modern formats (WebP or AVIF) at appropriate resolutions for the display size, not at desktop resolution to mobile screens. Videos should not autoplay. Fonts should be subsetted to include only the characters actually used. JavaScript bundles should be code-split so that users download only the code needed for the current page, not the entire application upfront. API responses should return only the fields the client actually needs, not entire database records.</p>
         <p>Progressive loading matters here too. Users on slow connections should see useful content quickly, even if the full experience takes longer to load. Skeleton screens, progressive image loading, and streaming server-side rendering all contribute to perceived performance that keeps users engaged while content loads, rather than presenting a blank screen for several seconds.</p>
 
         <h2 id="offline-first-architecture-not-optional-for-nigerian-apps">Offline-First Architecture: Not Optional for Nigerian Apps</h2>
+
+<blockquote>
+  Offline-first is not a feature for Nigerian apps: it is a fundamental architectural requirement. An app that cannot function during a signal drop is an app that cannot function in Nigeria.
+</blockquote>
+
         <p>Intermittent connectivity is a fact of life for Nigerian mobile users. Connectivity drops on the Lagos-Abuja expressway, in lifts, in many commercial buildings, and during the frequent network outages that affect all Nigerian carriers. An application that becomes completely non-functional when connectivity drops is an application that consistently fails Nigerian users at the worst possible moments.</p>
         <p>Offline-first architecture means designing the application to work from local data and sync when connectivity is available, rather than designing for constant connectivity and degrading gracefully (or not at all) when it is absent. The core patterns are: a local data store (IndexedDB for web, SQLite or Realm for mobile) that holds the data the user needs to function; a background sync mechanism that queues changes made offline and applies them when connectivity returns; and conflict resolution logic for cases where data changed in multiple places while offline.</p>
         <p>Service Workers are the standard mechanism for offline capability in web applications. A well-implemented Service Worker caches static assets, intercepts API requests and serves cached data when offline, and queues mutation requests (creates, updates, deletes) for delivery when connectivity returns. For many Nigerian applications, this architecture is the difference between an app users keep and one they delete.</p>
 
         <h2 id="render-architecture-what-to-choose-for-nigerian-performance">Render Architecture: What to Choose for Nigerian Performance</h2>
+
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Render Approach</th>
+        <th scope="col">Time to First Byte</th>
+        <th scope="col">Works Offline?</th>
+        <th scope="col">Best for Nigerian Context</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Client-Side Rendering (CSR)</strong></td><td>Slow on 2G (JS must load first)</td><td>Partial (with service worker)</td><td>Low priority: heavy JS bundle is a data cost burden</td></tr>
+      <tr><td><strong>Server-Side Rendering (SSR)</strong></td><td>Fast initial load</td><td>No</td><td>Good for content-first pages; depends on server latency</td></tr>
+      <tr><td><strong>Static Site Generation (SSG)</strong></td><td>Very fast (served from CDN edge)</td><td>Yes (with service worker)</td><td>Best for content pages: minimal data cost, fast on 2G</td></tr>
+      <tr><td><strong>Progressive Web App (PWA)</strong></td><td>Fast after first visit</td><td>Yes (by design)</td><td>Best overall for transactional apps: installable, offline-capable, low data cost on repeat visits</td></tr>
+    </tbody>
+    <caption>Render architecture trade-offs for Nigerian mobile performance</caption>
+  </table>
+</div>
+
         <p>Server-side rendering (SSR) has significant advantages for Nigerian mobile users over single-page application (SPA) architecture. With SSR, the initial page load delivers rendered HTML rather than a JavaScript bundle that must be downloaded, parsed, and executed before the user sees anything. On a 3G connection, the difference in time-to-first-contentful-paint between a well-optimised SSR page and a typical React SPA can be several seconds.</p>
         <p>Static site generation (SSG) is even better for content-heavy pages where the content does not change per-request. A statically generated page is served from a CDN edge node with minimal server latency, and can be pre-cached by a Service Worker for instant subsequent loads. For marketing pages, blog content, documentation, and other relatively static content, SSG should be the default choice.</p>
         <p>Progressive Web Apps (PWAs) are particularly well-suited to the Nigerian mobile context. A PWA can be installed to the home screen without going through an app store, works offline, receives push notifications, and is updated automatically. For applications where the app store distribution model adds friction (which is significant in Nigeria, where many users are on prepaid and may not have a payment method configured for the Play Store), PWA distribution is often a better fit.</p>
 
         <h2 id="image-optimisation-the-highest-impact-single-change">Image Optimisation: The Highest-Impact Single Change</h2>
+
+<div class="box note">
+  <span class="box-label">Quick Win</span>
+  <p>Converting all images from JPEG or PNG to WebP typically reduces image payload by 25 to 35% with no visible quality loss. Converting to AVIF reduces it by a further 20 to 30% where browser support is adequate. Combine this with lazy loading (<code>loading="lazy"</code> on all below-fold images) and explicit <code>width</code> and <code>height</code> attributes to eliminate layout shift. This single change is frequently the highest-impact optimisation available to a Nigerian web product.</p>
+</div>
+
         <p>Images typically account for the largest share of page weight in applications that have not been performance-optimised. Properly optimised images are frequently the single change with the highest impact on page load time and data consumption. The optimisation checklist is not complex, but it requires discipline to maintain as new content is added.</p>
         <p>Every image should be served in a modern format. WebP provides roughly 30% smaller file sizes than JPEG at equivalent quality; AVIF provides even greater compression. Both formats have excellent browser support across the Android and iOS browsers used in Nigeria. Responsive images using the srcset attribute ensure that mobile users receive images sized for their screen, not images sized for desktop that are scaled down in the browser. Lazy loading (loading="lazy" on img elements) defers the loading of off-screen images until they are needed, reducing the initial page load significantly for content-heavy pages.</p>
         <p>Image compression should be automated as part of the build pipeline, not a manual step performed occasionally. Tools like Sharp, Squoosh, and imagemin can be integrated into CI/CD pipelines to ensure that all images are optimised automatically. This removes the dependency on individual developers remembering to optimise images, which in practice means images often are not optimised.</p>
@@ -1326,6 +1395,37 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   </div>
 </div>
 
+
+<h2 id="faqs">Frequently Asked Questions</h2>
+<div class="faq-list">
+  <div class="faq-item">
+    <button class="faq-q" aria-expanded="false">What counts as 'low bandwidth' when designing for African mobile users?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+    <div class="faq-a">A practical threshold is designing for reliable performance at 2G speeds (around 100 to 250 kbps) with intermittent signal drops. Even in cities like Lagos where 4G is widely available, users frequently move between signal zones or share a limited data plan across multiple people. Apps that assume consistent high-speed connectivity fail during these gaps. Test on throttled connections (not just fast Wi-Fi) before any release.</div>
+  </div>  <div class="faq-item">
+    <button class="faq-q" aria-expanded="false">How do I reduce app bundle size without sacrificing functionality?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+    <div class="faq-a">Several techniques compound well: tree-shake unused code aggressively, use modern image formats (WebP or AVIF instead of JPEG or PNG), implement code splitting so only the current screen's code loads immediately, replace heavy JavaScript libraries with smaller alternatives or native browser APIs where available, and compress all static assets. For React or Vue apps, lighthouse audits on a throttled connection will surface the highest-impact optimisations first.</div>
+  </div>  <div class="faq-item">
+    <button class="faq-q" aria-expanded="false">Should I build a Progressive Web App or a native app for the African market?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+    <div class="faq-a">Progressive Web Apps (PWAs) have a compelling value proposition for African markets specifically: they are installable without an app store, work offline or on intermittent connections via service workers, and avoid the data cost of a full native app download. Where the user journey requires deep device integration (camera-heavy workflows, biometric authentication, background processing), native remains preferable. For most content-driven or transactional apps, a PWA delivers a better experience per kilobyte.</div>
+  </div>  <div class="faq-item">
+    <button class="faq-q" aria-expanded="false">How should payment integration be handled for low-data environments?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+    <div class="faq-a">Design payment flows to complete in the minimum number of network round-trips, cache non-sensitive form state so a dropped connection does not force the user to restart, and display clear feedback on each step so users know the request is in progress even on a slow connection. Integrate with payment processors that have local infrastructure (Paystack, Flutterwave) rather than those routing through European or American servers, as latency is a material factor in payment conversion rates.</div>
+  </div>  <div class="faq-item">
+    <button class="faq-q" aria-expanded="false">What tools help simulate low-bandwidth conditions during development?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+    <div class="faq-a">Chrome DevTools' Network panel lets you throttle to 2G, 3G, and other presets. Tools like `tc` (Linux traffic control) simulate latency and packet loss at the OS level for more realistic testing. WebPageTest.org provides real-world connection tests from different locations. Lighthouse (built into Chrome DevTools) scores your app against performance, accessibility, and PWA criteria with specific recommendations.</div>
+  </div>
+</div>
+
+<div class="sources-block">
+  <h2>Sources &amp; Further Reading</h2>
+  <ul>
+  <li><a href="https://www.thinkwithgoogle.com/marketing-strategies/app-and-mobile/mobile-user-behavior/" target="_blank" rel="noopener noreferrer">Google, 'Think with Google: How mobile users find what they need'</a></li>
+  <li><a href="https://www.gsma.com/mobileeconomy/sub-saharan-africa/" target="_blank" rel="noopener noreferrer">GSMA Intelligence, 'The Mobile Economy Sub-Saharan Africa'</a></li>
+  <li><a href="https://web.dev/performance/" target="_blank" rel="noopener noreferrer">web.dev, 'Performance'</a></li>
+  <li><a href="https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps" target="_blank" rel="noopener noreferrer">MDN Web Docs, 'Progressive Web Apps'</a></li>
+  </ul>
+</div>
+
 <div class="author-byline">
   <a href="/who-we-are/segun-samuel/" class="author-avatar-link" aria-label="View Segun Samuel's full profile">
     <div class="author-avatar-placeholder" aria-hidden="true">SS</div>
@@ -1340,7 +1440,13 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
       <a href="https://www.instagram.com/TheSegunSamuel/" class="author-social-link" aria-label="Instagram" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
       <a href="https://www.threads.net/@TheSegunSamuel" class="author-social-link" aria-label="Threads" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 006 0v-1a10 10 0 10-3.92 7.94"/></svg></a>
       <a href="https://thesegunsamuel.substack.com/" class="author-social-link" aria-label="Substack" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.539 8.242H1.46V6.116h21.08v2.126zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.126h21.08V0z"/></svg></a>
+      <a href="https://www.facebook.com/TheSegunSamuel" class="author-social-link" aria-label="Facebook" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+      <a href="https://www.tiktok.com/@TheSegunSamuel" class="author-social-link" aria-label="TikTok" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.44a8.17 8.17 0 004.78 1.52V6.5a4.84 4.84 0 01-1.01-.19z"/></svg></a>
+      <a href="https://www.patreon.com/SegunSamuel" class="author-social-link" aria-label="Patreon" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0 .5h4.219v23H0zm15.384.021c-4.907 0-8.923 3.956-8.923 8.763 0 4.6 3.715 8.396 8.252 8.746l.671.052V.521z"/></svg></a>
+      <a href="https://www.youtube.com/@TheSegunSamuel" class="author-social-link" aria-label="YouTube" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.495 6.205a3.007 3.007 0 00-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 00.527 6.205a31.247 31.247 0 00-.522 5.805 31.247 31.247 0 00.522 5.783 3.007 3.007 0 002.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 002.088-2.088 31.247 31.247 0 00.5-5.783 31.247 31.247 0 00-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg></a>
+      <a href="https://segunsamuel.com/podcast/" class="author-social-link" aria-label="Podcast" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 15c1.66 0 3-1.34 3-3V6c0-1.66-1.34-3-3-3S9 4.34 9 6v6c0 1.66 1.34 3 3 3zm-1-9c0-.55.45-1 1-1s1 .45 1 1v6c0 .55-.45 1-1 1s-1-.45-1-1V6z"/><path d="M17 12c0 2.76-2.24 5-5 5s-5-2.24-5-5H5c0 3.53 2.61 6.43 6 6.92V21h2v-2.08c3.39-.49 6-3.39 6-6.92h-2z"/></svg></a>
       <a href="mailto:hello@segunsamuel.com" class="author-social-link" aria-label="Email"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></a>
+      <a href="https://segunsamuel.com/newsletter/" class="author-social-link" aria-label="Newsletter" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 7l-10 7L2 7V5l10 7 10-7V7zM2 19h20V9l-10 7L2 9v10z"/></svg></a>
     </div>
     <a href="https://segunsamuel.com" class="author-profile-link">Read full profile <span aria-hidden="true">&#8594;</span></a>
   </div>
