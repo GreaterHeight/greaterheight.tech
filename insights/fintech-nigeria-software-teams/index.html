@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#003020">
+<title>Engineering Teams for Nigerian Fintech: Structure, Skills, and What Actually Works | GreaterHeight Technologies</title>
+<meta name="description" content="Building and running engineering teams for Nigerian fintech is different from engineering elsewhere. Here is what actually works, based on the patterns we have seen succeed and fail.">
+<link rel="canonical" href="https://greaterheight.tech/insights/fintech-nigeria-software-teams/">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://greaterheight.tech/insights/fintech-nigeria-software-teams/">
+<meta property="og:title" content="Engineering Teams for Nigerian Fintech: Structure, Skills, and What Actually Works">
+<meta property="og:description" content="Building and running engineering teams for Nigerian fintech is different from engineering elsewhere. Here is what actually works, based on the patterns we have seen succeed and fail.">
+<meta property="og:image" content="https://greaterheight.tech/assets/images/og/insights.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../../assets/images/logo/favicon.png">
+<link rel="apple-touch-icon" href="/assets/images/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Engineering Teams for Nigerian Fintech: Structure, Skills, and What Actually Works",
+  "url": "https://greaterheight.tech/insights/fintech-nigeria-software-teams/",
+  "datePublished": "2025-01-01",
+  "dateModified": "2026-01-15",
+  "publisher": {
+    "@type": "Organization",
+    "name": "GreaterHeight Technologies",
+    "logo": "https://greaterheight.tech/assets/images/logo/greaterheight-logo.png"
+  }
+}
+</script>
+<style>
+:root{--forest:#0D3D28;--forest-deep:#003020;--teal:#005A3C;--teal-mid:#1A7A5E;--teal-glow:#1EB496;--mint:#97EFC9;--teal-lite:#EAF5F1;--teal-pale:#F4FBF8;--cr:#8C0D0C;--cr-mid:#B41414;--cr-lite:#F5EDED;--cr-pale:#FDF6F6;--wine:#6B0F1A;--cream:#FDFAF4;--light:#E8E4DC;--white:#FFFFFF;--gold:#C9A84C;--grad-hero:linear-gradient(135deg,#8C0D0C 0%,#B41414 40%,#CC3030 60%,#1EB496 100%);--grad-rule:linear-gradient(to right,#8C0D0C,#1EB496);--bg:#FDFAF4;--bg-alt:#F7F3EC;--bg-2:#F0EDE6;--bg-dark:#003020;--bg-card:#FFFFFF;--border:#E8E4DC;--txt:#2E2E2C;--txt-2:#6A6A64;--txt-3:#9A9A94;--font:"Lato",Arial,sans-serif;--r:12px;color-scheme:light;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{font-family:var(--font);background:var(--bg);color:var(--txt);line-height:1.6;overflow-x:hidden;}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
+button{cursor:pointer;border:none;background:none;font-family:var(--font);}
+address{font-style:normal;}
+.wrap{max-width:1220px;margin:0 auto;padding:0 24px;}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 28px;border-radius:6px;font-size:.95rem;font-weight:700;letter-spacing:.02em;transition:background .2s,color .2s,box-shadow .2s;white-space:nowrap;}
+.btn-primary-nav{background:var(--cr);color:var(--white);}
+.btn-primary-nav:hover{background:var(--cr-mid);}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .55s ease,transform .55s ease;}
+.reveal.visible{opacity:1;transform:none;}
+#preloader{position:fixed;inset:0;z-index:9999;background:var(--bg-dark);display:flex;align-items:center;justify-content:center;transition:opacity .4s ease,visibility .4s ease;}
+#preloader.hidden{opacity:0;visibility:hidden;pointer-events:none;}
+.preloader-mark{width:52px;height:52px;background:var(--bg-dark);border-radius:10px;display:flex;align-items:center;justify-content:center;animation:preloaderPulse 1s ease-in-out infinite alternate;}
+.preloader-mark img{width:38px;height:38px;object-fit:contain;display:block;}
+@keyframes preloaderPulse{from{opacity:.5;transform:scale(.9);}to{opacity:1;transform:scale(1);}}
+#scroll-progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--grad-rule);z-index:9998;transition:width .1s linear;}
+nav{position:sticky;top:0;z-index:100;background:rgba(253,250,244,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--border);}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;}#main-nav .nav-inner{padding-block:.85rem;}
+.logo{display:inline-flex;align-items:center;text-decoration:none;}
+.logo-img{height:40px;width:auto;display:block;}
+.nav-links{display:flex;align-items:center;gap:.2rem;}
+.nav-item{position:relative;}
+.nav-item:not(.nav-cta)>a,.nav-item>button{font-family:var(--font);font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--txt);background:none;border:none;cursor:pointer;padding:.5rem .8rem;border-radius:6px;transition:color .2s,background .2s;display:flex;align-items:center;gap:.3rem;}
+.nav-item:not(.nav-cta)>a:hover,.nav-item>button:hover{color:var(--cr);background:var(--cr-lite);outline:none;}
+.nav-item>button svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:2;transition:transform .2s;}
+.nav-item[aria-expanded="true"]>button svg{transform:rotate(180deg);}
+.nav-cta{margin-left:.8rem;}
+.mega-panel{position:absolute;top:calc(100% + 12px);left:50%;transform:translateX(-50%) translateY(6px);background:#fff;border:1px solid var(--border);border-radius:var(--r);box-shadow:0 16px 48px rgba(0,0,0,.12);min-width:280px;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s ease,transform .18s ease,visibility .18s;z-index:200;}
+.mega-panel.wide{min-width:640px;}.mega-panel.xwide{min-width:860px;}.mega-panel.xxwide{min-width:1060px;}
+.nav-item[aria-expanded="true"] .mega-panel{opacity:1;visibility:visible;pointer-events:auto;transform:translateX(-50%) translateY(0);}
+.mega-inner{padding:1.5rem;}
+.mega-cols{display:grid;gap:1.5rem;}
+.mega-cols.c2{grid-template-columns:1fr 1fr;}.mega-cols.c3{grid-template-columns:repeat(3,1fr);}.mega-cols.c4{grid-template-columns:repeat(4,1fr);}
+.mega-col-head{font-family:var(--font);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);border-bottom:1px solid var(--border);padding-bottom:.5rem;margin-bottom:.75rem;}
+.mega-col-subhead{font-family:var(--font);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);padding:.7rem 0 .3rem;margin-top:.4rem;border-top:1px solid var(--border);}
+.mega-links{display:flex;flex-direction:column;gap:.2rem;}
+.mega-links a{font-size:.82rem;color:var(--txt);padding:.28rem .5rem;border-radius:6px;transition:background .15s,color .15s;display:flex;align-items:center;gap:.5rem;white-space:nowrap;}
+.mega-links a:hover{background:var(--teal-lite);color:var(--forest);}
+.mega-panel-hd{padding:1.25rem 1.5rem .75rem;border-bottom:1px solid var(--border);margin-bottom:.5rem;}
+.mega-panel-eyebrow{font-size:.6rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--cr);margin-bottom:4px;}
+.mega-hdesc{font-size:.82rem;color:var(--txt-2);line-height:1.5;}
+.mega-panel-ft{padding:.75rem 1.5rem 1.25rem;border-top:1px solid var(--border);margin-top:.5rem;display:flex;align-items:center;justify-content:flex-end;gap:1rem;flex-wrap:wrap;}
+.mega-panel-ft p{font-size:.78rem;color:var(--txt-2);line-height:1.5;flex:1;min-width:200px;}
+.mega-cta-link{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;background:var(--cr);color:var(--white);border-radius:6px;font-size:.78rem;font-weight:700;white-space:nowrap;transition:background .15s;}
+.mega-cta-link:hover{background:var(--cr-mid);}
+.ham-btn{display:none;background:none;border:none;cursor:pointer;padding:.4rem;color:var(--txt);}
+.ham-btn svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;}
+@media(max-width:900px){.nav-links{display:none;}.ham-btn{display:flex;align-items:center;}}
+#search-overlay{position:fixed;inset:0;z-index:9000;background:rgba(0,0,0,.7);display:flex;align-items:flex-start;justify-content:center;padding-top:80px;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s,visibility .2s;}
+#search-overlay.open{opacity:1;visibility:visible;pointer-events:auto;}
+.search-modal{background:var(--white);border-radius:var(--r);width:100%;max-width:620px;padding:20px;box-shadow:0 24px 64px rgba(0,0,0,.3);}
+.search-input-row{display:flex;align-items:center;gap:12px;border-bottom:2px solid var(--border);padding-bottom:14px;}
+.search-input-row input{flex:1;border:none;outline:none;font-size:1rem;font-family:var(--font);color:var(--txt);background:none;}
+.search-esc-badge{font-size:.75rem;font-weight:700;color:var(--txt-3);border:1px solid var(--border);border-radius:4px;padding:2px 8px;}
+.search-results{min-height:40px;padding-top:10px;}
+#mobile-nav{position:fixed;inset:0;z-index:5000;background:rgba(0,48,32,.92);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s;}
+#mobile-nav.open{opacity:1;visibility:visible;}
+.mobile-drawer{position:absolute;top:0;right:0;width:min(340px,92vw);height:100%;background:var(--bg);overflow-y:auto;transform:translateX(100%);transition:transform .3s ease;}
+#mobile-nav.open .mobile-drawer{transform:none;}
+.drawer-head{display:flex;align-items:center;justify-content:space-between;padding:1rem 1.25rem;border-bottom:1px solid var(--border);}
+.drawer-close{background:none;border:none;cursor:pointer;padding:.3rem;color:var(--txt-2);}
+.drawer-close svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;}
+.drawer-links{padding:1rem 0 2rem;}
+.drawer-item{border-bottom:1px solid var(--border);}
+.drawer-item>a,.drawer-item>button{width:100%;display:flex;align-items:center;justify-content:space-between;padding:.85rem 1.25rem;font-family:var(--font);font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:var(--txt);background:none;border:none;cursor:pointer;}
+.drawer-item>a:hover,.drawer-item>button:hover{color:var(--cr);}
+.drawer-sub{padding:0 1.25rem .5rem 1.5rem;display:none;}
+.drawer-sub.open{display:block;}
+.drawer-sub a{display:block;padding:.4rem 0;font-size:.82rem;color:var(--txt-2);}
+.drawer-sub a:hover{color:var(--cr);}
+.drawer-cta{padding:1.25rem 1.25rem .5rem;}
+.drawer-sub-head{font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);padding:.7rem 0 .2rem;font-weight:700;}
+.wa-float{position:fixed;bottom:28px;right:28px;z-index:7000;width:52px;height:52px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.4);transition:transform .2s,box-shadow .2s;}
+.wa-float:hover{transform:scale(1.08);}
+.wa-float svg{width:28px;height:28px;fill:var(--white);}
+#back-top{position:fixed;bottom:88px;right:28px;z-index:7000;width:40px;height:40px;border-radius:50%;background:var(--cr);display:flex;align-items:center;justify-content:center;box-shadow:0 3px 12px rgba(140,13,12,.35);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s,visibility .3s,transform .2s;}
+#back-top.visible{opacity:1;visibility:visible;pointer-events:auto;}
+#back-top:hover{transform:translateY(-3px);}
+#back-top svg{width:18px;height:18px;stroke:var(--white);fill:none;stroke-width:2.5;stroke-linecap:round;}
+#cookie-overlay{position:fixed;inset:0;z-index:3000;display:flex;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .35s ease;}
+#cookie-overlay.visible{opacity:1;pointer-events:auto;}
+#cookie-banner{background:#fff;color:#1a1a1a;border-radius:12px 12px 0 0;width:100%;max-width:900px;padding:1.75rem 2rem 1.5rem;box-shadow:0 -8px 32px rgba(0,0,0,.18);transform:translateY(24px);transition:transform .35s ease;}
+#cookie-overlay.visible #cookie-banner{transform:none;}
+.cookie-title{font-size:1rem;font-weight:700;color:#002a1e;margin-bottom:.75rem;}
+#cookie-banner>p{font-size:.82rem;line-height:1.7;color:#444;margin-bottom:1.25rem;}
+.cookie-btns{display:flex;gap:.625rem;flex-wrap:wrap;justify-content:flex-end;}
+.cookie-btn{font-size:.78rem;font-weight:600;border-radius:6px;padding:.55rem 1.1rem;cursor:pointer;transition:all .2s;border:1px solid transparent;font-family:inherit;}
+.cookie-btn.accept{background:#003020;color:#fff;border-color:#003020;}
+.cookie-btn.accept:hover{background:#004d33;}
+.cookie-btn.necessary{background:#fff;color:#333;border-color:#ccc;}
+.cookie-btn.settings{background:transparent;color:#666;}
+.page-hero{background:linear-gradient(135deg,var(--forest-deep) 0%,var(--teal) 100%);padding:5rem 0 4rem;color:#fff;text-align:center;}
+.page-hero .eyebrow{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mint);font-weight:700;margin-bottom:1rem;}
+.page-hero h1{font-size:clamp(2rem,4vw,3.2rem);font-weight:700;line-height:1.15;margin-bottom:1.25rem;}
+.page-hero .hero-lead{font-size:1.1rem;line-height:1.75;max-width:680px;margin:0 auto 2rem;color:rgba(255,255,255,.85);}
+.hero-cta-row{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;}
+.btn-primary{display:inline-block;padding:.85rem 2.2rem;background:var(--cr);color:#fff;border-radius:4px;font-size:.88rem;font-weight:700;text-decoration:none;transition:background .2s;}
+.btn-primary:hover{background:var(--cr-mid);}
+.btn-secondary{display:inline-block;padding:.85rem 2.2rem;background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5);border-radius:4px;font-size:.88rem;font-weight:700;text-decoration:none;transition:border-color .2s,color .2s;}
+.btn-secondary:hover{border-color:#fff;color:#fff;}
+.section{padding:4rem 0;}
+.article-layout{display:grid;grid-template-columns:1fr 320px;gap:3rem;align-items:start;}
+.article-body h2{font-size:1.5rem;font-weight:700;color:var(--forest-deep);margin:2.5rem 0 1rem;}
+.article-body h3{font-size:1.1rem;font-weight:700;color:var(--forest-deep);margin:1.8rem 0 .7rem;}
+.article-body p{line-height:1.9;color:var(--txt-2);margin-bottom:1.2rem;}
+.article-body ul{margin:0 0 1.2rem 1.5rem;color:var(--txt-2);line-height:1.8;list-style:disc;}
+.article-body ol{margin:0 0 1.2rem 1.5rem;color:var(--txt-2);line-height:1.8;list-style:decimal;}
+.article-body blockquote{border-left:4px solid var(--teal-glow);padding:1rem 1.5rem;background:var(--bg-2);border-radius:0 6px 6px 0;margin:2rem 0;font-style:italic;color:var(--txt);}
+.sidebar-box{background:var(--bg-2);border-radius:8px;padding:1.5rem;border:1px solid var(--border);margin-bottom:1.5rem;}
+.sidebar-box h3{font-size:.85rem;text-transform:uppercase;letter-spacing:.1em;color:var(--teal-mid);font-weight:700;margin-bottom:1rem;}
+.sidebar-row{display:flex;justify-content:space-between;padding:.5rem 0;border-bottom:1px solid var(--border);font-size:.88rem;}
+.sidebar-row:last-child{border-bottom:none;}
+.sidebar-row span:first-child{color:var(--txt-3);}
+.sidebar-row span:last-child{font-weight:700;color:var(--forest-deep);}
+.article-eyebrow{display:flex;gap:1rem;align-items:center;margin-bottom:1.5rem;flex-wrap:wrap;}
+.tag-pill{display:inline-block;background:var(--bg-2);border:1px solid var(--border);color:var(--teal-mid);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;padding:.25rem .75rem;border-radius:20px;}
+.reading-time{font-size:.8rem;color:var(--txt-3);}
+.cta-band{background:linear-gradient(135deg,var(--forest-deep),var(--teal));padding:4rem 0;text-align:center;color:#fff;}
+.cta-band h2{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:700;margin-bottom:1rem;}
+.cta-band p{font-size:1rem;color:rgba(255,255,255,.85);max-width:580px;margin:0 auto 2rem;}
+@media(max-width:900px){.article-layout{grid-template-columns:1fr;}}
+footer{background:var(--bg-dark);color:rgba(255,255,255,.75);}
+.footer-main{padding:3.5rem 0 2rem;}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr 1fr;gap:2rem;}
+.footer-brand-tagline{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--teal-glow);margin:.75rem 0 .5rem;}
+.footer-brand-p{font-size:.82rem;line-height:1.6;color:rgba(255,255,255,.55);margin-bottom:1rem;}
+.footer-brand-addr{font-size:.8rem;line-height:1.8;color:rgba(255,255,255,.5);}
+.footer-brand-addr a{color:var(--teal-glow);}
+.footer-col-head{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:.75rem;font-weight:700;}
+.footer-col-subhead{font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.3);margin:.75rem 0 .4rem;font-weight:700;}
+.footer-col-list{display:flex;flex-direction:column;gap:.35rem;}
+.footer-col-list a{font-size:.8rem;color:rgba(255,255,255,.55);transition:color .15s;}
+.footer-col-list a:hover{color:var(--teal-glow);}
+.footer-lower{border-top:1px solid rgba(255,255,255,.08);padding:1.5rem 0;}
+.footer-lower-inner{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;}
+.footer-follow-label,.footer-resources-label{font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:.6rem;}
+.footer-social-row{display:flex;gap:1rem;}
+.footer-social-row a{color:rgba(255,255,255,.45);transition:color .15s;}
+.footer-social-row a:hover{color:var(--teal-glow);}
+.footer-social-row svg{width:18px;height:18px;}
+.footer-resources-links{font-size:.78rem;color:rgba(255,255,255,.45);line-height:2;}
+.footer-resources-links a{color:rgba(255,255,255,.55);transition:color .15s;}
+.footer-resources-links a:hover{color:var(--teal-glow);}
+.footer-resources-links .sep{margin:0 .3rem;opacity:.3;}
+.footer-copyright{border-top:1px solid rgba(255,255,255,.08);padding:1rem 0;}
+.footer-copyright-inner{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;font-size:.75rem;color:rgba(255,255,255,.35);}
+.footer-copyright-inner a{color:rgba(255,255,255,.45);}
+.footer-copyright-policy{display:flex;gap:1.2rem;}
+@media(max-width:960px){.footer-grid{grid-template-columns:1fr 1fr 1fr;}}
+@media(max-width:600px){.footer-grid{grid-template-columns:1fr 1fr;}.footer-copyright-inner{flex-direction:column;text-align:center;}}
+</style>
+</head>
+<body>
+<div id="scroll-progress" aria-hidden="true"></div>
+<div id="preloader" role="status" aria-label="Loading">
+  <div class="preloader-mark">
+    <img src="../../assets/images/logo/favicon.png" alt="" aria-hidden="true" width="38" height="38">
+  </div>
+</div>
+<nav id="main-nav" role="navigation" aria-label="Main navigation">
+  <div class="wrap nav-inner">
+    <a href="/" class="logo" aria-label="GreaterHeight Technologies home">
+      <img src="../../assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="160" height="40" class="logo-img">
+    </a>
+    <ul class="nav-links" role="list">
+      <li class="nav-item" id="nav-who-we-are">
+        <button aria-haspopup="true" aria-expanded="false" aria-controls="panel-who-we-are">Who We Are<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="mega-panel xxwide" id="panel-who-we-are" role="region" aria-label="Who We Are submenu">
+          <div class="mega-panel-hd"><div class="mega-panel-eyebrow">Who We Are</div><div class="mega-hdesc">Over two decades of IT Consulting and Software Development</div></div>
+          <div class="mega-inner mega-cols c4">
+            <div><div class="mega-col-head">About Us</div><ul class="mega-links"><li><a href="/who-we-are/company-overview/">Company Overview</a></li><li><a href="/who-we-are/core-purpose-mission/">Core Purpose &amp; Mission</a></li><li><a href="/who-we-are/our-values/">Our Values</a></li><li><a href="/who-we-are/our-team/">Our Team</a></li></ul></div>
+            <div><div class="mega-col-head">Insights</div><ul class="mega-links"><li><a href="/insights/brochure/">Brochure</a></li><li><a href="/case-studies/">Case Studies</a></li><li><a href="/insights/blog/">Blog &amp; Articles</a></li><li><a href="/insights/testimonials/">Client Reviews</a></li></ul></div>
+            <div><div class="mega-col-head">Partners</div><ul class="mega-links"><li><a href="/partners/strategic/">Strategic Partnership</a></li><li><a href="/partners/affiliate/">Affiliate Partnership</a></li><li><a href="/partners/referral/">Referral Partnership</a></li></ul></div>
+            <div><div class="mega-col-head">Culture</div><ul class="mega-links"><li><a href="/culture/career-overview/">Career Overview</a></li><li><a href="/culture/career-opportunities/">Career Opportunities</a></li><li><a href="/culture/csr/">Corporate Social Responsibility</a></li></ul></div>
+          </div>
+          <div class="mega-panel-ft"><a href="/contact/" class="mega-cta-link">Talk to Us &#8594;</a></div>
+        </div>
+      </li>
+      <li class="nav-item" id="nav-what-we-do">
+        <button aria-haspopup="true" aria-expanded="false" aria-controls="panel-what-we-do">What We Do<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="mega-panel xxwide" id="panel-what-we-do" role="region" aria-label="What We Do submenu">
+          <div class="mega-panel-hd"><div class="mega-panel-eyebrow">What We Do</div><div class="mega-hdesc">Governed delivery in the AI era.</div></div>
+          <div class="mega-inner mega-cols c4">
+            <div><div class="mega-col-head">AI &amp; Automation</div><ul class="mega-links"><li><a href="/what-we-do/ai/consulting/">AI Consulting</a></li><li><a href="/what-we-do/ai/augmented-development/">AI-Augmented Development</a></li><li><a href="/what-we-do/ai/generative-ai-llms/">Generative AI &amp; LLMs</a></li><li><a href="/what-we-do/ai/agents-automation/">AI Agents &amp; Automation</a></li></ul></div>
+            <div><div class="mega-col-head">Product Engineering</div><ul class="mega-links"><li><a href="/what-we-do/engineering/custom-software/">Custom Software Development</a></li><li><a href="/what-we-do/engineering/web-application/">Web Application Development</a></li><li><a href="/what-we-do/engineering/mobile-app/">Mobile App Development</a></li><li><a href="/what-we-do/engineering/saas/">SaaS Development</a></li></ul></div>
+            <div><div class="mega-col-head">Data &amp; Cloud</div><ul class="mega-links"><li><a href="/what-we-do/data/engineering/">Data Engineering</a></li><li><a href="/what-we-do/data/cloud-migration/">Cloud Migration</a></li><li><a href="/what-we-do/data/cloud-solutions/">Cloud Solutions</a></li><li><a href="/what-we-do/data/analytics-bi/">Analytics &amp; BI</a></li></ul></div>
+            <div><div class="mega-col-head">Enterprise</div><ul class="mega-links"><li><a href="/what-we-do/enterprise/legacy-modernisation/">Legacy Modernisation</a></li><li><a href="/what-we-do/enterprise/digital-transformation/">Digital Transformation</a></li><li><a href="/what-we-do/enterprise/consulting/">Business Consulting</a></li><li><a href="/what-we-do/digital-pr-communication/">Digital PR &amp; Communication</a></li></ul></div>
+          </div>
+          <div class="mega-panel-ft"><p>Not sure where to start? Project Scoping is a fixed-fee 2-4 week engagement that de-risks any build.</p><a href="/contact/" class="mega-cta-link">Scope Your Project &#8594;</a></div>
+        </div>
+      </li>
+      <li class="nav-item"><a href="/how-we-do-it/">How We Do It</a></li>
+      <li class="nav-item" id="nav-who-we-serve">
+        <button aria-haspopup="true" aria-expanded="false" aria-controls="panel-who-we-serve">Who We Serve<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="mega-panel" id="panel-who-we-serve" role="region" aria-label="Who We Serve submenu">
+          <div class="mega-inner"><ul class="mega-links"><li><a href="/who-we-serve/individuals">Individuals</a></li><li><a href="/who-we-serve/businesses">Businesses</a></li><li><a href="/who-we-serve/organisations">Organisations</a></li><li><a href="/who-we-serve/nations">Nations</a></li></ul></div>
+        </div>
+      </li>
+      <li class="nav-item" id="nav-industries">
+        <button aria-haspopup="true" aria-expanded="false" aria-controls="panel-industries">Industries<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="mega-panel wide" id="panel-industries" role="region" aria-label="Industries submenu">
+          <div class="mega-inner mega-cols c3">
+            <div><ul class="mega-links"><li><a href="/industries/agriculture">Agriculture</a></li><li><a href="/industries/media-entertainment">Media &amp; Entertainment</a></li><li><a href="/industries/education-elearning">Education &amp; eLearning</a></li><li><a href="/industries/travel-hospitality">Travel &amp; Hospitality</a></li></ul></div>
+            <div><ul class="mega-links"><li><a href="/industries/logistics">Logistics</a></li><li><a href="/industries/financial-technology">Financial Technology</a></li><li><a href="/industries/retail-ecommerce">Retail &amp; eCommerce</a></li><li><a href="/industries/healthcare">HealthCare</a></li></ul></div>
+            <div><ul class="mega-links"><li><a href="/industries/automotive">Automotive</a></li><li><a href="/industries/isvs-product-companies">ISVs &amp; Product Companies</a></li><li><a href="/industries/real-estate">Real Estate</a></li><li><a href="/industries/public-sector/">Public Sector</a></li></ul></div>
+          </div>
+        </div>
+      </li>
+      <li class="nav-item"><a href="/contact/">Where We Are</a></li>
+      <li class="nav-item nav-search-trigger">
+        <button id="search-btn" aria-label="Search site">
+          <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        </button>
+      </li>
+      <li class="nav-item nav-cta"><a href="/contact" class="btn btn-primary-nav">Start a Project</a></li>
+    </ul>
+    <button class="ham-btn" id="ham-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+</nav>
+<div id="mobile-nav" role="dialog" aria-modal="true" aria-label="Navigation menu">
+  <div class="mobile-drawer">
+    <div class="drawer-head">
+      <a href="/" class="logo"><img src="../../assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="140" height="38" class="logo-img"></a>
+      <button class="drawer-close" id="drawer-close" aria-label="Close navigation"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    </div>
+    <nav class="drawer-links" aria-label="Mobile navigation">
+      <div class="drawer-item"><button onclick="toggleDrawer(this)">Who We Are <span>+</span></button><div class="drawer-sub"><a href="/who-we-are/company-overview">Company Overview</a><a href="/who-we-are/our-team">Our Team</a><a href="/case-studies/">Case Studies</a></div></div>
+      <div class="drawer-item"><button onclick="toggleDrawer(this)">What We Do <span>+</span></button><div class="drawer-sub"><div class="drawer-sub-head">AI &amp; Automation</div><a href="/what-we-do/ai/consulting">AI Consulting</a><a href="/what-we-do/ai/agents-automation">AI Agents &amp; Automation</a><div class="drawer-sub-head">Engineering</div><a href="/what-we-do/engineering/custom-software">Custom Software</a><a href="/what-we-do/engineering/mobile-app">Mobile App</a><div class="drawer-sub-head">Data &amp; Cloud</div><a href="/what-we-do/data/engineering">Data Engineering</a><a href="/what-we-do/data/cloud-migration">Cloud Migration</a></div></div>
+      <div class="drawer-item"><a href="/how-we-do-it/">How We Do It</a></div>
+      <div class="drawer-item"><button onclick="toggleDrawer(this)">Who We Serve <span>+</span></button><div class="drawer-sub"><a href="/who-we-serve/businesses">Businesses</a><a href="/who-we-serve/organisations">Organisations</a></div></div>
+      <div class="drawer-item"><a href="/contact/">Where We Are</a></div>
+      <div class="drawer-cta"><a href="/contact" class="btn-primary" style="width:100%;justify-content:center;display:block;text-align:center;">Start a Project</a></div>
+    </nav>
+  </div>
+</div>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="eyebrow">Insight &mdash; Engineering &amp; Talent</div>
+      <h1>Engineering Teams for Nigerian Fintech: Structure, Skills, and What Actually Works</h1>
+      <p class="hero-lead">Nigerian fintech has some of the most demanding engineering environments in the world: regulatory complexity, infrastructure constraints, high security requirements, and competitive pressure to ship fast. Building the team that can navigate all of this requires a different approach than standard tech hiring.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap article-layout">
+      <div class="article-body reveal">
+        <div class="article-eyebrow">
+          <span class="tag-pill">Fintech</span> <span class="tag-pill">Engineering</span> <span class="tag-pill">Teams</span>
+          <span class="reading-time">12 min read &middot; Published May 2025</span>
+        </div>
+        <p>Nigerian fintech is one of the most consequential software verticals on the continent. The companies operating in this space are building the payment rails, credit infrastructure, and financial access mechanisms that serve tens of millions of Nigerians who had limited or no access to formal financial services a decade ago. The engineering work that underpins these products operates at the intersection of real-time transactions, strict regulatory requirements, security imperatives, and infrastructure constraints that make it genuinely challenging.</p>
+
+        <p>Building an engineering team for a Nigerian fintech is different from building a standard product engineering team. The skills required are more specialised, the stakes for getting security and compliance wrong are higher, and the talent pool is smaller relative to demand. What follows is a practical account of the team structures, skill profiles, and processes that we have seen work in Nigerian fintech engineering, and the patterns that consistently cause problems.</p>
+
+        <h2>The Core Engineering Roles Nigerian Fintech Actually Needs</h2>
+        <p>Nigerian fintech engineering teams tend to under-hire for certain critical roles and over-hire for others. The most common gap is in security engineering: companies hire product engineers who are expected to also implement security controls, rather than hiring a dedicated security engineer who ensures that security is embedded in the engineering process. This works until there is a security incident, and then it fails badly.</p>
+        <p>The second most common gap is in infrastructure and reliability engineering. Nigerian fintech products depend on payment processors, card networks, mobile money APIs, and banking infrastructure that are themselves variable in reliability. Applications that are not designed for the failure modes of these dependencies fail regularly, and without an engineer whose primary focus is reliability, these failures tend to recur rather than being resolved at the root cause.</p>
+        <p>The third gap is in data engineering. Transaction data is an extraordinarily valuable asset, but many Nigerian fintech companies accumulate transaction data without the engineering capability to use it systematically for fraud detection, credit decisioning, or operational analytics. Data engineering is frequently treated as a future concern, and the technical debt this creates makes it significantly more expensive to build when it eventually becomes a priority.</p>
+        <p>The roles a Nigerian fintech engineering team genuinely needs: backend engineers with API and payments experience; a security engineer who works across the team on security design, code review, and incident response; an infrastructure or platform engineer who owns reliability; a data engineer; frontend engineers; and an engineering manager whose primary output is team effectiveness, not individual code contribution.</p>
+
+        <h2>CBN Compliance as an Engineering Constraint</h2>
+        <p>The Central Bank of Nigeria's regulatory framework is a primary engineering constraint for Nigerian fintech, not an operational consideration that can be addressed after the engineering is done. CBN requirements around data localisation, transaction monitoring, KYC, AML, and reporting have direct architectural implications. Building a product without understanding these requirements, and then retrofitting compliance afterwards, is significantly more expensive and risk-prone than designing for compliance from the start.</p>
+        <p>The specific CBN requirements that have the most direct engineering impact are: data localisation (customer and transaction data must be stored on servers physically located in Nigeria, with implications for cloud architecture decisions); real-time transaction monitoring for AML; KYC data collection, verification, and storage requirements; transaction reporting to CBN, NCC, and other regulators; and the license-specific requirements that vary by the type of fintech license held (mobile money operator, payment solution service provider, switching and processing, etc.).</p>
+        <p>Compliance should be treated as a first-class engineering concern from the first architecture decision. The team should include someone, whether an engineer or a compliance-aware product manager, who understands the specific regulatory requirements that apply to the product and can translate them into engineering requirements before they become engineering constraints.</p>
+
+        <h2>Security Engineering in Nigerian Fintech</h2>
+        <p>Financial products are high-value targets for fraud and attack. Nigerian fintech companies face attacks from sophisticated fraud rings that have invested in understanding how payment systems work, and from opportunistic attacks that exploit known vulnerabilities. The security requirements for a Nigerian fintech are not standard web application security requirements with a few additions; they are a distinct and demanding discipline.</p>
+        <p>The most consequential security engineering areas for Nigerian fintech are: authentication and session management (how users authenticate, how sessions are managed, how account takeover attacks are prevented); transaction authentication (how high-value or unusual transactions are confirmed before processing); fraud detection (how the system identifies anomalous transaction patterns that may indicate fraud); API security (how third-party integrations are authenticated and what they can access); and data protection (how sensitive financial and personal data is stored, transmitted, and accessed).</p>
+        <p>Security code reviews should be embedded in the development process, not performed periodically as audits. The pattern of shipping rapidly and auditing quarterly allows security vulnerabilities to reach production repeatedly before they are caught. Integrating security review into the pull request process, with a security engineer as a required reviewer for changes that touch authentication, payment processing, or data handling, catches problems much earlier and significantly reduces the cost of remediation.</p>
+
+        <h2>Reliability Engineering for Nigerian Payment Infrastructure</h2>
+        <p>Nigerian payment infrastructure has significantly improved in reliability over the past decade, but it remains more variable than the infrastructure that most engineering teams in Western markets design for. NIBSS, card acquirers, telco billing APIs, and mobile money platforms all have downtime patterns, timeout behaviours, and failure modes that must be explicitly handled in fintech applications. Applications that are not designed for these failure modes fail when any upstream dependency has a problem, which in Nigeria means they fail regularly.</p>
+        <p>The engineering patterns for reliability in this context are: circuit breakers that prevent cascading failures when upstream dependencies are unavailable; retry logic with appropriate backoff and jitter that handles transient errors without overwhelming failing systems; idempotency keys that allow transaction retries without risk of duplicate processing; fallback providers that allow the application to route around a failing primary payment processor; and observability infrastructure that makes it possible to identify and diagnose failures quickly.</p>
+        <p>Service level objectives (SLOs) for Nigerian fintech applications should be set with Nigerian infrastructure reliability in mind. Setting an SLO for 99.9% availability is not meaningful if the payment processors the application depends on have 99.5% availability. SLOs should account for the reliability characteristics of the full dependency chain, not just the application layer.</p>
+
+        <h2>Hiring and Retaining Engineering Talent in Lagos</h2>
+        <p>The engineering talent market in Lagos has changed dramatically over the past five years. Senior engineers with fintech experience, particularly those with payment systems and security experience, are in demand both from Nigerian fintech companies and from international companies that hire Nigerian engineers remotely. The compensation expectations for senior engineers have risen significantly, and the gap between what Nigerian fintech companies pay and what international companies offer for the same talent is a persistent retention challenge.</p>
+        <p>The companies that retain senior engineering talent most effectively in the Nigerian market do not win on compensation alone; they win on the combination of competitive compensation, interesting work, good engineering culture, and growth opportunities. Engineers at the senior level are choosing between Nigerian fintech (interesting problems, local context, in-person collaboration) and international remote work (higher dollar compensation, but potentially less interesting problems and no local community). Making the case for Nigerian fintech on the dimensions that matter most to individual engineers, rather than trying to match international dollar salaries, is the most sustainable hiring strategy.</p>
+        <p>Mid-level to senior engineers are the critical hire for Nigerian fintech. Junior engineers can be developed internally, and the best fintech engineering teams invest seriously in engineering apprenticeship programmes that identify talented graduates and junior engineers and develop them systematically. This reduces dependency on the scarce senior market and builds institutional loyalty that tends to produce better retention than hiring senior engineers externally.</p>
+
+        <h2>Engineering Culture for Fintech Speed and Quality</h2>
+        <p>Nigerian fintech moves fast. The competitive environment, the investor pressure, and the market opportunity all create pressure to ship quickly. The engineering culture challenge in fintech is maintaining the quality and security standards that financial products require while shipping at a pace that keeps the product competitive. These goals are not in fundamental conflict, but they require deliberate engineering culture choices to hold them in balance.</p>
+        <p>The engineering teams that navigate this well tend to have a few consistent characteristics. They have a clear understanding of which decisions require slow, careful deliberation (security architecture, data model changes, API contract changes) and which decisions can and should be made quickly (feature implementation, UI changes, copy). They have automated testing infrastructure that allows fast, confident shipping rather than slow, careful manual QA. They treat technical debt explicitly: they track it, allocate time to address it, and do not allow it to accumulate to the point where it becomes a drag on delivery velocity.</p>
+        <p>They also tend to have a culture of learning from incidents rather than blame for them. Payment systems will have failures. Security incidents will occur. The teams that improve fastest are the ones that treat every failure as a learning opportunity, produce thorough post-mortems, and implement the systemic changes that prevent recurrence, rather than those that treat failures as performance management events.</p>
+
+        <blockquote>The best Nigerian fintech engineering teams are defined not by their technology choices but by their engineering culture: how they make decisions, how they learn from failures, how they develop their engineers, and how they balance speed with the quality and security that financial products require.</blockquote>
+      </div>
+
+      <aside class="reveal">
+        <div class="sidebar-box">
+          <h3>Article Details</h3>
+          <div class="sidebar-row"><span>Category</span><span>Engineering Leadership</span></div>
+          <div class="sidebar-row"><span>Read Time</span><span>12 min read</span></div>
+          <div class="sidebar-row"><span>Published</span><span>May 2025</span></div>
+          <div class="sidebar-row"><span>Author</span><span>GHT Insights</span></div>
+        </div>
+        <div class="sidebar-box">
+          <h3>Related Services</h3>
+          <div style="display:flex;flex-direction:column;gap:.6rem;margin-top:.5rem;">
+            <a href="/what-we-do/enterprise/consulting/" style="color:var(--cr);font-size:.88rem;font-weight:600;">Business Technology Consulting</a>
+            <a href="/what-we-do/engineering/custom-software/" style="color:var(--cr);font-size:.88rem;font-weight:600;">Custom Software Development</a>
+            <a href="/what-we-do/ai/augmented-development/" style="color:var(--cr);font-size:.88rem;font-weight:600;">AI-Augmented Development</a>
+          </div>
+        </div>
+        <div class="sidebar-box">
+          <h3>More Insights</h3>
+          <div style="display:flex;flex-direction:column;gap:.6rem;margin-top:.5rem;">
+            <a href="/insights/mobile-first-low-bandwidth/" style="color:var(--cr);font-size:.88rem;font-weight:600;">Mobile-First for Low-Bandwidth Africa</a>
+            <a href="/insights/microservices-vs-monolith/" style="color:var(--cr);font-size:.88rem;font-weight:600;">Microservices vs Monolith for African Teams</a>
+            <a href="/insights/" style="color:var(--cr);font-size:.88rem;font-weight:600;">All Insights &rarr;</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="cta-band reveal">
+    <div class="wrap">
+      <h2>Building a fintech engineering team?</h2>
+      <p>We help Nigerian fintech companies build, structure, and scale engineering teams that can deliver in the demanding Nigerian regulatory and infrastructure environment.</p>
+      <div class="hero-cta-row">
+        <a href="/contact/" class="btn-primary">Talk to Our Team</a>
+        <a href="/insights/" class="btn-secondary">More Insights</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-main">
+    <div class="wrap footer-grid">
+      <div>
+        <a href="/" aria-label="GreaterHeight home"><img src="/assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="160" height="44" class="logo-img"></a>
+        <div class="footer-brand-tagline">...helping you succeed</div>
+        <p class="footer-brand-p">AI-augmented engineering teams that ship production software. Lagos, Nigeria &mdash; serving the world.</p>
+        <address class="footer-brand-addr">17B Debo Aina Street, Omole Phase 1<br>Ikeja, Lagos, Nigeria<br><a href="tel:+2349139999700">+234 913 999 9700</a><br><a href="mailto:info@mail.greaterheight.tech">info@mail.greaterheight.tech</a></address>
+      </div>
+      <div>
+        <div class="footer-col-head">Company</div>
+        <ul class="footer-col-list">
+          <li><a href="/who-we-are/company-overview/">Who We Are</a></li>
+          <li><a href="/who-we-are/core-purpose-mission/">Purpose &amp; Mission</a></li>
+          <li><a href="/who-we-are/our-team/">Leadership Team</a></li>
+          <li><a href="/case-studies/">Case Studies</a></li>
+          <li><a href="/insights/">Insights</a></li>
+          <li><a href="/culture/career-opportunities/">Careers</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-head">Our Expertise</div>
+        <ul class="footer-col-list">
+          <li><a href="/what-we-do/engineering/custom-software/">Software Product Engineering</a></li>
+          <li><a href="/what-we-do/engineering/mobile-app/">Application Development</a></li>
+          <li><a href="/what-we-do/enterprise/digital-transformation/">Digital Transformation</a></li>
+          <li><a href="/what-we-do/data/engineering/">Data Science &amp; Engineering</a></li>
+          <li><a href="/what-we-do/data/cloud-migration/">Cloud Services</a></li>
+          <li><a href="/what-we-do/ai/agents-automation/">Artificial Intelligence &amp; ML</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-head">Digital Marketing</div>
+        <ul class="footer-col-list">
+          <li><a href="/what-we-do/marketing/content/">Content Development</a></li>
+          <li><a href="/what-we-do/marketing/seo/">Search Engine Optimisation</a></li>
+          <li><a href="/what-we-do/marketing/social-media/">Social Media Marketing</a></li>
+          <li><a href="/what-we-do/marketing/online-reputation/">Online Reputation Management</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/">Digital PR &amp; Communication</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-head">e-PR &amp; Communication</div>
+        <ul class="footer-col-list">
+          <li><a href="/what-we-do/digital-pr-communication/">About e-PR</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/thought-leadership/">Thought Leadership</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/media-placement/">Media Placement</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/bundles/">Package Bundles</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/blog/">Blog and Articles</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-head">Clients We Serve</div>
+        <ul class="footer-col-list">
+          <li><a href="/who-we-serve/businesses/">For Startups</a></li>
+          <li><a href="/who-we-serve/businesses/">For Enterprises</a></li>
+        </ul>
+        <div class="footer-col-subhead">Industries</div>
+        <ul class="footer-col-list">
+          <li><a href="/industries/financial-technology/">Fintech</a></li>
+          <li><a href="/industries/healthcare/">Healthcare</a></li>
+          <li><a href="/industries/telecoms/">Telecommunications</a></li>
+          <li><a href="/industries/public-sector/">Public Sector</a></li>
+          <li><a href="/industries/retail-ecommerce/">E-Commerce</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-lower">
+    <div class="wrap footer-lower-inner">
+      <div>
+        <div class="footer-follow-label">Follow Us</div>
+        <div class="footer-social-row">
+          <a href="https://www.facebook.com/greaterheighttech" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+          <a href="https://twitter.com/greaterheightng" target="_blank" rel="noopener" aria-label="X / Twitter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg></a>
+          <a href="https://www.linkedin.com/company/greaterheight-tech" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="https://www.instagram.com/greaterheighttech" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-resources-label">Resources &amp; Other Useful Links</div>
+        <div class="footer-resources-links">
+          <a href="/insights/blog/">Blog and Articles</a><span class="sep">|</span>
+          <a href="/insights/events/">Events, News &amp; Technologies</a><span class="sep">|</span>
+          <a href="/insights/white-papers/">White Papers</a><span class="sep">|</span>
+          <a href="/insights/webinars/">Webinar for Learning</a><span class="sep">|</span>
+          <a href="/insights/faq/">FAQs</a><span class="sep">|</span>
+          <a href="/legal/disclaimer/">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-copyright">
+    <div class="wrap footer-copyright-inner">
+      <span>&copy; 2026 GreaterHeight Technologies. All Rights Reserved.</span>
+      <div class="footer-copyright-policy">
+        <a href="/legal/privacy-policy/">Privacy Policy</a>
+        <a href="/legal/terms/">Terms of Use</a>
+        <a href="/legal/cookies/">Cookie Policy</a>
+      </div>
+      <span>Developed by <a href="/">GreaterHeight Technologies</a></span>
+    </div>
+  </div>
+</footer>
+
+<div id="search-overlay" role="dialog" aria-modal="true" aria-label="Site search" aria-hidden="true">
+  <div class="search-modal">
+    <div class="search-input-row">
+      <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      <input type="search" placeholder="Search services, solutions, insights..." autocomplete="off" spellcheck="false" aria-label="Search">
+      <button class="search-esc-badge" aria-label="Close search">esc</button>
+    </div>
+    <div class="search-results" role="listbox" aria-live="polite"></div>
+  </div>
+</div>
+<button id="back-top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg></button>
+<div id="cookie-overlay" role="dialog" aria-modal="true" aria-labelledby="cookie-title">
+  <div id="cookie-banner">
+    <p class="cookie-title" id="cookie-title">Cookie Consent</p>
+    <p>To improve your browsing experience, GreaterHeight Technologies uses cookies. See our <a href="/legal/cookies">Cookie Policy</a> and <a href="/privacy/">Privacy Policy</a> for details.</p>
+    <div class="cookie-btns">
+      <button class="cookie-btn settings" id="cookie-settings">Cookie Settings</button>
+      <button class="cookie-btn necessary" id="cookie-necessary">Only Necessary</button>
+      <button class="cookie-btn accept" id="cookie-accept">Accept All</button>
+    </div>
+  </div>
+</div>
+<a href="https://wa.me/2349139999700" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.998 2.003A9.9 9.9 0 002 11.998c0 1.748.455 3.392 1.252 4.818L2 22l5.335-1.397A9.9 9.9 0 1011.998 2.003zm0 18.098a8.195 8.195 0 01-4.17-1.141l-.299-.178-3.17.831.845-3.084-.195-.317a8.197 8.197 0 1112.138-7.21 8.198 8.198 0 01-5.149 11.099z"/></svg>
+</a>
+<script>
+(function(){
+'use strict';
+var preloader=document.getElementById('preloader');
+function hidePreloader(){if(preloader) preloader.classList.add('hidden');}
+if(sessionStorage.getItem('gh_visited')||window.matchMedia('(prefers-reduced-motion:reduce)').matches){hidePreloader();}else{setTimeout(hidePreloader,1100);sessionStorage.setItem('gh_visited','1');}
+var prog=document.getElementById('scroll-progress');
+var backTop=document.getElementById('back-top');
+function onScroll(){var total=document.documentElement.scrollHeight-window.innerHeight;var pct=total>0?(window.scrollY/total)*100:0;if(prog) prog.style.width=pct+'%';if(backTop){if(window.scrollY>400) backTop.classList.add('visible');else backTop.classList.remove('visible');}}
+window.addEventListener('scroll',onScroll,{passive:true});
+if(backTop) backTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+var cookieOverlay=document.getElementById('cookie-overlay');
+function closeCookie(){if(cookieOverlay)cookieOverlay.classList.remove('visible');}
+function cookieDecision(v){closeCookie();localStorage.setItem('gh_cookies',v);}
+if(!localStorage.getItem('gh_cookies')&&cookieOverlay){setTimeout(function(){cookieOverlay.classList.add('visible');},2500);}
+var ghAccept=document.getElementById('cookie-accept');var ghNecessary=document.getElementById('cookie-necessary');var ghSettings=document.getElementById('cookie-settings');
+if(ghAccept) ghAccept.addEventListener('click',function(){cookieDecision('accepted');});
+if(ghNecessary) ghNecessary.addEventListener('click',function(){cookieDecision('necessary');});
+if(ghSettings) ghSettings.addEventListener('click',function(){closeCookie();window.location.href='/legal/cookies';});
+var navItems=document.querySelectorAll('.nav-item[id]');
+function closeAllPanels(){navItems.forEach(function(ni){ni.setAttribute('aria-expanded','false');var b=ni.querySelector('button');if(b) b.setAttribute('aria-expanded','false');var p=ni.querySelector('.mega-panel');if(p) p.style.transform='';});}
+navItems.forEach(function(item){var btn=item.querySelector('button');var panel=item.querySelector('.mega-panel');if(!btn||!panel) return;function clampAndOpen(){var btnRect=btn.getBoundingClientRect();var btnCenter=btnRect.left+btnRect.width/2;var panelMin=parseFloat(getComputedStyle(panel).minWidth)||280;var vw=document.documentElement.clientWidth;var margin=16;var leftEdge=btnCenter-panelMin/2;var rightEdge=btnCenter+panelMin/2;var shift=0;if(leftEdge<margin) shift=margin-leftEdge;else if(rightEdge>vw-margin) shift=(vw-margin)-rightEdge;panel.style.transform=shift?'translateX(calc(-50% + '+Math.round(shift)+'px)) translateY(0)':'';item.setAttribute('aria-expanded','true');btn.setAttribute('aria-expanded','true');}
+var _closeTimer;function close(){_closeTimer=setTimeout(function(){item.setAttribute('aria-expanded','false');btn.setAttribute('aria-expanded','false');panel.style.transform='';},150);}
+item.addEventListener('mouseenter',function(){clearTimeout(_closeTimer);clampAndOpen();});item.addEventListener('mouseleave',close);panel.addEventListener('mouseenter',function(){clearTimeout(_closeTimer);});panel.addEventListener('mouseleave',close);btn.addEventListener('click',function(){var expanded=btn.getAttribute('aria-expanded')==='true';closeAllPanels();if(!expanded) clampAndOpen();});});
+document.addEventListener('click',function(e){if(!e.target.closest('.nav-item')) closeAllPanels();});
+var hamBtn=document.getElementById('ham-btn');var mobileNav=document.getElementById('mobile-nav');var drawerClose=document.getElementById('drawer-close');
+function openMobile(){mobileNav.classList.add('open');hamBtn.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';}
+function closeMobile(){mobileNav.classList.remove('open');hamBtn.setAttribute('aria-expanded','false');document.body.style.overflow='';}
+if(hamBtn) hamBtn.addEventListener('click',openMobile);if(drawerClose) drawerClose.addEventListener('click',closeMobile);if(mobileNav) mobileNav.addEventListener('click',function(e){if(e.target===mobileNav) closeMobile();});
+window.toggleDrawer=function(btn){var sub=btn.nextElementSibling;var isOpen=sub.classList.contains('open');document.querySelectorAll('.drawer-sub.open').forEach(function(s){s.classList.remove('open');});if(!isOpen) sub.classList.add('open');};
+if(window.matchMedia('(prefers-reduced-motion:reduce)').matches){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('visible');});}else{var ro=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');ro.unobserve(e.target);}});},{threshold:0.1});document.querySelectorAll('.reveal').forEach(function(el){ro.observe(el);});}
+var searchOverlay=document.getElementById('search-overlay');var searchBtn=document.getElementById('search-btn');var searchEsc=searchOverlay?searchOverlay.querySelector('.search-esc-badge'):null;
+function openSearch(){if(!searchOverlay) return;searchOverlay.classList.add('open');searchOverlay.setAttribute('aria-hidden','false');}
+function closeSearch(){if(!searchOverlay) return;searchOverlay.classList.remove('open');searchOverlay.setAttribute('aria-hidden','true');}
+if(searchBtn) searchBtn.addEventListener('click',openSearch);if(searchEsc) searchEsc.addEventListener('click',closeSearch);if(searchOverlay) searchOverlay.addEventListener('click',function(e){if(e.target===searchOverlay) closeSearch();});
+})();
+</script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js');});}</script>
+</body>
+</html>
