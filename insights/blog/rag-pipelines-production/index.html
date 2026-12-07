@@ -1289,6 +1289,11 @@ blockquote cite{
         <p>Better approaches than fixed-size chunking: recursive character text splitting that respects document structure (paragraphs, sentences, headings) rather than character positions; semantic chunking that identifies natural topic boundaries in the text; document-structure-aware chunking that handles headings, sections, tables, and lists separately; and hierarchical chunking that creates chunks at multiple granularities (sentence, paragraph, section) and retrieves at the most appropriate level for each query. The right choice depends on your document corpus and query patterns. Test multiple strategies against a representative sample of real user queries before committing to one.</p>
 
         <h2 id="embedding-model-selection-for-nigerian-enterprise-content">Embedding Model Selection for Nigerian Enterprise Content</h2>
+<figure class="inline-img">
+  <img src="/assets/images/ai/consulting/assessment.jpg" alt="AI architecture assessment: evaluating embedding model performance on multilingual African enterprise content" loading="lazy" width="800" height="450">
+  <figcaption>AI architecture assessment: evaluating embedding model performance on domain-specific and multilingual content before committing to a production pipeline. The wrong embedding model undermines retrieval quality regardless of how good the rest of the pipeline is.</figcaption>
+</figure>
+
         <p>Embedding model selection is typically treated as a minor implementation detail, but it has a significant impact on retrieval quality, particularly for domain-specific content. General-purpose embedding models are trained on broad internet text. They perform well on queries that resemble their training distribution. They perform less well on highly technical, domain-specific, or Pidgin-inflected content that is less represented in that training distribution.</p>
         <p>For Nigerian enterprise RAG pipelines, the relevant considerations are: the domain specificity of your content (highly technical or domain-specific content may benefit from domain-specific embedding models or fine-tuning); the language mix (if your documents or queries include Pidgin, Yoruba, Hausa, or Igbo, test whether your chosen model handles these adequately); and the latency and cost profile (larger embedding models are more accurate but slower and more expensive to run, with implications for both the ingestion pipeline and the query latency).</p>
         <p>The practical approach is to benchmark multiple embedding models against a representative set of queries and documents from your actual use case, using retrieval evaluation metrics (recall at k, mean reciprocal rank, NDCG) rather than general benchmark scores. The model that ranks highest on academic benchmarks is not necessarily the best model for your specific corpus.</p>
@@ -1325,6 +1330,11 @@ blockquote cite{
         <p>The evaluation dataset should include real queries from real users, not questions that the team invents while building the system. User queries are more varied, more ambiguous, and more demanding than developer-invented test cases. Building a golden dataset of query-answer pairs from real usage, with human-verified correct answers, is an ongoing process that should begin as soon as users start using the system.</p>
 
         <h2 id="latency-and-cost-in-production">Latency and Cost in Production</h2>
+<figure class="inline-img">
+  <img src="/assets/images/ai/production-assurance/monitoring.jpg" alt="Production RAG monitoring dashboard tracking retrieval quality and latency metrics" loading="lazy" width="800" height="450">
+  <figcaption>Production RAG monitoring: tracking retrieval recall, answer faithfulness, and inference latency across a live enterprise deployment. Without these metrics, quality degradation is invisible until users complain.</figcaption>
+</figure>
+
 
 <blockquote>
   The expensive inference call is the last place to cut latency in a RAG pipeline. Retrieval quality, chunk size, and reranking decisions upstream of the model determine whether you need a 128k context window or a 4k one. Get those right first.

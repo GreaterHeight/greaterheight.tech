@@ -1252,7 +1252,7 @@ blockquote cite{
   <ul class="tldr-list">
     <li>Nigerian mobile users are often on 3G networks with intermittent connectivity: design for this, not for 4G or Wi-Fi.</li>
     <li>Offline-first architecture using service workers and IndexedDB is not optional for apps that need reliable Nigerian adoption.</li>
-    <li>Image optimisation delivers the highest return on performance investment for Nigerian web applications.</li>
+    <li>Image optimisation delivers the highest return on performance investment for Nigerian <a href="/what-we-do/engineering/web-application/">web application</a>s.</li>
     <li>JavaScript bundle size is a critical problem; aggressive code-splitting and lazy loading are essential.</li>
     <li>Real device testing on actual Nigerian networks is irreplaceable (simulators do not replicate real-world conditions).</li>
   </ul>
@@ -1263,6 +1263,11 @@ blockquote cite{
         <p>The good news is that building for the Nigerian mobile context is not about accepting degraded functionality; it is about making deliberate architectural and design choices that result in applications that are genuinely better for all users, not just those in low-bandwidth environments. Performance engineering and offline capability are good software practice everywhere. In Nigeria, they are essential.</p>
 
         <h2 id="understand-your-actual-users-connection">Understand Your Actual User's Connection</h2>
+<figure class="inline-img">
+  <img src="/assets/images/engineering/mobile-app/hero.jpg" alt="Mobile application development at GreaterHeight Technologies, optimised for Nigerian network conditions" loading="lazy" width="800" height="450">
+  <figcaption>Mobile application development at GreaterHeight Technologies: building for Nigerian network conditions from the first line of code, not as an afterthought during performance optimisation.</figcaption>
+</figure>
+
         <p>The first step in mobile-first development for Nigeria is to test on the actual connections your users have, not the connections you have while developing. Developer environments are fast. Nigerian mobile networks are variable. The gap between them is where most performance problems are born and never discovered until they reach users.</p>
         <p>Use browser developer tools to simulate 3G network conditions, which remains representative of a substantial proportion of Nigerian mobile connections, particularly outside Lagos Island and the major cities. Use real devices, not emulators. Android devices with mid-range processors running 3G connections are more representative of your median Nigerian user than an iPhone 15 on fibre broadband. If you are building a product for Nigerian users and you have never tested it on a Tecno or Infinix device on a standard MTN 3G connection, you do not know how your product performs for most of your users.</p>
         <p>Tools like WebPageTest, Lighthouse, and Chrome's performance panel make it straightforward to measure and track performance against realistic Nigerian network conditions. Making these measurements a regular part of your development process, not an afterthought during QA, is what produces applications that actually perform.</p>
@@ -1341,6 +1346,11 @@ blockquote cite{
         <p>Third-party scripts deserve particular scrutiny. Analytics, chat widgets, advertising, and social media integrations are common sources of significant JavaScript overhead. Each third-party script adds to the page load time and can introduce performance unpredictability. Audit third-party scripts regularly, remove those that are not generating value, and implement those that remain using techniques that minimise their performance impact (deferred loading, async attributes).</p>
 
         <h2 id="testing-infrastructure-for-the-nigerian-context">Testing Infrastructure for the Nigerian Context</h2>
+<figure class="inline-img">
+  <img src="/assets/images/engineering/mobile-app/standards.jpg" alt="Quality assurance testing against throttled 2G and 3G network conditions" loading="lazy" width="800" height="450">
+  <figcaption>Quality assurance testing against 2G and 3G throttling conditions: validating performance in the network environment your users actually experience, not the network your office Wi-Fi provides.</figcaption>
+</figure>
+
         <p>Building a testing infrastructure that reflects the Nigerian user environment is an investment that pays for itself quickly. The core elements are real device testing on representative devices, network throttling to simulate 3G and 2G conditions, and performance budgets that enforce limits on key metrics such as bundle size, time-to-interactive, and total page weight.</p>
         <p>WebPageTest's location selection includes test nodes in Nigeria, allowing you to test from actual Nigerian network infrastructure. Lighthouse CI can be integrated into GitHub Actions or other CI/CD pipelines to run performance audits on every pull request and fail builds that regress against established performance budgets. These tools make performance regression visible and prevent the gradual accumulation of performance debt that tends to afflict applications without automated performance testing.</p>
 
@@ -1374,7 +1384,7 @@ blockquote cite{
         <p>Font loading is a smaller but still meaningful opportunity. Custom web fonts are typically 50-200KB per weight, and loading multiple weights for display and body text can add 400-600KB to the initial load. Variable fonts, which deliver a continuous range of weights in a single file, can replace a four-weight font family with a single file of similar size. Font display strategies (font-display: swap or optional) prevent invisible text during font loading and ensure users see readable content immediately rather than blank space while fonts download.</p>
 
 <h2 id="greaterheight-technologies-and-mobile-first-engineering">GreaterHeight Technologies and Mobile-First Engineering</h2>
-        <p>Our engineering team builds for the Nigerian mobile context by default, not as an afterthought. Our standard development process includes performance budgets, network throttling testing on representative devices, Service Worker implementation for offline capability, and image optimisation pipelines. When we scope a new application for a Nigerian client, we ask what happens when the user loses connectivity, and we design the answer into the architecture rather than leaving it as a problem to solve later. The result is software that works for the users who need it most.</p>
+        <p>Our <a href="/what-we-do/engineering/">engineering team</a> builds for the Nigerian mobile context by default, not as an afterthought. Our standard development process includes performance budgets, network throttling testing on representative devices, Service Worker implementation for offline capability, and image optimisation pipelines. When we scope a new application for a Nigerian client, we ask what happens when the user loses connectivity, and we design the answer into the architecture rather than leaving it as a problem to solve later. The result is software that works for the users who need it most.</p>
 
 <div class="article-meta-row">
   <div class="tags-row" id="article-tags"><span class="tag-label">Tagged:</span> <span class="tag-pill">Mobile Development</span> <span class="tag-pill">Performance</span> <span class="tag-pill">Progressive Web Apps</span> <span class="tag-pill">Nigeria</span></div>

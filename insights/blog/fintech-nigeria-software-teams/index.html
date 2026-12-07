@@ -1181,7 +1181,7 @@ blockquote cite{
       <div class="article-hero-inner">
         <a href="/insights/blog/?cat=engineering-teams" class="article-category-link">Engineering Teams</a>
         <h1>Engineering Teams for Nigerian Fintech: Structure, Skills, and What Actually Works</h1>
-        <p class="article-subtitle">Nigerian fintech has some of the most demanding engineering environments in the world: regulatory complexity, infrastructure constraints, high security requirements, and competitive pressure to ship fast. Building the team that can navigate all of this requires a different approach than standard tech hiring.</p>
+        <p class="article-subtitle"><a href="/industries/financial-technology/">Nigerian fintech</a> has some of the most demanding engineering environments in the world: regulatory complexity, infrastructure constraints, high security requirements, and competitive pressure to ship fast. Building the team that can navigate all of this requires a different approach than standard tech hiring.</p>
         <div class="article-hero-meta">
           <span>By <strong style="color:rgba(255,255,255,.85);">Segun Samuel</strong></span>
           <span class="meta-sep">&middot;</span>
@@ -1235,7 +1235,7 @@ blockquote cite{
 
           <div class="sidebar-cta">
             <h3>Building a Fintech Engineering Team?</h3>
-            <p>GreaterHeight Technologies provides engineering team augmentation and advisory for Nigerian fintech companies, from individual engineers to full delivery pods.</p>
+            <p>GreaterHeight Technologies provides <a href="/what-we-do/engineering/">engineering team</a> augmentation and advisory for Nigerian fintech companies, from individual engineers to full delivery pods.</p>
             <a href="/contact/" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:4px;">Talk to Our Team</a>
           </div>
         </aside>
@@ -1261,6 +1261,11 @@ blockquote cite{
         <p>Building an engineering team for a Nigerian fintech is different from building a standard product engineering team. The skills required are more specialised, the stakes for getting security and compliance wrong are higher, and the talent pool is smaller relative to demand. What follows is a practical account of the team structures, skill profiles, and processes that we have seen work in Nigerian fintech engineering, and the patterns that consistently cause problems.</p>
 
         <h2 id="the-core-engineering-roles-nigerian-fintech-actually-needs">The Core Engineering Roles Nigerian Fintech Actually Needs</h2>
+<figure class="inline-img">
+  <img src="/assets/images/industries/financial-technology/fintech-team.jpg" alt="Nigerian fintech engineering team structured around CBN compliance requirements" loading="lazy" width="800" height="450">
+  <figcaption>Nigerian fintech engineering team: a cross-functional unit covering backend, security, QA, and DevOps, structured from the outset around the CBN compliance requirements that shape the entire software architecture.</figcaption>
+</figure>
+
         <p>Nigerian fintech engineering teams tend to under-hire for certain critical roles and over-hire for others. The most common gap is in security engineering: companies hire product engineers who are expected to also implement security controls, rather than hiring a dedicated security engineer who ensures that security is embedded in the engineering process. This works until there is a security incident, and then it fails badly.</p>
         <p>The second most common gap is in infrastructure and reliability engineering. Nigerian fintech products depend on payment processors, card networks, mobile money APIs, and banking infrastructure that are themselves variable in reliability. Applications that are not designed for the failure modes of these dependencies fail regularly, and without an engineer whose primary focus is reliability, these failures tend to recur rather than being resolved at the root cause.</p>
         <p>The third gap is in data engineering. Transaction data is an extraordinarily valuable asset, but many Nigerian fintech companies accumulate transaction data without the engineering capability to use it systematically for fraud detection, credit decisioning, or operational analytics. Data engineering is frequently treated as a future concern, and the technical debt this creates makes it significantly more expensive to build when it eventually becomes a priority.</p>
@@ -1291,7 +1296,7 @@ blockquote cite{
 
 <div class="box warn">
   <span class="box-label">Common Risk</span>
-  <p>Many Nigerian fintech applications store sensitive financial data in mobile app local storage or browser localStorage with no encryption. This is a critical vulnerability: device theft or malware can expose account details, transaction history, and in some implementations, cached authentication tokens. Sensitive data must never rest unencrypted on the client, and authentication tokens must carry short expiry times with server-side revocation capability.</p>
+  <p>Many Nigerian fintech applications store sensitive financial data in <a href="/what-we-do/engineering/mobile-app/">mobile app</a> local storage or browser localStorage with no encryption. This is a critical vulnerability: device theft or malware can expose account details, transaction history, and in some implementations, cached authentication tokens. Sensitive data must never rest unencrypted on the client, and authentication tokens must carry short expiry times with server-side revocation capability.</p>
 </div>
 
         <p>Financial products are high-value targets for fraud and attack. Nigerian fintech companies face attacks from sophisticated fraud rings that have invested in understanding how payment systems work, and from opportunistic attacks that exploit known vulnerabilities. The security requirements for a Nigerian fintech are not standard web application security requirements with a few additions; they are a distinct and demanding discipline.</p>
@@ -1347,6 +1352,11 @@ blockquote cite{
         <p>Post-incident reviews, when done well, are the most valuable learning mechanism available to an engineering team. They should be blameless: the goal is to understand what happened and design systems that prevent recurrence, not to identify who made a mistake. The engineering teams in Nigerian fintech that improve most quickly are those that run thorough post-incident reviews and implement the systemic changes they identify. The ones that improve least quickly treat incidents as one-off failures to be forgotten rather than learning opportunities to be systematically extracted.</p>
 
         <h2 id="distributed-teams">Managing Distributed Engineering Teams</h2>
+<figure class="inline-img">
+  <img src="/assets/images/who-we-are/processes/delivery-models/team-environment.jpg" alt="Distributed engineering team environment designed for knowledge transfer and collaboration" loading="lazy" width="800" height="450">
+  <figcaption>Distributed engineering team structure: when remote-first policies are designed thoughtfully, they extend the talent pool across Nigeria and the diaspora without sacrificing the collaboration quality that complex fintech systems require.</figcaption>
+</figure>
+
         <p>Many Nigerian fintech engineering teams include distributed members: engineers who work from home, engineers in other Nigerian cities, and sometimes engineers in other countries. Managing a distributed engineering team well requires deliberate process design that does not emerge naturally from co-located team practices.</p>
         <p>The most important process decisions for distributed fintech engineering teams are: communication defaults (async-first by default, with synchronous interaction reserved for high-bandwidth discussions that benefit from it), documentation norms (decisions, architecture, and context written down rather than assumed from shared presence), and working agreement clarity (when are engineers expected to be reachable, what are the escalation paths, how are urgent issues handled across time zones). Teams that make these defaults explicit tend to outperform teams where distributed members are expected to conform to co-located norms that do not transfer well.</p>
         <p>The engineering manager's role is especially important in distributed teams. Without the passive information-sharing that happens in a co-located office (hearing a conversation, seeing who is talking to whom, noticing when someone seems stuck), the manager must create deliberate mechanisms for visibility into team health and individual progress. Regular one-on-ones, structured team retrospectives, and clear written status updates replace the ambient awareness that co-location provides. This requires more time and more intentionality than co-located management, but it produces teams that are more intentionally organised and often more equitably managed than purely co-located equivalents.</p>
@@ -1428,7 +1438,7 @@ blockquote cite{
   <div class="author-info">
     <div class="author-name-line"><a href="/who-we-are/segun-samuel/">Segun Samuel</a></div>
     <div class="author-title-line">Founder &amp; CEO, GreaterHeight Technologies</div>
-    <p class="author-bio">Segun Samuel is the Founder and Chief Executive Officer of GreaterHeight Technologies Limited, a Lagos-based IT consulting and software development firm with over two decades of experience. He works at the intersection of technology strategy, digital communication, and business growth for founders and organisations across Nigeria and Africa.</p>
+    <p class="author-bio">Segun Samuel is the Founder and Chief Executive Officer of GreaterHeight Technologies Limited, a Lagos-based IT consulting and <a href="/what-we-do/engineering/custom-software/">software development</a> firm with over two decades of experience. He works at the intersection of technology strategy, digital communication, and business growth for founders and organisations across Nigeria and Africa.</p>
     <div class="author-socials" aria-label="Connect with Segun Samuel">
       <a href="https://x.com/TheSegunSamuel" class="author-social-link" aria-label="X (Twitter)" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.747l7.73-8.835L1.254 2.25H8.08l4.26 5.631zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
       <a href="https://www.linkedin.com/in/TheSegunSamuel/" class="author-social-link" aria-label="LinkedIn" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>

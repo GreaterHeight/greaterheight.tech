@@ -1115,7 +1115,7 @@ blockquote cite{
           <a href="/what-we-do/engineering/mobile-app">Mobile App Development</a>
           <div class="drawer-sub-head">Data &amp; Cloud</div>
           <a href="/what-we-do/data/engineering">Data Engineering</a>
-          <a href="/what-we-do/data/analytics-bi">Analytics &amp; BI</a>
+          <a href="/what-we-do/data/<a href="/what-we-do/data/analytics-bi/">analytics</a>-bi">Analytics &amp; BI</a>
           <a href="/what-we-do/data/cloud-solutions">Cloud Solutions</a>
           <div class="drawer-sub-head">Digital Marketing</div>
           <a href="/what-we-do/marketing/content">Content Development</a>
@@ -1181,7 +1181,7 @@ blockquote cite{
       <div class="article-hero-inner">
         <a href="/insights/blog/?cat=data-engineering" class="article-category-link">Data Engineering</a>
         <h1>Data Engineering for African Enterprises: Building Data Infrastructure That Lasts</h1>
-        <p class="article-subtitle">African enterprises are sitting on data that could transform their operations, but the data engineering infrastructure to unlock that value is frequently absent. Building data infrastructure in the African context requires different architectural choices and a different operational approach than the conventional playbook assumes.</p>
+        <p class="article-subtitle">African enterprises are sitting on data that could transform their operations, but the <a href="/what-we-do/data/engineering/">data engineering</a> infrastructure to unlock that value is frequently absent. Building data infrastructure in the African context requires different architectural choices and a different operational approach than the conventional playbook assumes.</p>
         <div class="article-hero-meta">
           <span>By <strong style="color:rgba(255,255,255,.85);">Segun Samuel</strong></span>
           <span class="meta-sep">&middot;</span>
@@ -1235,7 +1235,7 @@ blockquote cite{
 
           <div class="sidebar-cta">
             <h3>Building Data Infrastructure?</h3>
-            <p>GreaterHeight Technologies delivers data engineering solutions for African enterprises, from pipeline design and dbt implementation through to BI and analytics enablement.</p>
+            <p>GreaterHeight Technologies delivers data engineering solutions for African enterprises, from pipeline design and dbt implementation through to BI and <a href="/what-we-do/data/analytics-bi/">analytics</a> enablement.</p>
             <a href="/contact/" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:4px;">Talk to Our Team</a>
           </div>
         </aside>
@@ -1294,10 +1294,15 @@ blockquote cite{
 </div>
 
         <p>The modern data stack (Fivetran, dbt, Snowflake or BigQuery or Redshift) has become a standard recommendation in Western data engineering circles. For many African enterprises, this stack is entirely appropriate and should be the first choice. But its assumptions should be examined rather than accepted by default.</p>
-        <p>Cloud data warehouses are priced in US dollars. For Nigerian enterprises, this means that a data warehouse that costs $5,000 per month represents a naira cost that changes with the exchange rate. At 1,600 NGN per dollar, that is 8 million naira per month: meaningful for many organisations and significant for smaller ones. Properly optimised data warehouse usage (partition pruning, clustering, query caching, appropriate use of materialised views) can dramatically reduce warehouse costs, but this requires data engineering skill to implement and maintain.</p>
+        <p>Cloud <a href="/what-we-do/data/warehouse/">data warehouse</a>s are priced in US dollars. For Nigerian enterprises, this means that a <a href="/what-we-do/data/warehouse/">data warehouse</a> that costs $5,000 per month represents a naira cost that changes with the exchange rate. At 1,600 NGN per dollar, that is 8 million naira per month: meaningful for many organisations and significant for smaller ones. Properly optimised data warehouse usage (partition pruning, clustering, query caching, appropriate use of materialised views) can dramatically reduce warehouse costs, but this requires data engineering skill to implement and maintain.</p>
         <p>Alternative architectural options that may be more cost-effective for certain African enterprise contexts: a lakehouse architecture on object storage (AWS S3 or Azure Blob Storage, accessed with open table formats like Delta Lake or Apache Iceberg) can provide data warehouse-like query performance at object storage costs, with better cost efficiency at scale; a PostgreSQL-based analytical approach using read replicas and pg_analytics or similar extensions is entirely adequate for many smaller analytical workloads without the cost and complexity of a managed data warehouse; self-hosted analytical databases (ClickHouse, DuckDB) on appropriately sized cloud instances can provide excellent analytical performance at a fraction of managed service costs for teams with the operational capability to manage them.</p>
 
         <h2 id="data-ingestion-handling-african-data-sources">Data Ingestion: Handling African Data Sources</h2>
+<figure class="inline-img">
+  <img src="/assets/images/data-engineering/team-review.jpg" alt="Data engineering team review session aligning source system owners with analytics architecture design" loading="lazy" width="800" height="450">
+  <figcaption>Data engineering team review: aligning source system owners with the analytics architecture design before the pipeline build begins. Source system complexity is consistently underestimated; the review stage surfaces it before it becomes a delivery blocker.</figcaption>
+</figure>
+
         <p>Ingesting data from African enterprise sources presents challenges that generic ingestion tools do not always handle well. Core banking systems like Flexcube, T24, and their predecessors export data in formats that require careful handling. SMS-based transaction notifications from mobile money systems need parsing logic that handles the variability in message formats across operators. Field data collected on paper and subsequently digitised has quality issues that require validation and cleaning. Integrating with NIBSS APIs, card network APIs, and telco billing APIs requires handling the specific reliability and format characteristics of each.</p>
         <p>Change data capture (CDC) is the standard pattern for ingesting data from operational databases without putting excessive load on the source system. Tools like Debezium capture database change events (inserts, updates, deletes) from the transaction log, allowing the data platform to maintain a real-time or near-real-time replica of the operational data without impacting operational database performance. This is particularly valuable for high-transaction-volume sources like payment systems where batch extraction on a nightly schedule cannot provide timely data for operational analytics.</p>
         <p>Data quality validation should be built into the ingestion pipeline, not left as a problem for downstream consumers. The earlier a data quality issue is detected, the cheaper it is to handle. Ingestion pipelines should validate that expected data is arriving on schedule, that volumes are within expected ranges (a dramatic drop may indicate a source system issue), that required fields are populated, and that values are within expected ranges. Automated alerting on data quality issues ensures that problems are caught before they affect business decisions made from the data.</p>
@@ -1308,6 +1313,11 @@ blockquote cite{
         <p>Nigerian enterprise data frequently requires significant cleaning and standardisation in the staging layer: phone number normalisation (NIN, BVN, and account numbers appear in different formats across source systems), date format standardisation, state and LGA name standardisation, and handling of the specific data quality issues that arise from manual data entry in Nigerian operational systems. Building this cleaning logic as reusable dbt macros rather than repeating it across multiple models improves maintainability significantly.</p>
 
         <h2 id="analytics-and-bi-infrastructure">Analytics and BI Infrastructure</h2>
+<figure class="inline-img">
+  <img src="/assets/images/analytics/analytics-bi-hero.jpg" alt="Business intelligence dashboard built on a modern data engineering pipeline for an African enterprise" loading="lazy" width="800" height="450">
+  <figcaption>Business intelligence dashboard: the visible outcome of a well-designed data engineering pipeline serving an African enterprise's operational and strategic reporting needs. The dashboard is what stakeholders see; the pipeline is what makes it reliable.</figcaption>
+</figure>
+
         <p>The analytics and BI tooling choice should be driven by the analytical sophistication and technical capability of the people who will use it, not by what is most technically impressive. For many African enterprise contexts, a well-designed dashboard in Metabase or Apache Superset (both open-source, self-hostable, and free) is entirely adequate and significantly more sustainable than a commercial BI tool that requires specialist expertise to maintain and that costs more than the analytical value it delivers.</p>
         <p>Self-service analytics, where business users can explore data themselves without requiring a data analyst intermediary for every query, is valuable but requires deliberate design to achieve. The data models need to be intuitive enough for business users to navigate, the tool needs to handle the query patterns that business users generate without producing incorrect results from ambiguous joins, and there needs to be appropriate governance to ensure that sensitive data is not exposed to users who should not see it.</p>
         <p>For organisations with more sophisticated analytical needs, Python-based analytical tools (Jupyter notebooks, Streamlit, panel) provide greater flexibility than BI tools for complex analytical workflows. The tradeoff is higher technical skill requirements for building and maintaining the analytics, and less self-service capability for non-technical users. Many Nigerian enterprises benefit from a combination: a standard BI tool for the operational dashboards and reports that most users need, and Python-based tooling for the complex analytical work done by data analysts and data scientists.</p>
