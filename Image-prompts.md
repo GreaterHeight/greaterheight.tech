@@ -3073,3 +3073,124 @@ Path: /assets/images/insights/testimonials/team-handshake.jpg
 Dimensions: 1200 × 480 px minimum, 5:2 landscape
 Placement: Inline image above the testimonials filter row
 
+
+---
+
+## White Paper Card Covers (supplementary)
+
+## [insights/white-papers/wp-rag-production.jpg]
+Page Name: /insights/white-papers/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian data scientist (man, early 30s, natural tapered afro, plain dark polo shirt) seated at a desk with two monitors in a Lagos tech office. The left monitor shows a Jupyter notebook displaying retrieval results and embedding vectors in real Python output. The right monitor shows a pipeline graph with real node labels. He wears reading glasses and is mid-analysis, pen on a notepad beside him with pipeline stage annotations. A printed technical paper with handwritten margin notes and a half-finished cup of tea are on the desk. Standard office overhead light supplemented by window light from the left. Shot from behind and slightly to his right, capturing both screens and his profile. No colour grade. Colour accents: a teal (#1EB496) ceramic mug; a crimson (#8C0D0C) sticky note; a forest-green (#0D3D28) printed paper cover.
+
+Path: /assets/images/insights/white-papers/wp-rag-production.jpg
+Dimensions: 600 × 450 px minimum, 4:3 landscape
+Placement: White paper card cover — paper 01: RAG Pipelines in Production
+
+## [insights/white-papers/wp-microservices.jpg]
+Page Name: /insights/white-papers/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian senior engineer (man, late 30s, in a smart grey shirt) standing at a whiteboard in a Lagos engineering office, drawing a system architecture diagram. The diagram shows a central API gateway box, four microservice boxes (Auth, Payment, Notifications, Users) connected by arrows, and a monolith box circled in red marker in the corner. The drawing is in black marker. Two junior engineers are seated facing the whiteboard: one takes notes on a laptop, the other follows along on a printed diagram. Standard office overhead lighting. Shot from behind the seated engineers, looking toward the architect at the whiteboard. No colour grade. Colour accents: some service boxes outlined in teal (#005A3C); the monolith box crossed out in crimson (#8C0D0C); a forest-green (#0D3D28) marker tray visible.
+
+Path: /assets/images/insights/white-papers/wp-microservices.jpg
+Dimensions: 600 × 450 px minimum, 4:3 landscape
+Placement: White paper card cover — paper 02: Microservices vs Monolith
+
+## [insights/white-papers/wp-data-engineering.jpg]
+Page Name: /insights/white-papers/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian data engineer (woman, early 30s, natural afro, plain teal blouse) working at a desktop computer in a standard Lagos corporate IT office. The monitor shows a data pipeline dashboard with table schemas, record counts, and a job status view: real-looking data, not a stylised infographic. She is writing notes on a ruled notepad beside the keyboard, referencing the screen. The office is open-plan with two colleagues visible in the background, one on a phone call. Standard overhead fluorescent lighting. The desk has a printed data model diagram, a branded coffee mug, and a USB drive. Shot from eye level, slightly to her right, capturing the monitor and her expression. No colour grade. Colour accents: a crimson (#8C0D0C) branded notebook; a teal (#005A3C) USB hub; a forest-green (#0D3D28) potted plant on a nearby desk.
+
+Path: /assets/images/insights/white-papers/wp-data-engineering.jpg
+Dimensions: 600 × 450 px minimum, 4:3 landscape
+Placement: White paper card cover — paper 03: Data Engineering for African Enterprises
+
+## [insights/white-papers/wp-cloud-migration.jpg]
+Page Name: /insights/white-papers/
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A Nigerian IT manager (man, late 40s, dark blazer over a collarless shirt) standing at the boundary of two environments. On his left: an older IT server room with rack-mounted servers, blinking LEDs, and cable bundles under cool fluorescent light. On his right: a modern open-plan office with clean desktops and daylight from a window. He holds a printed migration plan in one hand, looking toward the modern office side. The image is wide and captures the contrast in a single frame at mid-height. No colour grade. Colour accents: a teal (#005A3C) ethernet cable bundle in the server room; a crimson (#8C0D0C) sticky note on a server panel; a forest-green (#0D3D28) branded folder in his other hand.
+
+Path: /assets/images/insights/white-papers/wp-cloud-migration.jpg
+Dimensions: 600 × 450 px minimum, 4:3 landscape
+Placement: White paper card cover — paper 04: Why Cloud Migrations Fail
+
+## [insights/white-papers/wp-fintech-nigeria.jpg]
+Page Name: /insights/white-papers/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. Four Nigerian fintech professionals (two men, two women, ages 28 to 45) seated at a rectangular conference table in a modern Lagos fintech office. One is presenting a printed dashboard report, pointing at a column chart. The others listen: one takes handwritten notes, one reviews a document. A large monitor behind shows a payment platform analytics interface with real-looking numbers. Standard overhead lighting supplemented by natural daylight from a right-side window. Business-casual attire: some in blazers, one in an Ankara print shirt. Shot from the side of the table capturing the full group. Papers on the table, water glasses, branded pens. No colour grade. Colour accents: the printed report cover is crimson (#8C0D0C); a branded lanyard is teal (#005A3C); a chair cushion is forest green (#0D3D28).
+
+Path: /assets/images/insights/white-papers/wp-fintech-nigeria.jpg
+Dimensions: 600 × 450 px minimum, 4:3 landscape
+Placement: White paper card cover — paper 05: Fintech in Nigeria
+
+## [insights/white-papers/wp-legacy-modernisation.jpg]
+Page Name: /insights/white-papers/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian infrastructure engineer (man, early 40s, plain dark polo shirt) standing at a whiteboard in a Lagos office, drawing a cloud migration architecture diagram. The diagram shows an on-premise server block on the left, a cloud block on the right, and an arrow labelled "Migration Path" between them. A rack of physical servers is partially visible in the background, slightly out of focus. On a small desk to his right: a laptop showing an AWS or Azure console. Standard overhead fluorescent lighting. Shot from eye level, slightly to the side. No colour grade. The engineer is focused, mid-draw. Colour accents: a teal (#005A3C) cloud icon drawn on the whiteboard; a sticky note on the server rack in crimson (#8C0D0C); a branded notebook on the desk in forest green (#0D3D28).
+
+Path: /assets/images/insights/white-papers/wp-legacy-modernisation.jpg
+Dimensions: 600 × 450 px minimum, 4:3 landscape
+Placement: White paper card cover — paper 06: Legacy System Modernisation
+
+---
+
+## Webinar Speaker Portraits and Session Thumbnails (supplementary)
+
+## [insights/webinars/speaker-cto.jpg]
+Page Name: /insights/webinars/
+Prompt: Editorial portrait photograph, 85mm lens, full-frame DSLR, f/2.0. Professional headshot of a Nigerian engineering leader (man, late 30s to early 40s, neat close-cropped hair, clean-shaven, plain dark round-neck top or smart open-collar shirt). Photographed in a modern Lagos office or studio. Light, clean expression: confident and approachable, mid-thought rather than posed-smile. Shot from slightly below eye level, capturing head and shoulders tightly. Soft natural window light from the left is the main light source; no fill flash; slight shadow on the right side of face. Background: softly blurred office interior, a teal (#005A3C) acoustic panel or plant visible. No retouching beyond minor exposure correction. No colour grade. The image must read clearly when cropped to a 46px circle.
+
+Path: /assets/images/insights/webinars/speaker-cto.jpg
+Dimensions: 200 × 200 px minimum, 1:1 square
+Placement: Featured webinar speaker avatar — Adewale Ogundimu
+
+## [insights/webinars/speaker-guest.jpg]
+Page Name: /insights/webinars/
+Prompt: Editorial portrait photograph, 85mm lens, full-frame DSLR, f/2.0. Professional headshot of a Nigerian academic and professional (woman, mid-40s, natural afro or low-cut hair, wearing a smart blazer over a plain blouse, small earrings). Photographed in a modern office or studio setting. Expression: warm, intellectually engaged, not a formal corporate pose. Shot from slightly below eye level, capturing head and shoulders tightly. Soft diffused natural light from above-left; slight shadow on the right. Background: softly blurred neutral wall or bookshelf. No colour grade. No retouching beyond minor exposure correction. The image must read clearly when cropped to a 46px circle.
+
+Path: /assets/images/insights/webinars/speaker-guest.jpg
+Dimensions: 200 × 200 px minimum, 1:1 square
+Placement: Featured webinar speaker avatar — Dr Funmilola Adesanya
+
+## [insights/webinars/webinar-ai-agents.jpg]
+Page Name: /insights/webinars/
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A GreaterHeight Technologies webinar set for a session on AI Agents. A Nigerian presenter (man, late 30s, smart casual shirt) stands at a standing desk in front of a camera-facing setup. Behind him: a laptop screen showing an AI agent workflow diagram (tool calls, thought chains, output states). A ring light is off to one side. His expression is animated, gesturing toward the screen. Standard studio-adjacent lighting with the screen providing supplementary glow. Shot from the camera-facing position at a slight low angle. No colour grade. The scene should read clearly at 16:9 thumbnail size. Colour accents: a teal (#005A3C) acoustic panel on the wall; a forest-green (#0D3D28) plant in the background.
+
+Path: /assets/images/insights/webinars/webinar-ai-agents.jpg
+Dimensions: 640 × 360 px minimum, 16:9 landscape
+Placement: Webinar session card thumbnail — AI Agents in Production (Upcoming)
+
+## [insights/webinars/webinar-cloud-migration.jpg]
+Page Name: /insights/webinars/
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A GreaterHeight Technologies webinar set for a session on cloud migration. Two Nigerian panellists (man and woman, both in business attire, 30s to 40s) are seated at a webinar desk, both with microphones. The man is mid-sentence, the woman looking at her notes. Behind them: a large screen showing a cloud architecture diagram with AWS or Azure service icons and a migration flow. Studio overhead lighting with a warm fill. Shot from the audience position at a slight low angle, capturing both panellists and the screen. No colour grade. The scene reads clearly at 16:9 thumbnail size. Colour accents: teal (#005A3C) branding on the title slide visible on the screen.
+
+Path: /assets/images/insights/webinars/webinar-cloud-migration.jpg
+Dimensions: 640 × 360 px minimum, 16:9 landscape
+Placement: Webinar session card thumbnail — Cloud Migration for Nigerian Enterprises (On Demand, 58min)
+
+## [insights/webinars/webinar-data-stack.jpg]
+Page Name: /insights/webinars/
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A GreaterHeight Technologies webinar set for a session on modern data stack architecture. A Nigerian presenter (woman, early 30s, smart blazer) is seated at a webinar desk, speaking into a microphone. Behind her: a large screen showing a data stack diagram: ingestion layer, transformation layer, and serving layer clearly labelled, with real-looking tool names (dbt, Airflow, BigQuery or Postgres). She is pointing at the screen with one hand. Studio overhead lighting. Shot from a low angle, capturing the presenter and screen in a wide frame. No colour grade. Scene reads clearly at thumbnail size. Colour accents: a teal (#005A3C) accent stripe on the title slide.
+
+Path: /assets/images/insights/webinars/webinar-data-stack.jpg
+Dimensions: 640 × 360 px minimum, 16:9 landscape
+Placement: Webinar session card thumbnail — Building the Modern Data Stack (Upcoming)
+
+## [insights/webinars/webinar-legacy.jpg]
+Page Name: /insights/webinars/
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A GreaterHeight Technologies webinar panel on legacy system modernisation. Two Nigerian panellists (man, 50s, senior; woman, 40s, technical lead) seated at a webinar desk with microphones. The man is speaking, hands expressive. Behind them: a large screen split in two: the left showing an older COBOL or monolithic codebase interface; the right showing a modern microservices dashboard. The contrast is intentional. Studio overhead lighting. Shot from the camera-facing position, capturing both panellists and the split screen clearly. No colour grade. Scene reads at 16:9 thumbnail. Colour accents: teal (#005A3C) branding on the slide frame.
+
+Path: /assets/images/insights/webinars/webinar-legacy.jpg
+Dimensions: 640 × 360 px minimum, 16:9 landscape
+Placement: Webinar session card thumbnail — Legacy Modernisation Roadmap (On Demand, 1h 05min)
+
+## [insights/webinars/webinar-mobile-first.jpg]
+Page Name: /insights/webinars/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A GreaterHeight Technologies webinar session on mobile-first engineering. A Nigerian presenter (man, early 30s, smart casual) is at a standing desk in a webinar setup, holding a smartphone in his left hand and gesturing toward a large screen behind him showing a mobile UI wireframe and a Figma component board side by side. His expression is energetic and explanatory. Studio setup with ring light and a professional microphone on an arm. Shot from a slight low angle at the camera position. No colour grade. Scene reads at 16:9 thumbnail size. Colour accents: a teal (#005A3C) acoustic panel; forest-green (#0D3D28) succulent in the background.
+
+Path: /assets/images/insights/webinars/webinar-mobile-first.jpg
+Dimensions: 640 × 360 px minimum, 16:9 landscape
+Placement: Webinar session card thumbnail — Mobile-First Engineering Principles (Upcoming)
+
+## [insights/webinars/webinar-fintech-teams.jpg]
+Page Name: /insights/webinars/
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A GreaterHeight Technologies past webinar session on building fintech engineering teams. Three Nigerian panellists (two men, one woman, all in business formal, ages 35 to 50) are seated at a wide webinar panel desk, each with a name placard and microphone. The woman in the centre is mid-sentence, both men listening. Behind them: a large screen showing the session title in a teal and white slide. The studio setup is professional: clean background, overhead lighting. Shot from the audience position, capturing all three panellists and the slide behind them. No colour grade. Scene reads clearly at 16:9 thumbnail. Colour accents: teal (#005A3C) branding on the title slide; a crimson (#8C0D0C) GreaterHeight logo watermark bottom-left of the screen.
+
+Path: /assets/images/insights/webinars/webinar-fintech-teams.jpg
+Dimensions: 640 × 360 px minimum, 16:9 landscape
+Placement: Webinar session card thumbnail — Fintech Engineering Teams in Nigeria (Past, 52min)
+
