@@ -1193,30 +1193,41 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
     /* ============================================================
        FILTER BAR: search, topic chips, sort
     ============================================================ */
-    .filter-bar{background:var(--forest,#0D3D28);padding:1.75rem 0;position:relative;z-index:1;}
-    .filter-bar .container{display:flex;align-items:flex-start;gap:2.5rem;flex-wrap:wrap;}
-    .filter-group{display:flex;flex-direction:column;gap:.45rem;}
-    .filter-label{font-size:.65rem;letter-spacing:.14em;font-weight:700;color:var(--teal-glow,#1EB496);text-transform:uppercase;}
-    .filter-search-wrap{position:relative;}
-    .filter-search-wrap svg{position:absolute;left:.7rem;top:50%;transform:translateY(-50%);stroke:var(--teal-glow,#1EB496);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none;}
-    #filter-search{background:transparent;border:1.5px solid var(--cr,#8C0D0C);border-radius:4px;color:var(--mint,#97EFC9);padding:.5rem 1rem .5rem 2.3rem;font-family:var(--font,sans-serif);font-size:.82rem;width:230px;outline:none;transition:border-color .15s;}
-    #filter-search:focus{border-color:var(--teal-glow,#1EB496);}
-    #filter-search::placeholder{color:rgba(151,239,201,.4);}
-    .filter-chips{display:flex;flex-wrap:wrap;gap:.35rem;max-width:720px;}
-    .filter-chip{font-family:var(--font,sans-serif);background:transparent;border:1.5px solid var(--cr,#8C0D0C);border-radius:3px;color:var(--mint,#97EFC9);font-size:.68rem;font-weight:700;letter-spacing:.09em;padding:.32rem .7rem;cursor:pointer;text-transform:uppercase;transition:background .14s,color .14s;white-space:nowrap;line-height:1;}
+    .filter-bar{background:var(--bg,#FDFAF4);padding:1rem 0 1.15rem;border-bottom:1px solid var(--border,#E8E4DC);}
+    .filter-bar .container{display:flex;flex-direction:column;gap:.6rem;}
+    .filter-row{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;}
+
+    /* Row 1: search left, controls right */
+    .filter-search-wrap{position:relative;flex:0 1 280px;min-width:160px;}
+    .filter-search-wrap svg{position:absolute;left:.65rem;top:50%;transform:translateY(-50%);stroke:var(--teal,#005A3C);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none;}
+    #filter-search{background:transparent;border:1.5px solid var(--cr,#8C0D0C);border-radius:4px;color:var(--txt,#2E2E2C);padding:.38rem 1rem .38rem 2.15rem;font-family:var(--font,sans-serif);font-size:.8rem;width:100%;outline:none;transition:border-color .15s;}
+    #filter-search:focus{border-color:var(--teal,#005A3C);}
+    #filter-search::placeholder{color:var(--txt-3,#9A9A94);}
+    .filter-util-right{display:flex;align-items:center;gap:.55rem;margin-left:auto;flex-wrap:wrap;}
+    #filter-sort{font-family:var(--font,sans-serif);background:transparent;border:1.5px solid var(--border,#E8E4DC);border-radius:4px;color:var(--txt,#2E2E2C);font-size:.78rem;padding:.34rem 1.5rem .34rem .6rem;cursor:pointer;outline:none;appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%236A6A64' fill='none' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .4rem center;}
+    .filter-sep{display:inline-block;width:1px;height:.9rem;background:var(--border,#E8E4DC);flex-shrink:0;}
+    .filter-clear-btn{background:none;border:none;color:var(--cr,#8C0D0C);font-family:var(--font,sans-serif);font-size:.72rem;font-weight:700;letter-spacing:.05em;cursor:pointer;padding:0;text-decoration:underline;text-underline-offset:2px;text-transform:uppercase;transition:color .12s;}
+    .filter-clear-btn:hover{color:var(--teal,#005A3C);}
+    .filter-count{color:var(--txt-3,#9A9A94);font-size:.75rem;white-space:nowrap;}
+
+    /* Row 2: topic label + chips */
+    .filter-row--topics{align-items:center;gap:.5rem;}
+    .filter-topic-label{font-size:.62rem;letter-spacing:.12em;font-weight:700;color:var(--txt-2,#6A6A64);text-transform:uppercase;white-space:nowrap;flex-shrink:0;padding-right:.6rem;border-right:1.5px solid var(--border,#E8E4DC);line-height:1.5;}
+    .filter-chips{display:flex;flex-wrap:wrap;gap:.3rem;flex:1;}
+    .filter-chip{font-family:var(--font,sans-serif);background:transparent;border:1.5px solid var(--cr,#8C0D0C);border-radius:3px;color:var(--cr,#8C0D0C);font-size:.67rem;font-weight:700;letter-spacing:.07em;padding:.27rem .65rem;cursor:pointer;transition:background .12s,color .12s;white-space:nowrap;line-height:1.3;}
     .filter-chip:hover,.filter-chip[aria-pressed="true"]{background:var(--cr,#8C0D0C);color:#fff;}
-    .filter-sort-col{display:flex;flex-direction:column;gap:.35rem;margin-left:auto;}
-    #filter-sort{font-family:var(--font,sans-serif);background:transparent;border:1.5px solid var(--cr,#8C0D0C);border-radius:3px;color:var(--mint,#97EFC9);font-size:.68rem;font-weight:700;letter-spacing:.09em;padding:.32rem 1.6rem .32rem .7rem;cursor:pointer;text-transform:uppercase;outline:none;appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%2397EFC9' fill='none' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .5rem center;min-width:140px;}
-    .filter-clear-btn{background:none;border:none;color:var(--teal-glow,#1EB496);font-size:.68rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;cursor:pointer;text-align:left;padding:0;text-decoration:underline;text-underline-offset:2px;}
-    .filter-count{color:rgba(151,239,201,.55);font-size:.68rem;letter-spacing:.09em;text-transform:uppercase;}
+
     .filter-empty{display:none;padding:4rem 0;text-align:center;color:var(--txt-3);}
     .filter-empty.visible{display:block;}
-    @media(max-width:900px){
-      .filter-bar .container{flex-direction:column;gap:1.25rem;}
-      .filter-sort-col{margin-left:0;}
-      #filter-search{width:100%;max-width:360px;}
-      .filter-chips{max-width:100%;}
+
+    @media(max-width:800px){
+      .filter-bar{padding:.8rem 0 .9rem;}
+      .filter-bar .container{gap:.55rem;}
+      .filter-search-wrap{flex:1 1 100%;max-width:none;}
+      .filter-util-right{width:100%;justify-content:flex-start;}
+      .filter-topic-label{display:none;}
     }
+
   </style>
 </head>
 <body>
@@ -1616,17 +1627,27 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
         <!-- FILTER BAR -->
     <div class="filter-bar" id="filter-bar" aria-label="Filter and search articles">
       <div class="container">
-        <!-- Search -->
-        <div class="filter-group">
-          <span class="filter-label">Search</span>
+
+        <!-- Row 1: search + sort controls -->
+        <div class="filter-row filter-row--util">
           <div class="filter-search-wrap">
             <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
             <input type="text" id="filter-search" placeholder="Search by title or keyword" aria-label="Search articles" autocomplete="off">
           </div>
+          <div class="filter-util-right">
+            <select id="filter-sort" aria-label="Sort articles">
+              <option value="newest">Newest First</option>
+              <option value="oldest">Oldest First</option>
+            </select>
+            <span class="filter-sep" aria-hidden="true"></span>
+            <button class="filter-clear-btn" id="filter-clear">Clear All Filters</button>
+            <span class="filter-count" id="filter-count" aria-live="polite" aria-atomic="true">9 Articles</span>
+          </div>
         </div>
-        <!-- Topic -->
-        <div class="filter-group">
-          <span class="filter-label">Topic</span>
+
+        <!-- Row 2: topic chips -->
+        <div class="filter-row filter-row--topics">
+          <span class="filter-topic-label" aria-hidden="true">Topic</span>
           <div class="filter-chips" role="group" aria-label="Filter by topic">
             <button class="filter-chip" data-cat="all" aria-pressed="true">All Articles</button>
             <button class="filter-chip" data-cat="ai" aria-pressed="false">AI &amp; ML</button>
@@ -1638,18 +1659,10 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
             <button class="filter-chip" data-cat="company" aria-pressed="false">Company</button>
           </div>
         </div>
-        <!-- Sort + meta -->
-        <div class="filter-sort-col">
-          <span class="filter-label">Sort</span>
-          <select id="filter-sort" aria-label="Sort articles">
-            <option value="newest">Newest First</option>
-            <option value="oldest">Oldest First</option>
-          </select>
-          <button class="filter-clear-btn" id="filter-clear">Clear All Filters</button>
-          <span class="filter-count" id="filter-count" aria-live="polite" aria-atomic="true">9 Articles</span>
-        </div>
+
       </div>
     </div>
+
 
 
 
