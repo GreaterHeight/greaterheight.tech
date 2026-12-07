@@ -1,100 +1,227 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en-GB">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#003020">
-<title>Building Mobile-First for Low-Bandwidth Africa: What Nigerian Developers Need to Know | GreaterHeight Technologies</title>
-<meta name="description" content="Mobile-first development in Nigeria requires a fundamentally different approach to performance, offline capability, and data efficiency. Here is the technical playbook.">
-<link rel="canonical" href="https://greaterheight.tech/insights/blog/mobile-first-low-bandwidth/">
-<link rel="manifest" href="/site.webmanifest">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://greaterheight.tech/insights/mobile-first-low-bandwidth/">
-<meta property="og:title" content="Building Mobile-First for Low-Bandwidth Africa: What Nigerian Developers Need to Know">
-<meta property="og:description" content="Mobile-first development in Nigeria requires a fundamentally different approach to performance, offline capability, and data efficiency. Here is the technical playbook.">
-<meta property="og:image" content="https://greaterheight.tech/assets/images/og/insights.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="../../assets/images/logo/favicon.png">
-<link rel="apple-touch-icon" href="/assets/images/icons/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Building Mobile-First for Low-Bandwidth Africa: What Nigerian Developers Need to Know",
-  "url": "https://greaterheight.tech/insights/blog/mobile-first-low-bandwidth/",
-  "datePublished": "2025-04-01",
-  "dateModified": "2025-04-15",
-  "publisher": {
-    "@type": "Organization",
-    "name": "GreaterHeight Technologies",
-    "logo": "https://greaterheight.tech/assets/images/logo/greaterheight-logo.png"
-  }
-}
-</script>
-<style>
-:root{--forest:#0D3D28;--forest-deep:#003020;--teal:#005A3C;--teal-mid:#1A7A5E;--teal-glow:#1EB496;--mint:#97EFC9;--teal-lite:#EAF5F1;--teal-pale:#F4FBF8;--cr:#8C0D0C;--cr-mid:#B41414;--cr-lite:#F5EDED;--cr-pale:#FDF6F6;--wine:#6B0F1A;--cream:#FDFAF4;--light:#E8E4DC;--white:#FFFFFF;--gold:#C9A84C;--grad-hero:linear-gradient(135deg,#8C0D0C 0%,#B41414 40%,#CC3030 60%,#1EB496 100%);--grad-rule:linear-gradient(to right,#8C0D0C,#1EB496);--bg:#FDFAF4;--bg-alt:#F7F3EC;--bg-2:#F0EDE6;--bg-dark:#003020;--bg-card:#FFFFFF;--border:#E8E4DC;--txt:#2E2E2C;--txt-2:#6A6A64;--txt-3:#9A9A94;--font:"Lato",Arial,sans-serif;--r:12px;color-scheme:light;}
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
-html{scroll-behavior:smooth;font-size:16px;}
-body{font-family:var(--font);background:var(--bg);color:var(--txt);line-height:1.6;overflow-x:hidden;}
-img{max-width:100%;height:auto;display:block;}
-a{color:inherit;text-decoration:none;}
-ul{list-style:none;}
-button{cursor:pointer;border:none;background:none;font-family:var(--font);}
-address{font-style:normal;}
-.wrap{max-width:1220px;margin:0 auto;padding:0 24px;}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 28px;border-radius:6px;font-size:.95rem;font-weight:700;letter-spacing:.02em;transition:background .2s,color .2s,box-shadow .2s;white-space:nowrap;}
-.btn-primary-nav{background:var(--cr);color:var(--white);}
-.btn-primary-nav:hover{background:var(--cr-mid);}
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .55s ease,transform .55s ease;}
-.reveal.visible{opacity:1;transform:none;}
-#preloader{position:fixed;inset:0;z-index:9999;background:var(--bg-dark);display:flex;align-items:center;justify-content:center;transition:opacity .4s ease,visibility .4s ease;}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#003020">
+  <title>Building Mobile-First for Low-Bandwidth Africa: What Nigerian Developers Need to Know | GreaterHeight Technologies</title>
+  <meta name="description" content="Building software for Nigerian users means building for mobile-first, low-bandwidth, intermittent-connectivity environments. Here are the technical patterns that actually work.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://greaterheight.tech/insights/blog/mobile-first-low-bandwidth/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://greaterheight.tech/insights/blog/mobile-first-low-bandwidth/">
+  <meta property="og:title" content="Building Mobile-First for Low-Bandwidth Africa: What Nigerian Developers Need to Know">
+  <meta property="og:description" content="Building software for Nigerian users means building for mobile-first, low-bandwidth, intermittent-connectivity environments. Here are the technical patterns that actually work.">
+  <meta property="og:image" content="https://greaterheight.tech/assets/images/insights/mobile-first-thumb.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="article:published_time" content="2025-04-01">
+  <meta name="article:modified_time" content="2025-04-01">
+  <meta name="article:author" content="Segun Samuel">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/assets/images/logo/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/images/icons/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://greaterheight.tech/#organization","name":"GreaterHeight Technologies Limited","url":"https://greaterheight.tech","logo":"https://greaterheight.tech/assets/images/logo/greaterheight-logo.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},{"@type":"ListItem","position":2,"name":"Insights","item":"https://greaterheight.tech/insights/"},{"@type":"ListItem","position":3,"name":"Blog &amp; Articles","item":"https://greaterheight.tech/insights/blog/"},{"@type":"ListItem","position":4,"name":"Building Mobile-First for Low-Bandwidth Africa: What Nigerian Developers Need to Know","item":"https://greaterheight.tech/insights/blog/mobile-first-low-bandwidth/"}]},{"@type":"Article","headline":"Building Mobile-First for Low-Bandwidth Africa: What Nigerian Developers Need to Know","datePublished":"2025-04-01","dateModified":"2025-04-01","author":{"@type":"Person","name":"Segun Samuel","jobTitle":"CEO, GreaterHeight Technologies","url":"https://greaterheight.tech/about/"},"publisher":{"@id":"https://greaterheight.tech/#organization"},"image":"https://greaterheight.tech/assets/images/insights/mobile-first-thumb.jpg","description":"Building software for Nigerian users means building for mobile-first, low-bandwidth, intermittent-connectivity environments. Here are the technical patterns that actually work.","mainEntityOfPage":"https://greaterheight.tech/insights/blog/mobile-first-low-bandwidth/"}]}
+  </script>
+
+  <style>
+
+    /* ============================================================
+       DESIGN TOKENS — GreaterHeight Brand v3.2
+    ============================================================ */
+    :root {
+      --forest:      #0D3D28;
+      --forest-deep: #003020;
+      --teal:        #005A3C;
+      --teal-mid:    #1A7A5E;
+      --teal-glow:   #1EB496;
+      --mint:        #97EFC9;
+      --teal-lite:   #EAF5F1;
+      --teal-pale:   #F4FBF8;
+      --cr:          #8C0D0C;
+      --cr-mid:      #B41414;
+      --cr-lite:     #F5EDED;
+      --cr-pale:     #FDF6F6;
+      --wine:        #6B0F1A;
+      --cream:       #FDFAF4;
+      --light:       #E8E4DC;
+      --white:       #FFFFFF;
+      --gold:        #C9A84C;
+      --grad-hero:   linear-gradient(135deg,#8C0D0C 0%,#B41414 40%,#CC3030 60%,#1EB496 100%);
+      --grad-rule:   linear-gradient(to right,#8C0D0C,#1EB496);
+      --bg:          #FDFAF4;
+      --bg-alt:      #F7F3EC;
+      --bg-dark:     #003020;
+      --bg-card:     #FFFFFF;
+      --border:      #E8E4DC;
+      --txt:         #2E2E2C;
+      --txt-2:       #4A4A47;
+      --txt-3:       #6B6B67;
+      --txt-inv:     #FFFFFF;
+      --txt-muted:   #9A9A95;
+
+      /* Spacing scale */
+      --sp-1:  4px; --sp-2:  8px; --sp-3: 12px; --sp-4: 16px;
+      --sp-5: 24px; --sp-6: 32px; --sp-7: 48px; --sp-8: 64px;
+      --sp-9: 80px;
+
+      /* Type scale */
+      --ts-xs: 0.75rem; --ts-sm: 0.875rem; --ts-base: 1rem;
+      --ts-lg: 1.125rem; --ts-xl: 1.25rem; --ts-2xl: 1.5rem;
+      --ts-3xl: 1.875rem; --ts-4xl: 2.25rem; --ts-5xl: 3rem;
+
+      /* Radius */
+      --r-sm: 4px; --r-md: 8px; --r-lg: 12px; --r-xl: 16px; --r-full: 9999px;
+
+      /* Shadows */
+      --sh-sm: 0 1px 3px rgba(0,0,0,.08);
+      --sh-md: 0 4px 12px rgba(0,0,0,.10);
+      --sh-lg: 0 8px 24px rgba(0,0,0,.12);
+
+      /* Nav */
+      --nav-h: 72px;
+    }
+
+    /* ============================================================
+       RESET & BASE
+    ============================================================ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      font-family: 'Lato', system-ui, sans-serif;
+      font-size: var(--ts-base);
+      line-height: 1.65;
+      color: var(--txt);
+      background: var(--bg);
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; text-decoration: none; }
+    ul, ol { list-style: none; }
+    button { cursor: pointer; border: none; background: none; font: inherit; }
+
+    /* ============================================================
+       LAYOUT HELPERS
+    ============================================================ */
+    .container { max-width: 1400px; margin: 0 auto; padding: 0 var(--sp-6); }
+    .wrap      { max-width: 1240px; margin: 0 auto; padding: 0 var(--sp-6); }
+    .btn {
+      display: inline-block;
+      padding: 10px 22px;
+      border-radius: var(--r-sm);
+      font-size: var(--ts-sm);
+      font-weight: 700;
+      letter-spacing: .3px;
+      transition: background .18s, color .18s, box-shadow .18s;
+      text-align: center;
+    }
+    .btn-primary { background: var(--cr); color: var(--white); }
+    .btn-primary:hover { background: var(--cr-mid); box-shadow: var(--sh-md); }
+    .btn-outline {
+      background: transparent;
+      color: var(--forest);
+      border: 1.5px solid var(--forest);
+    }
+    .btn-outline:hover { background: var(--forest); color: var(--white); }
+
+/* =============================================
+   SCROLL PROGRESS
+============================================= */
+#scroll-progress{position:fixed;top:0;left:0;width:0%;height:3px;background:var(--grad-rule);z-index:9999;transition:width .1s linear;}
+
+/* =============================================
+   PRELOADER
+============================================= */
+#preloader{position:fixed;inset:0;background:var(--forest-deep);z-index:10000;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:1.5rem;transition:opacity .5s,visibility .5s;}
 #preloader.hidden{opacity:0;visibility:hidden;pointer-events:none;}
+.preloader-logo{display:flex;align-items:center;gap:.75rem;}
 .preloader-mark{width:52px;height:52px;background:var(--bg-dark);border-radius:10px;display:flex;align-items:center;justify-content:center;animation:preloaderPulse 1s ease-in-out infinite alternate;}
 .preloader-mark img{width:38px;height:38px;object-fit:contain;display:block;}
-@keyframes preloaderPulse{from{opacity:.5;transform:scale(.9);}to{opacity:1;transform:scale(1);}}
-#scroll-progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--grad-rule);z-index:9998;transition:width .1s linear;}
+.preloader-wordmark{font-family:var(--font);font-size:1.8rem;font-weight:800;color:#fff;letter-spacing:.02em;}
+.preloader-wordmark span{color:var(--cr-mid);}
+.preloader-bar{width:200px;height:2px;background:rgba(255,255,255,.1);border-radius:100px;overflow:hidden;}
+.preloader-fill{height:100%;background:var(--grad-rule);border-radius:100px;animation:preloaderLoad 1s ease-out forwards;}
+@keyframes blink{0%,100%{opacity:1;}50%{opacity:.3;}}
+@keyframes preloaderPulse{from{transform:scale(1);}to{transform:scale(1.05);}}
+@keyframes preloaderLoad{from{width:0%}to{width:100%}}
+
+/* =============================================
+   NAV & MEGA MENU
+============================================= */
 nav{position:sticky;top:0;z-index:100;background:rgba(253,250,244,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--border);}
 .nav-inner{display:flex;align-items:center;justify-content:space-between;}#main-nav .nav-inner{padding-block:.85rem;}
 .logo{display:inline-flex;align-items:center;text-decoration:none;}
 .logo-img{height:40px;width:auto;display:block;}
+.nav-tagline{font-size:.65rem;color:var(--txt-3);letter-spacing:.06em;font-style:italic;margin-left:.2rem;display:none;}
+@media(min-width:1100px){.nav-tagline{display:block;}}
 .nav-links{display:flex;align-items:center;gap:.2rem;}
 .nav-item{position:relative;}
-.nav-item:not(.nav-cta)>a,.nav-item>button{font-family:var(--font);font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--txt);background:none;border:none;cursor:pointer;padding:.5rem .8rem;border-radius:6px;transition:color .2s,background .2s;display:flex;align-items:center;gap:.3rem;}
-.nav-item:not(.nav-cta)>a:hover,.nav-item>button:hover{color:var(--cr);background:var(--cr-lite);outline:none;}
-.nav-item>button svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:2;transition:transform .2s;}
-.nav-item[aria-expanded="true"]>button svg{transform:rotate(180deg);}
+.nav-item:not(.nav-cta) > a,.nav-item > button{font-family:var(--font);font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--txt);background:none;border:none;cursor:pointer;padding:.5rem .8rem;border-radius:6px;transition:color .2s,background .2s;display:flex;align-items:center;gap:.3rem;}
+.nav-item:not(.nav-cta) > a:hover,.nav-item > button:hover,.nav-item:not(.nav-cta) > a:focus,.nav-item > button:focus{color:var(--cr);background:var(--cr-lite);outline:none;}
+.nav-item > button svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:2;transition:transform .2s;}
+.nav-item[aria-expanded="true"] > button svg{transform:rotate(180deg);}
 .nav-cta{margin-left:.8rem;}
 .mega-panel{position:absolute;top:calc(100% + 12px);left:50%;transform:translateX(-50%) translateY(6px);background:#fff;border:1px solid var(--border);border-radius:var(--r);box-shadow:0 16px 48px rgba(0,0,0,.12);min-width:280px;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s ease,transform .18s ease,visibility .18s;z-index:200;}
-.mega-panel.wide{min-width:640px;}.mega-panel.xwide{min-width:860px;}.mega-panel.xxwide{min-width:1060px;}
+.mega-panel.wide{min-width:640px;}
+.mega-panel.xwide{min-width:860px;}
+.mega-panel.xxwide{min-width:1060px;}
 .nav-item[aria-expanded="true"] .mega-panel{opacity:1;visibility:visible;pointer-events:auto;transform:translateX(-50%) translateY(0);}
 .mega-inner{padding:1.5rem;}
 .mega-cols{display:grid;gap:1.5rem;}
-.mega-cols.c2{grid-template-columns:1fr 1fr;}.mega-cols.c3{grid-template-columns:repeat(3,1fr);}.mega-cols.c4{grid-template-columns:repeat(4,1fr);}
+.mega-cols.c2{grid-template-columns:1fr 1fr;}
+.mega-cols.c3{grid-template-columns:repeat(3,1fr);}
+.mega-cols.c4{grid-template-columns:repeat(4,1fr);}
 .mega-col-head{font-family:var(--font);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);border-bottom:1px solid var(--border);padding-bottom:.5rem;margin-bottom:.75rem;}
 .mega-col-subhead{font-family:var(--font);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);padding:.7rem 0 .3rem;margin-top:.4rem;border-top:1px solid var(--border);}
 .mega-links{display:flex;flex-direction:column;gap:.2rem;}
 .mega-links a{font-size:.82rem;color:var(--txt);padding:.28rem .5rem;border-radius:6px;transition:background .15s,color .15s;display:flex;align-items:center;gap:.5rem;white-space:nowrap;}
 .mega-links a:hover{background:var(--teal-lite);color:var(--forest);}
-.mega-panel-hd{padding:1.25rem 1.5rem .75rem;border-bottom:1px solid var(--border);margin-bottom:.5rem;}
-.mega-panel-eyebrow{font-size:.6rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--cr);margin-bottom:4px;}
-.mega-hdesc{font-size:.82rem;color:var(--txt-2);line-height:1.5;}
-.mega-panel-ft{padding:.75rem 1.5rem 1.25rem;border-top:1px solid var(--border);margin-top:.5rem;display:flex;align-items:center;justify-content:flex-end;gap:1rem;flex-wrap:wrap;}
-.mega-panel-ft p{font-size:.78rem;color:var(--txt-2);line-height:1.5;flex:1;min-width:200px;}
-.mega-cta-link{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;background:var(--cr);color:var(--white);border-radius:6px;font-size:.78rem;font-weight:700;white-space:nowrap;transition:background .15s;}
-.mega-cta-link:hover{background:var(--cr-mid);}
+.mega-links a svg{width:14px;height:14px;stroke:var(--teal-mid);fill:none;stroke-width:2;flex-shrink:0;}
+.mega-featured{background:var(--forest);border-radius:8px;padding:1rem 1.2rem;margin-top:.5rem;}
+.mega-featured p{font-size:.78rem;color:rgba(255,255,255,.65);margin-bottom:.7rem;line-height:1.5;}
+.mega-featured a{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mint);}
+.drawer-sub-head{font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);padding:.7rem 0 .2rem;font-weight:700;}
 .ham-btn{display:none;background:none;border:none;cursor:pointer;padding:.4rem;color:var(--txt);}
 .ham-btn svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;}
 @media(max-width:900px){.nav-links{display:none;}.ham-btn{display:flex;align-items:center;}}
-#search-overlay{position:fixed;inset:0;z-index:9000;background:rgba(0,0,0,.7);display:flex;align-items:flex-start;justify-content:center;padding-top:80px;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s,visibility .2s;}
-#search-overlay.open{opacity:1;visibility:visible;pointer-events:auto;}
-.search-modal{background:var(--white);border-radius:var(--r);width:100%;max-width:620px;padding:20px;box-shadow:0 24px 64px rgba(0,0,0,.3);}
-.search-input-row{display:flex;align-items:center;gap:12px;border-bottom:2px solid var(--border);padding-bottom:14px;}
-.search-input-row input{flex:1;border:none;outline:none;font-size:1rem;font-family:var(--font);color:var(--txt);background:none;}
-.search-esc-badge{font-size:.75rem;font-weight:700;color:var(--txt-3);border:1px solid var(--border);border-radius:4px;padding:2px 8px;}
-.search-results{min-height:40px;padding-top:10px;}
+.nav-search-trigger button{padding:.4rem .55rem;}
+
+/* Search overlay */
+#search-overlay{position:fixed;inset:0;z-index:8000;background:rgba(10,20,40,.88);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:flex;align-items:flex-start;justify-content:center;padding-top:8vh;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s;}
+#search-overlay.open{opacity:1;visibility:visible;}
+.search-modal{background:#fff;border-radius:14px;width:min(840px,94vw);box-shadow:0 24px 80px rgba(0,0,0,.3);overflow:hidden;max-height:80vh;display:flex;flex-direction:column;}
+.search-input-row{display:flex;align-items:center;gap:.75rem;padding:1rem 1.25rem;border-bottom:1px solid var(--border);}
+.search-input-row svg{flex-shrink:0;color:var(--txt-3);}
+.search-input-row input{flex:1;border:none;outline:none;font-family:var(--font);font-size:1rem;color:var(--txt);background:transparent;}
+.search-input-row input::placeholder{color:var(--txt-3);}
+.search-esc-badge{font-family:var(--font);font-size:.72rem;border:1px solid var(--border);border-radius:5px;padding:.2rem .55rem;color:var(--txt-3);cursor:pointer;flex-shrink:0;background:none;}
+.search-results{overflow-y:auto;flex:1;}
+.search-results:empty::before{content:"Start typing to search...";display:block;padding:2rem 1.25rem;color:var(--txt-3);font-size:.9rem;}
+.search-result-group-head{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);padding:.7rem 1.25rem .3rem;background:var(--bg);}
+.search-result-item{display:flex;align-items:center;gap:.9rem;padding:.65rem 1.25rem;cursor:pointer;transition:background .12s;text-decoration:none;}
+.search-result-item:hover,.search-result-item.active{background:#F0F4FF;}
+.search-result-icon{width:34px;height:34px;border-radius:8px;background:#EEF2FF;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.search-result-icon svg{width:16px;height:16px;stroke:#4F6EF7;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+.search-result-text{flex:1;min-width:0;}
+.search-result-title{font-size:.9rem;font-weight:600;color:var(--txt);}
+.search-result-path{font-size:.75rem;color:var(--txt-3);margin-top:.1rem;}
+.search-result-enter{font-size:.72rem;color:var(--txt-3);flex-shrink:0;opacity:0;white-space:nowrap;}
+.search-result-item.active .search-result-enter{opacity:1;}
+.search-kbd-bar{padding:.55rem 1.25rem;border-top:1px solid var(--border);display:flex;gap:1.2rem;font-size:.72rem;color:var(--txt-3);}
+.search-kbd-bar kbd{font-family:var(--font);border:1px solid var(--border);border-radius:4px;padding:.1rem .35rem;font-size:.68rem;}
+
+/* Mobile drawer */
 #mobile-nav{position:fixed;inset:0;z-index:5000;background:rgba(0,48,32,.92);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s;}
 #mobile-nav.open{opacity:1;visibility:visible;}
 .mobile-drawer{position:absolute;top:0;right:0;width:min(340px,92vw);height:100%;background:var(--bg);overflow-y:auto;transform:translateX(100%);transition:transform .3s ease;}
@@ -104,231 +231,1047 @@ nav{position:sticky;top:0;z-index:100;background:rgba(253,250,244,.96);backdrop-
 .drawer-close svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;}
 .drawer-links{padding:1rem 0 2rem;}
 .drawer-item{border-bottom:1px solid var(--border);}
-.drawer-item>a,.drawer-item>button{width:100%;display:flex;align-items:center;justify-content:space-between;padding:.85rem 1.25rem;font-family:var(--font);font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:var(--txt);background:none;border:none;cursor:pointer;}
-.drawer-item>a:hover,.drawer-item>button:hover{color:var(--cr);}
+.drawer-item > a,.drawer-item > button{width:100%;display:flex;align-items:center;justify-content:space-between;padding:.85rem 1.25rem;font-family:var(--font);font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:var(--txt);background:none;border:none;cursor:pointer;}
+.drawer-item > a:hover,.drawer-item > button:hover{color:var(--cr);}
 .drawer-sub{padding:0 1.25rem .5rem 1.5rem;display:none;}
 .drawer-sub.open{display:block;}
 .drawer-sub a{display:block;padding:.4rem 0;font-size:.82rem;color:var(--txt-2);}
 .drawer-sub a:hover{color:var(--cr);}
 .drawer-cta{padding:1.25rem 1.25rem .5rem;}
-.drawer-sub-head{font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);padding:.7rem 0 .2rem;font-weight:700;}
-.wa-float{position:fixed;bottom:28px;right:28px;z-index:7000;width:52px;height:52px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.4);transition:transform .2s,box-shadow .2s;}
-.wa-float:hover{transform:scale(1.08);}
-.wa-float svg{width:28px;height:28px;fill:var(--white);}
-#back-top{position:fixed;bottom:88px;right:28px;z-index:7000;width:40px;height:40px;border-radius:50%;background:var(--cr);display:flex;align-items:center;justify-content:center;box-shadow:0 3px 12px rgba(140,13,12,.35);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s,visibility .3s,transform .2s;}
-#back-top.visible{opacity:1;visibility:visible;pointer-events:auto;}
-#back-top:hover{transform:translateY(-3px);}
-#back-top svg{width:18px;height:18px;stroke:var(--white);fill:none;stroke-width:2.5;stroke-linecap:round;}
+
+/* ====== COOKIE CONSENT ====== */
 #cookie-overlay{position:fixed;inset:0;z-index:3000;display:flex;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .35s ease;}
 #cookie-overlay.visible{opacity:1;pointer-events:auto;}
 #cookie-banner{background:#fff;color:#1a1a1a;border-radius:12px 12px 0 0;width:100%;max-width:900px;padding:1.75rem 2rem 1.5rem;box-shadow:0 -8px 32px rgba(0,0,0,.18);transform:translateY(24px);transition:transform .35s ease;}
 #cookie-overlay.visible #cookie-banner{transform:none;}
 .cookie-title{font-size:1rem;font-weight:700;color:#002a1e;margin-bottom:.75rem;}
 #cookie-banner>p{font-size:.82rem;line-height:1.7;color:#444;margin-bottom:1.25rem;}
-.cookie-btns{display:flex;gap:.625rem;flex-wrap:wrap;justify-content:flex-end;}
-.cookie-btn{font-size:.78rem;font-weight:600;border-radius:6px;padding:.55rem 1.1rem;cursor:pointer;transition:all .2s;border:1px solid transparent;font-family:inherit;}
+#cookie-banner>p a{color:#0e8a6c;text-decoration:underline;}
+#cookie-banner>p a:hover{color:#007557;}
+.cookie-btns{display:flex;gap:.625rem;flex-wrap:wrap;justify-content:flex-end;align-items:center;}
+.cookie-btn{font-size:.78rem;font-weight:600;border-radius:6px;padding:.55rem 1.1rem;cursor:pointer;transition:all .2s;border:1px solid transparent;white-space:nowrap;font-family:inherit;}
 .cookie-btn.accept{background:#003020;color:#fff;border-color:#003020;}
 .cookie-btn.accept:hover{background:#004d33;}
 .cookie-btn.necessary{background:#fff;color:#333;border-color:#ccc;}
-.cookie-btn.settings{background:transparent;color:#666;}
-.page-hero{background:linear-gradient(135deg,var(--forest-deep) 0%,var(--teal) 100%);padding:5rem 0 4rem;color:#fff;text-align:center;}
-.page-hero .eyebrow{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mint);font-weight:700;margin-bottom:1rem;}
-.page-hero h1{font-size:clamp(2rem,4vw,3.2rem);font-weight:700;line-height:1.15;margin-bottom:1.25rem;}
-.page-hero .hero-lead{font-size:1.1rem;line-height:1.75;max-width:680px;margin:0 auto 2rem;color:rgba(255,255,255,.85);}
-.hero-cta-row{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;}
-.btn-primary{display:inline-block;padding:.85rem 2.2rem;background:var(--cr);color:#fff;border-radius:4px;font-size:.88rem;font-weight:700;text-decoration:none;transition:background .2s;}
-.btn-primary:hover{background:var(--cr-mid);}
-.btn-secondary{display:inline-block;padding:.85rem 2.2rem;background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5);border-radius:4px;font-size:.88rem;font-weight:700;text-decoration:none;transition:border-color .2s,color .2s;}
-.btn-secondary:hover{border-color:#fff;color:#fff;}
-.section{padding:4rem 0;}
-.article-layout{display:grid;grid-template-columns:1fr 320px;gap:3rem;align-items:start;}
-.article-body h2{font-size:1.5rem;font-weight:700;color:var(--forest-deep);margin:2.5rem 0 1rem;}
-.article-body h3{font-size:1.1rem;font-weight:700;color:var(--forest-deep);margin:1.8rem 0 .7rem;}
-.article-body p{line-height:1.9;color:var(--txt-2);margin-bottom:1.2rem;}
-.article-body ul{margin:0 0 1.2rem 1.5rem;color:var(--txt-2);line-height:1.8;list-style:disc;}
-.article-body ol{margin:0 0 1.2rem 1.5rem;color:var(--txt-2);line-height:1.8;list-style:decimal;}
-.article-body blockquote{border-left:4px solid var(--teal-glow);padding:1rem 1.5rem;background:var(--bg-2);border-radius:0 6px 6px 0;margin:2rem 0;font-style:italic;color:var(--txt);}
-.sidebar-box{background:var(--bg-2);border-radius:8px;padding:1.5rem;border:1px solid var(--border);margin-bottom:1.5rem;}
-.sidebar-box h3{font-size:.85rem;text-transform:uppercase;letter-spacing:.1em;color:var(--teal-mid);font-weight:700;margin-bottom:1rem;}
-.sidebar-row{display:flex;justify-content:space-between;padding:.5rem 0;border-bottom:1px solid var(--border);font-size:.88rem;}
-.sidebar-row:last-child{border-bottom:none;}
-.sidebar-row span:first-child{color:var(--txt-3);}
-.sidebar-row span:last-child{font-weight:700;color:var(--forest-deep);}
-.article-eyebrow{display:flex;gap:1rem;align-items:center;margin-bottom:1.5rem;flex-wrap:wrap;}
-.tag-pill{display:inline-block;background:var(--bg-2);border:1px solid var(--border);color:var(--teal-mid);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;padding:.25rem .75rem;border-radius:20px;}
-.reading-time{font-size:.8rem;color:var(--txt-3);}
-.cta-band{background:linear-gradient(135deg,var(--forest-deep),var(--teal));padding:4rem 0;text-align:center;color:#fff;}
-.cta-band h2{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:700;margin-bottom:1rem;}
-.cta-band p{font-size:1rem;color:rgba(255,255,255,.85);max-width:580px;margin:0 auto 2rem;}
-@media(max-width:900px){.article-layout{grid-template-columns:1fr;}}
-footer{background:var(--bg-dark);color:rgba(255,255,255,.75);}
-.footer-main{padding:3.5rem 0 2rem;}
-.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr 1fr;gap:2rem;}
-.footer-brand-tagline{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--teal-glow);margin:.75rem 0 .5rem;}
-.footer-brand-p{font-size:.82rem;line-height:1.6;color:rgba(255,255,255,.55);margin-bottom:1rem;}
-.footer-brand-addr{font-size:.8rem;line-height:1.8;color:rgba(255,255,255,.5);}
-.footer-brand-addr a{color:var(--teal-glow);}
-.footer-col-head{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:.75rem;font-weight:700;}
-.footer-col-subhead{font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.3);margin:.75rem 0 .4rem;font-weight:700;}
-.footer-col-list{display:flex;flex-direction:column;gap:.35rem;}
-.footer-col-list a{font-size:.8rem;color:rgba(255,255,255,.55);transition:color .15s;}
-.footer-col-list a:hover{color:var(--teal-glow);}
-.footer-lower{border-top:1px solid rgba(255,255,255,.08);padding:1.5rem 0;}
-.footer-lower-inner{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;}
-.footer-follow-label,.footer-resources-label{font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:.6rem;}
-.footer-social-row{display:flex;gap:1rem;}
-.footer-social-row a{color:rgba(255,255,255,.45);transition:color .15s;}
-.footer-social-row a:hover{color:var(--teal-glow);}
-.footer-social-row svg{width:18px;height:18px;}
-.footer-resources-links{font-size:.78rem;color:rgba(255,255,255,.45);line-height:2;}
-.footer-resources-links a{color:rgba(255,255,255,.55);transition:color .15s;}
-.footer-resources-links a:hover{color:var(--teal-glow);}
-.footer-resources-links .sep{margin:0 .3rem;opacity:.3;}
-.footer-copyright{border-top:1px solid rgba(255,255,255,.08);padding:1rem 0;}
-.footer-copyright-inner{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;font-size:.75rem;color:rgba(255,255,255,.35);}
-.footer-copyright-inner a{color:rgba(255,255,255,.45);}
-.footer-copyright-policy{display:flex;gap:1.2rem;}
-@media(max-width:960px){.footer-grid{grid-template-columns:1fr 1fr 1fr;}}
-@media(max-width:600px){.footer-grid{grid-template-columns:1fr 1fr;}.footer-copyright-inner{flex-direction:column;text-align:center;}}
-</style>
+.cookie-btn.necessary:hover{background:#f5f5f5;}
+.cookie-btn.settings{background:transparent;color:#666;border-color:transparent;}
+.cookie-btn.settings:hover{color:#222;}
+@media(max-width:520px){.cookie-btns{flex-direction:column-reverse;}.cookie-btn{width:100%;text-align:center;}}
+
+/* ── Mega panel header/footer (all pages) ── */
+.mega-panel-hd{padding:1.25rem 1.5rem .75rem;border-bottom:1px solid var(--border);margin-bottom:.5rem;}
+.mega-panel-eyebrow{font-size:.6rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--cr);margin-bottom:4px;}
+.mega-hdesc{font-size:.82rem;color:var(--txt-2);line-height:1.5;}
+.mega-hdesc span{color:var(--txt-3);}
+.mega-panel-ft{padding:.75rem 1.5rem 1.25rem;border-top:1px solid var(--border);margin-top:.5rem;display:flex;align-items:center;justify-content:flex-end;gap:1rem;flex-wrap:wrap;}
+.mega-panel-ft p{font-size:.78rem;color:var(--txt-2);line-height:1.5;flex:1;min-width:200px;}
+.mega-cta-link{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;background:var(--cr);color:var(--white);border-radius:6px;font-size:.78rem;font-weight:700;white-space:nowrap;transition:background .15s;}
+.mega-cta-link:hover{background:var(--cr-mid);}
+
+    /* ============================================================
+       BREADCRUMB
+    ============================================================ */
+    .breadcrumb {
+      background: var(--white); border-bottom: 1px solid var(--border);
+      padding: 10px 0;
+      margin-top: 0;
+    }
+    .breadcrumb ol {
+      display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+      list-style: none; font-size: var(--ts-xs); color: var(--txt-3);
+    }
+    .breadcrumb li:not(:last-child)::after { content: '/'; margin-left: 6px; opacity: .5; }
+    .breadcrumb a { color: var(--teal-mid); }
+    .breadcrumb a:hover { color: var(--forest); text-decoration: underline; }
+    .breadcrumb li:last-child { color: var(--txt-2); font-weight: 600; }
+
+    /* ============================================================
+       ARTICLE HERO
+    ============================================================ */
+    .article-hero {
+      background: var(--forest-deep);
+      padding: var(--sp-7) 0 0;
+      color: var(--white);
+    }
+    .article-hero-inner { max-width: 860px; }
+    .article-category-link {
+      display: inline-block; padding: 4px 12px;
+      background: rgba(30,180,150,.2); color: var(--mint);
+      border-radius: var(--r-full); font-size: var(--ts-xs);
+      font-weight: 700; letter-spacing: .4px; margin-bottom: var(--sp-4);
+    }
+    .article-hero h1 {
+      font-size: clamp(1.6rem, 3.5vw, 2.5rem);
+      font-weight: 700; line-height: 1.25;
+      margin-bottom: var(--sp-4); color: var(--white);
+    }
+    .article-hero-meta {
+      display: flex; align-items: center; gap: var(--sp-3); flex-wrap: wrap;
+      font-size: var(--ts-sm); color: rgba(255,255,255,.65);
+      margin-bottom: var(--sp-6);
+    }
+    .article-hero-meta .meta-sep { opacity: .4; }
+    .article-hero-img {
+      width: 100%; aspect-ratio: 2/1; object-fit: cover;
+      border-radius: var(--r-lg) var(--r-lg) 0 0;
+      margin-top: var(--sp-6);
+    }
+
+    /* ============================================================
+       ARTICLE LAYOUT: 2-col sidebar
+    ============================================================ */
+    .article-wrap {
+      display: grid;
+      grid-template-columns: 270px minmax(0, 1fr);
+      gap: 48px;
+      align-items: start;
+      padding: var(--sp-7) 0 var(--sp-9);
+    }
+
+    /* ── SIDEBAR TOC ── */
+    .article-sidebar {
+      position: sticky;
+      top: calc(var(--nav-h) + 24px);
+    }
+    .toc-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--r-lg);
+      overflow: hidden;
+    }
+    .toc-head {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: var(--sp-4) var(--sp-5);
+      background: var(--forest-deep); color: var(--white);
+      font-size: var(--ts-sm); font-weight: 700; letter-spacing: .3px;
+    }
+    .toc-toggle {
+      display: none; color: rgba(255,255,255,.7);
+      padding: 2px; transition: transform .2s;
+    }
+    .toc-toggle svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2.5; stroke-linecap: round; }
+    .toc-list { padding: var(--sp-3) 0; }
+    .toc-list li { padding: 0; }
+    .toc-list a {
+      display: block; padding: 7px var(--sp-5);
+      font-size: var(--ts-sm); color: var(--txt-2); line-height: 1.4;
+      border-left: 3px solid transparent;
+      transition: color .15s, border-color .15s, background .15s;
+    }
+    .toc-list a:hover { color: var(--forest); border-left-color: var(--teal-glow); background: var(--teal-pale); }
+    .toc-list a.active { color: var(--forest); border-left-color: var(--cr); background: var(--cr-pale); font-weight: 700; }
+
+    /* Related sidebar card */
+    .sidebar-cta {
+      margin-top: var(--sp-5);
+      background: var(--forest);
+      color: var(--white);
+      border-radius: var(--r-lg);
+      padding: var(--sp-5);
+    }
+    .sidebar-cta h3 { font-size: var(--ts-base); margin-bottom: var(--sp-3); }
+    .sidebar-cta p { font-size: var(--ts-sm); color: rgba(255,255,255,.75); margin-bottom: var(--sp-4); line-height: 1.55; }
+
+    /* ── ARTICLE BODY ── */
+    .article-body { min-width: 0; }
+
+    .article-body h2 {
+      font-size: var(--ts-2xl);
+      font-weight: 700;
+      color: var(--forest-deep);
+      margin: var(--sp-7) 0 var(--sp-4);
+      padding-left: var(--sp-4);
+      border-left: 4px solid var(--cr);
+      line-height: 1.3;
+    }
+    .article-body h3 {
+      font-size: var(--ts-xl);
+      font-weight: 700;
+      color: var(--forest);
+      margin: var(--sp-5) 0 var(--sp-3);
+    }
+    .article-body p {
+      font-size: var(--ts-lg);
+      line-height: 1.75;
+      color: var(--txt-2);
+      margin-bottom: var(--sp-4);
+      max-width: 70ch;
+    }
+    .article-body p:first-child { font-size: var(--ts-xl); color: var(--txt); }
+    .article-body ul, .article-body ol {
+      margin: var(--sp-4) 0 var(--sp-5) var(--sp-5);
+    }
+    .article-body ul li { list-style: disc; }
+    .article-body ol li { list-style: decimal; }
+    .article-body li {
+      font-size: var(--ts-lg); color: var(--txt-2); line-height: 1.7;
+      margin-bottom: var(--sp-2); max-width: 68ch;
+    }
+    .article-body strong { color: var(--txt); font-weight: 700; }
+    .article-body a { color: var(--teal-mid); text-decoration: underline; }
+    .article-body a:hover { color: var(--forest); }
+
+    /* Callout boxes */
+    .box {
+      padding: var(--sp-5);
+      border-radius: var(--r-md);
+      margin: var(--sp-5) 0;
+      border-left: 4px solid;
+    }
+    .box p { font-size: var(--ts-base) !important; margin-bottom: 0 !important; }
+    .box.note {
+      background: var(--teal-pale);
+      border-color: var(--teal-glow);
+      color: var(--forest);
+    }
+    .box.ok {
+      background: #EDF8F3;
+      border-color: #27A86B;
+      color: #1A5C38;
+    }
+    .box.warn {
+      background: #FEF3E2;
+      border-color: #E8900A;
+      color: #7A4D05;
+    }
+    .box-label {
+      font-size: var(--ts-xs); font-weight: 700; letter-spacing: .5px;
+      text-transform: uppercase; display: block; margin-bottom: var(--sp-2);
+      opacity: .75;
+    }
+
+    /* Stat row */
+    .stat-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: var(--sp-4);
+      margin: var(--sp-6) 0;
+    }
+    .stat-tile {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--r-lg);
+      padding: var(--sp-4) var(--sp-5);
+      text-align: center;
+    }
+    .stat-tile-value {
+      font-size: var(--ts-3xl);
+      font-weight: 700;
+      color: var(--cr);
+      line-height: 1;
+      display: block;
+    }
+    .stat-tile-label {
+      font-size: var(--ts-xs);
+      color: var(--txt-3);
+      margin-top: var(--sp-2);
+      display: block;
+      line-height: 1.4;
+    }
+
+    /* Numbered steps */
+    .steps-list { margin: var(--sp-5) 0; counter-reset: step; }
+    .step-item {
+      display: flex; gap: var(--sp-4);
+      margin-bottom: var(--sp-5);
+      counter-increment: step;
+      align-items: flex-start;
+    }
+    .step-num {
+      flex-shrink: 0;
+      width: 36px; height: 36px;
+      background: var(--cr);
+      color: var(--white);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: var(--ts-sm); font-weight: 700;
+      margin-top: 2px;
+    }
+    .step-body h3 { margin-top: 0; }
+
+    /* FAQ accordion */
+    .faq-list { margin: var(--sp-5) 0; }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: var(--r-md);
+      margin-bottom: var(--sp-3);
+      overflow: hidden;
+    }
+    .faq-q {
+      width: 100%; text-align: left;
+      display: flex; align-items: center; justify-content: space-between; gap: var(--sp-3);
+      padding: var(--sp-4) var(--sp-5);
+      font-size: var(--ts-base); font-weight: 700; color: var(--txt);
+      background: var(--white); cursor: pointer;
+      transition: background .15s;
+    }
+    .faq-q:hover { background: var(--teal-pale); }
+    .faq-q svg {
+      flex-shrink: 0; width: 18px; height: 18px;
+      stroke: var(--teal-mid); fill: none; stroke-width: 2.5; stroke-linecap: round;
+      transition: transform .25s;
+    }
+    .faq-item.open .faq-q { background: var(--teal-pale); }
+    .faq-item.open .faq-q svg { transform: rotate(180deg); }
+    .faq-a {
+      display: none;
+      padding: 0 var(--sp-5) var(--sp-4);
+      font-size: var(--ts-base);
+      color: var(--txt-2);
+      line-height: 1.7;
+      background: var(--white);
+    }
+    .faq-item.open .faq-a { display: block; }
+
+    /* Share + tags row */
+    .article-meta-row {
+      display: flex; align-items: flex-start; justify-content: space-between; gap: var(--sp-5);
+      flex-wrap: wrap;
+      padding: var(--sp-5) 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      margin: var(--sp-7) 0 var(--sp-6);
+    }
+    .tags-row { display: flex; align-items: center; gap: var(--sp-2); flex-wrap: wrap; }
+    .tag-label { font-size: var(--ts-xs); font-weight: 700; color: var(--txt-3); letter-spacing: .3px; margin-right: 4px; }
+    .tag-pill {
+      display: inline-block; padding: 4px 10px;
+      background: var(--teal-lite); color: var(--forest);
+      border-radius: var(--r-full); font-size: var(--ts-xs); font-weight: 600;
+      transition: background .15s;
+    }
+    .tag-pill:hover { background: var(--mint); }
+    .share-row { display: flex; align-items: center; gap: var(--sp-3); }
+    .share-label { font-size: var(--ts-xs); font-weight: 700; color: var(--txt-3); letter-spacing: .3px; }
+    .share-btn {
+      width: 34px; height: 34px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      background: var(--bg-alt); color: var(--txt-2);
+      transition: background .15s, color .15s;
+    }
+    .share-btn:hover { background: var(--forest); color: var(--white); }
+    .share-btn svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; }
+
+    /* Author byline */
+    .author-byline {
+      display: flex; gap: var(--sp-5);
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--r-lg);
+      padding: var(--sp-5);
+      margin-bottom: var(--sp-7);
+    }
+    .author-avatar {
+      width: 72px; height: 72px; border-radius: 50%;
+      object-fit: cover; flex-shrink: 0;
+    }
+    .author-avatar-placeholder {
+      width: 72px; height: 72px; border-radius: 50%;
+      background: var(--forest); color: var(--white);
+      display: flex; align-items: center; justify-content: center;
+      font-size: var(--ts-xl); font-weight: 700; flex-shrink: 0;
+    }
+    .author-info {}
+    .author-socials{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:var(--sp-3);}
+    .author-social-link{display:inline-flex;align-items:center;justify-content:center;width:1.9rem;height:1.9rem;border-radius:4px;color:var(--txt-2,#6A6A64);border:1px solid var(--border,#E8E4DC);text-decoration:none;transition:color .15s,border-color .15s,background .15s;}
+    .author-social-link:hover{color:var(--teal,#005A3C);border-color:var(--teal-mid,#1A7A5E);background:var(--bg-alt,#F7F3EC);}
+    .author-social-link svg{width:.9rem;height:.9rem;display:block;}
+    .author-name-line { font-weight: 700; font-size: var(--ts-lg); color: var(--txt); margin-bottom: 2px; }
+    .author-title-line { font-size: var(--ts-sm); color: var(--txt-3); margin-bottom: var(--sp-3); }
+    .author-bio { font-size: var(--ts-sm); color: var(--txt-2); line-height: 1.65; }
+
+    /* Related reads */
+    .related-reads { padding: var(--sp-7) 0; border-top: 1px solid var(--border); }
+    .related-reads h2 {
+      font-size: var(--ts-2xl); font-weight: 700; color: var(--forest-deep);
+      margin-bottom: var(--sp-6);
+      padding-left: 0; border-left: none;
+    }
+    .related-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--sp-5);
+    }
+    .related-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--r-lg);
+      overflow: hidden;
+      transition: box-shadow .2s, transform .2s;
+    }
+    .related-card:hover { box-shadow: var(--sh-lg); transform: translateY(-3px); }
+    .related-card-img {
+      width: 100%; aspect-ratio: 16/9; object-fit: cover;
+    }
+    .related-card-body { padding: var(--sp-4); }
+    .related-card-cat {
+      font-size: var(--ts-xs); font-weight: 700;
+      color: var(--cr); letter-spacing: .4px;
+      margin-bottom: var(--sp-2); display: block;
+    }
+    .related-card-title {
+      font-size: var(--ts-base); font-weight: 700;
+      color: var(--txt); line-height: 1.4; margin-bottom: var(--sp-3);
+    }
+    .related-card-title a:hover { color: var(--forest); }
+    .related-card-meta { font-size: var(--ts-xs); color: var(--txt-3); }
+
+    /* ============================================================
+       RESPONSIVE — article-specific only
+    ============================================================ */
+    @media(max-width:1100px){
+      .article-wrap{grid-template-columns:240px minmax(0,1fr);gap:32px;}
+      .related-grid{grid-template-columns:repeat(2,1fr);}
+    }
+    @media(max-width:1000px){
+      .article-wrap{display:block;}
+      .article-sidebar{position:static;margin-bottom:var(--sp-6);}
+      .toc-toggle{display:flex;}
+      .toc-list{display:none;}
+      .toc-list.open{display:block;}
+    }
+    @media(max-width:768px){
+      .article-hero h1{font-size:1.5rem;}
+      .related-grid{grid-template-columns:1fr;}
+      .article-meta-row{flex-direction:column;gap:var(--sp-4);}
+      .author-byline{flex-direction:column;align-items:flex-start;}
+    }
+    @media(max-width:480px){
+      .container,.wrap{padding:0 var(--sp-4);}
+      .stat-row{grid-template-columns:repeat(2,1fr);}
+    }
+
+/* =============================================
+   FOOTER
+============================================= */
+footer{background:var(--wine);color:rgba(255,255,255,.88);}
+.footer-main{padding:3.5rem 0 2.5rem;}
+.footer-grid{display:grid;grid-template-columns:190px 1fr 1.3fr 1.3fr 1fr 1fr;gap:1.5rem;}
+.footer-col h4{font-family:var(--font);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:1rem;}
+.footer-col ul{display:flex;flex-direction:column;gap:.45rem;}
+.footer-col a{font-size:.82rem;color:rgba(255,255,255,.72);transition:color .15s;}
+.footer-col a:hover{color:#fff;}
+.footer-brand-logo{margin-bottom:1.25rem;}
+.footer-brand-logo img{height:36px;width:auto;filter:brightness(0) invert(1);opacity:.85;}
+.footer-brand-tagline{font-size:.78rem;color:rgba(255,255,255,.5);line-height:1.6;margin-bottom:1.25rem;}
+.footer-brand-p{font-size:.8rem;color:rgba(255,255,255,.68);line-height:1.8;margin-bottom:1rem;}
+.footer-brand-addr{font-style:normal;font-size:.76rem;color:rgba(255,255,255,.58);line-height:2;}
+.footer-brand-addr a{color:rgba(255,255,255,.65);text-decoration:none;transition:color .2s;}
+.footer-brand-addr a:hover{color:var(--mint);}
+.footer-col-head{font-size:.58rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:#fff;margin-bottom:.85rem;padding-bottom:.45rem;border-bottom:1px solid rgba(255,255,255,.14);}
+.footer-col-list{list-style:none;padding:0;margin:0 0 .3rem;display:flex;flex-direction:column;gap:.32rem;}
+.footer-col-list li{display:flex;align-items:baseline;gap:.32rem;font-size:.77rem;color:rgba(255,255,255,.75);}
+.footer-col-list li::before{content:"✓";font-size:.6rem;color:var(--mint);flex-shrink:0;}
+.footer-col-list a{color:inherit;text-decoration:none;transition:color .2s;}
+.footer-col-list a:hover{color:var(--mint);}
+.footer-col-subhead{font-size:.58rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:#fff;margin:1rem 0 .65rem;padding-bottom:.38rem;border-bottom:1px solid rgba(255,255,255,.1);}
+.footer-follow-label,.footer-resources-label{font-size:.58rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:rgba(255,255,255,.65);margin-bottom:.6rem;}
+.footer-social-row{display:flex;gap:.4rem;}
+.footer-social-row a{width:33px;height:33px;border-radius:50%;border:1px solid rgba(255,255,255,.28);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.65);transition:background .2s,border-color .2s,color .2s;text-decoration:none;}
+.footer-social-row a:hover{background:var(--teal);border-color:var(--teal);color:#fff;}
+.footer-social-row svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+.footer-resources-links{display:flex;flex-wrap:wrap;align-items:center;gap:.08rem;font-size:.75rem;line-height:2;}
+.footer-resources-links a{color:rgba(255,255,255,.68);text-decoration:none;transition:color .2s;}
+.footer-resources-links a:hover{color:var(--mint);}
+.footer-resources-links .sep{color:rgba(255,255,255,.17);padding:0 .22rem;user-select:none;}
+.footer-brand-cert{display:flex;flex-direction:column;gap:.35rem;}
+.footer-brand-cert span{font-size:.68rem;color:rgba(255,255,255,.4);display:flex;align-items:center;gap:.35rem;}
+.footer-brand-cert span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--teal-glow);flex-shrink:0;}
+.footer-lower{background:rgba(0,0,0,.28);padding:1.3rem 0;}
+.footer-lower-inner{display:grid;grid-template-columns:auto 1fr;gap:3rem;align-items:start;}
+.footer-social{display:flex;gap:.6rem;}
+.footer-social a{width:34px;height:34px;border-radius:8px;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;transition:background .15s;}
+.footer-social a:hover{background:rgba(255,255,255,.18);}
+.footer-social svg{width:16px;height:16px;stroke:rgba(255,255,255,.7);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+.footer-resources{display:flex;flex-wrap:wrap;gap:.35rem .9rem;}
+.footer-resources a{font-size:.75rem;color:rgba(255,255,255,.5);transition:color .15s;}
+.footer-resources a:hover{color:#fff;}
+.footer-copyright{background:rgba(0,0,0,.4);padding:.85rem 0;}
+.footer-copyright-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+.footer-copyright-inner span,.footer-copyright-inner a{font-size:.72rem;color:rgba(255,255,255,.4);}
+.footer-copyright-inner a:hover{color:rgba(255,255,255,.75);}
+.footer-copyright-policy{display:flex;gap:1.25rem;flex-wrap:wrap;}
+@media(max-width:1200px){.footer-grid{grid-template-columns:1fr 1fr 1fr;}}
+@media(max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;}.footer-lower-inner{grid-template-columns:1fr;}}
+@media(max-width:540px){.footer-grid{grid-template-columns:1fr;}.footer-copyright-inner{flex-direction:column;text-align:center;}}
+
+/* WhatsApp float + Back-to-top */
+#wa-btn{position:fixed;bottom:2rem;right:2rem;z-index:500;width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(37,211,102,.4);transition:transform .2s,box-shadow .2s;text-decoration:none;}
+#wa-btn:hover{transform:scale(1.08);box-shadow:0 6px 20px rgba(37,211,102,.55);}
+#wa-btn svg{width:28px;height:28px;fill:#fff;}
+#wa-tooltip{position:absolute;right:calc(100% + 10px);top:50%;transform:translateY(-50%);background:#1a1a1a;color:#fff;font-size:.72rem;white-space:nowrap;padding:.35rem .7rem;border-radius:6px;opacity:0;pointer-events:none;transition:opacity .2s;}
+#wa-btn:hover #wa-tooltip{opacity:1;}
+#back-top{position:fixed;bottom:5.5rem;right:2rem;z-index:500;width:40px;height:40px;border-radius:50%;background:var(--forest);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s;cursor:pointer;border:none;}
+#back-top.visible{opacity:1;pointer-events:auto;}
+#back-top svg{width:16px;height:16px;stroke:#fff;fill:none;stroke-width:2.5;}
+  
+
+/* ── Article subtitle (lives in HERO — dark background) ─── */
+.article-subtitle{font-size:1.1rem;line-height:1.65;color:rgba(255,255,255,.75);margin:.75rem 0 0;max-width:680px;font-weight:400}
+
+/* ── Date meta icons (in HERO — dark background) ─────────── */
+.meta-icon{width:14px;height:14px;vertical-align:middle;margin-right:4px;stroke:currentColor;stroke-width:2;fill:none;flex-shrink:0}
+.article-date-published,.article-date-updated{display:inline-flex;align-items:center;gap:0}
+
+/* ── TLDR box — intentional dark callout on light article page */
+.tldr-box{background:var(--forest,#0D3D28);border-radius:var(--r-lg,12px);padding:1.5rem 1.75rem;margin:0 0 2.25rem}
+.tldr-head{display:flex;align-items:center;gap:.6rem;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mint,#97EFC9);margin-bottom:.9rem}
+.tldr-icon{width:18px;height:18px;stroke:var(--mint,#97EFC9);stroke-width:2.5;fill:none;flex-shrink:0}
+.tldr-list{margin:0;padding-left:1.3rem;display:flex;flex-direction:column;gap:.6rem}
+.tldr-list li{font-size:.95rem;line-height:1.65;color:rgba(255,255,255,.88)}
+
+/* ── Sources block — LIGHT page background ───────────────── */
+.sources-block{border-top:2px solid var(--border,rgba(0,0,0,.1));margin-top:3rem;padding-top:1.75rem}
+.sources-block h2{font-size:1.05rem;font-weight:700;margin-bottom:.9rem;color:var(--txt,#2E2E2C)}
+.sources-block ul{list-style:disc;padding-left:1.3rem;display:flex;flex-direction:column;gap:.5rem}
+.sources-block li{font-size:.93rem;color:var(--txt-2,#4A4A47);line-height:1.6}
+.sources-block a{color:var(--teal,#005A3C);text-decoration:underline}
+.sources-block a:hover{color:var(--forest,#0D3D28)}
+
+/* ── Methodology note — LIGHT page background ────────────── */
+.methodology-note{background:rgba(0,90,60,.05);border-left:3px solid var(--teal,#005A3C);border-radius:0 var(--r-md,8px) var(--r-md,8px) 0;padding:1.1rem 1.4rem;margin-top:2rem}
+.methodology-note h3{font-size:.75rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--forest,#0D3D28);margin:0 0 .5rem}
+.methodology-note p{font-size:.9rem;line-height:1.65;color:var(--txt-2,#4A4A47);margin:0}
+
+/* ── Related card blurb + CTA — LIGHT card background ───── */
+.related-card-blurb{font-size:.88rem;line-height:1.55;color:var(--txt-3,#6B6B67);margin:.35rem 0 .5rem}
+.related-card-cta{display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;font-weight:600;color:var(--teal,#005A3C);text-decoration:none;margin-top:.4rem}
+.related-card-cta:hover{color:var(--forest,#0D3D28)}
+.related-card-thumb{display:block;overflow:hidden;border-radius:8px 8px 0 0;aspect-ratio:16/9}
+.related-card-img{width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
+.related-card-thumb:hover .related-card-img{transform:scale(1.04)}
+
+/* ── Author profile link ─────────────────────────────────── */
+.author-avatar-link{display:block;flex-shrink:0;text-decoration:none}
+.author-profile-link{display:inline-flex;align-items:center;gap:.35rem;font-size:.85rem;font-weight:600;color:var(--teal,#005A3C);text-decoration:none;margin-top:.6rem}
+.author-profile-link:hover{color:var(--forest,#0D3D28)}
+
+/* ── Inline article image ────────────────────────────────── */
+.inline-img{margin:2.25rem 0;border-radius:var(--r-lg,10px);overflow:hidden;border:1px solid var(--border,rgba(0,0,0,.08))}
+.inline-img img{width:100%;height:auto;display:block;min-height:220px;object-fit:cover;background:var(--bg-alt,#F7F3EC)}
+.inline-img figcaption{font-size:.8rem;color:var(--txt-3,#6B6B67);padding:.5rem .85rem;font-style:italic;border-top:1px solid var(--border,rgba(0,0,0,.08));background:var(--bg-alt,#F7F3EC);line-height:1.5}
+
+/* ── Responsive data table ───────────────────────────────── */
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.75rem 0;border-radius:var(--r-md,8px);border:1px solid var(--border,rgba(0,0,0,.1));background:var(--white,#fff)}
+.table-wrap table{width:100%;border-collapse:collapse;min-width:480px;font-size:.88rem}
+.table-wrap caption{font-size:.8rem;font-style:italic;color:var(--txt-3,#6B6B67);padding:.5rem 1rem;text-align:left;caption-side:bottom}
+.table-wrap th{background:var(--forest,#0D3D28);color:#fff;font-weight:700;padding:.7rem 1rem;text-align:left;border-bottom:2px solid var(--teal,#005A3C);font-size:.85rem}
+.table-wrap td{padding:.65rem 1rem;border-bottom:1px solid var(--border,rgba(0,0,0,.08));vertical-align:top;color:var(--txt-2,#4A4A47);line-height:1.55}
+.table-wrap tr:last-child td{border-bottom:none}
+.table-wrap tr:nth-child(even) td{background:var(--bg-alt,#F7F3EC)}
+.table-wrap td strong{color:var(--txt,#2E2E2C)}
+
+  </style>
 </head>
 <body>
-<div id="scroll-progress" aria-hidden="true"></div>
-<div id="preloader" role="status" aria-label="Loading">
-  <div class="preloader-mark">
-    <img src="../../assets/images/logo/favicon.png" alt="" aria-hidden="true" width="38" height="38">
+
+<!-- Scroll Progress -->
+<div id="scroll-progress" role="progressbar" aria-label="Page scroll progress"></div>
+
+<!-- Preloader -->
+<div id="preloader" role="status" aria-label="Loading GreaterHeight Technologies">
+  <div class="preloader-logo">
+    <div class="preloader-mark">
+      <img src="/assets/images/logo/favicon.png" alt="" aria-hidden="true" width="38" height="38">
+    </div>
+    <div class="preloader-wordmark">GREATER<span>HEIGHT</span></div>
+  </div>
+  <div class="preloader-bar"><div class="preloader-fill"></div></div>
+</div>
+
+<!-- WhatsApp Float -->
+<a id="wa-btn" href="https://wa.me/2349139999700?text=Hello%20GreaterHeight%20Technologies%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
+  <div id="wa-tooltip">Chat with us</div>
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.555 4.122 1.527 5.855L.057 23.428a.5.5 0 00.515.572l5.736-1.502A11.943 11.943 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.804 9.804 0 01-4.99-1.366l-.358-.213-3.71.973.991-3.617-.234-.371A9.818 9.818 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818 5.42 0 9.818 4.398 9.818 9.818 0 5.42-4.398 9.818-9.818 9.818z" fill-rule="evenodd"/></svg>
+</a>
+
+<!-- Back to Top -->
+<button id="back-top" aria-label="Back to top">
+  <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<!-- Cookie Consent -->
+<div id="cookie-overlay" role="dialog" aria-modal="true" aria-labelledby="cookie-title">
+  <div id="cookie-banner">
+    <p class="cookie-title" id="cookie-title">Cookie Consent</p>
+    <p>To improve your browsing experience on this website, GreaterHeight Technologies and its partners would like to place cookies and similar technologies on your device. That enables us to analyse website usage and optimise our marketing efforts for the best possible user experience. By clicking &ldquo;Accept All Cookies&rdquo; you agree to Cookie placement and use. Detailed information can be found in our <a href="/legal/cookies">Cookie Policy</a> and <a href="/privacy/">Privacy Policy</a>.</p>
+    <div class="cookie-btns">
+      <button class="cookie-btn settings" id="cookie-settings">Cookie Settings</button>
+      <button class="cookie-btn necessary" id="cookie-necessary">Only Necessary Cookies</button>
+      <button class="cookie-btn accept" id="cookie-accept">Accept All Cookies</button>
+    </div>
   </div>
 </div>
+
 <nav id="main-nav" role="navigation" aria-label="Main navigation">
   <div class="wrap nav-inner">
     <a href="/" class="logo" aria-label="GreaterHeight Technologies home">
-      <img src="../../assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="160" height="40" class="logo-img">
+      <img src="/assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="160" height="40" class="logo-img">
     </a>
+
+    <!-- Desktop nav -->
     <ul class="nav-links" role="list">
+
+      <!-- 1. WHO WE ARE -->
       <li class="nav-item" id="nav-who-we-are">
-        <button aria-haspopup="true" aria-expanded="false" aria-controls="panel-who-we-are">Who We Are<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <button aria-haspopup="true" aria-expanded="false" aria-controls="panel-who-we-are">
+          Who We Are
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
         <div class="mega-panel xxwide" id="panel-who-we-are" role="region" aria-label="Who We Are submenu">
-          <div class="mega-panel-hd"><div class="mega-panel-eyebrow">Who We Are</div><div class="mega-hdesc">Over two decades of IT Consulting and Software Development</div></div>
-          <div class="mega-inner mega-cols c4">
-            <div><div class="mega-col-head">About Us</div><ul class="mega-links"><li><a href="/who-we-are/company-overview/">Company Overview</a></li><li><a href="/who-we-are/core-purpose-mission/">Core Purpose &amp; Mission</a></li><li><a href="/who-we-are/our-values/">Our Values</a></li><li><a href="/who-we-are/our-team/">Our Team</a></li></ul></div>
-            <div><div class="mega-col-head">Insights</div><ul class="mega-links"><li><a href="/insights/brochure/">Brochure</a></li><li><a href="/case-studies/">Case Studies</a></li><li><a href="/insights/blog/">Blog &amp; Articles</a></li><li><a href="/insights/testimonials/">Client Reviews</a></li></ul></div>
-            <div><div class="mega-col-head">Partners</div><ul class="mega-links"><li><a href="/partners/strategic/">Strategic Partnership</a></li><li><a href="/partners/affiliate/">Affiliate Partnership</a></li><li><a href="/partners/referral/">Referral Partnership</a></li></ul></div>
-            <div><div class="mega-col-head">Culture</div><ul class="mega-links"><li><a href="/culture/career-overview/">Career Overview</a></li><li><a href="/culture/career-opportunities/">Career Opportunities</a></li><li><a href="/culture/csr/">Corporate Social Responsibility</a></li></ul></div>
+          <div class="mega-panel-hd">
+            <div class="mega-panel-eyebrow">Who We Are</div>
+            <div class="mega-hdesc">Over two decades of IT Consulting and Software Development</div>
           </div>
-          <div class="mega-panel-ft"><a href="/contact/" class="mega-cta-link">Talk to Us &#8594;</a></div>
+          <div class="mega-inner mega-cols c4">
+            <div>
+              <div class="mega-col-head">About Us</div>
+              <ul class="mega-links">
+                <li><a href="/who-we-are/company-overview/">Company Overview</a></li>
+                <li><a href="/who-we-are/core-purpose-mission/">Core Purpose &amp; Mission</a></li>
+                <li><a href="/who-we-are/our-values/">Our Values</a></li>
+                <li><a href="/who-we-are/why-greaterheight/">Why GreaterHeight</a></li>
+                <li><a href="/who-we-are/our-team/">Our Team</a></li>
+                <li><a href="/who-we-are/our-approach/">Our Approach</a></li>
+              </ul>
+            </div>
+            <div>
+              <div class="mega-col-head">Insights</div>
+              <ul class="mega-links">
+                <li><a href="/insights/brochure/">Brochure</a></li>
+                <li><a href="/insights/webinars/">Webinars</a></li>
+                <li><a href="/case-studies/">Case Studies</a></li>
+                <li><a href="/insights/faq/">FAQ</a></li>
+                <li><a href="/insights/white-papers/">White Papers</a></li>
+                <li><a href="/insights/testimonials/">Client Reviews &amp; Testimonials</a></li>
+                <li><a href="/insights/blog/">Blog &amp; Articles</a></li>
+              </ul>
+            </div>
+            <div>
+              <div class="mega-col-head">Become a Partner</div>
+              <ul class="mega-links">
+                <li><a href="/partners/strategic/">Strategic Partnership</a></li>
+                <li><a href="/partners/affiliate/">Affiliate Partnership</a></li>
+                <li><a href="/partners/referral/">Referral Partnership</a></li>
+              </ul>
+            </div>
+            <div>
+              <div class="mega-col-head">Our Culture</div>
+              <ul class="mega-links">
+                <li><a href="/culture/career-overview/">Career Overview</a></li>
+                <li><a href="/culture/career-opportunities/">Career Opportunities</a></li>
+                <li><a href="/culture/csr/">Corporate Social Responsibility</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="mega-panel-ft">
+            <a href="/contact/" class="mega-cta-link">Talk to Us &#8594;</a>
+          </div>
         </div>
       </li>
+
+      <!-- 2. WHAT WE DO -->
       <li class="nav-item" id="nav-what-we-do">
-        <button aria-haspopup="true" aria-expanded="false" aria-controls="panel-what-we-do">What We Do<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <button aria-haspopup="true" aria-expanded="false" aria-controls="panel-what-we-do">
+          What We Do
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
         <div class="mega-panel xxwide" id="panel-what-we-do" role="region" aria-label="What We Do submenu">
-          <div class="mega-panel-hd"><div class="mega-panel-eyebrow">What We Do</div><div class="mega-hdesc">Governed delivery in the AI era.</div></div>
-          <div class="mega-inner mega-cols c4">
-            <div><div class="mega-col-head">AI &amp; Automation</div><ul class="mega-links"><li><a href="/what-we-do/ai/consulting/">AI Consulting</a></li><li><a href="/what-we-do/ai/augmented-development/">AI-Augmented Development</a></li><li><a href="/what-we-do/ai/generative-ai-llms/">Generative AI &amp; LLMs</a></li><li><a href="/what-we-do/ai/agents-automation/">AI Agents &amp; Automation</a></li></ul></div>
-            <div><div class="mega-col-head">Product Engineering</div><ul class="mega-links"><li><a href="/what-we-do/engineering/custom-software/">Custom Software Development</a></li><li><a href="/what-we-do/engineering/web-application/">Web Application Development</a></li><li><a href="/what-we-do/engineering/mobile-app/">Mobile App Development</a></li><li><a href="/what-we-do/engineering/saas/">SaaS Development</a></li></ul></div>
-            <div><div class="mega-col-head">Data &amp; Cloud</div><ul class="mega-links"><li><a href="/what-we-do/data/engineering/">Data Engineering</a></li><li><a href="/what-we-do/data/cloud-migration/">Cloud Migration</a></li><li><a href="/what-we-do/data/cloud-solutions/">Cloud Solutions</a></li><li><a href="/what-we-do/data/analytics-bi/">Analytics &amp; BI</a></li></ul></div>
-            <div><div class="mega-col-head">Enterprise</div><ul class="mega-links"><li><a href="/what-we-do/enterprise/legacy-modernisation/">Legacy Modernisation</a></li><li><a href="/what-we-do/enterprise/digital-transformation/">Digital Transformation</a></li><li><a href="/what-we-do/enterprise/consulting/">Business Consulting</a></li><li><a href="/what-we-do/digital-pr-communication/">Digital PR &amp; Communication</a></li></ul></div>
+          <div class="mega-panel-hd">
+            <div class="mega-panel-eyebrow">What We Do</div>
+            <div class="mega-hdesc">Governed delivery in the AI era.</div>
           </div>
-          <div class="mega-panel-ft"><p>Not sure where to start? Project Scoping is a fixed-fee 2-4 week engagement that de-risks any build.</p><a href="/contact/" class="mega-cta-link">Scope Your Project &#8594;</a></div>
+          <div class="mega-inner mega-cols c4">
+            <div>
+              <div class="mega-col-head">Products &amp; Solutions</div>
+              <ul class="mega-links">
+                <li><a href="/products/digitalsiwes/">DigitalSIWES</a></li>
+                <li><a href="/products/searchartisans/">SearchArtisans</a></li>
+                <li><a href="/products/ecertman/">eCertMan</a></li>
+                <li><a href="/products/matrimonyroll/">MatrimonyRoll</a></li>
+                <li><a href="/products/greaterheight-academy/">GreaterHeight Academy</a></li>
+              </ul>
+              <div class="mega-col-subhead">AI &amp; Automation</div>
+              <ul class="mega-links">
+                <li><a href="/what-we-do/ai/consulting/">AI Consulting</a></li>
+                <li><a href="/what-we-do/ai/augmented-development/">AI-Augmented Development</a></li>
+                <li><a href="/what-we-do/ai/generative-ai-llms/">Generative AI &amp; LLMs</a></li>
+                <li><a href="/what-we-do/ai/agents-automation/">AI Agents &amp; Automation</a></li>
+                <li><a href="/what-we-do/ai/production-assurance/">Production Assurance</a></li>
+              </ul>
+            </div>
+            <div>
+              <div class="mega-col-head">Product Engineering</div>
+              <ul class="mega-links">
+                <li><a href="/what-we-do/engineering/custom-software/">Custom Software Development</a></li>
+                <li><a href="/what-we-do/engineering/cross-platform/">Cross Platform App Development</a></li>
+                <li><a href="/what-we-do/engineering/web-application/">Web Application Development</a></li>
+                <li><a href="/what-we-do/engineering/mobile-app/">Mobile App Development</a></li>
+                <li><a href="/what-we-do/engineering/mvp/">MVP Development</a></li>
+                <li><a href="/what-we-do/engineering/saas/">SaaS Development</a></li>
+                <li><a href="/what-we-do/engineering/maintenance/">Software App Maintenance</a></li>
+                <li><a href="/what-we-do/engineering/qa/">Quality Assurance &amp; Testing</a></li>
+                <li><a href="/what-we-do/engineering/support/">Product Maintenance &amp; Support</a></li>
+                <li><a href="/what-we-do/engineering/prototyping/">Product Prototyping</a></li>
+              </ul>
+            </div>
+            <div>
+              <div class="mega-col-head">Data &amp; Cloud</div>
+              <ul class="mega-links">
+                <li><a href="/what-we-do/data/engineering/">Data Engineering</a></li>
+                <li><a href="/what-we-do/data/analytics-bi/">Analytics &amp; BI</a></li>
+                <li><a href="/what-we-do/data/warehouse/">Data Warehouse</a></li>
+                <li><a href="/what-we-do/data/cloud-migration/">Cloud Migration</a></li>
+                <li><a href="/what-we-do/data/cloud-devops/">Cloud &amp; DevOps</a></li>
+                <li><a href="/what-we-do/data/devops-solutions/">DevOps Solutions</a></li>
+                <li><a href="/what-we-do/data/cloud-solutions/">Cloud Solutions</a></li>
+              </ul>
+              <div class="mega-col-subhead">Enterprise &amp; Advisory</div>
+              <ul class="mega-links">
+                <li><a href="/what-we-do/enterprise/legacy-modernisation/">Legacy Modernisation</a></li>
+                <li><a href="/what-we-do/enterprise/digital-transformation/">Digital Transformation</a></li>
+                <li><a href="/what-we-do/enterprise/consulting/">Business / Technology Consulting</a></li>
+                <li><a href="/what-we-do/enterprise/it-strategy/">IT Strategy &amp; Consulting</a></li>
+                <li><a href="/what-we-do/enterprise/iot/">Internet of Things (IoT)</a></li>
+              </ul>
+            </div>
+            <div>
+              <div class="mega-col-head">Digital Marketing</div>
+              <ul class="mega-links">
+                <li><a href="/what-we-do/marketing/content/">Content Development Services</a></li>
+                <li><a href="/what-we-do/marketing/social-media/">Social Media Marketing</a></li>
+                <li><a href="/what-we-do/marketing/reputation/">Online Reputation Management</a></li>
+                <li><a href="/what-we-do/marketing/seo/">Search Engine Optimisation</a></li>
+                <li><a href="/what-we-do/marketing/ppc/">Pay Per Click</a></li>
+                <li><a href="/what-we-do/marketing/link-building/">Link Building Service</a></li>
+                <li><a href="/what-we-do/marketing/personal-branding/">Personal Branding</a></li>
+                <li><a href="/what-we-do/digital-pr-communication/">Digital PR &amp; Communication</a></li>
+              </ul>
+              <div class="mega-col-subhead">Processes</div>
+              <ul class="mega-links">
+                <li><a href="/who-we-are/processes/methodology/">Development Methodology</a></li>
+                <li><a href="/who-we-are/processes/delivery-models/">Delivery Models</a></li>
+                <li><a href="/who-we-are/processes/pricing-models/">Pricing Models</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="mega-panel-ft">
+            <p>Not sure where to start? Project Scoping is a fixed-fee 2&#8211;4 week engagement that de-risks any build.</p>
+            <a href="/contact/" class="mega-cta-link">Scope Your Project &#8594;</a>
+          </div>
         </div>
       </li>
-      <li class="nav-item"><a href="/how-we-do-it/">How We Do It</a></li>
+
+      <!-- 3. HOW WE DO IT -->
+      <li class="nav-item">
+        <a href="/how-we-do-it/">How We Do It</a>
+      </li>
+
+      <!-- 4. WHO WE SERVE -->
       <li class="nav-item" id="nav-who-we-serve">
-        <button aria-haspopup="true" aria-expanded="false" aria-controls="panel-who-we-serve">Who We Serve<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <button aria-haspopup="true" aria-expanded="false" aria-controls="panel-who-we-serve">
+          Who We Serve
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
         <div class="mega-panel" id="panel-who-we-serve" role="region" aria-label="Who We Serve submenu">
-          <div class="mega-inner"><ul class="mega-links"><li><a href="/who-we-serve/individuals">Individuals</a></li><li><a href="/who-we-serve/businesses">Businesses</a></li><li><a href="/who-we-serve/organisations">Organisations</a></li><li><a href="/who-we-serve/nations">Nations</a></li></ul></div>
+          <div class="mega-inner">
+            <ul class="mega-links">
+              <li><a href="/who-we-serve/individuals">Individuals</a></li>
+              <li><a href="/who-we-serve/businesses">Businesses</a></li>
+              <li><a href="/who-we-serve/organisations">Organisations</a></li>
+              <li><a href="/who-we-serve/nations">Nations</a></li>
+            </ul>
+          </div>
         </div>
       </li>
+
+      <!-- 5. INDUSTRIES -->
       <li class="nav-item" id="nav-industries">
-        <button aria-haspopup="true" aria-expanded="false" aria-controls="panel-industries">Industries<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <button aria-haspopup="true" aria-expanded="false" aria-controls="panel-industries">
+          Industries
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
         <div class="mega-panel wide" id="panel-industries" role="region" aria-label="Industries submenu">
           <div class="mega-inner mega-cols c3">
-            <div><ul class="mega-links"><li><a href="/industries/agriculture">Agriculture</a></li><li><a href="/industries/media-entertainment">Media &amp; Entertainment</a></li><li><a href="/industries/education-elearning">Education &amp; eLearning</a></li><li><a href="/industries/travel-hospitality">Travel &amp; Hospitality</a></li></ul></div>
-            <div><ul class="mega-links"><li><a href="/industries/logistics">Logistics</a></li><li><a href="/industries/financial-technology">Financial Technology</a></li><li><a href="/industries/retail-ecommerce">Retail &amp; eCommerce</a></li><li><a href="/industries/healthcare">HealthCare</a></li></ul></div>
-            <div><ul class="mega-links"><li><a href="/industries/automotive">Automotive</a></li><li><a href="/industries/isvs-product-companies">ISVs &amp; Product Companies</a></li><li><a href="/industries/real-estate">Real Estate</a></li><li><a href="/industries/public-sector/">Public Sector</a></li></ul></div>
+            <div>
+              <ul class="mega-links">
+                <li><a href="/industries/agriculture">Agriculture</a></li>
+                <li><a href="/industries/media-entertainment">Media &amp; Entertainment</a></li>
+                <li><a href="/industries/education-elearning">Education &amp; eLearning</a></li>
+                <li><a href="/industries/travel-hospitality">Travel &amp; Hospitality</a></li>
+              </ul>
+            </div>
+            <div>
+              <ul class="mega-links">
+                <li><a href="/industries/logistics">Logistics</a></li>
+                <li><a href="/industries/financial-technology">Financial Technology</a></li>
+                <li><a href="/industries/retail-ecommerce">Retail &amp; eCommerce</a></li>
+                <li><a href="/industries/healthcare">HealthCare</a></li>
+              </ul>
+            </div>
+            <div>
+              <ul class="mega-links">
+                <li><a href="/industries/automotive">Automotive</a></li>
+                <li><a href="/industries/isvs-product-companies">ISVs &amp; Product Companies</a></li>
+                <li><a href="/industries/digital-marketing-agencies">Digital &amp; Marketing Agencies</a></li>
+                <li><a href="/industries/real-estate">Real Estate</a></li>
+              </ul>
+            </div>
           </div>
         </div>
       </li>
-      <li class="nav-item"><a href="/contact/">Where We Are</a></li>
+
+      <!-- 6. WHERE WE ARE -->
+      <li class="nav-item">
+        <a href="/contact/">Where We Are</a>
+      </li>
+
+      <!-- Search trigger -->
       <li class="nav-item nav-search-trigger">
-        <button id="search-btn" aria-label="Search site">
+        <button id="search-btn" aria-label="Search site" aria-haspopup="dialog" aria-controls="search-overlay">
           <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
         </button>
       </li>
-      <li class="nav-item nav-cta"><a href="/contact" class="btn btn-primary-nav">Start a Project</a></li>
+
+      <!-- CTA -->
+      <li class="nav-item nav-cta">
+        <a href="/contact" class="btn btn-primary">Start a Project</a>
+      </li>
     </ul>
+
+    <!-- Hamburger -->
     <button class="ham-btn" id="ham-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
       <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
     </button>
   </div>
 </nav>
+
+<!-- Mobile Nav -->
 <div id="mobile-nav" role="dialog" aria-modal="true" aria-label="Navigation menu">
   <div class="mobile-drawer">
     <div class="drawer-head">
-      <a href="/" class="logo"><img src="../../assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="140" height="38" class="logo-img"></a>
-      <button class="drawer-close" id="drawer-close" aria-label="Close navigation"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+      <a href="/" class="logo" aria-label="GreaterHeight home">
+        <img src="/assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="140" height="38" class="logo-img">
+      </a>
+      <button class="drawer-close" id="drawer-close" aria-label="Close navigation">
+        <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
     </div>
     <nav class="drawer-links" aria-label="Mobile navigation">
-      <div class="drawer-item"><button onclick="toggleDrawer(this)">Who We Are <span>+</span></button><div class="drawer-sub"><a href="/who-we-are/company-overview">Company Overview</a><a href="/who-we-are/our-team">Our Team</a><a href="/case-studies/">Case Studies</a></div></div>
-      <div class="drawer-item"><button onclick="toggleDrawer(this)">What We Do <span>+</span></button><div class="drawer-sub"><div class="drawer-sub-head">AI &amp; Automation</div><a href="/what-we-do/ai/consulting">AI Consulting</a><a href="/what-we-do/ai/agents-automation">AI Agents &amp; Automation</a><div class="drawer-sub-head">Engineering</div><a href="/what-we-do/engineering/custom-software">Custom Software</a><a href="/what-we-do/engineering/mobile-app">Mobile App</a><div class="drawer-sub-head">Data &amp; Cloud</div><a href="/what-we-do/data/engineering">Data Engineering</a><a href="/what-we-do/data/cloud-migration">Cloud Migration</a></div></div>
+      <div class="drawer-item">
+        <button onclick="toggleDrawer(this)">Who We Are <span>+</span></button>
+        <div class="drawer-sub">
+          <div class="drawer-sub-head">About Us</div>
+          <a href="/who-we-are/company-overview">Company Overview</a>
+          <a href="/who-we-are/core-purpose-mission">Core Purpose &amp; Mission</a>
+          <a href="/who-we-are/our-values">Our Values</a>
+          <a href="/who-we-are/our-team">Our Team</a>
+          <div class="drawer-sub-head">Insights</div>
+          <a href="/case-studies/">Case Studies</a>
+          <a href="/insights/blog">Blog &amp; Articles</a>
+          <a href="/insights/testimonials">Testimonials</a>
+          <div class="drawer-sub-head">Culture &amp; Partners</div>
+          <a href="/culture/career-opportunities">Career Opportunities</a>
+          <a href="/partners/strategic">Become a Partner</a>
+        </div>
+      </div>
+      <div class="drawer-item">
+        <button onclick="toggleDrawer(this)">What We Do <span>+</span></button>
+        <div class="drawer-sub">
+          <div class="drawer-sub-head">Products &amp; Solutions</div>
+          <a href="/products/digitalsiwes">DigitalSIWES</a>
+          <a href="/products/searchartisans">SearchArtisans</a>
+          <a href="/products/ecertman">eCertMan</a>
+          <a href="/products/matrimonyroll">MatrimonyRoll</a>
+          <a href="/products/greaterheight-academy">GreaterHeight Academy</a>
+          <div class="drawer-sub-head">AI &amp; Automation</div>
+          <a href="/what-we-do/ai/consulting">AI Consulting</a>
+          <a href="/what-we-do/ai/augmented-development">AI-Augmented Development</a>
+          <a href="/what-we-do/ai/generative-ai-llms">Generative AI &amp; LLMs</a>
+          <div class="drawer-sub-head">Product Engineering</div>
+          <a href="/what-we-do/engineering/custom-software">Custom Software Development</a>
+          <a href="/what-we-do/engineering/web-application">Web Application Development</a>
+          <a href="/what-we-do/engineering/mobile-app">Mobile App Development</a>
+          <div class="drawer-sub-head">Data &amp; Cloud</div>
+          <a href="/what-we-do/data/engineering">Data Engineering</a>
+          <a href="/what-we-do/data/analytics-bi">Analytics &amp; BI</a>
+          <a href="/what-we-do/data/cloud-solutions">Cloud Solutions</a>
+          <div class="drawer-sub-head">Digital Marketing</div>
+          <a href="/what-we-do/marketing/content">Content Development</a>
+          <a href="/what-we-do/marketing/seo">SEO</a>
+          <a href="/what-we-do/marketing/social-media">Social Media Marketing</a>
+          <div class="drawer-sub-head">Digital PR &amp; Communication</div>
+          <a href="/what-we-do/digital-pr-communication/">About e-PR</a>
+          <a href="/what-we-do/digital-pr-communication/thought-leadership/">Thought Leadership</a>
+          <a href="/what-we-do/digital-pr-communication/media-placement/">Media Placement</a>
+          <a href="/what-we-do/digital-pr-communication/bundles/">PR Bundles</a>
+        </div>
+      </div>
       <div class="drawer-item"><a href="/how-we-do-it/">How We Do It</a></div>
-      <div class="drawer-item"><button onclick="toggleDrawer(this)">Who We Serve <span>+</span></button><div class="drawer-sub"><a href="/who-we-serve/businesses">Businesses</a><a href="/who-we-serve/organisations">Organisations</a></div></div>
+      <div class="drawer-item">
+        <button onclick="toggleDrawer(this)">Who We Serve <span>+</span></button>
+        <div class="drawer-sub">
+          <a href="/who-we-serve/individuals">Individuals</a>
+          <a href="/who-we-serve/businesses">Businesses</a>
+          <a href="/who-we-serve/organisations">Organisations</a>
+          <a href="/who-we-serve/nations">Nations</a>
+        </div>
+      </div>
+      <div class="drawer-item">
+        <button onclick="toggleDrawer(this)">Industries <span>+</span></button>
+        <div class="drawer-sub">
+          <a href="/industries/agriculture">Agriculture</a>
+          <a href="/industries/media-entertainment">Media &amp; Entertainment</a>
+          <a href="/industries/education-elearning">Education &amp; eLearning</a>
+          <a href="/industries/travel-hospitality">Travel &amp; Hospitality</a>
+          <a href="/industries/logistics">Logistics</a>
+          <a href="/industries/financial-technology">Financial Technology</a>
+          <a href="/industries/retail-ecommerce">Retail &amp; eCommerce</a>
+          <a href="/industries/healthcare">HealthCare</a>
+          <a href="/industries/automotive">Automotive</a>
+          <a href="/industries/isvs-product-companies">ISVs &amp; Product Companies</a>
+          <a href="/industries/digital-marketing-agencies">Digital &amp; Marketing Agencies</a>
+          <a href="/industries/real-estate">Real Estate</a>
+        </div>
+      </div>
       <div class="drawer-item"><a href="/contact/">Where We Are</a></div>
-      <div class="drawer-cta"><a href="/contact" class="btn-primary" style="width:100%;justify-content:center;display:block;text-align:center;">Start a Project</a></div>
+      <div class="drawer-cta">
+        <a href="/contact" class="btn btn-primary" style="width:100%;justify-content:center;">Start a Project</a>
+      </div>
     </nav>
   </div>
 </div>
 
-<main>
-  <section class="page-hero">
-    <div class="wrap">
-      <div class="eyebrow">Insight &mdash; Mobile &amp; Performance Engineering</div>
-      <h1>Building Mobile-First for Low-Bandwidth Africa: What Nigerian Developers Need to Know</h1>
-      <p class="hero-lead">Building software for Nigerian users means building for mobile-first, low-bandwidth, intermittent-connectivity environments. The patterns that work in London or San Francisco actively harm user experience in Lagos. Here is the technical approach that works.</p>
+  <!-- BREADCRUMB -->
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <div class="container">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li><a href="/insights/">Insights</a></li>
+        <li><a href="/insights/blog/">Blog &amp; Articles</a></li>
+        <li>Building Mobile-First for Low-Bandwidth Africa: What Nigerian Developers Need to Know</li>
+      </ol>
     </div>
-  </section>
+  </nav>
 
-  <section class="section">
-    <div class="wrap article-layout">
-      <div class="article-body reveal">
-        <div class="article-eyebrow">
-          <span class="tag-pill">Mobile</span> <span class="tag-pill">Performance</span> <span class="tag-pill">Engineering</span>
-          <span class="reading-time">13 min read &middot; Published April 2025</span>
+  <!-- ARTICLE HERO -->
+  <div class="article-hero">
+    <div class="container">
+      <div class="article-hero-inner">
+        <a href="/insights/blog/?cat=mobile-frontend" class="article-category-link">Mobile & Frontend</a>
+        <h1>Building Mobile-First for Low-Bandwidth Africa: What Nigerian Developers Need to Know</h1>
+        <p class="article-subtitle">Building software for Nigerian users means building for mobile-first, low-bandwidth, intermittent-connectivity environments. The patterns that work in London or San Francisco actively harm user experience in Lagos. Here is the technical approach that works.</p>
+        <div class="article-hero-meta">
+          <span>By <strong style="color:rgba(255,255,255,.85);">Segun Samuel</strong></span>
+          <span class="meta-sep">&middot;</span>
+          <span class="article-date-published">
+            <svg class="meta-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Published 1 April 2025
+          </span>
+          <span class="meta-sep">&middot;</span>
+          <span>13 min read</span>
         </div>
-        <p>Nigeria is a mobile-first country in the most literal sense. More than 95% of internet access in Nigeria happens through mobile devices. The median mobile connection speed, while improving, is a fraction of what European or North American developers design for by default. Network outages, throttling, and intermittent connectivity are not edge cases; they are the normal operating environment for a significant proportion of Nigerian users. Building software that ignores this reality is building software that fails the people it is meant to serve.</p>
+      </div>
+      <img
+        src="/assets/images/insights/mobile-first-thumb.jpg"
+        alt="Building Mobile-First for Low-Bandwidth Africa: What Nigerian Developers Need to Know"
+        width="1200"
+        height="600"
+        loading="eager"
+        class="article-hero-img"
+      >
+    </div>
+  </div>
+
+  <!-- ARTICLE CONTENT -->
+  <main id="main-content">
+    <div class="container">
+      <div class="article-wrap">
+
+        <!-- SIDEBAR -->
+        <aside class="article-sidebar" aria-label="Article navigation">
+          <div class="toc-card">
+            <div class="toc-head">
+              <span>In this article</span>
+              <button class="toc-toggle" id="toc-toggle-btn" aria-expanded="false" aria-label="Toggle table of contents">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+            </div>
+            <ul class="toc-list" id="toc-list">
+            <li><a href="#understand-your-actual-users-connection" class="toc-link">Understand Your Actual User's Connection</a></li>
+            <li><a href="#optimise-for-data-cost-not-just-speed" class="toc-link">Optimise for Data Cost, Not Just Speed</a></li>
+            <li><a href="#offline-first-architecture-not-optional-for-nigerian-apps" class="toc-link">Offline-First Architecture: Not Optional for Nigerian Apps</a></li>
+            <li><a href="#render-architecture-what-to-choose-for-nigerian-performance" class="toc-link">Render Architecture: What to Choose for Nigerian Performance</a></li>
+            <li><a href="#image-optimisation-the-highest-impact-single-change" class="toc-link">Image Optimisation: The Highest-Impact Single Change</a></li>
+            <li><a href="#javascript-performance-common-problems-in-nigerian-applications" class="toc-link">JavaScript Performance: Common Problems in Nigerian Applications</a></li>
+            <li><a href="#testing-infrastructure-for-the-nigerian-context" class="toc-link">Testing Infrastructure for the Nigerian Context</a></li>
+            <li><a href="#service-worker-patterns" class="toc-link">Service Worker Implementation Patterns for Nigerian Apps</a></li>
+            <li><a href="#network-aware-code" class="toc-link">Network-Aware Development with the Connection API</a></li>
+            <li><a href="#device-testing-matrix" class="toc-link">Real Device Testing for Nigerian Networks</a></li>
+            <li><a href="#progressive-enhancement" class="toc-link">Progressive Enhancement as Default Architecture</a></li>
+            <li><a href="#image-optimisation" class="toc-link">Image Optimisation for Low-Bandwidth Nigerian Users</a></li>
+            <li><a href="#greaterheight-technologies-and-mobile-first-engineering" class="toc-link">GreaterHeight Technologies and Mobile-First Engineering</a></li>
+            </ul>
+          </div>
+
+          <div class="sidebar-cta">
+            <h3>Building for Nigerian Users?</h3>
+            <p>GreaterHeight Technologies engineers mobile-first, performance-optimised applications specifically for Nigerian and African market conditions.</p>
+            <a href="/contact/" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:4px;">Talk to Our Team</a>
+          </div>
+        </aside>
+
+        <!-- ARTICLE BODY -->
+        <article class="article-body" id="article-body">
+<div class="tldr-box">
+  <div class="tldr-head">
+    <svg viewBox="0 0 24 24" aria-hidden="true" class="tldr-icon"><path d="M9 11l3 3 8-8"/><path d="M5 13l3 3 1-1"/></svg>
+    <span>The Short Version</span>
+  </div>
+  <ul class="tldr-list">
+    <li>Nigerian mobile users are often on 3G networks with intermittent connectivity: design for this, not for 4G or Wi-Fi.</li>
+    <li>Offline-first architecture using service workers and IndexedDB is not optional for apps that need reliable Nigerian adoption.</li>
+    <li>Image optimisation delivers the highest return on performance investment for Nigerian web applications.</li>
+    <li>JavaScript bundle size is a critical problem; aggressive code-splitting and lazy loading are essential.</li>
+    <li>Real device testing on actual Nigerian networks is irreplaceable (simulators do not replicate real-world conditions).</li>
+  </ul>
+</div>
+
+<p>Nigeria is a mobile-first country in the most literal sense. More than 95% of internet access in Nigeria happens through mobile devices. The median mobile connection speed, while improving, is a fraction of what European or North American developers design for by default. Network outages, throttling, and intermittent connectivity are not edge cases; they are the normal operating environment for a significant proportion of Nigerian users. Building software that ignores this reality is building software that fails the people it is meant to serve.</p>
 
         <p>The good news is that building for the Nigerian mobile context is not about accepting degraded functionality; it is about making deliberate architectural and design choices that result in applications that are genuinely better for all users, not just those in low-bandwidth environments. Performance engineering and offline capability are good software practice everywhere. In Nigeria, they are essential.</p>
 
-        <h2>Understand Your Actual User's Connection</h2>
+        <h2 id="understand-your-actual-users-connection">Understand Your Actual User's Connection</h2>
         <p>The first step in mobile-first development for Nigeria is to test on the actual connections your users have, not the connections you have while developing. Developer environments are fast. Nigerian mobile networks are variable. The gap between them is where most performance problems are born and never discovered until they reach users.</p>
         <p>Use browser developer tools to simulate 3G network conditions, which remains representative of a substantial proportion of Nigerian mobile connections, particularly outside Lagos Island and the major cities. Use real devices, not emulators. Android devices with mid-range processors running 3G connections are more representative of your median Nigerian user than an iPhone 15 on fibre broadband. If you are building a product for Nigerian users and you have never tested it on a Tecno or Infinix device on a standard MTN 3G connection, you do not know how your product performs for most of your users.</p>
         <p>Tools like WebPageTest, Lighthouse, and Chrome's performance panel make it straightforward to measure and track performance against realistic Nigerian network conditions. Making these measurements a regular part of your development process, not an afterthought during QA, is what produces applications that actually perform.</p>
 
-        <h2>Optimise for Data Cost, Not Just Speed</h2>
+        <h2 id="optimise-for-data-cost-not-just-speed">Optimise for Data Cost, Not Just Speed</h2>
         <p>In Nigeria, mobile data is purchased in bundles, and data cost is a real consideration for most users. An application that consumes 5MB of data loading its home screen is not just slow; it is expensive for users who may be on a 100MB daily bundle. Data efficiency is not a luxury feature; it is a core user experience requirement for the Nigerian market.</p>
         <p>The practical implications are significant. Images should be served in modern formats (WebP or AVIF) at appropriate resolutions for the display size, not at desktop resolution to mobile screens. Videos should not autoplay. Fonts should be subsetted to include only the characters actually used. JavaScript bundles should be code-split so that users download only the code needed for the current page, not the entire application upfront. API responses should return only the fields the client actually needs, not entire database records.</p>
         <p>Progressive loading matters here too. Users on slow connections should see useful content quickly, even if the full experience takes longer to load. Skeleton screens, progressive image loading, and streaming server-side rendering all contribute to perceived performance that keeps users engaged while content loads, rather than presenting a blank screen for several seconds.</p>
 
-        <h2>Offline-First Architecture: Not Optional for Nigerian Apps</h2>
+        <h2 id="offline-first-architecture-not-optional-for-nigerian-apps">Offline-First Architecture: Not Optional for Nigerian Apps</h2>
         <p>Intermittent connectivity is a fact of life for Nigerian mobile users. Connectivity drops on the Lagos-Abuja expressway, in lifts, in many commercial buildings, and during the frequent network outages that affect all Nigerian carriers. An application that becomes completely non-functional when connectivity drops is an application that consistently fails Nigerian users at the worst possible moments.</p>
         <p>Offline-first architecture means designing the application to work from local data and sync when connectivity is available, rather than designing for constant connectivity and degrading gracefully (or not at all) when it is absent. The core patterns are: a local data store (IndexedDB for web, SQLite or Realm for mobile) that holds the data the user needs to function; a background sync mechanism that queues changes made offline and applies them when connectivity returns; and conflict resolution logic for cases where data changed in multiple places while offline.</p>
         <p>Service Workers are the standard mechanism for offline capability in web applications. A well-implemented Service Worker caches static assets, intercepts API requests and serves cached data when offline, and queues mutation requests (creates, updates, deletes) for delivery when connectivity returns. For many Nigerian applications, this architecture is the difference between an app users keep and one they delete.</p>
 
-        <h2>Render Architecture: What to Choose for Nigerian Performance</h2>
+        <h2 id="render-architecture-what-to-choose-for-nigerian-performance">Render Architecture: What to Choose for Nigerian Performance</h2>
         <p>Server-side rendering (SSR) has significant advantages for Nigerian mobile users over single-page application (SPA) architecture. With SSR, the initial page load delivers rendered HTML rather than a JavaScript bundle that must be downloaded, parsed, and executed before the user sees anything. On a 3G connection, the difference in time-to-first-contentful-paint between a well-optimised SSR page and a typical React SPA can be several seconds.</p>
         <p>Static site generation (SSG) is even better for content-heavy pages where the content does not change per-request. A statically generated page is served from a CDN edge node with minimal server latency, and can be pre-cached by a Service Worker for instant subsequent loads. For marketing pages, blog content, documentation, and other relatively static content, SSG should be the default choice.</p>
         <p>Progressive Web Apps (PWAs) are particularly well-suited to the Nigerian mobile context. A PWA can be installed to the home screen without going through an app store, works offline, receives push notifications, and is updated automatically. For applications where the app store distribution model adds friction (which is significant in Nigeria, where many users are on prepaid and may not have a payment method configured for the Play Store), PWA distribution is often a better fit.</p>
 
-        <h2>Image Optimisation: The Highest-Impact Single Change</h2>
+        <h2 id="image-optimisation-the-highest-impact-single-change">Image Optimisation: The Highest-Impact Single Change</h2>
         <p>Images typically account for the largest share of page weight in applications that have not been performance-optimised. Properly optimised images are frequently the single change with the highest impact on page load time and data consumption. The optimisation checklist is not complex, but it requires discipline to maintain as new content is added.</p>
         <p>Every image should be served in a modern format. WebP provides roughly 30% smaller file sizes than JPEG at equivalent quality; AVIF provides even greater compression. Both formats have excellent browser support across the Android and iOS browsers used in Nigeria. Responsive images using the srcset attribute ensure that mobile users receive images sized for their screen, not images sized for desktop that are scaled down in the browser. Lazy loading (loading="lazy" on img elements) defers the loading of off-screen images until they are needed, reducing the initial page load significantly for content-heavy pages.</p>
         <p>Image compression should be automated as part of the build pipeline, not a manual step performed occasionally. Tools like Sharp, Squoosh, and imagemin can be integrated into CI/CD pipelines to ensure that all images are optimised automatically. This removes the dependency on individual developers remembering to optimise images, which in practice means images often are not optimised.</p>
 
-        <h2>JavaScript Performance: Common Problems in Nigerian Applications</h2>
+        <h2 id="javascript-performance-common-problems-in-nigerian-applications">JavaScript Performance: Common Problems in Nigerian Applications</h2>
         <p>Excessive JavaScript is one of the most common performance problems in applications built by developers targeting Nigerian users. JavaScript bundles that are acceptable on fast connections become serious problems on 3G, where parsing and executing a 2MB JavaScript bundle can take several seconds on mid-range devices.</p>
         <p>Code splitting is the primary solution: dividing the JavaScript bundle into smaller chunks that are loaded on demand rather than all upfront. Route-based code splitting, where only the JavaScript for the current page is loaded, is the most impactful form. Component-based code splitting, where expensive components (rich text editors, maps, data visualisation libraries) are loaded only when they are needed, reduces initial bundle size further.</p>
         <p>Third-party scripts deserve particular scrutiny. Analytics, chat widgets, advertising, and social media integrations are common sources of significant JavaScript overhead. Each third-party script adds to the page load time and can introduce performance unpredictability. Audit third-party scripts regularly, remove those that are not generating value, and implement those that remain using techniques that minimise their performance impact (deferred loading, async attributes).</p>
 
-        <h2>Testing Infrastructure for the Nigerian Context</h2>
+        <h2 id="testing-infrastructure-for-the-nigerian-context">Testing Infrastructure for the Nigerian Context</h2>
         <p>Building a testing infrastructure that reflects the Nigerian user environment is an investment that pays for itself quickly. The core elements are real device testing on representative devices, network throttling to simulate 3G and 2G conditions, and performance budgets that enforce limits on key metrics such as bundle size, time-to-interactive, and total page weight.</p>
         <p>WebPageTest's location selection includes test nodes in Nigeria, allowing you to test from actual Nigerian network infrastructure. Lighthouse CI can be integrated into GitHub Actions or other CI/CD pipelines to run performance audits on every pull request and fail builds that regress against established performance budgets. These tools make performance regression visible and prevent the gradual accumulation of performance debt that tends to afflict applications without automated performance testing.</p>
 
@@ -361,217 +1304,713 @@ footer{background:var(--bg-dark);color:rgba(255,255,255,.75);}
         <p>An image pipeline that converts all uploaded images to WebP and AVIF, generates responsive image sets at multiple resolutions, and serves them through a CDN edge location is not complex engineering, but it is engineering that must be deliberately built. The common Nigerian app that serves a 2MB JPEG where a 90KB WebP would be visually identical is not making a deliberate technical choice; it is accepting the browser's default because no one built the image optimisation pipeline. For applications where data costs matter to users, and in Nigeria they always do, this is an avoidable failure.</p>
         <p>Font loading is a smaller but still meaningful opportunity. Custom web fonts are typically 50-200KB per weight, and loading multiple weights for display and body text can add 400-600KB to the initial load. Variable fonts, which deliver a continuous range of weights in a single file, can replace a four-weight font family with a single file of similar size. Font display strategies (font-display: swap or optional) prevent invisible text during font loading and ensure users see readable content immediately rather than blank space while fonts download.</p>
 
-<h2>GreaterHeight Technologies and Mobile-First Engineering</h2>
+<h2 id="greaterheight-technologies-and-mobile-first-engineering">GreaterHeight Technologies and Mobile-First Engineering</h2>
         <p>Our engineering team builds for the Nigerian mobile context by default, not as an afterthought. Our standard development process includes performance budgets, network throttling testing on representative devices, Service Worker implementation for offline capability, and image optimisation pipelines. When we scope a new application for a Nigerian client, we ask what happens when the user loses connectivity, and we design the answer into the architecture rather than leaving it as a problem to solve later. The result is software that works for the users who need it most.</p>
-      </div>
 
-      <aside class="reveal">
-        <div class="sidebar-box">
-          <h3>Article Details</h3>
-          <div class="sidebar-row"><span>Category</span><span>Mobile Engineering</span></div>
-          <div class="sidebar-row"><span>Read Time</span><span>13 min read</span></div>
-          <div class="sidebar-row"><span>Published</span><span>Apr 2025</span></div>
-          <div class="sidebar-row"><span>Author</span><span>GHT Insights</span></div>
-        </div>
-        <div class="sidebar-box">
-          <h3>Related Services</h3>
-          <div style="display:flex;flex-direction:column;gap:.6rem;margin-top:.5rem;">
-            <a href="/what-we-do/engineering/mobile-app/" style="color:var(--cr);font-size:.88rem;font-weight:600;">Mobile App Development</a>
-            <a href="/what-we-do/engineering/web-application/" style="color:var(--cr);font-size:.88rem;font-weight:600;">Web Application Development</a>
-            <a href="/what-we-do/engineering/custom-software/" style="color:var(--cr);font-size:.88rem;font-weight:600;">Custom Software Development</a>
-          </div>
-        </div>
-        <div class="sidebar-box">
-          <h3>More Insights</h3>
-          <div style="display:flex;flex-direction:column;gap:.6rem;margin-top:.5rem;">
-            <a href="/insights/blog/fintech-nigeria-software-teams/" style="color:var(--cr);font-size:.88rem;font-weight:600;">Engineering Teams for Nigerian Fintech</a>
-            <a href="/insights/african-infrastructure/" style="color:var(--cr);font-size:.88rem;font-weight:600;">Building Africa's Digital Infrastructure</a>
-            <a href="/insights/" style="color:var(--cr);font-size:.88rem;font-weight:600;">All Insights &rarr;</a>
-          </div>
-        </div>
-      </aside>
-    </div>
-  </section>
+<div class="article-meta-row">
+  <div class="tags-row" id="article-tags"><span class="tag-label">Tagged:</span> <span class="tag-pill">Mobile Development</span> <span class="tag-pill">Performance</span> <span class="tag-pill">Progressive Web Apps</span> <span class="tag-pill">Nigeria</span></div>
+  <div class="share-row">
+    <span class="share-label">Share</span>
+    <a href="#" class="share-btn" id="copy-link-btn" aria-label="Copy link">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+    </a>
+    <a href="#" class="share-btn" aria-label="Share on LinkedIn" onclick="window.open('https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(window.location.href),'_blank');return false;">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+    </a>
+    <a href="#" class="share-btn" aria-label="Share on X" onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(window.location.href),'_blank');return false;">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+    </a>
+    <a href="#" class="share-btn" aria-label="Share on WhatsApp" onclick="window.open('https://wa.me/?text='+encodeURIComponent(document.title+' '+window.location.href),'_blank');return false;">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.247-.694.247-1.289.173-1.413-.074-.125-.272-.199-.57-.347zm-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884zm8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+  </div>
+</div>
 
-  <section class="cta-band reveal">
-    <div class="wrap">
-      <h2>Building for Nigerian users?</h2>
-      <p>We build mobile-first, performance-engineered applications that work reliably on Nigerian networks, with offline capability and data-efficient architectures.</p>
-      <div class="hero-cta-row">
-        <a href="/contact/" class="btn-primary">Talk to Our Team</a>
-        <a href="/insights/" class="btn-secondary">More Insights</a>
+<div class="author-byline">
+  <a href="/who-we-are/segun-samuel/" class="author-avatar-link" aria-label="View Segun Samuel's full profile">
+    <div class="author-avatar-placeholder" aria-hidden="true">SS</div>
+  </a>
+  <div class="author-info">
+    <div class="author-name-line"><a href="/who-we-are/segun-samuel/">Segun Samuel</a></div>
+    <div class="author-title-line">Founder &amp; CEO, GreaterHeight Technologies</div>
+    <p class="author-bio">Segun Samuel is the Founder and Chief Executive Officer of GreaterHeight Technologies Limited, a Lagos-based IT consulting and software development firm with over two decades of experience. He works at the intersection of technology strategy, digital communication, and business growth for founders and organisations across Nigeria and Africa.</p>
+    <div class="author-socials" aria-label="Connect with Segun Samuel">
+      <a href="https://x.com/TheSegunSamuel" class="author-social-link" aria-label="X (Twitter)" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.747l7.73-8.835L1.254 2.25H8.08l4.26 5.631zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+      <a href="https://www.linkedin.com/in/TheSegunSamuel/" class="author-social-link" aria-label="LinkedIn" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+      <a href="https://www.instagram.com/TheSegunSamuel/" class="author-social-link" aria-label="Instagram" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+      <a href="https://www.threads.net/@TheSegunSamuel" class="author-social-link" aria-label="Threads" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 006 0v-1a10 10 0 10-3.92 7.94"/></svg></a>
+      <a href="https://thesegunsamuel.substack.com/" class="author-social-link" aria-label="Substack" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.539 8.242H1.46V6.116h21.08v2.126zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.126h21.08V0z"/></svg></a>
+      <a href="mailto:hello@segunsamuel.com" class="author-social-link" aria-label="Email"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></a>
+    </div>
+    <a href="https://segunsamuel.com" class="author-profile-link">Read full profile <span aria-hidden="true">&#8594;</span></a>
+  </div>
+</div>
+
+<section class="related-reads" aria-label="Related articles">
+  <h2>Continue Reading</h2>
+  <div class="related-grid">
+  <article class="related-card">
+    <a href="/insights/blog/why-cloud-migrations-fail/" class="related-card-thumb" tabindex="-1" aria-hidden="true">
+      <img src="/assets/images/insights/cloud-migration-thumb.jpg" alt="Why Cloud Migrations Fail" class="related-card-img" loading="lazy" width="400" height="225">
+    </a>
+    <div class="related-card-body">
+      <span class="related-card-cat">Cloud & Infrastructure</span>
+      <h3 class="related-card-title"><a href="/insights/blog/why-cloud-migrations-fail/">Why Cloud Migrations Fail</a></h3>
+      <p class="related-card-blurb">What actually goes wrong in cloud migrations and how to avoid it.</p>
+      <div class="related-card-meta">1 Mar 2025</div>
+      <a href="/insights/blog/why-cloud-migrations-fail/" class="related-card-cta" tabindex="-1">Read article <span aria-hidden="true">&#8594;</span></a>
+    </div>
+  </article>
+  <article class="related-card">
+    <a href="/insights/blog/fintech-nigeria-software-teams/" class="related-card-thumb" tabindex="-1" aria-hidden="true">
+      <img src="/assets/images/insights/fintech-nigeria-thumb.jpg" alt="Engineering Teams for Nigerian Fintech" class="related-card-img" loading="lazy" width="400" height="225">
+    </a>
+    <div class="related-card-body">
+      <span class="related-card-cat">Engineering Teams</span>
+      <h3 class="related-card-title"><a href="/insights/blog/fintech-nigeria-software-teams/">Engineering Teams for Nigerian Fintech</a></h3>
+      <p class="related-card-blurb">Structure, skills, and what actually works in Nigerian fintech engineering.</p>
+      <div class="related-card-meta">1 May 2025</div>
+      <a href="/insights/blog/fintech-nigeria-software-teams/" class="related-card-cta" tabindex="-1">Read article <span aria-hidden="true">&#8594;</span></a>
+    </div>
+  </article>
+  <article class="related-card">
+    <a href="/insights/blog/microservices-vs-monolith/" class="related-card-thumb" tabindex="-1" aria-hidden="true">
+      <img src="/assets/images/insights/microservices-thumb.jpg" alt="Microservices vs Monolith for African Tech Teams" class="related-card-img" loading="lazy" width="400" height="225">
+    </a>
+    <div class="related-card-body">
+      <span class="related-card-cat">Software Architecture</span>
+      <h3 class="related-card-title"><a href="/insights/blog/microservices-vs-monolith/">Microservices vs Monolith for African Tech Teams</a></h3>
+      <p class="related-card-blurb">What African tech teams should actually choose and why.</p>
+      <div class="related-card-meta">1 Sep 2025</div>
+      <a href="/insights/blog/microservices-vs-monolith/" class="related-card-cta" tabindex="-1">Read article <span aria-hidden="true">&#8594;</span></a>
+    </div>
+  </article>
+  </div>
+</section>
+
+<div class="methodology-note">
+  <h3>How this article was prepared</h3>
+  <p>This article draws on GreaterHeight Technologies' direct experience advising Nigerian founders, executives, and businesses on technology strategy and delivery. Where the article references platform behaviour, industry practice, or market conditions, those references reflect conditions as of the date shown above. Technology environments evolve rapidly: readers should verify time-sensitive details before making decisions. This article does not constitute legal, financial, or professional advice.</p>
+</div>
+        </article>
+
       </div>
     </div>
-  </section>
-</main>
+  </main>
 
 <footer>
+
+  <!-- Main footer body -->
   <div class="footer-main">
     <div class="wrap footer-grid">
+
+      <!-- Col 1: Brand -->
       <div>
-        <a href="/" aria-label="GreaterHeight home"><img src="/assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="160" height="44" class="logo-img"></a>
+        <a href="/" class="footer-brand-logo" aria-label="GreaterHeight home">
+          <img src="/assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="160" height="44" class="logo-img">
+        </a>
         <div class="footer-brand-tagline">...helping you succeed</div>
-        <p class="footer-brand-p">AI-augmented engineering teams that ship production software. Lagos, Nigeria &mdash; serving the world.</p>
-        <address class="footer-brand-addr">17B Debo Aina Street, Omole Phase 1<br>Ikeja, Lagos, Nigeria<br><a href="tel:+2349139999700">+234 913 999 9700</a><br><a href="mailto:info@mail.greaterheight.tech">info@mail.greaterheight.tech</a></address>
+        <p class="footer-brand-p">AI-augmented engineering teams that ship production software. Lagos, Nigeria, serving the world.</p>
+        <address class="footer-brand-addr">
+          17B Debo Aina Street, Omole Phase 1<br>
+          Ikeja, Lagos, Nigeria<br>
+          <a href="tel:+2349139999700">+234 913 999 9700</a><br>
+          <a href="mailto:info@mail.greaterheight.tech">info@mail.greaterheight.tech</a>
+        </address>
       </div>
+
+      <!-- Col 2: Company -->
       <div>
         <div class="footer-col-head">Company</div>
         <ul class="footer-col-list">
-          <li><a href="/who-we-are/company-overview/">Who We Are</a></li>
-          <li><a href="/who-we-are/core-purpose-mission/">Purpose &amp; Mission</a></li>
-          <li><a href="/who-we-are/our-team/">Leadership Team</a></li>
+          <li><a href="/who-we-are/company-overview">Who We Are</a></li>
+          <li><a href="/who-we-are/core-purpose-mission">Purpose &amp; Mission</a></li>
+          <li><a href="/who-we-are/our-team">Leadership Team</a></li>
           <li><a href="/case-studies/">Case Studies</a></li>
-          <li><a href="/insights/">Insights</a></li>
-          <li><a href="/culture/career-opportunities/">Careers</a></li>
+          <li><a href="/insights">Insights</a></li>
+          <li><a href="/culture/career-opportunities">Careers</a></li>
+          <li><a href="/insights/testimonials">Clients &amp; Testimonials</a></li>
         </ul>
       </div>
+
+      <!-- Col 3: Our Expertise -->
       <div>
         <div class="footer-col-head">Our Expertise</div>
         <ul class="footer-col-list">
-          <li><a href="/what-we-do/engineering/custom-software/">Software Product Engineering</a></li>
-          <li><a href="/what-we-do/engineering/mobile-app/">Application Development</a></li>
-          <li><a href="/what-we-do/enterprise/digital-transformation/">Digital Transformation</a></li>
-          <li><a href="/what-we-do/data/engineering/">Data Science &amp; Engineering</a></li>
-          <li><a href="/what-we-do/data/cloud-migration/">Cloud Services</a></li>
-          <li><a href="/what-we-do/ai/agents-automation/">Artificial Intelligence &amp; ML</a></li>
+          <li><a href="/what-we-do/engineering/custom-software">Software Product Engineering</a></li>
+          <li><a href="/what-we-do/engineering/mobile-app">Application Development</a></li>
+          <li><a href="/what-we-do/engineering/web-application">Web Application Development</a></li>
+          <li><a href="/what-we-do/engineering/mobile-app">Mobile App Development</a></li>
+          <li><a href="/what-we-do/engineering/cross-platform">Cross Platform App Development</a></li>
+          <li><a href="/what-we-do/enterprise/iot">Internet of Things (IoT)</a></li>
+          <li><a href="/what-we-do/enterprise/blockchain">Blockchain</a></li>
+          <li><a href="/what-we-do/enterprise/digital-transformation">Digital Transformation</a></li>
+          <li><a href="/what-we-do/data/engineering">Data Science &amp; Engineering</a></li>
+          <li><a href="/what-we-do/data/cloud-solutions">Cloud Services</a></li>
+          <li><a href="/what-we-do/ai/agents-automation">Artificial Intelligence &amp; ML</a></li>
         </ul>
       </div>
+
+      <!-- Col 4: Digital Marketing -->
       <div>
         <div class="footer-col-head">Digital Marketing</div>
         <ul class="footer-col-list">
-          <li><a href="/what-we-do/marketing/content/">Content Development</a></li>
-          <li><a href="/what-we-do/marketing/seo/">Search Engine Optimisation</a></li>
-          <li><a href="/what-we-do/marketing/social-media/">Social Media Marketing</a></li>
-          <li><a href="/what-we-do/marketing/online-reputation/">Online Reputation Management</a></li>
-          <li><a href="/what-we-do/digital-pr-communication/">Digital PR &amp; Communication</a></li>
+          <li><a href="/what-we-do/marketing/content">Content Development Services</a></li>
+          <li><a href="/what-we-do/marketing/social-media">Social Media Marketing</a></li>
+          <li><a href="/what-we-do/marketing/online-reputation">Online Reputation Management</a></li>
+          <li><a href="/what-we-do/marketing/seo">Search Engine Optimisation</a></li>
+          <li><a href="/what-we-do/marketing/ppc">Pay-Per-Click (PPC)</a></li>
+          <li><a href="/what-we-do/marketing/link-building">Link Building Service</a></li>
+          <li><a href="/what-we-do/marketing/display">Display Advertising Campaigns</a></li>
+          <li><a href="/what-we-do/marketing/lead-gen">Lead Gen Campaign</a></li>
+          <li><a href="/what-we-do/marketing/cro">Conversion Rate Optimisation</a></li>
+          <li><a href="/what-we-do/marketing/pr">Digital PR &amp; Communication</a></li>
+          <li><a href="/what-we-do/marketing/personal-branding">Personal Branding</a></li>
         </ul>
       </div>
+
+      <!-- Col 5: e-PR & Communication -->
       <div>
         <div class="footer-col-head">e-PR &amp; Communication</div>
         <ul class="footer-col-list">
           <li><a href="/what-we-do/digital-pr-communication/">About e-PR</a></li>
           <li><a href="/what-we-do/digital-pr-communication/thought-leadership/">Thought Leadership</a></li>
-          <li><a href="/what-we-do/digital-pr-communication/media-placement/">Media Placement</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/media-placement/">Media Placement &amp; Pricing</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/quarterly-retainer/">Quarterly Retainer</a></li>
           <li><a href="/what-we-do/digital-pr-communication/bundles/">Package Bundles</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/blog-network/">Blog Network</a></li>
           <li><a href="/what-we-do/digital-pr-communication/blog/">Blog and Articles</a></li>
         </ul>
       </div>
+
+      <!-- Col 6: Clients + Industries -->
       <div>
         <div class="footer-col-head">Clients We Serve</div>
         <ul class="footer-col-list">
-          <li><a href="/who-we-serve/businesses/">For Startups</a></li>
-          <li><a href="/who-we-serve/businesses/">For Enterprises</a></li>
+          <li><a href="/who-we-serve/businesses">For Startups</a></li>
+          <li><a href="/who-we-serve/businesses">For Enterprises</a></li>
         </ul>
         <div class="footer-col-subhead">Industries</div>
         <ul class="footer-col-list">
-          <li><a href="/industries/financial-technology/">Fintech</a></li>
-          <li><a href="/industries/healthcare/">Healthcare</a></li>
-          <li><a href="/industries/telecoms/">Telecommunications</a></li>
-          <li><a href="/industries/public-sector/">Public Sector</a></li>
-          <li><a href="/industries/retail-ecommerce/">E-Commerce</a></li>
+          <li><a href="/industries/financial-technology">Fintech</a></li>
+          <li><a href="/industries/financial-technology">Banking</a></li>
+          <li><a href="/industries/healthcare">Healthcare</a></li>
+          <li><a href="/industries/telecoms">Telecommunications</a></li>
+          <li><a href="/industries/oil-gas">Oil &amp; Gas</a></li>
+          <li><a href="/industries/public-sector">Public Sector</a></li>
+          <li><a href="/industries/retail-ecommerce">E-Commerce</a></li>
+          <li><a href="/industries/education-elearning">Education</a></li>
         </ul>
       </div>
+
     </div>
   </div>
+
+  <!-- Social + Resources -->
   <div class="footer-lower">
     <div class="wrap footer-lower-inner">
       <div>
         <div class="footer-follow-label">Follow Us</div>
         <div class="footer-social-row">
-          <a href="https://www.facebook.com/greaterheighttech" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
-          <a href="https://twitter.com/greaterheightng" target="_blank" rel="noopener" aria-label="X / Twitter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg></a>
-          <a href="https://www.linkedin.com/company/greaterheight-tech" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
-          <a href="https://www.instagram.com/greaterheighttech" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="https://www.facebook.com/greaterheighttech" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="https://twitter.com/greaterheightng" target="_blank" rel="noopener" aria-label="X / Twitter">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/company/greaterheight-tech" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://www.instagram.com/greaterheighttech" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@greaterheighttech" target="_blank" rel="noopener" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+          </a>
         </div>
       </div>
       <div>
         <div class="footer-resources-label">Resources &amp; Other Useful Links</div>
         <div class="footer-resources-links">
-          <a href="/insights/blog/">Blog and Articles</a><span class="sep">|</span>
-          <a href="/insights/events/">Events, News &amp; Technologies</a><span class="sep">|</span>
-          <a href="/insights/white-papers/">White Papers</a><span class="sep">|</span>
-          <a href="/insights/webinars/">Webinar for Learning</a><span class="sep">|</span>
-          <a href="/insights/faq/">FAQs</a><span class="sep">|</span>
-          <a href="/legal/disclaimer/">Disclaimer</a>
+          <a href="/insights/blog">Blog and Articles</a><span class="sep">|</span>
+          <a href="/insights/events">Events, News &amp; Technologies</a><span class="sep">|</span>
+          <a href="/insights/white-papers">White Papers</a><span class="sep">|</span>
+          <a href="/insights/webinars">Webinar for Learning</a><span class="sep">|</span>
+          <a href="/insights/brochure">Brochure</a><span class="sep">|</span>
+          <a href="/insights/videos">Videos Articles for Learning</a><br>
+          <a href="/partners">Become a Partner</a><span class="sep">|</span>
+          <a href="/why-nigeria">Why Nigeria?</a><span class="sep">|</span>
+          <a href="/insights/faq">FAQs</a><span class="sep">|</span>
+          <a href="/legal/disclaimer">Disclaimer</a><span class="sep">|</span>
+          <a href="/legal/gdpr">GDPR Compliance</a>
         </div>
       </div>
     </div>
   </div>
+
+  <!-- Copyright bar -->
   <div class="footer-copyright">
     <div class="wrap footer-copyright-inner">
       <span>&copy; 2026 GreaterHeight Technologies. All Rights Reserved.</span>
       <div class="footer-copyright-policy">
-        <a href="/legal/privacy-policy/">Privacy Policy</a>
-        <a href="/legal/terms/">Terms of Use</a>
-        <a href="/legal/cookies/">Cookie Policy</a>
+        <a href="/legal/privacy-policy">Privacy Policy</a>
+        <a href="/legal/terms">Terms of Use</a>
+        <a href="/legal/disclaimer">Disclaimer</a>
+        <a href="/legal/cookies">Cookie Policy</a>
       </div>
       <span>Developed by <a href="/">GreaterHeight Technologies</a></span>
     </div>
   </div>
+
 </footer>
 
+<!-- Search overlay -->
 <div id="search-overlay" role="dialog" aria-modal="true" aria-label="Site search" aria-hidden="true">
   <div class="search-modal">
     <div class="search-input-row">
       <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
-      <input type="search" placeholder="Search services, solutions, insights..." autocomplete="off" spellcheck="false" aria-label="Search">
+      <input type="search" placeholder="Search services, solutions, roles, pages..." autocomplete="off" spellcheck="false" aria-label="Search">
       <button class="search-esc-badge" aria-label="Close search">esc</button>
     </div>
     <div class="search-results" role="listbox" aria-live="polite"></div>
-  </div>
-</div>
-<button id="back-top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg></button>
-<div id="cookie-overlay" role="dialog" aria-modal="true" aria-labelledby="cookie-title">
-  <div id="cookie-banner">
-    <p class="cookie-title" id="cookie-title">Cookie Consent</p>
-    <p>To improve your browsing experience, GreaterHeight Technologies uses cookies. See our <a href="/legal/cookies">Cookie Policy</a> and <a href="/privacy/">Privacy Policy</a> for details.</p>
-    <div class="cookie-btns">
-      <button class="cookie-btn settings" id="cookie-settings">Cookie Settings</button>
-      <button class="cookie-btn necessary" id="cookie-necessary">Only Necessary</button>
-      <button class="cookie-btn accept" id="cookie-accept">Accept All</button>
+    <div class="search-kbd-bar" aria-hidden="true">
+      <span><kbd>↑</kbd><kbd>↓</kbd> navigate</span>
+      <span><kbd>↵</kbd> open</span>
+      <span><kbd>esc</kbd> close</span>
+      <span><kbd>/</kbd> or <kbd>Ctrl K</kbd> to open</span>
     </div>
   </div>
 </div>
-<a href="https://wa.me/2349139999700" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.998 2.003A9.9 9.9 0 002 11.998c0 1.748.455 3.392 1.252 4.818L2 22l5.335-1.397A9.9 9.9 0 1011.998 2.003zm0 18.098a8.195 8.195 0 01-4.17-1.141l-.299-.178-3.17.831.845-3.084-.195-.317a8.197 8.197 0 1112.138-7.21 8.198 8.198 0 01-5.149 11.099z"/></svg>
-</a>
+
+<!-- =============================================
+     JAVASCRIPT
+============================================= -->
 <script>
 (function(){
 'use strict';
-var preloader=document.getElementById('preloader');
-function hidePreloader(){if(preloader) preloader.classList.add('hidden');}
-if(sessionStorage.getItem('gh_visited')||window.matchMedia('(prefers-reduced-motion:reduce)').matches){hidePreloader();}else{setTimeout(hidePreloader,1100);sessionStorage.setItem('gh_visited','1');}
-var prog=document.getElementById('scroll-progress');
-var backTop=document.getElementById('back-top');
-function onScroll(){var total=document.documentElement.scrollHeight-window.innerHeight;var pct=total>0?(window.scrollY/total)*100:0;if(prog) prog.style.width=pct+'%';if(backTop){if(window.scrollY>400) backTop.classList.add('visible');else backTop.classList.remove('visible');}}
-window.addEventListener('scroll',onScroll,{passive:true});
-if(backTop) backTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+/* ---- PRELOADER ---- */
+var preloader = document.getElementById('preloader');
+function hidePreloader(){
+  if(preloader){preloader.classList.add('hidden');}
+}
+if(sessionStorage.getItem('gh_visited')||window.matchMedia('(prefers-reduced-motion:reduce)').matches){
+  hidePreloader();
+} else {
+  setTimeout(hidePreloader, 1100);
+  sessionStorage.setItem('gh_visited','1');
+}
+
+/* ---- SCROLL PROGRESS ---- */
+var prog = document.getElementById('scroll-progress');
+var backTop = document.getElementById('back-top');
+function onScroll(){
+  var total = document.documentElement.scrollHeight - window.innerHeight;
+  var pct = total > 0 ? (window.scrollY / total) * 100 : 0;
+  if(prog) prog.style.width = pct + '%';
+  if(backTop){
+    if(window.scrollY > 400) backTop.classList.add('visible');
+    else backTop.classList.remove('visible');
+  }
+}
+window.addEventListener('scroll', onScroll, {passive:true});
+if(backTop) backTop.addEventListener('click', function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+/* ---- COOKIE BANNER ---- */
 var cookieOverlay=document.getElementById('cookie-overlay');
 function closeCookie(){if(cookieOverlay)cookieOverlay.classList.remove('visible');}
-function cookieDecision(v){closeCookie();localStorage.setItem('gh_cookies',v);}
+function cookieDecision(v){closeCookie();localStorage.setItem('gh_cookies',v);if(v==='accepted'&&typeof loadAnalytics==='function')loadAnalytics();}
 if(!localStorage.getItem('gh_cookies')&&cookieOverlay){setTimeout(function(){cookieOverlay.classList.add('visible');},2500);}
-var ghAccept=document.getElementById('cookie-accept');var ghNecessary=document.getElementById('cookie-necessary');var ghSettings=document.getElementById('cookie-settings');
-if(ghAccept) ghAccept.addEventListener('click',function(){cookieDecision('accepted');});
-if(ghNecessary) ghNecessary.addEventListener('click',function(){cookieDecision('necessary');});
-if(ghSettings) ghSettings.addEventListener('click',function(){closeCookie();window.location.href='/legal/cookies';});
-var navItems=document.querySelectorAll('.nav-item[id]');
-function closeAllPanels(){navItems.forEach(function(ni){ni.setAttribute('aria-expanded','false');var b=ni.querySelector('button');if(b) b.setAttribute('aria-expanded','false');var p=ni.querySelector('.mega-panel');if(p) p.style.transform='';});}
-navItems.forEach(function(item){var btn=item.querySelector('button');var panel=item.querySelector('.mega-panel');if(!btn||!panel) return;function clampAndOpen(){var btnRect=btn.getBoundingClientRect();var btnCenter=btnRect.left+btnRect.width/2;var panelMin=parseFloat(getComputedStyle(panel).minWidth)||280;var vw=document.documentElement.clientWidth;var margin=16;var leftEdge=btnCenter-panelMin/2;var rightEdge=btnCenter+panelMin/2;var shift=0;if(leftEdge<margin) shift=margin-leftEdge;else if(rightEdge>vw-margin) shift=(vw-margin)-rightEdge;panel.style.transform=shift?'translateX(calc(-50% + '+Math.round(shift)+'px)) translateY(0)':'';item.setAttribute('aria-expanded','true');btn.setAttribute('aria-expanded','true');}
-var _closeTimer;function close(){_closeTimer=setTimeout(function(){item.setAttribute('aria-expanded','false');btn.setAttribute('aria-expanded','false');panel.style.transform='';},150);}
-item.addEventListener('mouseenter',function(){clearTimeout(_closeTimer);clampAndOpen();});item.addEventListener('mouseleave',close);panel.addEventListener('mouseenter',function(){clearTimeout(_closeTimer);});panel.addEventListener('mouseleave',close);btn.addEventListener('click',function(){var expanded=btn.getAttribute('aria-expanded')==='true';closeAllPanels();if(!expanded) clampAndOpen();});});
-document.addEventListener('click',function(e){if(!e.target.closest('.nav-item')) closeAllPanels();});
-var hamBtn=document.getElementById('ham-btn');var mobileNav=document.getElementById('mobile-nav');var drawerClose=document.getElementById('drawer-close');
-function openMobile(){mobileNav.classList.add('open');hamBtn.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';}
-function closeMobile(){mobileNav.classList.remove('open');hamBtn.setAttribute('aria-expanded','false');document.body.style.overflow='';}
-if(hamBtn) hamBtn.addEventListener('click',openMobile);if(drawerClose) drawerClose.addEventListener('click',closeMobile);if(mobileNav) mobileNav.addEventListener('click',function(e){if(e.target===mobileNav) closeMobile();});
-window.toggleDrawer=function(btn){var sub=btn.nextElementSibling;var isOpen=sub.classList.contains('open');document.querySelectorAll('.drawer-sub.open').forEach(function(s){s.classList.remove('open');});if(!isOpen) sub.classList.add('open');};
-if(window.matchMedia('(prefers-reduced-motion:reduce)').matches){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('visible');});}else{var ro=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');ro.unobserve(e.target);}});},{threshold:0.1});document.querySelectorAll('.reveal').forEach(function(el){ro.observe(el);});}
-var searchOverlay=document.getElementById('search-overlay');var searchBtn=document.getElementById('search-btn');var searchEsc=searchOverlay?searchOverlay.querySelector('.search-esc-badge'):null;
-function openSearch(){if(!searchOverlay) return;searchOverlay.classList.add('open');searchOverlay.setAttribute('aria-hidden','false');}
-function closeSearch(){if(!searchOverlay) return;searchOverlay.classList.remove('open');searchOverlay.setAttribute('aria-hidden','true');}
-if(searchBtn) searchBtn.addEventListener('click',openSearch);if(searchEsc) searchEsc.addEventListener('click',closeSearch);if(searchOverlay) searchOverlay.addEventListener('click',function(e){if(e.target===searchOverlay) closeSearch();});
+var ghAccept=document.getElementById('cookie-accept');
+var ghNecessary=document.getElementById('cookie-necessary');
+var ghSettings=document.getElementById('cookie-settings');
+if(ghAccept)ghAccept.addEventListener('click',function(){cookieDecision('accepted');});
+if(ghNecessary)ghNecessary.addEventListener('click',function(){cookieDecision('necessary');});
+if(ghSettings)ghSettings.addEventListener('click',function(){closeCookie();window.location.href='/legal/cookies';});
+
+/* ---- MEGA MENU ---- */
+var navItems = document.querySelectorAll('.nav-item[id]');
+function closeAllPanels(){
+  navItems.forEach(function(ni){
+    ni.setAttribute('aria-expanded','false');
+    var b=ni.querySelector('button'); if(b) b.setAttribute('aria-expanded','false');
+    var p=ni.querySelector('.mega-panel'); if(p) p.style.transform='';
+  });
+}
+navItems.forEach(function(item){
+  var btn = item.querySelector('button');
+  var panel = item.querySelector('.mega-panel');
+  if(!btn || !panel) return;
+
+  function clampAndOpen(){
+    var btnRect = btn.getBoundingClientRect();
+    var btnCenter = btnRect.left + btnRect.width / 2;
+    var panelMin = parseFloat(getComputedStyle(panel).minWidth) || 280;
+    var vw = document.documentElement.clientWidth;
+    var margin = 16;
+    var leftEdge = btnCenter - panelMin / 2;
+    var rightEdge = btnCenter + panelMin / 2;
+    var shift = 0;
+    if(leftEdge < margin)            shift = margin - leftEdge;
+    else if(rightEdge > vw - margin) shift = (vw - margin) - rightEdge;
+    panel.style.transform = shift
+      ? 'translateX(calc(-50% + ' + Math.round(shift) + 'px)) translateY(0)'
+      : '';
+    item.setAttribute('aria-expanded','true');
+    btn.setAttribute('aria-expanded','true');
+  }
+  var _closeTimer;
+  function close(){
+    _closeTimer = setTimeout(function(){
+      item.setAttribute('aria-expanded','false');
+      btn.setAttribute('aria-expanded','false');
+      panel.style.transform = '';
+    }, 150);
+  }
+  item.addEventListener('mouseenter', function(){ clearTimeout(_closeTimer); clampAndOpen(); });
+  item.addEventListener('mouseleave', close);
+  panel.addEventListener('mouseenter', function(){ clearTimeout(_closeTimer); });
+  panel.addEventListener('mouseleave', close);
+  btn.addEventListener('click', function(){
+    var expanded = btn.getAttribute('aria-expanded')==='true';
+    closeAllPanels();
+    if(!expanded){ clampAndOpen(); }
+  });
+  btn.addEventListener('keydown', function(e){
+    if(e.key==='Escape'){close();btn.focus();}
+  });
+  panel.addEventListener('keydown', function(e){
+    if(e.key==='Escape'){close();btn.focus();}
+  });
+});
+document.addEventListener('click', function(e){
+  if(!e.target.closest('.nav-item')){ closeAllPanels(); }
+});
+
+/* ---- MOBILE NAV ---- */
+var hamBtn = document.getElementById('ham-btn');
+var mobileNav = document.getElementById('mobile-nav');
+var drawerClose = document.getElementById('drawer-close');
+function openMobile(){
+  mobileNav.classList.add('open');
+  hamBtn.setAttribute('aria-expanded','true');
+  document.body.style.overflow='hidden';
+}
+function closeMobile(){
+  mobileNav.classList.remove('open');
+  hamBtn.setAttribute('aria-expanded','false');
+  document.body.style.overflow='';
+}
+if(hamBtn) hamBtn.addEventListener('click', openMobile);
+if(drawerClose) drawerClose.addEventListener('click', closeMobile);
+if(mobileNav) mobileNav.addEventListener('click', function(e){
+  if(e.target===mobileNav) closeMobile();
+});
+document.addEventListener('keydown', function(e){
+  if(e.key==='Escape'&&mobileNav&&mobileNav.classList.contains('open')) closeMobile();
+});
+
+/* ---- MOBILE DRAWER TOGGLE ---- */
+window.toggleDrawer = function(btn){
+  var sub = btn.nextElementSibling;
+  var isOpen = sub.classList.contains('open');
+  document.querySelectorAll('.drawer-sub.open').forEach(function(s){s.classList.remove('open');});
+  if(!isOpen) sub.classList.add('open');
+};
+
+/* ---- SCROLL REVEAL ---- */
+if(window.matchMedia('(prefers-reduced-motion:reduce)').matches){
+  document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('visible');});
+} else {
+  var ro = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){e.target.classList.add('visible');ro.unobserve(e.target);}
+    });
+  },{threshold:0.1});
+  document.querySelectorAll('.reveal').forEach(function(el){ro.observe(el);});
+}
+
+/* ---- SITE SEARCH ---- */
+var SEARCH_INDEX = [
+  {title:'Who We Are',path:'/who-we-are/',group:'Company',category:'company'},
+  {title:'Our Story & History',path:'/who-we-are/#story',group:'Company',category:'company'},
+  {title:'Our Values',path:'/who-we-are/#values',group:'Company',category:'company'},
+  {title:'Our Approach',path:'/who-we-are/#approach',group:'Company',category:'company'},
+  {title:'Meet the Team',path:'/who-we-are/#team',group:'Company',category:'company'},
+  {title:'Careers & Culture',path:'/who-we-are/#careers',group:'Company',category:'company'},
+  {title:'What We Do',path:'/services/',group:'Services',category:'service'},
+  {title:'Software Engineering',path:'/what-we-do/engineering/',group:'Services',category:'service'},
+  {title:'Cloud & DevOps',path:'/services/cloud-devops/',group:'Services',category:'service'},
+  {title:'AI & Machine Learning',path:'/services/ai-ml/',group:'Services',category:'service'},
+  {title:'Mobile Development',path:'/services/mobile/',group:'Services',category:'service'},
+  {title:'QA & Testing',path:'/services/qa-testing/',group:'Services',category:'service'},
+  {title:'Product Design (UX/UI)',path:'/services/product-design/',group:'Services',category:'service'},
+  {title:'Data Engineering & Analytics',path:'/services/data-engineering/',group:'Services',category:'service'},
+  {title:'Embedded & IoT Systems',path:'/services/embedded-iot/',group:'Services',category:'service'},
+  {title:'Cybersecurity',path:'/services/cybersecurity/',group:'Services',category:'service'},
+  {title:'How We Do It',path:'/approach/',group:'Approach',category:'approach'},
+  {title:'Offsite Delivery',path:'/who-we-are/processes/delivery-models/',group:'Approach',category:'approach'},
+  {title:'Delivery Pods',path:'/approach/delivery-pods/',group:'Approach',category:'approach'},
+  {title:'Co-Development',path:'/who-we-are/processes/delivery-models/',group:'Approach',category:'approach'},
+  {title:'AI-Augmented Workflow',path:'/approach/ai-augmented/',group:'Approach',category:'approach'},
+  {title:'Who We Serve',path:'/clients/',group:'Clients',category:'client'},
+  {title:'Startups & Scale-ups',path:'/clients/startups/',group:'Clients',category:'client'},
+  {title:'Enterprise & Corporates',path:'/clients/enterprise/',group:'Clients',category:'client'},
+  {title:'Digital Agencies',path:'/clients/agencies/',group:'Clients',category:'client'},
+  {title:'NGOs & Public Sector',path:'/clients/ngo-public/',group:'Clients',category:'client'},
+  {title:'Industries Overview',path:'/industries/',group:'Industries',category:'industry'},
+  {title:'Fintech',path:'/industries/fintech/',group:'Industries',category:'industry'},
+  {title:'Healthtech',path:'/industries/healthtech/',group:'Industries',category:'industry'},
+  {title:'EdTech',path:'/industries/edtech/',group:'Industries',category:'industry'},
+  {title:'Logistics & Supply Chain',path:'/industries/logistics/',group:'Industries',category:'industry'},
+  {title:'Retail & E-commerce',path:'/industries/retail/',group:'Industries',category:'industry'},
+  {title:'Real Estate',path:'/industries/real-estate/',group:'Industries',category:'industry'},
+  {title:'Where We Are',path:'/contact/',group:'Contact',category:'contact'},
+  {title:'Lagos Office',path:'/contact/#lagos',group:'Contact',category:'contact'},
+  {title:'USA Office',path:'/contact/',group:'Contact',category:'contact'},
+  {title:'Start a Project',path:'/contact/',group:'Contact',category:'contact'},
+  {title:'Blog & Articles',path:'/insights/blog/',group:'Insights',category:'company'},
+  {title:'Case Studies',path:'/case-studies/',group:'Insights',category:'company'},
+  {title:'White Papers',path:'/insights/white-papers/',group:'Insights',category:'company'},
+  {title:'Webinars',path:'/insights/webinars/',group:'Insights',category:'company'},
+  {title:'AI Transforming African Tech',path:'/insights/blog/ai-transforming-african-tech/',group:'Blog',category:'company'},
+];
+
+var CATEGORY_ICONS = {
+  company:'<circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>',
+  service:'<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>',
+  approach:'<path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>',
+  client:'<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
+  industry:'<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>',
+  contact:'<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>',
+};
+
+(function(){
+  var overlay = document.getElementById('search-overlay');
+  var btn = document.getElementById('search-btn');
+  var input, results, activeIdx = -1;
+
+  function openSearch(){
+    overlay.classList.add('open');
+    overlay.setAttribute('aria-hidden','false');
+    if(input) input.focus();
+    document.body.style.overflow='hidden';
+  }
+  function closeSearch(){
+    overlay.classList.remove('open');
+    overlay.setAttribute('aria-hidden','true');
+    document.body.style.overflow='';
+    if(input) input.value='';
+    if(results) results.innerHTML='';
+    activeIdx=-1;
+  }
+
+  if(btn) btn.addEventListener('click',openSearch);
+
+  document.addEventListener('keydown',function(e){
+    if((e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA')||(e.ctrlKey&&e.key==='k')){
+      e.preventDefault();openSearch();
+    }
+    if(e.key==='Escape'&&overlay.classList.contains('open')) closeSearch();
+  });
+
+  overlay.addEventListener('click',function(e){if(e.target===overlay)closeSearch();});
+  overlay.querySelector('.search-esc-badge').addEventListener('click',closeSearch);
+  input = overlay.querySelector('.search-input-row input');
+  results = overlay.querySelector('.search-results');
+
+  function filter(q){
+    q=q.toLowerCase().trim();
+    results.innerHTML='';
+    activeIdx=-1;
+    if(!q) return;
+    var matched=SEARCH_INDEX.filter(function(item){
+      return item.title.toLowerCase().includes(q)||item.group.toLowerCase().includes(q)||item.path.toLowerCase().includes(q);
+    });
+    if(!matched.length){
+      results.innerHTML='<p style="padding:1.5rem 1.25rem;color:var(--txt-3);font-size:.9rem;">No results for <strong>'+escHtml(q)+'</strong></p>';
+      return;
+    }
+    var groups={};
+    matched.forEach(function(item){
+      if(!groups[item.group]) groups[item.group]=[];
+      groups[item.group].push(item);
+    });
+    Object.keys(groups).forEach(function(grp){
+      var head=document.createElement('div');
+      head.className='search-result-group-head';
+      head.textContent=grp;
+      results.appendChild(head);
+      groups[grp].forEach(function(item){
+        var icon=CATEGORY_ICONS[item.category]||CATEGORY_ICONS.service;
+        var el=document.createElement('a');
+        el.className='search-result-item';
+        el.href=item.path;
+        el.innerHTML='<div class="search-result-icon"><svg viewBox="0 0 24 24" aria-hidden="true">'+icon+'</svg></div>'
+          +'<div class="search-result-text"><div class="search-result-title">'+escHtml(item.title)+'</div>'
+          +'<div class="search-result-path">greaterheight.tech'+escHtml(item.path)+'</div></div>'
+          +'<span class="search-result-enter">&#8629; open</span>';
+        el.addEventListener('click',closeSearch);
+        results.appendChild(el);
+      });
+    });
+  }
+
+  function escHtml(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+  function getItems(){return Array.from(results.querySelectorAll('.search-result-item'));}
+  function setActive(idx){
+    var items=getItems();
+    items.forEach(function(el,i){el.classList.toggle('active',i===idx);});
+    if(items[idx]) items[idx].scrollIntoView({block:'nearest'});
+    activeIdx=idx;
+  }
+
+  input.addEventListener('input',function(){filter(input.value);});
+  overlay.addEventListener('keydown',function(e){
+    var items=getItems();
+    if(e.key==='ArrowDown'){e.preventDefault();setActive(Math.min(activeIdx+1,items.length-1));}
+    else if(e.key==='ArrowUp'){e.preventDefault();setActive(Math.max(activeIdx-1,0));}
+    else if(e.key==='Enter'&&activeIdx>=0&&items[activeIdx]){closeSearch();items[activeIdx].click();}
+    else if(e.key==='Escape'){closeSearch();}
+  });
+})();
+
 })();
 </script>
-<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js');});}</script>
+
+<!-- Article-specific scripts -->
+<script>
+(function(){
+'use strict';
+
+/* ---- TOC MOBILE TOGGLE ---- */
+var tocToggle = document.getElementById('toc-toggle-btn');
+var tocList   = document.getElementById('toc-list');
+if(tocToggle && tocList){
+  tocToggle.addEventListener('click', function(){
+    var open = tocList.classList.toggle('open');
+    tocToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+}
+
+/* ---- TOC ACTIVE LINK ON SCROLL ---- */
+(function(){
+  var headings = document.querySelectorAll('.article-body h2[id]');
+  var tocLinks = document.querySelectorAll('.toc-link');
+  if(!headings.length || !tocLinks.length) return;
+  function updateToc(){
+    var scrollY = window.scrollY + 120;
+    var active  = null;
+    headings.forEach(function(h){
+      if(h.offsetTop <= scrollY) active = h.id;
+    });
+    tocLinks.forEach(function(a){
+      var href = a.getAttribute('href');
+      if(href === '#'+active) a.classList.add('active');
+      else a.classList.remove('active');
+    });
+  }
+  window.addEventListener('scroll', updateToc, {passive:true});
+  updateToc();
+}());
+
+/* ---- FAQ ACCORDION ---- */
+document.querySelectorAll('.faq-q').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var item = btn.parentElement;
+    var open = item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+});
+
+/* ---- COPY LINK BUTTON ---- */
+var copyBtn = document.getElementById('copy-link-btn');
+if(copyBtn){
+  copyBtn.addEventListener('click', function(){
+    navigator.clipboard.writeText(window.location.href).then(function(){
+      copyBtn.setAttribute('aria-label','Link copied!');
+      setTimeout(function(){ copyBtn.setAttribute('aria-label','Copy link'); }, 2000);
+    });
+  });
+}
+
+}());
+</script>
+
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js');
+  });
+}
+</script>
+<script>
+(function(){
+  var row = document.getElementById("article-tags");
+  if(row) row.innerHTML = '<span class="tag-label">Tags:</span><a href="/what-we-do/digital-pr-communication/blog/?tag=digital-pr" class="tag-pill">Digital PR</a><a href="/what-we-do/digital-pr-communication/blog/?tag=traditional-pr" class="tag-pill">Traditional PR</a><a href="/what-we-do/digital-pr-communication/blog/?tag=media-relations" class="tag-pill">Media Relations</a><a href="/what-we-do/digital-pr-communication/blog/?tag=nigerian-business" class="tag-pill">Nigerian Business</a>';
+})();
+</script>
+
+<!-- Article-specific scripts -->
+<script>
+(function(){
+'use strict';
+
+/* ---- TOC MOBILE TOGGLE ---- */
+var tocToggle = document.getElementById('toc-toggle-btn');
+var tocList   = document.getElementById('toc-list');
+if(tocToggle && tocList){
+  tocToggle.addEventListener('click', function(){
+    var open = tocList.classList.toggle('open');
+    tocToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+}
+
+/* ---- TOC ACTIVE LINK ON SCROLL ---- */
+(function(){
+  var headings = document.querySelectorAll('.article-body h2[id]');
+  var tocLinks = document.querySelectorAll('.toc-link');
+  if(!headings.length || !tocLinks.length) return;
+  function updateToc(){
+    var scrollY = window.scrollY + 120;
+    var active  = null;
+    headings.forEach(function(h){
+      if(h.offsetTop <= scrollY) active = h.id;
+    });
+    tocLinks.forEach(function(a){
+      var href = a.getAttribute('href');
+      if(href === '#'+active) a.classList.add('active');
+      else a.classList.remove('active');
+    });
+  }
+  window.addEventListener('scroll', updateToc, {passive:true});
+  updateToc();
+}());
+
+/* ---- FAQ ACCORDION ---- */
+document.querySelectorAll('.faq-q').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var item = btn.parentElement;
+    var open = item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+});
+
+/* ---- COPY LINK BUTTON ---- */
+var copyBtn = document.getElementById('copy-link-btn');
+if(copyBtn){
+  copyBtn.addEventListener('click', function(e){
+    e.preventDefault();
+    navigator.clipboard.writeText(window.location.href).then(function(){
+      var orig = copyBtn.getAttribute('aria-label');
+      copyBtn.setAttribute('aria-label','Link copied!');
+      setTimeout(function(){copyBtn.setAttribute('aria-label',orig);},2000);
+    });
+  });
+}
+
+})();
+</script>
+
 </body>
 </html>
