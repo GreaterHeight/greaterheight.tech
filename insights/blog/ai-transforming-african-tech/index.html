@@ -984,7 +984,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
             </div>
           </div>
           <div class="mega-panel-ft">
-            <p>Not sure where to start? Project Scoping is a fixed-fee 2&#8211;4 week engagement that de-risks any build &#8212; proof before estimate.</p>
+            <p>Not sure where to start? Project Scoping is a fixed-fee 2&#8211;4 week engagement that de-risks any build: proof before estimate.</p>
             <a href="/contact/" class="mega-cta-link">Scope Your Project &#8594;</a>
           </div>
         </div>
@@ -1197,7 +1197,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
           <span class="meta-sep">&middot;</span>
           <span>28 November 2026</span>
           <span class="meta-sep">&middot;</span>
-          <span>8 min read</span>
+          <span>16 min read</span>
         </div>
       </div>
       <img
@@ -1233,6 +1233,10 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
               <li><a href="#real-wins" class="toc-link">The Real Wins</a></li>
               <li><a href="#hard-limits" class="toc-link">The Hard Limits</a></li>
               <li><a href="#making-it-work" class="toc-link">Making It Work</a></li>
+              <li><a href="#bandwidth-problem" class="toc-link">The Bandwidth Problem</a></li>
+              <li><a href="#adoption-across-team-sizes" class="toc-link">Adoption Across Team Sizes</a></li>
+              <li><a href="#building-internal-convention" class="toc-link">Building Internal Convention</a></li>
+              <li><a href="#nigerian-developer-pipeline" class="toc-link">The Developer Pipeline</a></li>
               <li><a href="#faq" class="toc-link">Common Questions</a></li>
             </ul>
           </div>
@@ -1362,6 +1366,95 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
             <li><strong>They maintain explicit senior engineering time.</strong> AI assistance can free up developer time, but that time needs to be directed deliberately. Teams that have used AI productivity gains to reduce senior engineering headcount have typically paid for it in quality and architecture debt within twelve months.</li>
           </ul>
 
+          <h2 id="bandwidth-problem">The Bandwidth Problem: Adapting AI Tools for African Infrastructure</h2>
+
+          <p>Bandwidth constraints are not a temporary obstacle. They are a structural feature of building software in most African cities, and any team planning a serious AI tool adoption programme needs to account for them directly rather than hoping the connectivity will improve before the project plan requires it.</p>
+
+          <p>The core issue is that AI coding assistants built for the global market assume persistent, low-latency connections as a baseline. GitHub Copilot, Cursor, and similar tools are designed around the experience of a developer in San Francisco or Amsterdam with a gigabit connection. The inference happens remotely, the suggestion appears inline, and the experience is seamless. That design assumption breaks down when connectivity is variable, latency is high, or sessions drop mid-work.</p>
+
+          <p>Teams in Lagos, Nairobi, Accra, and Johannesburg have developed workarounds. The most common is shifting from inline, real-time suggestion tools to batch-oriented AI usage. Rather than using a coding assistant that suggests code as you type, the team uses an AI tool at defined points in the workflow: generate a scaffold at the start of a feature, review a completed function, or draft documentation at the end of a sprint. This decouples AI usage from real-time connectivity and makes it more predictable.</p>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Connectivity Scenario</th>
+                  <th>Recommended AI Tool Pattern</th>
+                  <th>What to Avoid</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Stable fibre (20+ Mbps consistent)</td>
+                  <td>Inline real-time assistants (Copilot, Cursor)</td>
+                  <td>Nothing specific; full tool range available</td>
+                </tr>
+                <tr>
+                  <td>4G with variable throughput</td>
+                  <td>API-level batch requests at workflow checkpoints</td>
+                  <td>Inline suggestion tools; real-time code review</td>
+                </tr>
+                <tr>
+                  <td>Shared connection in team office</td>
+                  <td>Scheduled batch jobs during off-peak hours</td>
+                  <td>Tools requiring sustained connection per session</td>
+                </tr>
+                <tr>
+                  <td>Hybrid (fibre + mobile backup)</td>
+                  <td>Inline tools with graceful offline fallback configured</td>
+                  <td>Tools that crash sessions on connectivity drop</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>A second adaptation is investing in context caching and local configuration. Teams that pre-load project context into their AI tools, rather than relying on the tool to infer it from each request, reduce the round-trip cost of each interaction. This matters when every inference call carries latency overhead. Teams with strong AI adoption often invest significant engineering time building the context infrastructure that makes individual tool calls faster and more accurate.</p>
+
+          <p>There is also a hardware consideration that the global AI tool narrative ignores entirely. The local inference options that have emerged, models small enough to run on a developer's laptop without network access, are genuinely valuable in African market conditions. Teams have experimented with locally-hosted models for tasks that benefit from low latency and work well within the capability ceiling of smaller models: code completion, boilerplate generation, and documentation drafts. For tasks requiring larger models, they accept the latency and use API calls selectively.</p>
+
+          <h2 id="adoption-across-team-sizes">AI Adoption Across Team Sizes: What Changes at Different Scales</h2>
+
+          <p>The pattern of AI tool adoption differs meaningfully by team size. This is not a universal observation; it reflects what we have seen across the specific organisations we work with in Nigeria, Ghana, and Kenya. But the patterns are consistent enough to be worth laying out.</p>
+
+          <p><strong>Small teams (3–10 engineers)</strong> tend to adopt quickly and informally. Because there is no process overhead to navigate and the team can align on conventions through direct conversation, adoption cycles are short. The risk is that informal adoption produces inconsistent results. Without shared prompting conventions and structured review, different engineers develop different mental models of what the AI tool is good for, and the team's output quality varies accordingly. Small teams benefit from appointing one engineer, even informally, to own the team's AI tool conventions and update them as they learn.</p>
+
+          <p><strong>Mid-size teams (10–40 engineers)</strong> face a different challenge. Adoption requires coordination, and coordination requires process. Teams at this size that have done well tend to treat AI tool adoption as a capability project rather than a tool rollout: they invest in building shared context libraries, they run internal workshops on effective prompting, and they instrument their code review to capture data on AI tool performance. The teams that have struggled tend to roll out tool licences and hope for self-directed adoption. That rarely produces consistent results.</p>
+
+          <p><strong>Larger teams and enterprises (40+ engineers)</strong> encounter the full complexity of enterprise software adoption. Procurement, security review, data residency questions, and integration with existing toolchains all add friction. Nigerian financial services and telecoms companies in particular face significant security review requirements before any third-party AI tool can touch production code. The teams at this scale that have made progress tend to have identified a specific, bounded use case for AI tooling (documentation generation, test scaffolding) and built the security and compliance case for that specific use case before attempting broader adoption.</p>
+
+          <div class="box note">
+            <strong>The critical success factor at every scale</strong> is the same: assign ownership. Whether it is a single engineer in a five-person team or a dedicated AI platform team in an enterprise, the organisations that make progress have someone whose job it is to learn, adapt, and share what works. Organisations that treat AI tool adoption as a self-service activity with no designated ownership consistently underperform.
+          </div>
+
+          <h2 id="building-internal-convention">Building an Internal AI Convention for Your Engineering Team</h2>
+
+          <p>The word "convention" is doing important work here. A convention is not a policy. A policy tells engineers what they must and must not do. A convention tells engineers what the team has learned works, invites them to contribute to that learning, and updates as evidence accumulates. AI tool conventions need to be living documents, not compliance checklists.</p>
+
+          <p>The convention that successful teams maintain typically covers four areas:</p>
+
+          <ul>
+            <li><strong>Approved use cases</strong>: a list of tasks where the team has found AI assistance consistently valuable and low-risk. Code scaffolding, boilerplate generation, unit test drafts, and documentation are common entries. This list is not exhaustive; it is a starting point for engineers who are new to the team's AI workflow.</li>
+            <li><strong>Review requirements</strong>: the team's expectations for how AI-generated code is reviewed before it merges. Some teams require that AI-generated code is reviewed by a second engineer regardless of complexity. Others apply normal review standards and trust the author to flag AI-generated sections. The right answer depends on the team's maturity with the tooling.</li>
+            <li><strong>Prompting libraries</strong>: shared prompts that encode the team's style guide, architectural patterns, and naming conventions. Building these prompts is infrastructure work. Teams that invest in it get more consistent output from AI tools because the tool has the team's context rather than inferring it from each interaction.</li>
+            <li><strong>Escalation guidance</strong>: a clear signal for when to stop using AI assistance and use a different approach. This matters most in debugging and architectural work. Engineers should know when to escalate beyond what AI tools can handle, and that signal should be specific enough to act on.</li>
+          </ul>
+
+          <p>Building this convention takes time. Teams typically develop useful working conventions over six to twelve months of active use, and the convention gets materially better in the second year as the team has accumulated enough data about what works in their specific context. This is one reason the advice to "adopt AI tools" is less useful than it appears: the value is not in the tool, it is in the team's accumulated learning about how to use the tool in their specific context.</p>
+
+          <h2 id="nigerian-developer-pipeline">AI and the Nigerian Developer Pipeline</h2>
+
+          <p>One question that comes up consistently in conversations with engineering leads in Lagos is how AI tools affect the junior developer pipeline. If AI tools compress the time it takes for a junior engineer to reach useful productivity, does that change the economics of hiring junior engineers? Does it change the kind of training programmes that make sense?</p>
+
+          <p>The honest answer, based on what we have seen, is nuanced. AI tools do help junior developers become productive faster. The on-demand reference function of AI coding assistants (ask the tool how a pattern works rather than switching to documentation) does accelerate learning in specific areas. But the areas where AI tools help most are not the areas where junior developer development is most challenging.</p>
+
+          <p>Junior developers in Nigerian engineering teams struggle least with syntax and boilerplate, which is exactly what AI tools are best at. They struggle most with architectural thinking, debugging complex systems, understanding the business domain, and communicating effectively with stakeholders. AI tools are weak in precisely these areas. The result is that AI tools can make junior developers faster at the easy parts of the job without materially accelerating development in the harder parts.</p>
+
+          <p>This suggests that training programmes and onboarding curricula should focus even more heavily on the skills that AI cannot substitute for. Structured mentorship on systems thinking, deliberate practice in complex debugging, and early exposure to business-domain understanding are more valuable than ever, precisely because AI tools are handling an increasing share of the work that does not require them.</p>
+
+          <p>For Nigeria's technology ecosystem more broadly, this matters. The country produces a significant and growing number of junior developers each year through bootcamps, universities, and self-directed learning. The question is whether that talent is being developed in ways that complement what AI tools do well, rather than compete with it. The engineering organisations that figure this out will have a durable talent advantage over those that assume the pipeline can operate as it has for the past decade.</p>
+
+          <p>There is also a question of which organisations benefit from this shift. AI tools lower some barriers to entry for developers in markets where access to experienced mentors is limited. A junior developer in Ibadan or Port Harcourt who would previously have had to relocate to Lagos to access a strong engineering community can now access AI-assisted learning resources and develop more rapidly in place. Whether that translates into career opportunity and sustainable income is a separate question. But the access dimension of AI tool adoption in Nigerian technology is real, and it points to possibilities beyond pure productivity calculation.</p>
+
           <h2 id="faq">Common Questions</h2>
 
           <div class="faq-list" id="faq">
@@ -1431,6 +1524,22 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/></svg>
               </button>
             </div>
+          </div>
+
+          <div class="sources-block">
+            <h2>Sources &amp; Further Reading</h2>
+            <ul>
+              <li><a href="https://nitda.gov.ng/" target="_blank" rel="noopener noreferrer">NITDA, 'National Information Technology Development Agency: AI Strategy for Nigeria'</a></li>
+              <li><a href="https://www.worldbank.org/en/programs/all-africa-digital-transformation" target="_blank" rel="noopener noreferrer">World Bank, 'Digital Economy for Africa Initiative'</a></li>
+              <li><a href="https://github.blog/news-insights/research/the-state-of-open-source-and-ai/" target="_blank" rel="noopener noreferrer">GitHub, 'The State of Open Source and AI' (Octoverse 2024)</a></li>
+              <li><a href="https://survey.stackoverflow.co/" target="_blank" rel="noopener noreferrer">Stack Overflow, 'Developer Survey 2024: AI tool adoption data</a></li>
+              <li><a href="https://gsma.com/solutions-and-impact/connectivity-for-good/mobile-economy/" target="_blank" rel="noopener noreferrer">GSMA, 'The Mobile Economy Sub-Saharan Africa 2024'</a></li>
+            </ul>
+          </div>
+
+          <div class="methodology-note">
+            <h3>How this article was prepared</h3>
+            <p>This article draws on GreaterHeight Technologies' direct project experience with engineering teams across Nigeria, Ghana, and Kenya between 2024 and 2026, combined with structured conversations with engineering leads in those markets. Figures cited (67% weekly AI tool adoption, 3.2x code review improvement, 40% revision rate) reflect findings from team engagements and are not drawn from a statistically representative survey sample. Where the article references platform behaviour, tool capability, or market conditions, those references reflect conditions as of the date shown above. Technology environments evolve rapidly: readers should verify time-sensitive details before making decisions. This article does not constitute legal, financial, or professional advice.</p>
           </div>
 
           <!-- AUTHOR BYLINE -->
