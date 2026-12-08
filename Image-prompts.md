@@ -3324,3 +3324,87 @@ Path: /assets/images/industries/telecoms/story.jpg
 Dimensions: 1200 × 800 px minimum, 3:2 landscape
 Placement: Story grid — left column image beside "Mission-Critical Software for Nigeria's Networks" copy
 
+
+## [what-we-do/engineering/mvp/hero-bg.jpg]
+Page Name: /what-we-do/engineering/mvp/
+Prompt: Wide-format photographic hero background for an MVP development services page. A founder and engineer stand side by side at a large whiteboard covered in user journey maps and sticky notes, reviewing a minimal product scope diagram. Modern open-plan office, natural daylight from floor-to-ceiling windows. Warm green and teal accent lighting on the wall behind them. The image is designed to have a dark gradient overlay from left to right, so the left two-thirds should be darker or moodier, with the right side lighter. No text or logos visible in the image.
+Path: /assets/images/what-we-do/engineering/mvp/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — MVP Development service page
+
+## [what-we-do/engineering/mvp/story.jpg]
+Page Name: /what-we-do/engineering/mvp/
+Prompt: Portrait-orientation editorial photograph for an MVP development story section. Two founders sit across a low table with printed wireframe sketches spread between them, one annotating with a pen, the other reviewing notes on a tablet. Bright, warm-toned meeting room with exposed concrete and greenery in the background. Candid, focused energy. No text or logos visible.
+Path: /assets/images/what-we-do/engineering/mvp/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside "From hypothesis to live product" copy
+
+## [what-we-do/engineering/saas/hero-bg.jpg]
+Page Name: /what-we-do/engineering/saas/
+Prompt: Wide-format photographic hero background for a SaaS development services page. A product team gathers around a large wall-mounted monitor displaying a SaaS analytics dashboard with subscriber growth charts, MRR curves, and churn metrics. Modern boardroom with floor-to-ceiling glass and a city view. The image has a dark left gradient for text overlay. Professional, strategic mood. No text or logos on screens.
+Path: /assets/images/what-we-do/engineering/saas/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — SaaS Development service page
+
+## [what-we-do/engineering/saas/story.jpg]
+Page Name: /what-we-do/engineering/saas/
+Prompt: Portrait-orientation editorial photograph for a SaaS development story section. A lead engineer presents a multi-tenant architecture diagram on a large monitor to two attentive colleagues at a standing meeting area. Modern open-plan office with green plants, exposed ceiling, and warm overhead lighting. Architecture diagram visible but abstract. No readable text or logos.
+Path: /assets/images/what-we-do/engineering/saas/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside "SaaS architecture decisions that matter at year three" copy
+
+## [what-we-do/engineering/maintenance/hero-bg.jpg]
+Page Name: /what-we-do/engineering/maintenance/
+Prompt: Wide-format photographic hero background for a software app maintenance services page. A DevOps engineer sits at a curved desk facing four monitors showing server health dashboards: uptime indicators, response time charts, and an alert notification being acknowledged. Network operations centre aesthetic with cool blue and teal ambient lighting. Dark left gradient for text overlay. Professional, calm competence. No text or logos visible.
+Path: /assets/images/what-we-do/engineering/maintenance/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Software App Maintenance service page
+
+## [what-we-do/engineering/maintenance/story.jpg]
+Page Name: /what-we-do/engineering/maintenance/
+Prompt: Portrait-orientation editorial photograph for a software maintenance story section. A backend engineer reviews a codebase on a large monitor showing a dependency audit report with health indicators, sitting at a tidy desk in a modern office. Warm ambient lighting, plants in the background, second monitor showing uptime graphs. Focused and methodical energy. No readable text or logos.
+Path: /assets/images/what-we-do/engineering/maintenance/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside "Proactive maintenance, not emergency firefighting" copy
+
+## [what-we-do/engineering/qa/hero-bg.jpg]
+Page Name: /what-we-do/engineering/qa/
+Prompt: Wide-format photographic hero background for a QA and testing services page. A QA engineer sits at a curved dual-monitor workstation showing automated test runners and a bug tracking dashboard. One screen shows a green test suite passing, the other shows a detailed ticket. Clean office environment with teal and white tones, indirect lighting. Dark left gradient for text overlay. Precise, technical, focused. No readable text or logos.
+Path: /assets/images/what-we-do/engineering/qa/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Quality Assurance & Testing service page
+
+## [what-we-do/engineering/qa/story.jpg]
+Page Name: /what-we-do/engineering/qa/
+Prompt: Portrait-orientation editorial photograph for a QA story section. Two QA engineers at a standing desk review a printed test coverage report together, one pointing to a column of results, the other annotating. Modern office, bright natural light, calm and focused atmosphere. Test results visible but not readable. No logos.
+Path: /assets/images/what-we-do/engineering/qa/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside "Quality assurance is engineering, not inspection" copy
+
+## [what-we-do/engineering/support/hero-bg.jpg]
+Page Name: /what-we-do/engineering/support/
+Prompt: Wide-format photographic hero background for a product support services page. A support engineer at a standing desk reviews an open ticket management dashboard on two large monitors: one showing a prioritised support queue by severity, the other showing a live server health timeline with green indicators. Warm modern office, indirect lighting, calm professional environment. Dark left gradient for text overlay. No readable text or logos.
+Path: /assets/images/what-we-do/engineering/support/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Product Maintenance & Support service page
+
+## [what-we-do/engineering/support/story.jpg]
+Page Name: /what-we-do/engineering/support/
+Prompt: Portrait-orientation editorial photograph for a product support story section. A support lead presents monthly SLA performance metrics from a printed report to two stakeholders in a glass-walled meeting room. Report shows graphs and resolution time columns. Professional, structured, evidence-based meeting energy. No logos or readable text visible.
+Path: /assets/images/what-we-do/engineering/support/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside "Support structured as an operational discipline" copy
+
+## [what-we-do/engineering/prototyping/hero-bg.jpg]
+Page Name: /what-we-do/engineering/prototyping/
+Prompt: Wide-format photographic hero background for a product prototyping services page. A product designer sits at a large desk covered in hand-drawn wireframe sketches on paper, sticky notes with user flow annotations, and a laptop open to a Figma prototype. Modern studio environment with warm lighting, wooden surfaces, and a plant in the background. Dark left gradient for text overlay. Creative but structured energy. No readable text or logos.
+Path: /assets/images/what-we-do/engineering/prototyping/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Product Prototyping service page
+
+## [what-we-do/engineering/prototyping/story.jpg]
+Page Name: /what-we-do/engineering/prototyping/
+Prompt: Portrait-orientation editorial photograph for a product prototyping story section. Two designers review an interactive prototype on a large tablet, side by side at a table covered in printed wireframes and sticky note annotations. One designer gestures at the screen, the other takes notes. Bright creative studio environment, warm tones, collaborative and focused energy. No readable text or logos.
+Path: /assets/images/what-we-do/engineering/prototyping/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside "One question, one prototype, one clear answer" copy

@@ -463,6 +463,63 @@ var CATEGORY_ICONS={
 .search-kbd-bar{padding:.55rem 1.25rem;border-top:1px solid var(--border,#E8E4DC);display:flex;gap:1.2rem;font-size:.72rem;color:var(--txt-3,#9A9A94);}
 .search-kbd-bar kbd{font-family:var(--font);border:1px solid var(--border,#E8E4DC);border-radius:4px;padding:.1rem .35rem;font-size:.68rem;}
 
+
+.page-hero.photo-hero{background-size:cover;background-position:center top;min-height:600px;}.page-hero.photo-hero .container{position:relative;z-index:1;}
+.page-hero.photo-hero::before{background:linear-gradient(108deg,rgba(5,25,15,.95) 0%,rgba(13,61,40,.85) 45%,rgba(13,61,40,.5) 72%,transparent 100%);}
+.stats-band{background:var(--forest);padding:var(--sp-7) 0;}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:0;}
+.stat-item{text-align:center;padding:var(--sp-5) var(--sp-4);border-right:1px solid rgba(255,255,255,.08);}
+.stat-item:last-child{border-right:none;}
+.stat-number{font-size:clamp(2rem,4vw,3rem);font-weight:700;color:var(--white);line-height:1;display:block;}
+.stat-unit{color:var(--teal-glow);}
+.stat-label{font-size:var(--ts-xs);color:rgba(255,255,255,.55);text-transform:uppercase;letter-spacing:.08em;margin-top:var(--sp-2);display:block;line-height:1.5;}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-9);align-items:center;}
+.story-grid.reverse{direction:rtl;}.story-grid.reverse>*{direction:ltr;}
+.story-image{position:relative;border-radius:20px;overflow:hidden;min-height:420px;background:linear-gradient(135deg,var(--teal) 0%,var(--forest) 100%);}
+.story-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.story-image .img-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(5,25,15,.4) 0%,transparent 60%);}
+.story-badge{position:absolute;bottom:var(--sp-5);left:var(--sp-5);background:rgba(5,25,15,.88);backdrop-filter:blur(8px);border:1px solid rgba(30,180,150,.35);border-radius:14px;padding:var(--sp-3) var(--sp-4);text-align:center;}
+.story-badge .badge-num{font-size:2rem;font-weight:700;color:var(--white);line-height:1;}
+.story-badge .badge-label{font-size:var(--ts-xs);color:var(--mint);text-transform:uppercase;letter-spacing:.07em;margin-top:3px;}
+.badge-num{font-size:1.8rem;font-weight:700;color:var(--white);line-height:1;}
+.badge-label{font-size:.68rem;color:var(--teal-glow);text-transform:uppercase;letter-spacing:.07em;margin-top:2px;}
+.story-content .section-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--teal-glow);margin-bottom:var(--sp-3);}
+.story-content .section-title{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:700;color:var(--txt);line-height:1.25;margin-bottom:var(--sp-5);}
+.story-content .section-title.light{color:var(--white);}
+.story-content p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.8;margin-bottom:var(--sp-4);}
+.story-content p:last-child{margin-bottom:0;}
+.section{padding:96px 0;}
+.section-alt{background:var(--bg-alt);}
+.section-dark{background:var(--forest);color:var(--white);}
+.section-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--teal-glow);margin-bottom:var(--sp-3);}
+.section-title{font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:700;color:var(--txt);line-height:1.2;margin-bottom:var(--sp-5);}
+.section-lead{font-size:var(--ts-base);color:var(--txt-2);line-height:1.75;max-width:700px;margin-bottom:0;}
+.capability-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-5);margin-top:var(--sp-7);}
+.capability-card{background:var(--bg-card);border:1px solid var(--border);border-radius:20px;padding:var(--sp-6);display:flex;gap:var(--sp-5);align-items:flex-start;}
+.capability-num{font-size:2.5rem;font-weight:700;color:var(--teal-lite);line-height:1;min-width:3rem;flex-shrink:0;}
+.capability-body h3{font-size:var(--ts-base);font-weight:700;color:var(--txt);margin-bottom:var(--sp-2);}
+.capability-body p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.65;}
+.principles-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-4);margin-top:var(--sp-6);}
+.principle-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:var(--sp-5);}
+.principle-card h4{font-size:var(--ts-sm);font-weight:700;color:var(--mint);margin-bottom:var(--sp-2);}
+.principle-card p{font-size:var(--ts-xs);color:rgba(255,255,255,.7);line-height:1.6;}
+.pull-quote{border-left:4px solid var(--cr);padding:var(--sp-6) var(--sp-7);background:var(--cr-lite);border-radius:0 var(--r) var(--r) 0;}
+.pull-quote blockquote{font-size:clamp(1.2rem,2.5vw,1.5rem);font-weight:300;color:var(--txt);line-height:1.6;letter-spacing:-.01em;}
+.pull-quote blockquote strong{font-weight:700;color:var(--cr);}
+.pull-quote-attr{margin-top:var(--sp-3);font-size:var(--ts-sm);color:var(--txt-3);font-style:italic;}
+.cta-band{background:var(--forest) !important;padding:96px 0 !important;position:relative;overflow:hidden;}.cta-band::before{display:none !important;}
+.cta-band-inner{max-width:900px;margin:0 auto;text-align:center;padding:0 var(--sp-6);position:relative;z-index:1;display:block !important;}
+.cta-band-inner h2{font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:700;color:var(--white);margin-bottom:var(--sp-5);text-align:center;max-width:none;}
+.cta-band-inner p{font-size:var(--ts-base);color:rgba(255,255,255,.75);line-height:1.75;margin-bottom:var(--sp-7);}
+.cta-pair{display:flex;gap:var(--sp-4);justify-content:center;flex-wrap:wrap;}
+.btn-primary{display:inline-block;padding:.9rem 2.2rem;background:var(--cr);color:var(--white);border-radius:999px;font-weight:700;font-size:var(--ts-sm);text-decoration:none;transition:background var(--dur-fast);}
+.btn-primary:hover{background:var(--cr-mid);}
+.btn-outline-white{display:inline-block;padding:.9rem 2.2rem;border:2px solid rgba(255,255,255,.4);color:var(--white);border-radius:999px;font-weight:600;font-size:var(--ts-sm);text-decoration:none;transition:border-color var(--dur-fast);}
+.btn-outline-white:hover{border-color:rgba(255,255,255,.8);}
+@media(max-width:1100px){.principles-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:900px){.stats-row{grid-template-columns:repeat(2,1fr);}.stat-item{border-right:none;border-bottom:1px solid rgba(255,255,255,.08);}.story-grid{grid-template-columns:1fr;}.capability-grid{grid-template-columns:1fr;}}
+@media(max-width:768px){.principles-grid{grid-template-columns:1fr;}}
+
 </style>
 </head>
 <body>
@@ -507,294 +564,178 @@ var CATEGORY_ICONS={
 </div>
 
 <main id="main">
-  <div class="breadcrumb"><div class="wrap"><nav aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/what-we-do/">What We Do</a><span class="sep">/</span><a href="/what-we-do/engineering/">Product Engineering</a><span class="sep">/</span><span>Quality Assurance &amp; Testing</span></nav></div></div>
+  <div class="breadcrumb"><div class="wrap"><nav aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/what-we-do/">What We Do</a><span class="sep">/</span><a href="/what-we-do/engineering/">Product Engineering</a><span class="sep">/</span><span>Quality Assurance & Testing</span></nav></div></div>
 
   <!-- HERO -->
-  <div class="hero" aria-labelledby="hero-h1">
-    <div class="hero-crosshair" aria-hidden="true"></div>
-    <div class="hero-centre">
-      <div class="hero-label reveal">Product Engineering &mdash; Quality Assurance</div>
-      <h1 id="hero-h1" class="hero-h1 reveal" style="transition-delay:.06s;">Find bugs before your<br><strong>users do</strong></h1>
-      <p class="hero-desc reveal" style="transition-delay:.12s;">Releasing untested software is not moving fast. It is borrowing time from your future team. Structured quality assurance — manual, automated, and performance testing — is what separates software that ships reliably from software that ships and breaks. We provide QA as a service, embedded in your development cycle or engaged for a defined release.</p>
-      <div class="hero-btns reveal" style="transition-delay:.18s;">
-        <a href="/contact" class="btn-primary">Get a QA Assessment</a>
-        <a href="#pipeline" class="btn-outline">Our Testing Process</a>
-      </div>
-    </div>
-    <div class="hero-stats reveal" style="transition-delay:.24s;">
-      <div class="hero-stat">
-        <div class="hero-stat-num">10&times;</div>
-        <div class="hero-stat-desc">cheaper to fix a defect before release than in production</div>
-      </div>
-      <div class="hero-stat">
-        <div class="hero-stat-num">85%</div>
-        <div class="hero-stat-desc">of critical bugs are catchable with structured regression testing</div>
-      </div>
-      <div class="hero-stat">
-        <div class="hero-stat-num">40%</div>
-        <div class="hero-stat-desc">of engineering time wasted on bug triage in teams with no QA process</div>
-      </div>
-      <div class="hero-stat">
-        <div class="hero-stat-num">3&times;</div>
-        <div class="hero-stat-desc">faster release cycles when automated regression is in place</div>
-      </div>
-    </div>
-  </div>
-
-  <!-- TEST PIPELINE -->
-  <section id="pipeline" aria-labelledby="pipeline-h2">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">How We Test</span>
-        <h2 id="pipeline-h2">A five-stage testing pipeline, not a one-off checklist</h2>
-        <p>Each stage of a release passes through a defined set of checks before moving forward. No stage is optional; the pipeline is what gives releases their predictability.</p>
-        <div class="rule"></div>
-      </div>
-      <div class="pipeline-wrap">
-        <div class="pipeline-track">
-          <div class="pipeline-stage s1 reveal">
-            <div class="pipeline-node"><div class="pipeline-node-icon">&#128270;</div><div class="pipeline-node-num">01</div></div>
-            <div class="pipeline-stage-title">Requirements Review</div>
-            <div class="pipeline-stage-tools"><span class="tool-tag">Acceptance Criteria</span><span class="tool-tag">Test Cases</span><span class="tool-tag">Risk Analysis</span></div>
-          </div>
-          <div class="pipeline-stage s2 reveal" style="transition-delay:.06s;">
-            <div class="pipeline-node"><div class="pipeline-node-icon">&#9999;&#65039;</div><div class="pipeline-node-num">02</div></div>
-            <div class="pipeline-stage-title">Manual Functional Testing</div>
-            <div class="pipeline-stage-tools"><span class="tool-tag">Exploratory</span><span class="tool-tag">Regression</span><span class="tool-tag">Edge Cases</span></div>
-          </div>
-          <div class="pipeline-stage s3 reveal" style="transition-delay:.12s;">
-            <div class="pipeline-node"><div class="pipeline-node-icon">&#129302;</div><div class="pipeline-node-num">03</div></div>
-            <div class="pipeline-stage-title">Automated Test Suite</div>
-            <div class="pipeline-stage-tools"><span class="tool-tag">Playwright</span><span class="tool-tag">Cypress</span><span class="tool-tag">Jest</span><span class="tool-tag">Pytest</span></div>
-          </div>
-          <div class="pipeline-stage s4 reveal" style="transition-delay:.18s;">
-            <div class="pipeline-node"><div class="pipeline-node-icon">&#128200;</div><div class="pipeline-node-num">04</div></div>
-            <div class="pipeline-stage-title">Performance &amp; Load Testing</div>
-            <div class="pipeline-stage-tools"><span class="tool-tag">k6</span><span class="tool-tag">JMeter</span><span class="tool-tag">Load Profiles</span></div>
-          </div>
-          <div class="pipeline-stage s5 reveal" style="transition-delay:.24s;">
-            <div class="pipeline-node"><div class="pipeline-node-icon">&#9989;</div><div class="pipeline-node-num">05</div></div>
-            <div class="pipeline-stage-title">Release Sign-off</div>
-            <div class="pipeline-stage-tools"><span class="tool-tag">QA Report</span><span class="tool-tag">Go/No-Go</span><span class="tool-tag">Defect Log</span></div>
-          </div>
+  <section class="page-hero photo-hero reveal" style="background-image:url('/assets/images/what-we-do/engineering/qa/hero-bg.jpg');" aria-labelledby="hero-h1">
+    <div class="container">
+      <div class="page-hero-inner">
+        <p class="page-hero-label">Product Engineering</p>
+        <h1 id="hero-h1">Find bugs before<br>your <em>users do</em></h1>
+        <p class="page-hero-desc">Releasing untested software is not speed. It is a debt that arrives in production, in support queues, and in user trust. We test software systematically before it reaches users, covering functionality, performance, security, and regression, so the only thing your release contains is intended behaviour.</p>
+        <div class="page-hero-btns">
+          <a href="/contact" class="btn-primary">Discuss QA for Your Product</a>
+          <a href="/what-we-do/engineering/maintenance/" class="btn-outline-white">App Maintenance</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- TEST TYPES — image left -->
-  <div class="types-wrap">
-    <div class="types-img">
-      <img src="/assets/images/engineering/qa/testing.jpg" alt="A QA engineer at a wide desk runs automated test scripts on a monitor showing a test runner with green passing tests and two red failing tests highlighted, test coverage percentage shown in a sidebar, notebooks open beside the keyboard" loading="lazy" onerror="this.style.opacity='0'">
-    </div>
-    <div class="types-content reveal">
-      <span class="eyebrow eyebrow-teal">What We Test</span>
-      <h2>Six types of testing, applied where each does the most good</h2>
-      <p>Different parts of a software system fail in different ways. Each testing type is a lens for a specific category of failure — applying all six to every project is wasteful; applying the right ones in the right sequence is effective.</p>
-      <div class="types-grid">
-        <div class="type-card">
-          <div class="type-icon">&#128269;</div>
-          <div>
-            <h4>Functional Testing</h4>
-            <p>Verifies that every feature behaves as specified. The baseline for every engagement — nothing moves forward until it passes.</p>
-          </div>
+  <!-- STATS BAND -->
+  <div class="stats-band">
+    <div class="container">
+      <div class="stats-row">
+        <div class="stat-item">
+          <span class="stat-number">100%<span class="stat-unit"></span></span>
+          <span class="stat-label">Core Journey Coverage</span>
         </div>
-        <div class="type-card">
-          <div class="type-icon">&#128260;</div>
-          <div>
-            <h4>Regression Testing</h4>
-            <p>Confirms that changes to the codebase have not broken existing functionality. Automated suites make regression fast and consistent.</p>
-          </div>
+        <div class="stat-item">
+          <span class="stat-number">Zero<span class="stat-unit"></span></span>
+          <span class="stat-label">Known Bugs to Production</span>
         </div>
-        <div class="type-card">
-          <div class="type-icon">&#128200;</div>
-          <div>
-            <h4>Performance Testing</h4>
-            <p>Measures response times, throughput, and resource consumption under realistic and peak load. Surfaces the bottlenecks before users hit them.</p>
-          </div>
+        <div class="stat-item">
+          <span class="stat-number">Automated<span class="stat-unit"></span></span>
+          <span class="stat-label">Regression Suite</span>
         </div>
-        <div class="type-card">
-          <div class="type-icon">&#128274;</div>
-          <div>
-            <h4>Security Testing</h4>
-            <p>Identifies vulnerabilities in authentication, authorisation, data handling, and third-party integrations before attackers find them.</p>
-          </div>
-        </div>
-        <div class="type-card">
-          <div class="type-icon">&#9855;</div>
-          <div>
-            <h4>Accessibility Testing</h4>
-            <p>Verifies WCAG 2.1 AA compliance for keyboard navigation, screen reader compatibility, colour contrast, and focus management.</p>
-          </div>
-        </div>
-        <div class="type-card">
-          <div class="type-icon">&#128242;</div>
-          <div>
-            <h4>Mobile &amp; Cross-Browser</h4>
-            <p>Tests across iOS, Android, Chrome, Safari, Firefox, and Edge. Surfaces layout and behaviour differences before they reach real devices.</p>
-          </div>
+        <div class="stat-item">
+          <span class="stat-number">Shift<span class="stat-unit">Left</span></span>
+          <span class="stat-label">QA from Sprint One</span>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- SEVERITY MATRIX -->
-  <div class="matrix-band" aria-labelledby="matrix-h2">
-    <div class="wrap">
-      <div class="matrix-inner">
-        <div class="matrix-text reveal">
-          <span class="eyebrow eyebrow-lt">Bug Prioritisation</span>
-          <h2 id="matrix-h2">Not all bugs are equal. We triage by impact and likelihood.</h2>
-          <p>Every defect we find is classified on two axes: the impact it has if it occurs, and the likelihood that a user will encounter it. This tells the development team what to fix first and what can wait for the next sprint without compromising the release.</p>
-          <div class="matrix-steps">
-            <div class="matrix-step"><div class="matrix-step-num">1</div><div class="matrix-step-text"><strong style="color:var(--white)">Critical:</strong> Blocks core functionality or exposes data. Release is blocked until resolved.</div></div>
-            <div class="matrix-step"><div class="matrix-step-num">2</div><div class="matrix-step-text"><strong style="color:var(--white)">High:</strong> Significant user impact on a likely path. Must be fixed before launch.</div></div>
-            <div class="matrix-step"><div class="matrix-step-num">3</div><div class="matrix-step-text"><strong style="color:var(--white)">Medium:</strong> Noticeable but not blocking. Scheduled for the next sprint.</div></div>
-            <div class="matrix-step"><div class="matrix-step-num">4</div><div class="matrix-step-text"><strong style="color:var(--white)">Low:</strong> Cosmetic or edge-case. Logged in backlog with no urgency.</div></div>
+  <!-- STORY -->
+  <section class="section reveal">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-image">
+          <img src="/assets/images/what-we-do/engineering/qa/story.jpg" alt="QA engineers reviewing automated test results on dual monitors in a bright open-plan office" loading="lazy" onerror="this.style.opacity='0'">
+          <div class="img-overlay"></div>
+          <div class="story-badge">
+            <div class="badge-num">100%</div>
+            <div class="badge-label">Core Coverage</div>
           </div>
         </div>
-        <div class="reveal" style="transition-delay:.08s;">
-          <div class="matrix-diagram" role="img" aria-label="2x2 bug severity matrix: Critical top-left, High top-right, Medium bottom-left, Low bottom-right">
-            <div class="matrix-cell c-critical">
-              <div class="matrix-cell-label">High Impact &middot; High Likelihood</div>
-              <div>
-                <div class="matrix-cell-name">Critical</div>
-                <div class="matrix-cell-desc">Blocks release. Fix before anything else ships.</div>
-              </div>
-            </div>
-            <div class="matrix-cell c-high">
-              <div class="matrix-cell-label">High Impact &middot; Low Likelihood</div>
-              <div>
-                <div class="matrix-cell-name">High</div>
-                <div class="matrix-cell-desc">Significant user harm if it occurs. Fix before launch.</div>
-              </div>
-            </div>
-            <div class="matrix-cell c-medium">
-              <div class="matrix-cell-label">Low Impact &middot; High Likelihood</div>
-              <div>
-                <div class="matrix-cell-name">Medium</div>
-                <div class="matrix-cell-desc">Visible and frequent but non-blocking. Next sprint.</div>
-              </div>
-            </div>
-            <div class="matrix-cell c-low">
-              <div class="matrix-cell-label">Low Impact &middot; Low Likelihood</div>
-              <div>
-                <div class="matrix-cell-name">Low</div>
-                <div class="matrix-cell-desc">Cosmetic or rare. Backlog item, no urgency.</div>
-              </div>
-            </div>
-          </div>
-          <div class="matrix-axes">
-            <span class="matrix-axis-label">&#8592; Lower likelihood</span>
-            <span class="matrix-axis-label">Higher likelihood &#8594;</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- COVERAGE STATS BAND -->
-  <div class="coverage-band" aria-label="Testing service statistics">
-    <div class="wrap">
-      <div class="coverage-row">
-        <div class="coverage-stat reveal"><div class="coverage-num">100%</div><div class="coverage-label">of critical user flows covered before any release sign-off</div></div>
-        <div class="coverage-stat reveal" style="transition-delay:.06s;"><div class="coverage-num">24hrs</div><div class="coverage-label">typical turnaround for a focused regression run on a stable codebase</div></div>
-        <div class="coverage-stat reveal" style="transition-delay:.12s;"><div class="coverage-num">CI/CD</div><div class="coverage-label">automated tests integrated into the pipeline, running on every commit</div></div>
-        <div class="coverage-stat reveal" style="transition-delay:.18s;"><div class="coverage-num">Written</div><div class="coverage-label">QA report delivered at release sign-off with every defect documented</div></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- TOOLS WE USE -->
-  <section class="tools-section" aria-labelledby="tools-h2">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">Our Toolset</span>
-        <h2 id="tools-h2">Tools selected by what the project needs, not what we default to</h2>
-        <div class="rule"></div>
-      </div>
-      <div class="tools-groups">
-        <div class="tools-group reveal">
-          <div class="tools-group-head">End-to-End Automation</div>
-          <div class="tools-tags"><span class="tools-tag">Playwright</span><span class="tools-tag">Cypress</span><span class="tools-tag">Selenium</span><span class="tools-tag">WebdriverIO</span></div>
-        </div>
-        <div class="tools-group reveal" style="transition-delay:.06s;">
-          <div class="tools-group-head">Unit &amp; Integration</div>
-          <div class="tools-tags"><span class="tools-tag">Jest</span><span class="tools-tag">Vitest</span><span class="tools-tag">Pytest</span><span class="tools-tag">JUnit</span><span class="tools-tag">Testing Library</span></div>
-        </div>
-        <div class="tools-group reveal" style="transition-delay:.12s;">
-          <div class="tools-group-head">Performance &amp; Load</div>
-          <div class="tools-tags"><span class="tools-tag">k6</span><span class="tools-tag">Apache JMeter</span><span class="tools-tag">Gatling</span><span class="tools-tag">Locust</span></div>
-        </div>
-        <div class="tools-group reveal" style="transition-delay:.18s;">
-          <div class="tools-group-head">Mobile Testing</div>
-          <div class="tools-tags"><span class="tools-tag">Appium</span><span class="tools-tag">XCTest</span><span class="tools-tag">Espresso</span><span class="tools-tag">BrowserStack</span></div>
-        </div>
-        <div class="tools-group reveal" style="transition-delay:.22s;">
-          <div class="tools-group-head">API Testing</div>
-          <div class="tools-tags"><span class="tools-tag">Postman</span><span class="tools-tag">REST Assured</span><span class="tools-tag">Supertest</span><span class="tools-tag">Pact</span></div>
-        </div>
-        <div class="tools-group reveal" style="transition-delay:.26s;">
-          <div class="tools-group-head">Accessibility</div>
-          <div class="tools-tags"><span class="tools-tag">axe-core</span><span class="tools-tag">WAVE</span><span class="tools-tag">Lighthouse</span><span class="tools-tag">NVDA</span></div>
-        </div>
-        <div class="tools-group reveal" style="transition-delay:.30s;">
-          <div class="tools-group-head">Security Testing</div>
-          <div class="tools-tags"><span class="tools-tag">OWASP ZAP</span><span class="tools-tag">Burp Suite</span><span class="tools-tag">Nessus</span></div>
-        </div>
-        <div class="tools-group reveal" style="transition-delay:.34s;">
-          <div class="tools-group-head">Tracking &amp; Reporting</div>
-          <div class="tools-tags"><span class="tools-tag">Jira</span><span class="tools-tag">Linear</span><span class="tools-tag">TestRail</span><span class="tools-tag">Allure</span></div>
+        <div class="story-content">
+          <p class="section-label">Our Approach</p>
+          <h2 class="section-title">Quality assurance is engineering, not inspection</h2>
+          <p>Most QA fails because it is treated as a final gate: code is built, then tested, then shipped. We embed QA from the first sprint. Test cases are written alongside features, not after them. Automation is built incrementally throughout the build, not bolted on before release.</p>
+          <p>We test at four levels: unit, integration, system, and acceptance. Manual exploratory testing covers the edge cases that automated suites miss. Performance and security testing are not optional extras. Every release is accompanied by a test report that tells you exactly what was tested, what passed, and what was fixed before you saw it.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- FAQ -->
-  <section aria-labelledby="faq-h2">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">Common Questions</span>
-        <h2 id="faq-h2">Before we start</h2>
-        <div class="rule"></div>
-      </div>
-      <div class="faq-wrap">
-        <div class="accordion-item open reveal">
-          <button class="accordion-btn" onclick="toggleAccordion(this)" aria-expanded="true"><h4>What types of testing does GreaterHeight provide?</h4><span class="accordion-icon">+</span></button>
-          <div class="accordion-body"><p>We provide functional testing, regression testing, automated end-to-end testing, performance and load testing, security and penetration testing, accessibility testing, API testing, and mobile app testing. The mix varies by project: a startup preparing for launch typically needs functional and regression coverage first; a high-traffic platform under scaling pressure needs load and performance profiling; a consumer application seeking WCAG compliance needs an accessibility audit. We assess what a project needs and build a test strategy accordingly rather than applying a fixed suite to every engagement.</p></div>
-        </div>
-        <div class="accordion-item reveal" style="transition-delay:.04s;">
-          <button class="accordion-btn" onclick="toggleAccordion(this)" aria-expanded="false"><h4>How does GreaterHeight approach test automation?</h4><span class="accordion-icon">+</span></button>
-          <div class="accordion-body"><p>We build automated test suites that run on every commit or pull request as part of a CI/CD pipeline. The automation covers the most stable, highest-value paths first — user journeys that must work on every release — and grows incrementally rather than trying to automate everything at once. We use Playwright, Cypress, Selenium, Appium, Jest, Pytest, and k6 depending on the technology stack. The test suite becomes a permanent asset of the codebase, not a one-time deliverable that becomes unmaintained after the engagement ends.</p></div>
-        </div>
-        <div class="accordion-item reveal" style="transition-delay:.08s;">
-          <button class="accordion-btn" onclick="toggleAccordion(this)" aria-expanded="false"><h4>Can GreaterHeight improve QA on an existing project?</h4><span class="accordion-icon">+</span></button>
-          <div class="accordion-body"><p>Yes. Many of our QA engagements start with a coverage audit: we assess what testing already exists, what is missing, and what the highest-risk areas of the application are. From the audit we produce a prioritised testing plan. We then build out the missing coverage incrementally. For projects with no testing at all, we start with smoke and regression tests for the most critical flows, then expand coverage into edge cases and negative scenarios over subsequent sprints.</p></div>
-        </div>
-        <div class="accordion-item reveal" style="transition-delay:.12s;">
-          <button class="accordion-btn" onclick="toggleAccordion(this)" aria-expanded="false"><h4>What is the difference between QA and QC?</h4><span class="accordion-icon">+</span></button>
-          <div class="accordion-body"><p>Quality Assurance is process-oriented: it sets up the conditions, workflows, and standards that prevent defects from being introduced in the first place — test planning, review processes, standards, checklists. Quality Control is product-oriented: it checks whether the product meets the required standards — running tests, finding defects, reporting them. In practice the two work together. Our QA service covers both: we design the testing process and standards (QA), and we execute the testing that finds and reports defects (QC).</p></div>
-        </div>
-        <div class="accordion-item reveal" style="transition-delay:.16s;">
-          <button class="accordion-btn" onclick="toggleAccordion(this)" aria-expanded="false"><h4>How is a QA engagement structured and priced?</h4><span class="accordion-icon">+</span></button>
-          <div class="accordion-body"><p>QA engagements are structured in two ways. A project-based engagement covers a defined scope of work — a release, a migration, an audit — with a fixed deliverable and timeframe. A retainer-based engagement provides ongoing QA support across a team's development cycle, reviewing releases and maintaining the test suite. Pricing depends on the scope and the mix of manual versus automated testing required. We quote after a brief discovery call where we assess the application, the stack, the team's existing process, and the coverage gaps to be addressed.</p></div>
-        </div>
+  <!-- CAPABILITY GRID -->
+  <section class="section section-alt">
+    <div class="container">
+      <p class="section-label reveal">What We Test</p>
+      <h2 class="section-title reveal">Six testing disciplines in every QA engagement</h2>
+      <p class="section-lead reveal">A test suite that only tests happy paths is not a test suite. These are the disciplines we apply to every product we test.</p>
+      <div class="capability-grid">
+          <div class="capability-card reveal" style="transition-delay:0.00s;">
+            <div class="capability-num">01</div>
+            <div class="capability-body">
+              <h3>Functional and Acceptance Testing</h3>
+              <p>Every user story is tested against its acceptance criteria before it is considered done. Manual and automated tests cover the stated requirements and the edge cases around them.</p>
+            </div>
+          </div>
+          <div class="capability-card reveal" style="transition-delay:0.07s;">
+            <div class="capability-num">02</div>
+            <div class="capability-body">
+              <h3>Automated Regression Testing</h3>
+              <p>A growing automated suite that runs on every commit, catching regressions introduced by new work before they reach staging or production.</p>
+            </div>
+          </div>
+          <div class="capability-card reveal" style="transition-delay:0.14s;">
+            <div class="capability-num">03</div>
+            <div class="capability-body">
+              <h3>Performance and Load Testing</h3>
+              <p>We define performance benchmarks before testing begins. Load tests simulate real traffic profiles, not idealised conditions, and results are compared to the agreed baselines.</p>
+            </div>
+          </div>
+          <div class="capability-card reveal" style="transition-delay:0.21s;">
+            <div class="capability-num">04</div>
+            <div class="capability-body">
+              <h3>Security and Vulnerability Testing</h3>
+              <p>OWASP Top 10 coverage, authentication bypass attempts, injection testing, and dependency vulnerability scanning. Security testing is not an audit. It is a build requirement.</p>
+            </div>
+          </div>
+          <div class="capability-card reveal" style="transition-delay:0.28s;">
+            <div class="capability-num">05</div>
+            <div class="capability-body">
+              <h3>API and Integration Testing</h3>
+              <p>Every API endpoint is tested for correct responses, error handling, authentication enforcement, and contract compliance. Third-party integrations are tested against their sandbox environments.</p>
+            </div>
+          </div>
+          <div class="capability-card reveal" style="transition-delay:0.35s;">
+            <div class="capability-num">06</div>
+            <div class="capability-body">
+              <h3>Exploratory and Edge-Case Testing</h3>
+              <p>Human QA engineers explore the product as adversarial users. The cases that automated suites miss are the ones that damage user trust most severely.</p>
+            </div>
+          </div>
       </div>
     </div>
   </section>
 
-  <!-- CTA -->
-  <div class="cta-band">
-    <div class="reveal">
-      <span class="eyebrow eyebrow-lt">Start a QA Engagement</span>
-      <h2>Your next release should not be a gamble</h2>
-      <p>Start with a QA assessment: we review your current testing coverage, identify the highest-risk gaps, and propose a testing strategy for your stack and release cadence.</p>
-      <div class="cta-btns">
-        <a href="/contact" class="btn-primary">Request a QA Assessment</a>
-        <a href="/what-we-do/engineering/support/" class="btn-outline">Product Maintenance &amp; Support</a>
+  <!-- PRINCIPLES (DARK) -->
+  <section class="section-dark">
+    <div class="container">
+      <p class="section-label reveal">How We Work</p>
+      <h2 class="section-title reveal" style="color:var(--white);">The testing disciplines we do not compromise on</h2>
+      <p class="section-lead reveal" style="color:rgba(255,255,255,.75);">Quality cannot be tested in at the end. These are the principles that make our QA engagements effective rather than ceremonial.</p>
+      <div class="principles-grid">
+          <div class="principle-card">
+            <h4>Shift-Left Testing</h4>
+            <p>QA begins in sprint one, not sprint ten. Test cases are written before code is written. Bugs found in development cost a fraction of bugs found in production.</p>
+          </div>
+          <div class="principle-card">
+            <h4>Test Cases Before Code</h4>
+            <p>Acceptance criteria drive the test cases. If a feature does not have an acceptance criterion, it does not have a test, and it does not ship.</p>
+          </div>
+          <div class="principle-card">
+            <h4>Zero Known Bugs to Production</h4>
+            <p>We do not ship with known defects and a plan to fix them. If it is known, it is fixed or it is not in this release.</p>
+          </div>
+          <div class="principle-card">
+            <h4>Automation as a Build Output</h4>
+            <p>The automated test suite is a deliverable of every build engagement. It is maintained alongside the codebase, not abandoned at handover.</p>
+          </div>
+          <div class="principle-card">
+            <h4>Performance Baselines, Not Assumptions</h4>
+            <p>We agree performance benchmarks before testing. "It feels fast" is not a test result.</p>
+          </div>
+          <div class="principle-card">
+            <h4>Transparent Test Reporting</h4>
+            <p>Every release is accompanied by a test report: scope, results, issues found, issues fixed, and known limitations. No surprises on release day.</p>
+          </div>
       </div>
     </div>
-  </div>
+  </section>
+
+  <!-- PULL QUOTE -->
+  <section class="section">
+    <div class="container">
+      <div class="pull-quote reveal">
+        <blockquote>A bug found in development costs one hour. The same bug found in production costs one hour to fix and an unknown amount of user trust to recover. <strong>That asymmetry is the entire case for quality assurance.</strong></blockquote>
+        <p class="pull-quote-attr">GreaterHeight Technologies, QA Engineering Practice</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="cta-band">
+    <div class="cta-band-inner">
+      <h2>Get a free QA audit of your current test coverage</h2>
+      <p>We review your existing test suite, identify the coverage gaps, and recommend a testing strategy. No obligation. No proposal before the audit is complete.</p>
+      <div class="cta-pair">
+        <a href="/contact" class="btn-primary">Request a QA Audit</a>
+        <a href="/what-we-do/engineering/maintenance/" class="btn-outline-white">App Maintenance</a>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer>

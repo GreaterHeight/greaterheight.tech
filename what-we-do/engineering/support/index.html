@@ -476,6 +476,61 @@ var CATEGORY_ICONS={
 .search-kbd-bar{padding:.55rem 1.25rem;border-top:1px solid var(--border,#E8E4DC);display:flex;gap:1.2rem;font-size:.72rem;color:var(--txt-3,#9A9A94);}
 .search-kbd-bar kbd{font-family:var(--font);border:1px solid var(--border,#E8E4DC);border-radius:4px;padding:.1rem .35rem;font-size:.68rem;}
 
+
+.page-hero.photo-hero{background-size:cover;background-position:center top;min-height:600px;}.page-hero.photo-hero .container{position:relative;z-index:1;}
+.page-hero.photo-hero::before{background:linear-gradient(108deg,rgba(5,25,15,.95) 0%,rgba(13,61,40,.85) 45%,rgba(13,61,40,.5) 72%,transparent 100%);}
+.stats-band{background:var(--forest);padding:var(--sp-7) 0;}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:0;}
+.stat-item{text-align:center;padding:var(--sp-5) var(--sp-4);border-right:1px solid rgba(255,255,255,.08);}
+.stat-item:last-child{border-right:none;}
+.stat-number{font-size:clamp(2rem,4vw,3rem);font-weight:700;color:var(--white);line-height:1;display:block;}
+.stat-unit{color:var(--teal-glow);}
+.stat-label{font-size:var(--ts-xs);color:rgba(255,255,255,.55);text-transform:uppercase;letter-spacing:.08em;margin-top:var(--sp-2);display:block;line-height:1.5;}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-9);align-items:center;}
+.story-grid.reverse{direction:rtl;}.story-grid.reverse>*{direction:ltr;}
+.story-image{position:relative;border-radius:20px;overflow:hidden;min-height:420px;background:linear-gradient(135deg,var(--teal) 0%,var(--forest) 100%);}
+.story-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.story-image .img-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(5,25,15,.4) 0%,transparent 60%);}
+.story-badge{position:absolute;bottom:var(--sp-5);left:var(--sp-5);background:rgba(5,25,15,.88);backdrop-filter:blur(8px);border:1px solid rgba(30,180,150,.35);border-radius:14px;padding:var(--sp-3) var(--sp-4);text-align:center;}
+.story-badge .badge-num{font-size:2rem;font-weight:700;color:var(--white);line-height:1;}
+.story-badge .badge-label{font-size:var(--ts-xs);color:var(--mint);text-transform:uppercase;letter-spacing:.07em;margin-top:3px;}
+.badge-num{font-size:1.8rem;font-weight:700;color:var(--white);line-height:1;}
+.badge-label{font-size:.68rem;color:var(--teal-glow);text-transform:uppercase;letter-spacing:.07em;margin-top:2px;}
+.story-content .section-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--teal-glow);margin-bottom:var(--sp-3);}
+.story-content .section-title{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:700;color:var(--txt);line-height:1.25;margin-bottom:var(--sp-5);}
+.story-content p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.8;margin-bottom:var(--sp-4);}
+.section{padding:96px 0;}
+.section-alt{background:var(--bg-alt);}
+.section-dark{background:var(--forest);color:var(--white);}
+.section-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--teal-glow);margin-bottom:var(--sp-3);}
+.section-title{font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:700;color:var(--txt);line-height:1.2;margin-bottom:var(--sp-5);}
+.section-lead{font-size:var(--ts-base);color:var(--txt-2);line-height:1.75;max-width:700px;margin-bottom:0;}
+.capability-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-5);margin-top:var(--sp-7);}
+.capability-card{background:var(--bg-card);border:1px solid var(--border);border-radius:20px;padding:var(--sp-6);display:flex;gap:var(--sp-5);align-items:flex-start;}
+.capability-num{font-size:2.5rem;font-weight:700;color:var(--teal-lite);line-height:1;min-width:3rem;flex-shrink:0;}
+.capability-body h3{font-size:var(--ts-base);font-weight:700;color:var(--txt);margin-bottom:var(--sp-2);}
+.capability-body p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.65;}
+.principles-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-4);margin-top:var(--sp-6);}
+.principle-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:var(--sp-5);}
+.principle-card h4{font-size:var(--ts-sm);font-weight:700;color:var(--mint);margin-bottom:var(--sp-2);}
+.principle-card p{font-size:var(--ts-xs);color:rgba(255,255,255,.7);line-height:1.6;}
+.pull-quote{border-left:4px solid var(--cr);padding:var(--sp-6) var(--sp-7);background:var(--cr-lite);border-radius:0 var(--r) var(--r) 0;}
+.pull-quote blockquote{font-size:clamp(1.2rem,2.5vw,1.5rem);font-weight:300;color:var(--txt);line-height:1.6;letter-spacing:-.01em;}
+.pull-quote blockquote strong{font-weight:700;color:var(--cr);}
+.pull-quote-attr{margin-top:var(--sp-3);font-size:var(--ts-sm);color:var(--txt-3);font-style:italic;}
+.cta-band{background:var(--forest) !important;padding:96px 0 !important;position:relative;overflow:hidden;}.cta-band::before{display:none !important;}
+.cta-band-inner{max-width:900px;margin:0 auto;text-align:center;padding:0 var(--sp-6);position:relative;z-index:1;display:block !important;}
+.cta-band-inner h2{font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:700;color:var(--white);margin-bottom:var(--sp-5);text-align:center;max-width:none;}
+.cta-band-inner p{font-size:var(--ts-base);color:rgba(255,255,255,.75);line-height:1.75;margin-bottom:var(--sp-7);}
+.cta-pair{display:flex;gap:var(--sp-4);justify-content:center;flex-wrap:wrap;}
+.btn-primary{display:inline-block;padding:.9rem 2.2rem;background:var(--cr);color:var(--white);border-radius:999px;font-weight:700;font-size:var(--ts-sm);text-decoration:none;transition:background var(--dur-fast);}
+.btn-primary:hover{background:var(--cr-mid);}
+.btn-outline-white{display:inline-block;padding:.9rem 2.2rem;border:2px solid rgba(255,255,255,.4);color:var(--white);border-radius:999px;font-weight:600;font-size:var(--ts-sm);text-decoration:none;transition:border-color var(--dur-fast);}
+.btn-outline-white:hover{border-color:rgba(255,255,255,.8);}
+@media(max-width:1100px){.principles-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:900px){.stats-row{grid-template-columns:repeat(2,1fr);}.stat-item{border-right:none;border-bottom:1px solid rgba(255,255,255,.08);}.story-grid{grid-template-columns:1fr;}.capability-grid{grid-template-columns:1fr;}}
+@media(max-width:768px){.principles-grid{grid-template-columns:1fr;}}
+
 </style>
 </head>
 <body>
@@ -520,295 +575,178 @@ var CATEGORY_ICONS={
 </div>
 
 <main id="main">
-  <div class="breadcrumb"><div class="wrap"><nav aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/what-we-do/">What We Do</a><span class="sep">/</span><a href="/what-we-do/engineering/">Product Engineering</a><span class="sep">/</span><span>Product Maintenance &amp; Support</span></nav></div></div>
+  <div class="breadcrumb"><div class="wrap"><nav aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/what-we-do/">What We Do</a><span class="sep">/</span><a href="/what-we-do/engineering/">Product Engineering</a><span class="sep">/</span><span>Product Maintenance & Support</span></nav></div></div>
 
   <!-- HERO -->
-  <div class="hero" aria-labelledby="hero-h1">
-    <div class="hero-bg"><img src="/assets/images/engineering/support/hero.jpg" alt="A support engineer at a standing desk reviews an open ticket management dashboard on two large monitors, one showing a list of support tickets sorted by priority and the other showing a live server health timeline" loading="eager" onerror="this.style.opacity='0'"></div>
-    <div class="hero-inner">
-      <div>
-        <div class="hero-label reveal">Product Engineering &mdash; Product Support</div>
-        <h1 id="hero-h1" class="hero-h1 reveal" style="transition-delay:.06s;">Your product in production<br>deserves a <strong>partner</strong>, not a helpdesk</h1>
-        <p class="hero-desc reveal" style="transition-delay:.12s;">A software product does not stop needing engineering attention the moment it launches. Users raise issues, infrastructure needs care, dependencies go out of date, and the market keeps moving. GreaterHeight provides SLA-backed product support and ongoing maintenance under one retainer, so the same team managing your uptime is also evolving your product.</p>
-        <div class="hero-btns reveal" style="transition-delay:.18s;">
-          <a href="/contact" class="btn-primary">Discuss a Support Retainer</a>
-          <a href="#plans" class="btn-outline">View Support Plans</a>
-        </div>
-      </div>
-      <div class="sla-panel reveal" style="transition-delay:.22s;" aria-label="SLA response time overview">
-        <div class="sla-panel-head">Response SLAs at a glance</div>
-        <div class="sla-row">
-          <span class="sla-tier-name">Essential</span>
-          <div class="sla-tier-badges"><span class="sla-badge critical">4h critical</span><span class="sla-badge uptime">99.5% uptime</span></div>
-        </div>
-        <div class="sla-row">
-          <span class="sla-tier-name">Professional</span>
-          <div class="sla-tier-badges"><span class="sla-badge critical">2h critical</span><span class="sla-badge high">4h high</span><span class="sla-badge uptime">99.9%</span></div>
-        </div>
-        <div class="sla-row">
-          <span class="sla-tier-name">Enterprise</span>
-          <div class="sla-tier-badges"><span class="sla-badge critical">1h critical</span><span class="sla-badge high">2h high</span><span class="sla-badge uptime">99.95%</span></div>
-        </div>
-        <div class="sla-panel-note">First response means a named engineer, not an automated acknowledgement. Resolution timelines are communicated once severity is assessed.</div>
-      </div>
-    </div>
-  </div>
-
-  <!-- WHAT WE COVER -->
-  <section aria-labelledby="covers-h2">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">What Is Covered</span>
-        <h2 id="covers-h2">Six categories of work, all under one retainer</h2>
-        <p>Support and maintenance cover different kinds of work, but they draw on the same knowledge of your product. Separating them into different vendors creates information gaps. We cover both.</p>
-        <div class="rule"></div>
-      </div>
-      <div class="covers-grid">
-        <div class="cover-card c1 reveal">
-          <div class="cover-icon">&#128204;</div>
-          <h3>Bug Triage &amp; Resolution</h3>
-          <p>Reported issues are assessed, prioritised, and resolved by the same team that knows the codebase. No handoffs to teams with no context.</p>
-        </div>
-        <div class="cover-card c2 reveal" style="transition-delay:.06s;">
-          <div class="cover-icon">&#128200;</div>
-          <h3>Infrastructure Monitoring</h3>
-          <p>24/7 uptime monitoring with alerting. We know when something goes wrong before your users report it, and we act before it becomes an incident.</p>
-        </div>
-        <div class="cover-card c3 reveal" style="transition-delay:.12s;">
-          <div class="cover-icon">&#128296;</div>
-          <h3>Dependency &amp; Security Updates</h3>
-          <p>Libraries, runtimes, and frameworks that go out of date are a security liability. We track and apply updates on a defined schedule, with testing before each release.</p>
-        </div>
-        <div class="cover-card c4 reveal" style="transition-delay:.18s;">
-          <div class="cover-icon">&#9889;</div>
-          <h3>Performance Optimisation</h3>
-          <p>Slow queries, memory leaks, and resource waste accumulate over time. Planned performance reviews keep the product responsive as usage grows.</p>
-        </div>
-        <div class="cover-card c5 reveal" style="transition-delay:.24s;">
-          <div class="cover-icon">&#128221;</div>
-          <h3>Feature Maintenance</h3>
-          <p>Minor feature work, UI adjustments, copy changes, and backlog items within the allocated monthly hours, managed in a prioritised queue.</p>
-        </div>
-        <div class="cover-card c6 reveal" style="transition-delay:.30s;">
-          <div class="cover-icon">&#128202;</div>
-          <h3>Monthly Reporting</h3>
-          <p>A written monthly report covers uptime statistics, issues resolved, maintenance completed, and what is planned for the next period.</p>
+  <section class="page-hero photo-hero reveal" style="background-image:url('/assets/images/what-we-do/engineering/support/hero-bg.jpg');" aria-labelledby="hero-h1">
+    <div class="container">
+      <div class="page-hero-inner">
+        <p class="page-hero-label">Product Engineering</p>
+        <h1 id="hero-h1">Technical support that <em>resolves</em><br>not just responds</h1>
+        <p class="page-hero-desc">Support is not a ticket queue. It is the operational layer that keeps your users productive and your product viable. We provide structured technical support covering incident response, user queries, feature requests, and system monitoring, with defined SLAs and transparent reporting.</p>
+        <div class="page-hero-btns">
+          <a href="/contact" class="btn-primary">Discuss Support Requirements</a>
+          <a href="/what-we-do/engineering/maintenance/" class="btn-outline-white">App Maintenance</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- TICKET LIFECYCLE -->
-  <div class="lifecycle-band" aria-labelledby="lifecycle-h2">
-    <div class="wrap">
-      <div class="lifecycle-head reveal">
-        <span class="eyebrow eyebrow-lt">How a Ticket Moves</span>
-        <h2 id="lifecycle-h2">Every issue follows a defined path from report to resolution</h2>
-        <p>Consistency in how issues are handled is what makes support predictable. No issue falls through the cracks, no step is skipped, no resolution is undocumented.</p>
-      </div>
-      <div class="lifecycle-flow">
-        <div class="lifecycle-step reveal">
-          <div class="lifecycle-node">&#128273;</div>
-          <div class="lifecycle-title">Issue Reported</div>
-          <div class="lifecycle-desc">Via your support channel — email, portal, Slack, or integration with your ticketing system.</div>
+  <!-- STATS BAND -->
+  <div class="stats-band">
+    <div class="container">
+      <div class="stats-row">
+        <div class="stat-item">
+          <span class="stat-number">L1-L3<span class="stat-unit"></span></span>
+          <span class="stat-label">Support Tiers Covered</span>
         </div>
-        <div class="lifecycle-step reveal" style="transition-delay:.06s;">
-          <div class="lifecycle-node">&#128269;</div>
-          <div class="lifecycle-title">Triaged &amp; Classified</div>
-          <div class="lifecycle-desc">Severity assigned (Critical / High / Medium / Low). SLA clock starts on first response.</div>
+        <div class="stat-item">
+          <span class="stat-number">4hr<span class="stat-unit"></span></span>
+          <span class="stat-label">Critical Incident SLA</span>
         </div>
-        <div class="lifecycle-step reveal" style="transition-delay:.12s;">
-          <div class="lifecycle-node">&#128736;&#65039;</div>
-          <div class="lifecycle-title">Engineer Assigned</div>
-          <div class="lifecycle-desc">Named engineer takes ownership. Investigation begins with context from the full codebase.</div>
+        <div class="stat-item">
+          <span class="stat-number">99%<span class="stat-unit"></span></span>
+          <span class="stat-label">Ticket Resolution Rate</span>
         </div>
-        <div class="lifecycle-step reveal" style="transition-delay:.18s;">
-          <div class="lifecycle-node">&#127381;</div>
-          <div class="lifecycle-title">Fix Deployed</div>
-          <div class="lifecycle-desc">Resolution tested in staging, deployed to production, and monitored for 24 hours post-release.</div>
-        </div>
-        <div class="lifecycle-step reveal" style="transition-delay:.24s;">
-          <div class="lifecycle-node">&#10003;</div>
-          <div class="lifecycle-title">Ticket Closed</div>
-          <div class="lifecycle-desc">Summary posted, root cause documented, ticket logged in monthly report for review.</div>
+        <div class="stat-item">
+          <span class="stat-number">Monthly<span class="stat-unit"></span></span>
+          <span class="stat-label">SLA Reporting</span>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- ESCALATION PATH — image left -->
-  <div class="escalation-wrap">
-    <div class="escalation-img">
-      <img src="/assets/images/engineering/support/team.jpg" alt="Two support engineers sit side by side at a shared workstation, one on the phone talking to a client while the other types on a keyboard, both looking at the same open ticket on a shared monitor showing a production incident log" loading="lazy" onerror="this.style.opacity='0'">
-    </div>
-    <div class="escalation-content reveal">
-      <span class="eyebrow eyebrow-teal">When Things Escalate</span>
-      <h2>Critical issues have a defined escalation path, not an ad hoc scramble</h2>
-      <p>The difference between an incident that takes two hours and one that takes two days is almost never technical. It is process. We define escalation before anything goes wrong, so the team knows exactly what to do when something does.</p>
-      <div class="escalation-steps">
-        <div class="escalation-step">
-          <div class="esc-num">1</div>
-          <div class="esc-body"><h4>Alert fires</h4><p>Monitoring system detects anomaly and raises an alert within 60 seconds.</p></div>
-        </div>
-        <div class="escalation-step">
-          <div class="esc-num">2</div>
-          <div class="esc-body"><h4>On-call engineer acknowledged</h4><p>Assigned engineer confirms acknowledgement and begins investigation within SLA window.</p></div>
-        </div>
-        <div class="escalation-step">
-          <div class="esc-num">3</div>
-          <div class="esc-body"><h4>Client notified</h4><p>You receive a status update within 30 minutes of the alert, confirming the team is active on the issue.</p></div>
-        </div>
-        <div class="escalation-step">
-          <div class="esc-num">4</div>
-          <div class="esc-body"><h4>Senior engineer pulled in</h4><p>If resolution is not in sight within the first hour, a senior engineer joins to bring additional expertise.</p></div>
-        </div>
-        <div class="escalation-step">
-          <div class="esc-num">5</div>
-          <div class="esc-body"><h4>Post-incident review</h4><p>Once resolved, we document root cause, contributing factors, and measures taken to prevent recurrence.</p></div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- SUPPORT PLANS -->
-  <section id="plans" class="plans-band" aria-labelledby="plans-h2">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow eyebrow-teal">Support Plans</span>
-        <h2 id="plans-h2">Three tiers, each with a defined scope and SLA</h2>
-        <p>All tiers include ticket handling, monitoring, monthly reporting, and a maintenance allocation. The tier determines the response speed, the hours available, and the depth of partnership.</p>
-        <div class="rule"></div>
-      </div>
-      <div class="plans-grid">
-        <div class="plan-card reveal">
-          <div class="plan-name">Essential</div>
-          <div class="plan-tagline">Structured support for a stable product that needs reliable coverage without a large ongoing footprint.</div>
-          <div class="plan-sla">
-            <div class="plan-sla-row"><span>Critical response</span><strong>4 hours</strong></div>
-            <div class="plan-sla-row"><span>High priority</span><strong>8 hours</strong></div>
-            <div class="plan-sla-row"><span>Uptime SLA</span><strong>99.5%</strong></div>
-            <div class="plan-sla-row"><span>Maintenance hours</span><strong>8 hrs/month</strong></div>
+  <!-- STORY -->
+  <section class="section reveal">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-image">
+          <img src="/assets/images/what-we-do/engineering/support/story.jpg" alt="Support engineer reviewing open ticket management dashboard with priority-sorted queue" loading="lazy" onerror="this.style.opacity='0'">
+          <div class="img-overlay"></div>
+          <div class="story-badge">
+            <div class="badge-num">99%</div>
+            <div class="badge-label">Resolution Rate</div>
           </div>
-          <div class="plan-features">
-            <div class="plan-feature">Ticket portal access</div>
-            <div class="plan-feature">Infrastructure monitoring &amp; alerting</div>
-            <div class="plan-feature">Monthly health report</div>
-            <div class="plan-feature">Dependency &amp; security patching</div>
-            <div class="plan-feature">Email support channel</div>
-          </div>
-          <div class="plan-cta"><a href="/contact">Get a Quote</a></div>
         </div>
-        <div class="plan-card featured reveal" style="transition-delay:.08s;">
-          <div class="plan-badge">Most Chosen</div>
-          <div class="plan-name">Professional</div>
-          <div class="plan-tagline">Active support for a live product with regular releases and a team that needs confidence in what ships.</div>
-          <div class="plan-sla">
-            <div class="plan-sla-row"><span>Critical response</span><strong>2 hours</strong></div>
-            <div class="plan-sla-row"><span>High priority</span><strong>4 hours</strong></div>
-            <div class="plan-sla-row"><span>Uptime SLA</span><strong>99.9%</strong></div>
-            <div class="plan-sla-row"><span>Maintenance hours</span><strong>20 hrs/month</strong></div>
-          </div>
-          <div class="plan-features">
-            <div class="plan-feature">Everything in Essential</div>
-            <div class="plan-feature">Dedicated support channel (Slack)</div>
-            <div class="plan-feature">Bi-weekly strategy calls</div>
-            <div class="plan-feature">Proactive performance monitoring</div>
-            <div class="plan-feature">Feature backlog management</div>
-            <div class="plan-feature">Release review &amp; sign-off</div>
-          </div>
-          <div class="plan-cta"><a href="/contact">Get a Quote</a></div>
-        </div>
-        <div class="plan-card reveal" style="transition-delay:.16s;">
-          <div class="plan-name">Enterprise</div>
-          <div class="plan-tagline">Full product operations partnership for high-traffic or regulated products where downtime carries serious consequences.</div>
-          <div class="plan-sla">
-            <div class="plan-sla-row"><span>Critical response</span><strong>1 hour</strong></div>
-            <div class="plan-sla-row"><span>High priority</span><strong>2 hours</strong></div>
-            <div class="plan-sla-row"><span>Uptime SLA</span><strong>99.95%</strong></div>
-            <div class="plan-sla-row"><span>Maintenance hours</span><strong>Custom</strong></div>
-          </div>
-          <div class="plan-features">
-            <div class="plan-feature">Everything in Professional</div>
-            <div class="plan-feature">Named account engineer</div>
-            <div class="plan-feature">Weekend &amp; holiday coverage</div>
-            <div class="plan-feature">Compliance &amp; audit documentation</div>
-            <div class="plan-feature">Dedicated infrastructure management</div>
-            <div class="plan-feature">Quarterly product roadmap reviews</div>
-          </div>
-          <div class="plan-cta"><a href="/contact">Get a Quote</a></div>
+        <div class="story-content">
+          <p class="section-label">Our Approach</p>
+          <h2 class="section-title">Support structured as an operational discipline</h2>
+          <p>Most support relationships are informal: a name, an email address, and a vague understanding of response times. We structure support as an operational engagement: defined tiers, agreed SLAs, documented escalation paths, and monthly reporting that shows you exactly how the support function is performing.</p>
+          <p>We cover L1 through L3 support, from first-contact user queries to deep technical incident investigation and resolution. Every ticket is logged, categorised, and tracked to resolution. Recurring issues are escalated to the maintenance cycle rather than patched repeatedly.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- COMMITMENT BAND -->
-  <div class="commit-band" aria-label="Partnership commitments">
-    <div class="wrap">
-      <div class="commit-row">
-        <div class="commit-item reveal">
-          <div class="commit-icon">&#128084;</div>
-          <div class="commit-title">Same Team, Always</div>
-          <div class="commit-desc">The engineer who handles your support ticket is the same engineer who knows your codebase. No context lost on handoffs.</div>
-        </div>
-        <div class="commit-item reveal" style="transition-delay:.06s;">
-          <div class="commit-icon">&#128196;</div>
-          <div class="commit-title">Written Every Month</div>
-          <div class="commit-desc">A monthly report documents every issue, every update, and every maintenance action. Nothing is verbal; everything is recorded.</div>
-        </div>
-        <div class="commit-item reveal" style="transition-delay:.12s;">
-          <div class="commit-icon">&#128270;</div>
-          <div class="commit-title">Proactive, Not Reactive</div>
-          <div class="commit-desc">We monitor your infrastructure and flag risks before users encounter them. Support is not just responding — it is anticipating.</div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- FAQ -->
-  <section aria-labelledby="faq-h2">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">Common Questions</span>
-        <h2 id="faq-h2">Before we start</h2>
-        <div class="rule"></div>
-      </div>
-      <div class="faq-wrap">
-        <div class="accordion-item open reveal">
-          <button class="accordion-btn" onclick="toggleAccordion(this)" aria-expanded="true"><h4>What is the difference between Product Maintenance and Product Support?</h4><span class="accordion-icon">+</span></button>
-          <div class="accordion-body"><p>Support is reactive: a user reports something, a ticket is raised, the team investigates and resolves it. Maintenance is planned: a schedule of updates, dependency upgrades, performance tuning, and backlog work that happens regardless of whether anything breaks. The two work together — a well-maintained product generates fewer support tickets, and a support team that spots recurring issues feeds them back into the maintenance backlog. GreaterHeight provides both under a single retainer, so the same team that answers your support tickets is also managing the planned maintenance cycle.</p></div>
-        </div>
-        <div class="accordion-item reveal" style="transition-delay:.04s;">
-          <button class="accordion-btn" onclick="toggleAccordion(this)" aria-expanded="false"><h4>How quickly does GreaterHeight respond to critical issues?</h4><span class="accordion-icon">+</span></button>
-          <div class="accordion-body"><p>Response times are defined in the SLA for each support tier. On the Professional tier, critical issues (production system down, data loss risk) receive an initial response within two hours during business hours; on Enterprise, critical response is available within one hour, including weekends. First response means a named engineer has acknowledged the ticket and begun investigation — not an automated acknowledgement. Resolution time depends on the nature of the issue, but we commit to continuous progress updates at defined intervals until the issue is resolved.</p></div>
-        </div>
-        <div class="accordion-item reveal" style="transition-delay:.08s;">
-          <button class="accordion-btn" onclick="toggleAccordion(this)" aria-expanded="false"><h4>Can GreaterHeight take over support for a product another team built?</h4><span class="accordion-icon">+</span></button>
-          <div class="accordion-body"><p>Yes, with a structured handover process. When inheriting an existing product, we begin with a 2-to-4-week transition period: we review the codebase, existing documentation, infrastructure, and outstanding bugs; we set up our monitoring and alerting; we shadow existing support channels; and we produce a product health report that documents what we found, what risks we identified, and what our plan is for the first 90 days. We do not take on a product cold — the transition period is mandatory, because inheriting a system without understanding it means inheriting its risks without the context to manage them.</p></div>
-        </div>
-        <div class="accordion-item reveal" style="transition-delay:.12s;">
-          <button class="accordion-btn" onclick="toggleAccordion(this)" aria-expanded="false"><h4>What does a support retainer include each month?</h4><span class="accordion-icon">+</span></button>
-          <div class="accordion-body"><p>Every retainer includes ticket handling for reported issues, infrastructure monitoring with alerting, a monthly health report, and a defined allocation of maintenance hours for planned work. The allocation varies by tier: Essential covers routine support and urgent fixes; Professional adds proactive monitoring, a larger maintenance allocation, and regular strategy calls; Enterprise adds dedicated engineering capacity, SLA guarantees across all priority levels, and direct access to a named account engineer. Each retainer is scoped during a brief discovery session before the engagement starts.</p></div>
-        </div>
-        <div class="accordion-item reveal" style="transition-delay:.16s;">
-          <button class="accordion-btn" onclick="toggleAccordion(this)" aria-expanded="false"><h4>How is a support retainer priced?</h4><span class="accordion-icon">+</span></button>
-          <div class="accordion-body"><p>Retainer pricing is based on three factors: the tier (which sets the SLA, response guarantees, and feature scope), the size and complexity of the product being supported (number of services, infrastructure components, integrations), and the volume of maintenance hours allocated per month. We quote after a brief product assessment — usually a one-hour call and a codebase review — so the quote reflects what your product actually needs rather than a generic bracket. Minimum engagement is three months; most ongoing relationships run on rolling 12-month terms with a 90-day exit notice.</p></div>
-        </div>
+  <!-- CAPABILITY GRID -->
+  <section class="section section-alt">
+    <div class="container">
+      <p class="section-label reveal">What We Cover</p>
+      <h2 class="section-title reveal">Six support capabilities in every engagement</h2>
+      <p class="section-lead reveal">Support is not a single activity. These are the disciplines that make a support engagement reliable rather than reactive.</p>
+      <div class="capability-grid">
+          <div class="capability-card reveal" style="transition-delay:0.00s;">
+            <div class="capability-num">01</div>
+            <div class="capability-body">
+              <h3>L1 to L3 Support Tiers</h3>
+              <p>First-contact user queries, second-tier technical investigation, and third-tier engineering escalation. Every tier is covered, with documented escalation criteria between them.</p>
+            </div>
+          </div>
+          <div class="capability-card reveal" style="transition-delay:0.07s;">
+            <div class="capability-num">02</div>
+            <div class="capability-body">
+              <h3>SLA Management and Reporting</h3>
+              <p>Defined response and resolution SLAs by ticket severity. Monthly reports show actual performance against target, not just a list of closed tickets.</p>
+            </div>
+          </div>
+          <div class="capability-card reveal" style="transition-delay:0.14s;">
+            <div class="capability-num">03</div>
+            <div class="capability-body">
+              <h3>Incident Response and Management</h3>
+              <p>P1 and P2 incidents are managed through a documented process: detection, triage, communication, resolution, and post-incident review. No improvised crisis management.</p>
+            </div>
+          </div>
+          <div class="capability-card reveal" style="transition-delay:0.21s;">
+            <div class="capability-num">04</div>
+            <div class="capability-body">
+              <h3>User Training and Documentation</h3>
+              <p>User-facing documentation, training sessions for new staff, and system guides that reduce first-contact ticket volume over time.</p>
+            </div>
+          </div>
+          <div class="capability-card reveal" style="transition-delay:0.28s;">
+            <div class="capability-num">05</div>
+            <div class="capability-body">
+              <h3>System Monitoring and Alerting</h3>
+              <p>Production monitoring, uptime checks, error rate alerting, and performance threshold notifications. Issues are detected before users report them.</p>
+            </div>
+          </div>
+          <div class="capability-card reveal" style="transition-delay:0.35s;">
+            <div class="capability-num">06</div>
+            <div class="capability-body">
+              <h3>Enhancement Request Management</h3>
+              <p>Feature requests and minor improvements captured, prioritised, and fed into the maintenance or development cycle. User feedback is not lost in a ticket queue.</p>
+            </div>
+          </div>
       </div>
     </div>
   </section>
 
-  <!-- CTA -->
-  <div class="cta-band">
-    <div class="reveal">
-      <span class="eyebrow eyebrow-lt">Start a Support Retainer</span>
-      <h2>Your product deserves an engineering team that never stops caring about it</h2>
-      <p>We start with a product assessment: a review of your codebase, infrastructure, and current support setup. From that, we propose the right tier and scope for where your product is now.</p>
-      <div class="cta-btns">
-        <a href="/contact" class="btn-primary">Request a Product Assessment</a>
-        <a href="/what-we-do/engineering/prototyping/" class="btn-outline">Product Prototyping</a>
+  <!-- PRINCIPLES (DARK) -->
+  <section class="section-dark">
+    <div class="container">
+      <p class="section-label reveal">How We Work</p>
+      <h2 class="section-title reveal" style="color:var(--white);">The disciplines behind a support engagement that actually works</h2>
+      <p class="section-lead reveal" style="color:rgba(255,255,255,.75);">Good support is invisible when it works. These are the principles that make it work.</p>
+      <div class="principles-grid">
+          <div class="principle-card">
+            <h4>Every Ticket Logged and Tracked</h4>
+            <p>No informal resolutions. Every support interaction is logged, categorised by type and severity, and tracked to resolution. The log is your audit trail.</p>
+          </div>
+          <div class="principle-card">
+            <h4>SLAs That Mean Something</h4>
+            <p>We agree response and resolution SLAs before the engagement begins, then report against them monthly. If we miss an SLA, the report says so.</p>
+          </div>
+          <div class="principle-card">
+            <h4>Recurring Issues Escalated</h4>
+            <p>A ticket that appears three times is not a support ticket. It is a defect. We escalate recurring issues to the maintenance cycle with a root-cause analysis attached.</p>
+          </div>
+          <div class="principle-card">
+            <h4>Documentation Reduces Ticket Volume</h4>
+            <p>User-facing documentation, in-product help, and training reduce first-contact volume over time. Good support makes itself less necessary.</p>
+          </div>
+          <div class="principle-card">
+            <h4>No Information in Email</h4>
+            <p>Support interactions live in the ticket system, not in personal inboxes. When a team member leaves, the support history does not leave with them.</p>
+          </div>
+          <div class="principle-card">
+            <h4>Transparent Monthly Reporting</h4>
+            <p>Volume by tier, resolution time by severity, recurring issues, SLA performance, and the enhancement requests in queue. Visibility, not just activity.</p>
+          </div>
       </div>
     </div>
-  </div>
+  </section>
+
+  <!-- PULL QUOTE -->
+  <section class="section">
+    <div class="container">
+      <div class="pull-quote reveal">
+        <blockquote>Support that only responds to what users report is seeing half the problem. The other half is in the monitoring data, in the patterns of recurring tickets, and in the gaps between what users expect and what the documentation explains.</blockquote>
+        <p class="pull-quote-attr">GreaterHeight Technologies, Product Support Practice</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="cta-band">
+    <div class="cta-band-inner">
+      <h2>Discuss a support engagement for your product</h2>
+      <p>We review your current support setup, identify the gaps, and propose an engagement model that fits your user volume and product complexity. No standard packages. Every engagement is scoped to the product.</p>
+      <div class="cta-pair">
+        <a href="/contact" class="btn-primary">Start the Conversation</a>
+        <a href="/what-we-do/engineering/maintenance/" class="btn-outline-white">App Maintenance</a>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer>
