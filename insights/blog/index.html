@@ -1065,9 +1065,20 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
   display:inline-flex;align-items:center;gap:.35rem;
 }
 .blog-hero-cta-row .btn-ghost:hover{color:var(--mint);}
+/* Hero stat strip */
+.hero-stat-strip{display:flex;align-items:center;gap:0;margin-top:var(--sp-7);flex-wrap:wrap;}
+.hero-stat{display:flex;flex-direction:column;gap:3px;padding:0 var(--sp-6) 0 0;}
+.hero-stat:first-child{padding-left:0;}
+.hero-stat-num{font-size:clamp(1.6rem,2.5vw,2rem);font-weight:800;color:#fff;line-height:1;}
+.hero-stat-num em{font-style:normal;font-weight:400;font-size:.6em;color:rgba(255,255,255,.55);margin-left:2px;}
+.hero-stat-label{font-size:.68rem;color:rgba(255,255,255,.55);letter-spacing:.08em;text-transform:uppercase;}
+.hero-stat-sep{width:1px;height:40px;background:rgba(255,255,255,.18);align-self:center;margin:0 var(--sp-5) 0 0;flex-shrink:0;}
 @media(max-width:600px){
   .blog-page-header{min-height:340px;padding:var(--sp-8) 0;}
   .blog-hero-cta-row{flex-direction:column;align-items:flex-start;}
+  .hero-stat-strip{gap:var(--sp-4);margin-top:var(--sp-5);}
+  .hero-stat-sep{display:none;}
+  .hero-stat{padding:0;}
 }
 
 /* ============================================================
@@ -1621,6 +1632,22 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
         <div class="blog-hero-cta-row">
           <a href="#article-grid" class="btn-primary">Read Our Latest &darr;</a>
           <a href="/insights/" class="btn-ghost">All Insights &rarr;</a>
+        </div>
+        <div class="hero-stat-strip" aria-label="Blog statistics">
+          <div class="hero-stat">
+            <span class="hero-stat-num">9</span>
+            <span class="hero-stat-label">Articles Published</span>
+          </div>
+          <div class="hero-stat-sep" aria-hidden="true"></div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">7</span>
+            <span class="hero-stat-label">Topic Areas</span>
+          </div>
+          <div class="hero-stat-sep" aria-hidden="true"></div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">Nov<em>'26</em></span>
+            <span class="hero-stat-label">Last Updated</span>
+          </div>
         </div>
       </div>
     </div>
