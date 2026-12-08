@@ -550,6 +550,67 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 .challenge-item h3{font-size:.95rem;font-weight:700;color:var(--forest-deep);margin-bottom:.5rem;}
 .challenge-item p{font-size:.85rem;color:var(--txt-2);line-height:1.6;margin:0;}
 
+/* ============================================================
+       PREMIUM PAGE ELEMENTS
+    ============================================================ */
+    .page-hero.photo-hero{background-size:cover;background-position:center top;min-height:600px;}.page-hero.photo-hero .container{position:relative;z-index:1;}
+.page-hero.photo-hero::before{background:linear-gradient(108deg,rgba(5,25,15,.95) 0%,rgba(13,61,40,.85) 45%,rgba(13,61,40,.5) 72%,transparent 100%);}
+.stats-band{background:var(--forest);padding:var(--sp-7) 0;}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:0;}
+.stat-item{text-align:center;padding:var(--sp-5) var(--sp-4);border-right:1px solid rgba(255,255,255,.08);}
+.stat-item:last-child{border-right:none;}
+.stat-number{font-size:clamp(2rem,4vw,3rem);font-weight:700;color:var(--white);line-height:1;display:block;}
+.stat-unit{color:var(--teal-glow);}
+.stat-label{font-size:var(--ts-xs);color:rgba(255,255,255,.55);text-transform:uppercase;letter-spacing:.08em;margin-top:var(--sp-2);display:block;line-height:1.5;}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-9);align-items:center;}
+.story-grid.reverse{direction:rtl;}.story-grid.reverse>*{direction:ltr;}
+.story-image{position:relative;border-radius:20px;overflow:hidden;min-height:420px;background:linear-gradient(135deg,var(--teal) 0%,var(--forest) 100%);}
+.story-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.story-image .img-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(5,25,15,.4) 0%,transparent 60%);}
+.story-badge{position:absolute;bottom:var(--sp-5);left:var(--sp-5);background:rgba(5,25,15,.88);backdrop-filter:blur(8px);border:1px solid rgba(30,180,150,.35);border-radius:14px;padding:var(--sp-3) var(--sp-4);text-align:center;}
+.badge-num{font-size:1.8rem;font-weight:700;color:var(--white);line-height:1;}
+.badge-label{font-size:.68rem;color:var(--teal-glow);text-transform:uppercase;letter-spacing:.07em;margin-top:2px;}
+.story-content .section-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--teal-glow);margin-bottom:var(--sp-3);}
+.story-content .section-title{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:700;color:var(--txt);line-height:1.25;margin-bottom:var(--sp-5);}
+.story-content .section-title.light{color:var(--white);}
+.story-content p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.8;margin-bottom:var(--sp-4);}
+.story-content p:last-child{margin-bottom:0;}
+.section{padding:96px 0;}
+.section-alt{background:var(--bg-alt);}
+.section-dark{background:var(--forest);color:var(--white);}
+.section-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--teal-glow);margin-bottom:var(--sp-3);}
+.section-title{font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:700;color:var(--txt);line-height:1.2;margin-bottom:var(--sp-5);}
+.section-lead{font-size:var(--ts-base);color:var(--txt-2);line-height:1.75;max-width:700px;margin-bottom:0;}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--sp-5);counter-reset:steps;margin-top:var(--sp-7);}
+.process-grid.steps-3{grid-template-columns:repeat(3,1fr);}
+.process-step{counter-increment:steps;position:relative;padding-top:3.5rem;}
+.process-step::before{content:counter(steps,decimal-leading-zero);position:absolute;top:0;left:0;font-size:2.4rem;font-weight:700;color:var(--teal-lite);line-height:1;}
+.process-step h3{font-size:var(--ts-base);font-weight:700;color:var(--txt);margin-bottom:var(--sp-2);}
+.process-step p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.6;}
+.pillar-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-5);margin-top:var(--sp-7);}
+.pillar-card{background:var(--bg-card);border:1px solid var(--border);border-radius:20px;padding:var(--sp-7) var(--sp-6);position:relative;overflow:hidden;transition:box-shadow var(--dur-med),transform var(--dur-med);}
+.pillar-card:hover{box-shadow:var(--sh-lg);transform:translateY(-4px);}
+.pillar-card::after{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:var(--grad-rule);}
+.pillar-num{font-size:3.5rem;font-weight:700;line-height:1;color:var(--teal-lite);margin-bottom:var(--sp-4);}
+.pillar-title{font-size:var(--ts-lg);font-weight:700;color:var(--txt);margin-bottom:var(--sp-3);}
+.pillar-desc{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.7;margin-bottom:var(--sp-4);}
+.pillar-list{display:flex;flex-direction:column;gap:var(--sp-2);list-style:none;}
+.pillar-list li{font-size:var(--ts-sm);color:var(--txt-2);display:flex;align-items:flex-start;gap:var(--sp-2);line-height:1.5;}
+.pillar-list li::before{content:'&#8594;';color:var(--teal-glow);flex-shrink:0;font-weight:700;}
+.pull-quote{border-left:4px solid var(--cr);padding:var(--sp-6) var(--sp-7);background:var(--cr-lite);border-radius:0 var(--r) var(--r) 0;}
+.pull-quote blockquote{font-size:clamp(1.2rem,2.5vw,1.5rem);font-weight:300;color:var(--txt);line-height:1.6;letter-spacing:-.01em;}
+.pull-quote blockquote strong{font-weight:700;color:var(--cr);}
+.pull-quote-attr{margin-top:var(--sp-3);font-size:var(--ts-sm);color:var(--txt-3);font-style:italic;}
+    .capability-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-5);margin-top:var(--sp-7);}
+.capability-card{background:var(--bg-card);border:1px solid var(--border);border-radius:20px;padding:var(--sp-6);display:flex;gap:var(--sp-5);align-items:flex-start;}
+.capability-num{font-size:2.5rem;font-weight:700;color:var(--teal-lite);line-height:1;min-width:3rem;flex-shrink:0;}
+.capability-body h3{font-size:var(--ts-base);font-weight:700;color:var(--txt);margin-bottom:var(--sp-2);}
+.capability-body p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.65;}
+.principles-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-4);margin-top:var(--sp-6);}
+.principle-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:var(--sp-5);}
+.principle-card h4{font-size:var(--ts-sm);font-weight:700;color:var(--mint);margin-bottom:var(--sp-2);}
+.principle-card p{font-size:var(--ts-xs);color:rgba(255,255,255,.7);line-height:1.6;}
+
 </style>
 </head>
 <body>
@@ -898,58 +959,168 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 </div>
 
 <main>
-  <section class="page-hero">
-    <div class="wrap">
-      <div class="eyebrow">Industry — Public Sector</div>
-      <h1>Digital Government Services<br>That Serve Every Citizen</h1>
-      <p class="hero-lead">GreaterHeight Technologies partners with federal ministries, state agencies, and local authorities to build citizen-facing digital services, interoperable data platforms, and administrative systems that improve governance and public service delivery.</p>
-      <div class="hero-cta-row">
-        <a href="/contact/" class="btn-primary">Start the Conversation</a>
-        <a href="/case-studies/" class="btn-secondary">See Case Studies</a>
+  <!-- HERO -->
+  <section class="page-hero photo-hero" style="background-image:url('/assets/images/industries/public-sector/hero-bg.jpg');background-position:center 40%;" aria-labelledby="hero-heading">
+    <div class="container">
+      <div style="max-width:720px;padding:120px 0;">
+        <span class="section-label">Industries &rsaquo; Public Sector</span>
+        <h1 id="hero-heading" style="font-size:clamp(2.2rem,5vw,3.4rem);font-weight:800;color:var(--white);line-height:1.15;margin:var(--sp-4) 0;">Technology That Puts<br><span style="color:var(--mint);">Citizens First</span></h1>
+        <p style="font-size:var(--ts-lg);color:rgba(255,255,255,.85);line-height:1.7;max-width:600px;margin-bottom:var(--sp-7);">From e-government portals to interagency data platforms, we build the systems that make government work for every Nigerian.</p>
+        <div class="cta-pair" style="justify-content:flex-start;">
+          <a href="/contact/" class="btn-primary">Discuss Your Project</a>
+          <a href="#services" class="btn-outline-white">Our Services</a>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap">
-      <div class="stats-row reveal"><div class="stat-box"><div class="stat-num">10+</div><div class="stat-label">Government Engagements Delivered</div></div>
-<div class="stat-box"><div class="stat-num">1M+</div><div class="stat-label">Citizens Served Through Our Platforms</div></div>
-<div class="stat-box"><div class="stat-num">100%</div><div class="stat-label">Compliance With NITDA Data Guidelines</div></div>
-<div class="stat-box"><div class="stat-num">5</div><div class="stat-label">States Across the Niger Delta &amp; SW Nigeria</div></div></div>
+  <!-- STATS BAND -->
+  <div class="stats-band" aria-hidden="true">
+    <div class="container">
+      <div class="stats-row">
+        <div class="stat-item"><span class="stat-number">10<span class="stat-unit">+</span></span><span class="stat-label">Government Engagements Delivered</span></div>
+        <div class="stat-item"><span class="stat-number">1M<span class="stat-unit">+</span></span><span class="stat-label">Citizens Served Through Our Platforms</span></div>
+        <div class="stat-item"><span class="stat-number">100<span class="stat-unit">%</span></span><span class="stat-label">Compliance With NITDA Data Guidelines</span></div>
+        <div class="stat-item"><span class="stat-number">5</span><span class="stat-label">States Across Nigeria Served</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STORY SECTION -->
+  <section class="section reveal" aria-labelledby="story-heading">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-image">
+          <img src="/assets/images/industries/public-sector/story.jpg" alt="Government technology team at work" loading="lazy">
+          <div class="img-overlay"></div>
+          <div class="story-badge">
+            <div class="badge-num">15+</div>
+            <div class="badge-label">Years in Nigerian IT</div>
+          </div>
+        </div>
+        <div class="story-content">
+          <span class="section-label">Our Public Sector Approach</span>
+          <h2 id="story-heading" class="section-title">Government Technology That Earns Trust</h2>
+          <p>Public sector technology carries a heavier burden than commercial software. It must serve citizens who have no choice of provider, process transactions that cannot fail, and comply with procurement rules designed for transparency and accountability. We understand that burden.</p>
+          <p>GreaterHeight Technologies has worked with federal ministries, state agencies, and local government authorities since 2010. We know what NITDA data guidelines require, how BPP procurement works, how Remita integration is done, and why so many government IT projects stall at the integration phase. We build to avoid those failure modes from the start.</p>
+          <p>Our public sector engagements are designed to deliver working software to citizens, not just completed contracts to procurement officers.</p>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="section section-alt">
-    <div class="wrap">
-      <h2>Public Sector Technology Challenges</h2>
-      <div class="challenge-grid"><div class="challenge-item reveal"><h3>Fragmented Citizen Records</h3><p>Multiple agencies holding duplicate, inconsistent citizen data — preventing effective service delivery and benefit administration.</p></div>
-<div class="challenge-item reveal"><h3>Paper-Based Processes</h3><p>Manual workflows for permits, licences, and registrations that create bottlenecks, corruption risks, and poor citizen experience.</p></div>
-<div class="challenge-item reveal"><h3>Procurement Complexity</h3><p>FMFBNP procurement regulations and BPP requirements that demand transparent, auditable technology spending.</p></div>
-<div class="challenge-item reveal"><h3>Data Security</h3><p>Sensitive citizen data requiring strict access controls, audit logs, and compliance with NDPR and NITDA data governance frameworks.</p></div>
-<div class="challenge-item reveal"><h3>Interoperability</h3><p>Systems that cannot share data across ministries, departments, and agencies — duplicating effort and creating service gaps.</p></div>
-<div class="challenge-item reveal"><h3>Citizen Trust</h3><p>History of failed government technology projects that have eroded public confidence in digital government services.</p></div></div>
+  <!-- CAPABILITY GRID -->
+  <section id="services" class="section section-alt reveal" aria-labelledby="cap-heading">
+    <div class="container">
+      <span class="section-label">What We Deliver</span>
+      <h2 id="cap-heading" class="section-title">Public Sector Technology Capabilities</h2>
+      <p class="section-lead">End-to-end capability across citizen services, data governance, and interoperability, built for Nigerian government contexts.</p>
+      <div class="capability-grid">
+        <div class="capability-card">
+          <div class="capability-num">01</div>
+          <div class="capability-body">
+            <h3>Citizen Portal Development</h3>
+            <p>Self-service web and mobile portals for permits, licences, registrations, tax payments, and benefits: accessible on low-bandwidth connections and across feature phones and smartphones alike.</p>
+          </div>
+        </div>
+        <div class="capability-card">
+          <div class="capability-num">02</div>
+          <div class="capability-body">
+            <h3>E-Government Platforms</h3>
+            <p>End-to-end digitisation of government services , from application intake through workflow management,, decision support, and certificate issuance, with full audit trail and approvals chain.</p>
+          </div>
+        </div>
+        <div class="capability-card">
+          <div class="capability-num">03</div>
+          <div class="capability-body">
+            <h3>Identity &amp; Registry Systems</h3>
+            <p>Secure citizen identity management, biometric integration, and enterprise registries with de-duplication, data quality controls, and privacy-by-design architecture aligned to NDPR.</p>
+          </div>
+        </div>
+        <div class="capability-card">
+          <div class="capability-num">04</div>
+          <div class="capability-body">
+            <h3>Interoperability Middleware</h3>
+            <p>API gateways and integration layers that enable data sharing across ministries, departments, and agencies while respecting data sovereignty and security classification boundaries.</p>
+          </div>
+        </div>
+        <div class="capability-card">
+          <div class="capability-num">05</div>
+          <div class="capability-body">
+            <h3>Revenue &amp; IGR Systems</h3>
+            <p>Electronic billing, payment processing, and reconciliation for internally generated revenue, integrated with Remita, state treasury systems, and central bank payment infrastructure.</p>
+          </div>
+        </div>
+        <div class="capability-card">
+          <div class="capability-num">06</div>
+          <div class="capability-body">
+            <h3>Data Governance &amp; Analytics</h3>
+            <p>NDPR-compliant data warehouses and policy dashboards that give ministers and commissioners real-time visibility of service delivery metrics, budget utilisation, and programme outcomes.</p>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap">
-      <h2>Our Public Sector Capabilities</h2>
-      <div class="cards-grid"><div class="card reveal"><h3>Citizen Portal Development</h3><p>Self-service web and mobile portals for permits, licences, registrations, tax payments, and benefits — accessible on low-end devices.</p></div>
-<div class="card reveal"><h3>E-Government Platforms</h3><p>End-to-end digitisation of government services — from application intake through workflow management, decision support, and certificate issuance.</p></div>
-<div class="card reveal"><h3>Identity &amp; Registry Systems</h3><p>Secure citizen identity management, biometric integration, and enterprise registries with de-duplication and data quality controls.</p></div>
-<div class="card reveal"><h3>Interoperability Middleware</h3><p>API gateways and integration layers that enable data sharing across ministries and agencies while respecting data sovereignty.</p></div>
-<div class="card reveal"><h3>Revenue Management Systems</h3><p>Electronic billing, payment processing, and reconciliation for IGR — integrated with Remita and state treasury systems.</p></div>
-<div class="card reveal"><h3>Data Governance &amp; Analytics</h3><p>NDPR-compliant data warehouses and dashboards that give policy makers real-time visibility of service delivery metrics.</p></div></div>
+  <!-- PRINCIPLES (dark section) -->
+  <section class="section-dark reveal" aria-labelledby="principles-heading">
+    <div class="container">
+      <span class="section-label" style="color:var(--mint);">How We Work</span>
+      <h2 id="principles-heading" class="section-title" style="color:var(--white);">Engineering Standards for Government</h2>
+      <p class="section-lead" style="color:rgba(255,255,255,.75);">Government technology must meet a higher bar than commercial software. These are the principles we build to.</p>
+      <div class="principles-grid">
+        <div class="principle-card">
+          <h4>NDPR &amp; NITDA Compliance by Design</h4>
+          <p>Data protection and regulatory requirements are embedded in the architecture from day one, not bolted on at audit time. Every data flow is documented and justified.</p>
+        </div>
+        <div class="principle-card">
+          <h4>Offline-Capable for Low Connectivity</h4>
+          <p>Government services must reach citizens in areas with unreliable internet. We design for graceful degradation and local data sync so services stay available when connectivity drops.</p>
+        </div>
+        <div class="principle-card">
+          <h4>BPP-Transparent Procurement</h4>
+          <p>Our methodology, deliverables, and cost structures are designed to withstand BPP scrutiny. Clear milestones, verifiable outputs, and documentation that an audit trail can follow.</p>
+        </div>
+        <div class="principle-card">
+          <h4>Multi-Tier Access Control</h4>
+          <p>Government systems serve users from ministers to field officers. We implement role-based access control, approval workflows, and audit logs appropriate to each classification level.</p>
+        </div>
+        <div class="principle-card">
+          <h4>Interoperability-First Architecture</h4>
+          <p>No ministry is an island. We build APIs and integration standards that allow data to move safely between agencies, both today and as the government landscape evolves over time.</p>
+        </div>
+        <div class="principle-card">
+          <h4>Knowledge Transfer Included</h4>
+          <p>Government agencies need to own and maintain what we build. Training, documentation, and handover programmes are not extras: they are deliverables in every engagement.</p>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="cta-band reveal">
-    <div class="wrap">
-      <h2>Working on a government technology programme?</h2>
-      <p>Tell us what you're building. We'll bring the team, the methodology, and the domain knowledge.</p>
-      <div class="hero-cta-row">
-        <a href="/contact/" class="btn-primary">Get in Touch</a>
-        <a href="/case-studies/" class="btn-secondary">Our Work</a>
+  <!-- PULL QUOTE -->
+  <section class="section reveal">
+    <div class="container">
+      <div class="pull-quote">
+        <blockquote>
+          <p>When government technology fails, real people cannot access healthcare, education, or the services they depend on. That is the standard we engineer to: not a commercial SLA, but a civic responsibility.</p>
+          <strong class="pull-quote-attr">GreaterHeight Technologies: Public Sector Practice</strong>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="cta-band reveal" aria-label="Contact us">
+    <div class="container">
+      <div class="cta-band-inner">
+        <div>
+          <h2>Delivering a Government Technology Programme?</h2>
+          <p>Tell us what you're building. We'll bring the team, the methodology, and the domain knowledge.</p>
+        </div>
+        <div class="cta-pair">
+          <a href="/contact/" class="btn-primary">Get in Touch</a>
+          <a href="/case-studies/" class="btn-outline-white">Our Work</a>
+        </div>
       </div>
     </div>
   </section>
