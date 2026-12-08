@@ -3194,3 +3194,72 @@ Path: /assets/images/insights/webinars/webinar-fintech-teams.jpg
 Dimensions: 640 × 360 px minimum, 16:9 landscape
 Placement: Webinar session card thumbnail — Fintech Engineering Teams in Nigeria (Past, 52min)
 
+
+---
+
+# Insights Blog Article Thumbnails
+# 8 missing thumbnail images for related-article cards across the Insights blog
+
+## [insights/15-years-lagos-thumb.jpg]
+Page Name: /insights/blog/15-years-it-consulting-lagos/
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A GreaterHeight Technologies senior IT consultant (Nigerian man, late 40s, smart casual shirt, reading glasses on the desk) reviews a printed timeline of technology milestones spanning two decades, spread across a modern Lagos office table. His laptop is open beside him, showing a project management dashboard. Through the window behind him, the Lagos cityscape is visible in soft afternoon light. His expression is reflective and assured. Overhead diffused office lighting with warm afternoon sunlight from the right. Shot from a slight low angle, capturing the consultant, the timeline papers, and the laptop in a wide frame. No colour grade. Scene reads clearly at 16:9 thumbnail size. Colour accents: a teal (#005A3C) branded coffee cup on the desk; a small forest-green (#0D3D28) plant in the background.
+
+Path: /assets/images/insights/15-years-lagos-thumb.jpg
+Dimensions: 400 × 225 px minimum, 16:9 landscape
+Placement: Related article thumbnail — 15 Years of IT Consulting in Lagos
+
+## [insights/cloud-migration-thumb.jpg]
+Page Name: /insights/blog/why-cloud-migrations-fail/
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A Nigerian DevOps engineer (woman, early 30s, smart casual) sits at a standing desk in a Nigerian tech office, staring at a large monitor showing a cloud migration dashboard with multiple red error indicators and a failed status panel (partial services migrated, others stuck). Her expression is focused and analytical, not panicked; she is mid-diagnosis, one hand on the keyboard. A second monitor shows a command-line terminal with logs scrolling. Overhead diffused office lighting. Shot from a slight low angle across the desk, capturing her face, the screens, and the error indicators clearly. No colour grade. Scene reads at 16:9 thumbnail size. Colour accents: a teal (#005A3C) branded water bottle on the desk; forest-green (#0D3D28) accent strip on the monitor stand.
+
+Path: /assets/images/insights/cloud-migration-thumb.jpg
+Dimensions: 400 × 225 px minimum, 16:9 landscape
+Placement: Related article thumbnail — Why Cloud Migrations Fail
+
+## [insights/data-engineering-thumb.jpg]
+Page Name: /insights/blog/data-engineering-african-enterprises/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. Two Nigerian data engineers (man, early 30s; woman, late 20s, both in smart casual) are collaborating at a large monitor displaying an Apache Airflow DAG diagram: a data pipeline with clearly visible nodes for ingestion, transformation, and serving. The man is pointing at a specific node while the woman holds a notebook with handwritten schema notes. The office has an open-plan modern feel with exposed ceiling and cable management visible. Natural light from a large window on the left, supplemented by overhead diffused lighting. Shot from behind the engineers at a slight angle, capturing both faces and the pipeline diagram on screen. No colour grade. Scene reads at 16:9 thumbnail size. Colour accents: a teal (#005A3C) branded mug on the desk; forest-green (#0D3D28) plant in the background corner.
+
+Path: /assets/images/insights/data-engineering-thumb.jpg
+Dimensions: 400 × 225 px minimum, 16:9 landscape
+Placement: Related article thumbnail — Data Engineering for African Enterprises
+
+## [insights/fintech-nigeria-thumb.jpg]
+Page Name: /insights/blog/fintech-nigeria-software-teams/
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A four-person Nigerian fintech engineering team (two men, two women, ages 25 to 38, smart casual) in a sprint standup around a whiteboard in a modern Lagos fintech office. The whiteboard shows a Kanban board with columns: To Do, In Progress, Review, Done. One woman at the front is speaking, gesturing at a card on the board. The others are engaged and attentive, some holding laptops or tablets. The office background shows exposed brick and ceiling-mounted air conditioning, giving a startup-style environment feel. Overhead diffused lighting with daylight from a side window. Shot from a slight low angle across the room capturing all four team members and the whiteboard. No colour grade. Scene reads at 16:9 thumbnail size. Colour accents: a teal (#005A3C) accent stripe on the whiteboard frame; forest-green (#0D3D28) plant in the background.
+
+Path: /assets/images/insights/fintech-nigeria-thumb.jpg
+Dimensions: 400 × 225 px minimum, 16:9 landscape
+Placement: Related article thumbnail — Engineering Teams for Nigerian Fintech
+
+## [insights/legacy-systems-thumb.jpg]
+Page Name: /insights/blog/legacy-systems-nigerian-enterprises/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian enterprise IT architect (man, 50s, formal shirt, no tie) stands in front of two side-by-side screens in a corporate server room antechamber. The left screen shows an old green-on-black terminal interface with legacy COBOL-style output: text-only, dense, monospaced. The right screen shows a modern microservices dashboard with a clean React-style UI. He is looking at both screens thoughtfully, arms crossed lightly, slightly turned toward the camera. Overhead fluorescent lighting typical of a server room corridor; a slight cold blue cast is acceptable. Shot from a low angle capturing both screens and the architect clearly. No colour grade. Scene reads at 16:9 thumbnail size. Colour accents: a teal (#005A3C) lanyard on the architect; forest-green (#0D3D28) cable management clips on the racks behind.
+
+Path: /assets/images/insights/legacy-systems-thumb.jpg
+Dimensions: 400 × 225 px minimum, 16:9 landscape
+Placement: Related article thumbnail — Legacy Systems in Nigerian Enterprises
+
+## [insights/microservices-thumb.jpg]
+Page Name: /insights/blog/microservices-vs-monolith/
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A Nigerian software architect (woman, late 30s, smart blazer) stands at a glass whiteboard in a modern tech office, drawing a service architecture diagram with markers. The diagram shows two columns: left labelled "Monolith" with a single large block; right labelled "Microservices" with multiple smaller interconnected boxes and arrows. She is mid-stroke, her expression engaged and explanatory. A male colleague (Nigerian, early 30s) sits slightly to one side watching and holding a laptop with a system diagram open. Natural light from a large window behind her, overhead diffused office lighting from the front. Shot from a slight low angle capturing both subjects and the full whiteboard. No colour grade. Scene reads at 16:9 thumbnail size. Colour accents: a teal (#005A3C) marker used for the microservices column; forest-green (#0D3D28) accent chair in the background.
+
+Path: /assets/images/insights/microservices-thumb.jpg
+Dimensions: 400 × 225 px minimum, 16:9 landscape
+Placement: Related article thumbnail — Microservices vs Monolith
+
+## [insights/mobile-first-thumb.jpg]
+Page Name: /insights/blog/mobile-first-low-bandwidth/
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A Nigerian mobile developer (man, late 20s, smart casual) tests an app on a mid-range Android smartphone while sitting at a desk in a Lagos workspace. His laptop screen behind him shows a Figma mobile UI design and Chrome DevTools open to the Network tab, displaying low-bandwidth throttling settings. The phone displays the app under test: a clean, text-first interface with minimal images, optimised for data saving. His expression is concentrated, one hand holding the phone, one on the keyboard. Overhead diffused office lighting. Shot from across the desk at eye level, capturing both the phone screen and the laptop screens clearly in the same frame. No colour grade. Scene reads at 16:9 thumbnail size. Colour accents: a teal (#005A3C) branded phone case; forest-green (#0D3D28) succulent on the windowsill behind.
+
+Path: /assets/images/insights/mobile-first-thumb.jpg
+Dimensions: 400 × 225 px minimum, 16:9 landscape
+Placement: Related article thumbnail — Building Mobile-First for Low-Bandwidth Africa
+
+## [insights/rag-pipelines-thumb.jpg]
+Page Name: /insights/blog/rag-pipelines-production/
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian AI engineer (woman, early 30s, smart casual) reviews a Retrieval-Augmented Generation pipeline output on a large monitor in a modern Lagos tech office. The screen shows a split view: left panel displaying retrieved document chunks with relevance scores highlighted; right panel showing the final LLM-generated answer. She leans slightly forward, one hand on the mouse, expression analytical. A second monitor behind shows a vector database (Pinecone or similar) dashboard with document counts and embedding metrics. Overhead diffused office lighting with a slight glow from both monitors. Shot from a slight low angle across the desk, capturing her face and both screens clearly. No colour grade. Scene reads at 16:9 thumbnail size. Colour accents: a teal (#005A3C) branded mug on the corner of the desk; a forest-green (#0D3D28) potted plant on the shelf above the monitors.
+
+Path: /assets/images/insights/rag-pipelines-thumb.jpg
+Dimensions: 400 × 225 px minimum, 16:9 landscape
+Placement: Related article thumbnail — RAG Pipelines in Production
