@@ -1453,7 +1453,58 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 
           <p>Building this convention takes time. Teams typically develop useful working conventions over six to twelve months of active use, and the convention gets materially better in the second year as the team has accumulated enough data about what works in their specific context. This is one reason the advice to "adopt AI tools" is less useful than it appears: the value is not in the tool, it is in the team's accumulated learning about how to use the tool in their specific context.</p>
 
-          <h2 id="nigerian-developer-pipeline">AI and the Nigerian Developer Pipeline</h2>
+          <div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">AI Tool Category</th>
+        <th scope="col">Evaluate On</th>
+        <th scope="col">Nigerian Context Consideration</th>
+        <th scope="col">Skip If</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Code generation assistants</strong></td>
+        <td>Accuracy on the frameworks your team actually uses; latency on a typical Nigerian internet connection</td>
+        <td>Many tools assume fast broadband; a tool that times out or becomes unusable on a 3G connection is not production-viable here</td>
+        <td>Your team has not yet established strong code review practices — AI-generated code requires experienced reviewers to catch confident-sounding errors</td>
+      </tr>
+      <tr>
+        <td><strong>AI-assisted customer support</strong></td>
+        <td>Accuracy on Nigerian English and Pidgin inputs; fallback behaviour when confidence is low</td>
+        <td>A support tool trained only on American English may misinterpret Nigerian phrasing and give unhelpful or wrong responses</td>
+        <td>Your support volume is low enough that human agents handle it without bottlenecks — automation adds cost and complexity before it adds value</td>
+      </tr>
+      <tr>
+        <td><strong>Predictive analytics and ML models</strong></td>
+        <td>Whether training data includes African population behaviour; model performance on local demographics</td>
+        <td>Credit scoring, demand forecasting, and fraud detection models trained on US or European data perform poorly on Nigerian patterns</td>
+        <td>You do not have sufficient clean historical data to train a meaningful model — the model will learn noise, not signal</td>
+      </tr>
+      <tr>
+        <td><strong>Document processing and extraction</strong></td>
+        <td>Accuracy on the specific document types your business handles: Nigerian invoices, CBN filings, local contracts</td>
+        <td>OCR tools trained on clean printed text may struggle with poorly scanned Nigerian government documents or handwritten forms</td>
+        <td>Document volume does not justify automation — processing 50 documents a week manually is cheaper than building and maintaining an AI pipeline</td>
+      </tr>
+      <tr>
+        <td><strong>AI-generated content (marketing, comms)</strong></td>
+        <td>Whether the tool can produce accurate Nigerian-context content without hallucinated local references</td>
+        <td>Generic AI content tools often produce generic content that could apply to any country; localisation requires human editing</td>
+        <td>Your brand voice requires cultural specificity that editing costs more to achieve than writing from scratch</td>
+      </tr>
+    </tbody>
+    <caption>AI tool evaluation framework for Nigerian and African technology teams: assess each tool against your actual use case and local constraints, not against vendor benchmarks</caption>
+  </table>
+</div>
+
+<div class="box warn">
+  <span class="box-label">Hype vs Practical Value</span>
+  <p>The gap between what AI tools promise in vendor demonstrations and what they deliver in production is wide. It is wider still in Nigerian and African contexts, where most tools are benchmarked and optimised on data from the US and Europe. Teams that adopt AI tools based on demonstrations — without testing on their own data, in their own network conditions, with their own team's ability to interpret and correct the output — consistently report that the value arrives later and at higher cost than expected. The teams that derive early value are those that run small, controlled pilots on a single use case, measure rigorously, and expand only when the numbers support it.</p>
+</div>
+
+<h2 id="nigerian-developer-pipeline">AI and the Nigerian Developer Pipeline</h2>
 
           <p>One question that comes up consistently in conversations with engineering leads in Lagos is how AI tools affect the junior developer pipeline. If AI tools compress the time it takes for a junior engineer to reach useful productivity, does that change the economics of hiring junior engineers? Does it change the kind of training programmes that make sense?</p>
 

@@ -1424,6 +1424,57 @@ blockquote cite{
         <p>Data quality checks embedded in the pipeline catch problems at ingestion, before bad data propagates through the system and corrupts downstream outputs. The minimum set of checks for each data source is: completeness (are all expected fields present?), validity (do values fall within expected ranges and formats?), consistency (are values consistent with related fields in the same record?), and freshness (has the data arrived as expected, or is a source silent when it should not be?). These checks can be implemented with the dbt tests framework, Great Expectations, or simple SQL assertions in the pipeline. What matters is that they run on every pipeline execution and that failures halt the pipeline and alert on-call rather than silently producing bad output.</p>
         <p>The organisational complement to pipeline-level data quality checks is data ownership: each dataset in the warehouse should have a named owner who is responsible for its quality and who is alerted when quality checks fail. Without named ownership, data quality issues are discovered by downstream consumers when they notice something wrong in a report, at which point the problem may have been in the data for days or weeks. Naming owners at the table or domain level, and including data quality SLAs in the team's operational commitments, creates the accountability that makes quality improvements sustainable.</p>
 
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Data Need</th>
+        <th scope="col">Recommended Stack</th>
+        <th scope="col">Nigerian Context Consideration</th>
+        <th scope="col">Common Mistake</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Operational reporting on transactional data</strong></td>
+        <td>PostgreSQL or MySQL with a lightweight BI layer (Metabase, Redash)</td>
+        <td>Keep it close to the application database; avoid adding a warehouse before the report volume justifies it</td>
+        <td>Building a full data warehouse for 50-row daily reports that a SQL view could answer</td>
+      </tr>
+      <tr>
+        <td><strong>Cross-system analytics combining multiple sources</strong></td>
+        <td>Cloud data warehouse (BigQuery, Snowflake) with an ELT pipeline (dbt)</td>
+        <td>Cloud egress costs are real; model data transformations in-warehouse rather than moving data back and forth</td>
+        <td>Replicating on-premise ETL patterns in the cloud, which negates most of the cloud advantage</td>
+      </tr>
+      <tr>
+        <td><strong>Real-time event processing (payments, alerts, monitoring)</strong></td>
+        <td>Apache Kafka or AWS Kinesis with stream processing (Flink or Spark Streaming)</td>
+        <td>Design for intermittent connectivity; build dead-letter queues and replay capability from the start</td>
+        <td>Treating streaming as a batch job that runs frequently, losing the real-time advantage entirely</td>
+      </tr>
+      <tr>
+        <td><strong>Machine learning feature engineering and model serving</strong></td>
+        <td>Feature store (Feast or Hopsworks) on top of your existing warehouse or lakehouse</td>
+        <td>Start with a minimal feature store before the team is ready for it; the complexity cost arrives before the benefit</td>
+        <td>Building a feature store before having working ML models in production — premature infrastructure</td>
+      </tr>
+      <tr>
+        <td><strong>Ad hoc exploration and stakeholder self-service</strong></td>
+        <td>Notebook environment (JupyterHub) for analysts; governed semantic layer for business users</td>
+        <td>Train business stakeholders before giving them self-service tools; ungoverned self-service creates conflicting numbers</td>
+        <td>Giving raw database access to non-technical stakeholders without a semantic layer or guardrails</td>
+      </tr>
+    </tbody>
+    <caption>Data platform stack selection guide for Nigerian enterprises: match the technology to the actual data need, not to what is fashionable or what a vendor is promoting</caption>
+  </table>
+</div>
+
+<div class="box note">
+  <span class="box-label">Data Quality as Infrastructure</span>
+  <p>Data quality is not a data team problem. It is an organisational problem that the data team is asked to solve after the fact. When source systems — ERP, CRM, payment processors — produce inconsistent or incomplete records, no amount of downstream transformation reliably corrects it. The most effective Nigerian data teams invest in data quality contracts with source system owners: agreed schemas, agreed validation rules, and agreed escalation paths when data fails those rules. This upstream negotiation, not clever cleaning logic, is what makes analytics reliable.</p>
+</div>
+
 <h2 id="building-internal-data-engineering-capability">Building Internal Data Engineering Capability</h2>
         <p>The most sustainable data infrastructure is one that the organisation's internal team can operate, extend, and improve without ongoing dependency on external consultants. Building internal data engineering capability is therefore an investment that should run alongside the technical infrastructure build, not follow it.</p>
         <p>The skills that matter most for African enterprise data teams are: SQL proficiency at an advanced level, including window functions, complex aggregations, and query optimisation; dbt for transformation and testing; Python for data quality checking, complex transformations, and analytical work; familiarity with the specific data sources and their quirks; and understanding of the regulatory requirements that govern the data. These skills can be developed systematically through a combination of formal training, structured mentorship, and hands-on project experience.</p>

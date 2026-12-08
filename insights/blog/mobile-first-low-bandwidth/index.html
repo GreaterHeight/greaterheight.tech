@@ -1436,6 +1436,57 @@ blockquote cite{
         <p>An image pipeline that converts all uploaded images to WebP and AVIF, generates responsive image sets at multiple resolutions, and serves them through a CDN edge location is not complex engineering, but it is engineering that must be deliberately built. The common Nigerian app that serves a 2MB JPEG where a 90KB WebP would be visually identical is not making a deliberate technical choice; it is accepting the browser's default because no one built the image optimisation pipeline. For applications where data costs matter to users, and in Nigeria they always do, this is an avoidable failure.</p>
         <p>Font loading is a smaller but still meaningful opportunity. Custom web fonts are typically 50-200KB per weight, and loading multiple weights for display and body text can add 400-600KB to the initial load. Variable fonts, which deliver a continuous range of weights in a single file, can replace a four-weight font family with a single file of similar size. Font display strategies (font-display: swap or optional) prevent invisible text during font loading and ensure users see readable content immediately rather than blank space while fonts download.</p>
 
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Resource Type</th>
+        <th scope="col">Performance Budget Target</th>
+        <th scope="col">Nigerian Network Rationale</th>
+        <th scope="col">Common Violation</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Total page weight (initial load)</strong></td>
+        <td>Under 500KB on a 2G connection; under 1MB on 3G</td>
+        <td>MTN and Airtel 2G coverage still significant outside Lagos and Abuja; many users on data bundles priced per megabyte</td>
+        <td>Hero image served at 2–4MB desktop resolution without responsive image srcset</td>
+      </tr>
+      <tr>
+        <td><strong>JavaScript bundle size</strong></td>
+        <td>Under 100KB compressed for the initial critical path</td>
+        <td>JavaScript parse time on mid-range Android devices (Tecno, Infinix) is 3–5× slower than on a MacBook benchmark</td>
+        <td>Shipping the full React bundle for a page that could be server-rendered HTML</td>
+      </tr>
+      <tr>
+        <td><strong>Time to Interactive (TTI)</strong></td>
+        <td>Under 5 seconds on a Moto G4 equivalent with throttled 3G</td>
+        <td>Users abandon pages that take more than 3 seconds to become interactive; the threshold is lower when data cost is visible</td>
+        <td>Measuring TTI only on developer machines with fast broadband; never on the target device class</td>
+      </tr>
+      <tr>
+        <td><strong>Web font loading</strong></td>
+        <td>System font stack or single variable font; font-display: swap mandatory</td>
+        <td>Custom fonts on a slow connection cause invisible text for 3–8 seconds; system fonts render instantly</td>
+        <td>Loading 4–6 font weights for a single typeface, adding 300–600KB of blocking resources</td>
+      </tr>
+      <tr>
+        <td><strong>Offline capability</strong></td>
+        <td>Service worker caching for core pages; meaningful offline fallback for all routes</td>
+        <td>Nigerian users experience frequent connection drops; an app that breaks entirely offline loses the session permanently</td>
+        <td>No service worker; the app shows a browser error page when connectivity drops for 10 seconds</td>
+      </tr>
+    </tbody>
+    <caption>Mobile performance budget targets for Nigerian applications: benchmarks calibrated to the actual device and network conditions of the Nigerian market</caption>
+  </table>
+</div>
+
+<div class="box note">
+  <span class="box-label">Test on Actual Nigerian Devices</span>
+  <p>Performance testing on a developer's MacBook with Chrome DevTools throttling is not a substitute for testing on the actual device class your users own. Tecno Spark, Infinix Hot, and Samsung Galaxy A series devices dominate the Nigerian market. These devices have slower processors, less RAM, and older browser engines than the hardware used in most development teams. A page that scores 90 on Lighthouse on a developer machine can score below 40 on a Tecno Spark with the same network conditions. GreaterHeight Technologies maintains a device lab with representative Nigerian market devices for performance validation before any production deployment.</p>
+</div>
+
 <h2 id="greaterheight-technologies-and-mobile-first-engineering">GreaterHeight Technologies and Mobile-First Engineering</h2>
         <p>Our <a href="/what-we-do/engineering/">engineering team</a> builds for the Nigerian mobile context by default, not as an afterthought. Our standard development process includes performance budgets, network throttling testing on representative devices, Service Worker implementation for offline capability, and image optimisation pipelines. When we scope a new application for a Nigerian client, we ask what happens when the user loses connectivity, and we design the answer into the architecture rather than leaving it as a problem to solve later. The result is software that works for the users who need it most.</p>
 

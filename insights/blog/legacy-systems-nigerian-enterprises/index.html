@@ -1420,6 +1420,32 @@ blockquote cite{
         <p>Managing vendor dependencies during modernisation requires a clear understanding of what the dependency actually is and what it would take to eliminate it. Some dependencies are essential: the system processes data in a proprietary format that only the vendor's tools can read, and migrating the data requires vendor participation. Others are accidental: the system uses a proprietary API because that is how the original developers chose to build it, but the same functionality is available through a standard API that any competent engineer can use. The first type requires a carefully managed relationship with the vendor during the transition; the second type can be addressed through the architecture of the replacement system.</p>
         <p>Contract management is part of risk management during modernisation. If the existing vendor contract expires during the modernisation programme, the organisation loses leverage with the vendor at the moment when it may still need vendor support for the transition. Extending the existing contract until the modernisation is complete, even at an elevated cost, is often worth it for the operational continuity and the negotiating position it maintains. This requires the modernisation timeline to be realistic enough that the contract extension period covers the full transition; an optimistic timeline that runs out of contract before the transition is complete creates exactly the kind of pressure that leads to bad decisions.</p>
 
+        <div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Scenario</th>
+        <th scope="col">Recommended Approach</th>
+        <th scope="col">Typical Duration</th>
+        <th scope="col">Key Risk</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>System functional but brittle; small team can still maintain it</strong></td><td>Encapsulate and stabilise</td><td>3–6 months</td><td>Scope creep into full rebuild</td></tr>
+      <tr><td><strong>Critical business logic undocumented and tightly coupled</strong></td><td>Strangler fig pattern: build new alongside old</td><td>12–36 months</td><td>Parallel systems cost and rising complexity</td></tr>
+      <tr><td><strong>Platform end-of-life forces action</strong></td><td>Planned migration with parallel operation period</td><td>6–18 months</td><td>Data migration completeness and correctness</td></tr>
+      <tr><td><strong>System stable, cost of continuing to operate is acceptable</strong></td><td>Leave it alone; manage risk only</td><td>Ongoing</td><td>Deferred modernisation eventually becomes a crisis</td></tr>
+      <tr><td><strong>Big-bang rewrite has been proposed</strong></td><td>Reject it; break into phases</td><td>N/A</td><td>High: most big-bang rewrites fail or are abandoned mid-flight</td></tr>
+    </tbody>
+    <caption>Legacy modernisation approach decision guide for Nigerian enterprises: approach selection by system condition and business context</caption>
+  </table>
+</div>
+
+        <div class="box warn">
+  <span class="box-label">Big-Bang Rewrite Risk</span>
+  <p>The pattern of "throw it all away and start from scratch" is the most seductive and most dangerous approach to legacy modernisation. It promises a clean slate but delays business value until completion, accumulates risk in a single delivery event, and tends to replicate the structural problems of the original system. Nigerian enterprises that have attempted big-bang rewrites report failure rates above 60%. Incremental modernisation, with smaller commitments and faster feedback, is the safer path in almost every case.</p>
+</div>
+
 <h2 id="when-to-leave-well-enough-alone">When to Leave Well Enough Alone</h2>
         <p>Not every legacy system should be modernised. Some systems have reached a stable equilibrium: they perform their function reliably, the cost of continuing to operate them is acceptable, and the business requirements they serve are not changing significantly. Modernising these systems incurs risk and cost without commensurate business benefit.</p>
         <p>The decision to modernise should be driven by a business case that quantifies the costs of the current state (maintenance costs, opportunity costs, risk exposure), the benefits of modernisation (reduced maintenance costs, new business capabilities, reduced risk), and the costs and risks of the modernisation programme itself. If the business case does not justify modernisation, the right decision is to continue operating the legacy system with appropriate risk management.</p>

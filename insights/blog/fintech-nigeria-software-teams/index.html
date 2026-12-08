@@ -1425,6 +1425,32 @@ blockquote cite{
         <p>The second step is allocating time for debt repayment. The only way to reduce technical debt is to invest engineering time in reducing it, and that time competes with feature development. Teams that never allocate time for debt repayment find that their debt grows until it becomes a crisis: a catastrophic system failure, a security incident, or a product rewrite that is more expensive than incremental remediation would have been. A sustainable allocation is typically 15-20% of sprint capacity dedicated to technical health work (debt repayment, test coverage improvement, infrastructure upgrades, and refactoring). This is not time taken from product delivery; it is investment in the capacity to deliver product reliably over the long term.</p>
         <p>The third step is not accumulating new debt unnecessarily. This requires engineering discipline: code review standards that catch shortcuts before they merge, architecture review for significant new features that could introduce structural problems, and a team culture where "we will do it properly later" is recognised as a commitment that rarely gets fulfilled. Fintech teams that build this discipline early spend significantly less time on crisis-driven remediation than those that treat technical debt as someone else's future problem.</p>
 
+        <div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Engineering Metric</th>
+        <th scope="col">What It Measures</th>
+        <th scope="col">Nigerian Fintech Target</th>
+        <th scope="col">Warning Signal</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Deployment frequency</strong></td><td>How often code reaches production</td><td>At least once per week for most teams</td><td>Monthly or less (slow feedback loop or manual gate-keeping)</td></tr>
+      <tr><td><strong>Payment success rate</strong></td><td>Percentage of attempted transactions completing</td><td>Above 97% (accounting for upstream failures)</td><td>Below 95% (systemic reliability problem in application layer)</td></tr>
+      <tr><td><strong>Mean time to recovery</strong></td><td>Time to restore service after a P1 incident</td><td>Under 2 hours with a defined runbook</td><td>Over 4 hours or no runbook exists for common failure modes</td></tr>
+      <tr><td><strong>Security review coverage</strong></td><td>Percentage of PRs touching payment or authentication reviewed by a security engineer</td><td>100%</td><td>Below 80% (security gaps accumulating in production code)</td></tr>
+      <tr><td><strong>Test coverage on payment paths</strong></td><td>Automated test coverage on transaction-critical code paths</td><td>Above 85% on payment flows</td><td>Below 60% or no integration tests against payment processor sandboxes</td></tr>
+    </tbody>
+    <caption>Engineering effectiveness metrics calibrated for Nigerian fintech teams: targets account for local infrastructure variability and regulatory requirements</caption>
+  </table>
+</div>
+
+        <div class="box note">
+  <span class="box-label">Engineering Culture Test</span>
+  <p>When a payment processing bug reaches production, does the incident review focus on how the system failed and how to prevent recurrence, or on who made the mistake? Teams that blame individuals ship fewer post-mortems and accumulate more systemic risk. Teams that focus on systemic improvement get better over time. The answer to this question predicts incident frequency more reliably than technology choices.</p>
+</div>
+
 <h2 id="engineering-culture-for-fintech-speed-and-quality">Engineering Culture for Fintech Speed and Quality</h2>
         <p>Nigerian fintech moves fast. The competitive environment, the investor pressure, and the market opportunity all create pressure to ship quickly. The engineering culture challenge in fintech is maintaining the quality and security standards that financial products require while shipping at a pace that keeps the product competitive. These goals are not in fundamental conflict, but they require deliberate engineering culture choices to hold them in balance.</p>
         <p>The engineering teams that navigate this well tend to have a few consistent characteristics. They have a clear understanding of which decisions require slow, careful deliberation (security architecture, data model changes, API contract changes) and which decisions can and should be made quickly (feature implementation, UI changes, copy). They have automated testing infrastructure that allows fast, confident shipping rather than slow, careful manual QA. They treat technical debt explicitly: they track it, allocate time to address it, and do not allow it to accumulate to the point where it becomes a drag on delivery velocity.</p>

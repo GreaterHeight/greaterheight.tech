@@ -1428,6 +1428,31 @@ blockquote cite{
         <p>The decision framework is straightforward: start with the simplest architecture that could work, and add complexity only when you have specific, evidence-based reasons to do so. For most Nigerian and African tech teams building new products, that is a well-structured monolith or modular monolith. For teams that have validated product-market fit, have multiple teams that need to work independently, and have the operational infrastructure and expertise to manage distributed systems, microservices may be appropriate for specific components.</p>
         <p>The decision should also be revisited as the team and product evolve. The right architecture for a 5-person team building an MVP is not the right architecture for a 50-person team with a scaled product. Making the initial architecture decision well does not mean committing to that architecture forever; it means making a decision that fits your current context and can evolve as your context changes.</p>
 
+        <div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Your Situation</th>
+        <th scope="col">Recommended Architecture</th>
+        <th scope="col">Key Condition</th>
+        <th scope="col">Common Mistake</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>New product, 1–10 engineers</strong></td><td>Monolith</td><td>Ship and validate quickly; architecture is secondary</td><td>Premature service extraction before the problem is understood</td></tr>
+      <tr><td><strong>Growing product, 10–30 engineers, early PMF</strong></td><td>Modular monolith</td><td>Internal boundaries respected; single codebase, multiple modules</td><td>Big-bang microservices migration funded by Series A capital</td></tr>
+      <tr><td><strong>Scaled product, 30+ engineers, independent teams</strong></td><td>Selective microservices</td><td>Team structure drives service boundaries, not the reverse</td><td>Too many fine-grained services requiring excessive co-ordination</td></tr>
+      <tr><td><strong>One high-traffic component with distinct scaling needs</strong></td><td>Extract that service only</td><td>Clear performance or SLA difference from the rest of the system</td><td>Extracting the UI layer instead of the actual bottleneck</td></tr>
+    </tbody>
+    <caption>Architecture selection guide for Nigerian and African engineering teams: match architecture to team size and product maturity, not to what is fashionable</caption>
+  </table>
+</div>
+
+        <div class="box note">
+  <span class="box-label">Five Signs Your Team Is Ready for Microservices</span>
+  <p>Your product has validated product-market fit and is past the MVP stage. Multiple independent engineering teams exist and need to deploy without co-ordinating. You have a mature DevOps practice including containerisation, CI/CD pipelines, and distributed tracing. Your team has prior experience operating distributed systems. The bottleneck you are solving is specifically an organisational or scaling constraint, not a code quality problem. If fewer than four of these apply, a modular monolith serves you better for now.</p>
+</div>
+
         <blockquote>The best architecture is not the most sophisticated one; it is the one that best matches your team's capability, your product's maturity, and your operational reality. For most African tech teams, that means starting simpler than the technology industry's discourse would suggest, and adding complexity deliberately as specific needs emerge.</blockquote>
 
 <div class="article-meta-row">

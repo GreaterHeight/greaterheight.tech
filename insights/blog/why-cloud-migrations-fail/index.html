@@ -1426,7 +1426,58 @@ blockquote cite{
 
         <blockquote>Cloud migration done well is a foundation for years of faster delivery, better scalability, and competitive advantage. Done poorly, it is an expensive lesson in what should have been done differently. The difference is in the planning and governance, not the technology.</blockquote>
 
-        <h2 id="how-greaterheight-technologies-approaches-cloud-migration">How GreaterHeight Technologies Approaches Cloud Migration</h2>
+        <div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Readiness Factor</th>
+        <th scope="col">Ready Signal</th>
+        <th scope="col">Not Ready Signal</th>
+        <th scope="col">What to Fix First</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Application inventory</strong></td>
+        <td>All applications catalogued with dependencies, owners, and data classifications</td>
+        <td>No complete inventory; teams discover dependencies mid-migration</td>
+        <td>Run a discovery exercise before any cloud activity begins; shadow IT is common in Nigerian enterprises</td>
+      </tr>
+      <tr>
+        <td><strong>Data sovereignty and compliance</strong></td>
+        <td>Compliance requirements mapped to cloud regions; legal sign-off obtained</td>
+        <td>Data residency rules unreviewed; CBN or NITDA requirements not addressed</td>
+        <td>Engage a compliance adviser before choosing a cloud provider or region</td>
+      </tr>
+      <tr>
+        <td><strong>Network connectivity</strong></td>
+        <td>Measured baseline latency and bandwidth to target cloud region; fallback plan exists</td>
+        <td>Assuming Lagos connectivity will support cloud workloads without testing</td>
+        <td>Conduct a connectivity assessment with realistic workloads before committing to a cloud architecture</td>
+      </tr>
+      <tr>
+        <td><strong>Internal skills</strong></td>
+        <td>At least two engineers with cloud certifications and hands-on project experience</td>
+        <td>Cloud knowledge concentrated in one person or outsourced entirely</td>
+        <td>Train internal staff before migration; dependence on a single vendor's implementation team is a governance risk</td>
+      </tr>
+      <tr>
+        <td><strong>Operating model</strong></td>
+        <td>Cloud cost governance model defined; FinOps process in place or planned</td>
+        <td>No budget ownership for cloud spend; teams can provision without approval</td>
+        <td>Define cost governance before moving workloads; cloud spend surprises are common and avoidable</td>
+      </tr>
+    </tbody>
+    <caption>Cloud migration readiness assessment for Nigerian enterprises: five factors to verify before beginning any migration programme</caption>
+  </table>
+</div>
+
+<div class="box warn">
+  <span class="box-label">The Lift-and-Shift Trap</span>
+  <p>Lift-and-shift — moving an application to the cloud with minimal changes — is promoted as the low-risk migration path. For many Nigerian enterprises, it is the highest-risk path because it moves technical debt intact while adding cloud costs and operational complexity. An application that runs on physical hardware in your data centre will typically cost more to run on cloud virtual machines with the same specifications, because cloud pricing includes redundancy, managed services, and the provider's margin. The economics only improve when the application is re-architected to use managed services, auto-scaling, and consumption-based pricing. Lift-and-shift is a valid first step in a phased modernisation plan, not a final destination.</p>
+</div>
+
+<h2 id="how-greaterheight-technologies-approaches-cloud-migration">How GreaterHeight Technologies Approaches Cloud Migration</h2>
         <p>Beyond knowledge transfer, we also help clients design for the specific Nigerian operational context: exchange rate hedging in cloud budgets, cloud architectures that account for NIBSS and card network reliability as external dependencies, and security frameworks that map explicitly to CBN and NDPC guidance. These are not generic considerations imported from a Western cloud migration playbook; they are the product of delivering cloud projects in the Nigerian market over many years.</p>
         <p>Beyond knowledge transfer, we also help clients design for the specific Nigerian operational context: exchange rate hedging in cloud budgets, cloud architectures that account for NIBSS and card network reliability as external dependencies, and security frameworks that map explicitly to CBN and NDPC guidance. These are not generic considerations imported from a Western cloud migration playbook; they are the product of delivering cloud projects in the Nigerian market over many years, iterating each time the environment presented a constraint we had not encountered before.</p>
         <p>Our cloud migration engagements begin with a structured assessment phase that maps the actual application portfolio, evaluates each workload against the six migration strategies, identifies dependencies and constraints, and produces a migration plan with realistic timelines and cost models. We work with Nigerian organisations on the compliance dimension from the start, ensuring that CBN guidelines and NDPC requirements are reflected in the cloud architecture before any workload is moved.</p>
