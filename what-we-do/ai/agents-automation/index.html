@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#003020">
+  <meta name="theme-color" content="#003020">
   <title>AI Agents &amp; Automation | GreaterHeight Technologies</title>
-  <meta name="description" content="AI Agents and Automation by GreaterHeight Technologies. Design, build and deploy autonomous agent systems and intelligent automation that operate reliably at scale.">
+  <meta name="description" content="Autonomous AI agents and intelligent workflow automation by GreaterHeight Technologies. We build multi-step AI agents with human oversight, tool use, and full audit trails for reliable business process automation.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://greaterheight.tech/what-we-do/ai/agents-automation/">
-<link rel="manifest" href="/site.webmanifest">
+  <link rel="manifest" href="/site.webmanifest">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://greaterheight.tech/what-we-do/ai/agents-automation/">
   <meta property="og:title" content="AI Agents &amp; Automation | GreaterHeight Technologies">
-  <meta property="og:description" content="Autonomous agent systems and intelligent automation built for production. GreaterHeight designs, builds and deploys AI agents that handle complex multi-step tasks without manual intervention.">
-  <meta property="og:image" content="https://greaterheight.tech/assets/images/og/og-ai-agents.jpg">
+  <meta property="og:description" content="We design and build autonomous AI agents that execute complex, multi-step workflows reliably, with human-in-the-loop controls, tool use, API integration, and full observability.">
+  <meta property="og:image" content="https://greaterheight.tech/assets/images/og/og-ai-agents-automation.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="/assets/images/logo/favicon.png">
   <link rel="apple-touch-icon" href="/assets/images/icons/apple-touch-icon.png">
@@ -27,394 +27,94 @@
     "@graph": [
       {"@type":"Organization","@id":"https://greaterheight.tech/#organization","name":"GreaterHeight Technologies Limited","url":"https://greaterheight.tech"},
       {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},{"@type":"ListItem","position":2,"name":"What We Do","item":"https://greaterheight.tech/what-we-do/"},{"@type":"ListItem","position":3,"name":"AI & Automation","item":"https://greaterheight.tech/what-we-do/ai/"},{"@type":"ListItem","position":4,"name":"AI Agents & Automation","item":"https://greaterheight.tech/what-we-do/ai/agents-automation/"}]},
-      {"@type":"Service","name":"AI Agents & Automation","description":"Design, build and deployment of autonomous AI agent systems and intelligent automation workflows that handle complex multi-step operational tasks without manual intervention.","provider":{"@id":"https://greaterheight.tech/#organization"},"url":"https://greaterheight.tech/what-we-do/ai/agents-automation/"},
+      {"@type":"Service","name":"AI Agents & Automation","description":"Design and development of autonomous AI agents for business process automation: multi-agent systems, tool use and API integration, human-in-the-loop controls, agent monitoring and observability, and workflow orchestration. We build agents that complete complex, multi-step tasks reliably and with full audit trails.","provider":{"@id":"https://greaterheight.tech/#organization"},"url":"https://greaterheight.tech/what-we-do/ai/agents-automation/"},
       {"@type":"FAQPage","mainEntity":[
-        {"@type":"Question","name":"What is an AI agent and how is it different from a chatbot?","acceptedAnswer":{"@type":"Answer","text":"A chatbot is a conversation interface that responds to user inputs within a session. An AI agent is an autonomous system that perceives its environment, decides what actions to take, executes those actions using tools and APIs, and monitors the outcomes, all without requiring a human to direct each step. Agents can run multi-step tasks over extended periods, use external tools to retrieve information and update systems, and adapt their approach based on intermediate results. The key distinction is agency: a chatbot waits to be told what to say next; an agent determines what to do next on its own."}},
-        {"@type":"Question","name":"What kinds of business processes are suitable for AI agents?","acceptedAnswer":{"@type":"Answer","text":"Processes that benefit from AI agents share certain characteristics: they involve multiple sequential steps, they require accessing and synthesising information from more than one source, they currently depend on a skilled person to co-ordinate the steps, and they occur frequently enough that the automation investment is justified. Examples include supplier invoice processing and reconciliation, customer query resolution that spans multiple internal systems, research and due diligence that require reading documents and databases, monitoring workflows that need to respond to changing conditions, and content operations that involve gathering, processing, and publishing information. We assess your candidate processes for agent suitability before designing a system."}},
-        {"@type":"Question","name":"How do you ensure AI agents make reliable decisions?","acceptedAnswer":{"@type":"Answer","text":"Reliability in agent systems comes from four practices. First, constrained tool access: agents are given only the tools they need for their task, with explicit permission boundaries that prevent out-of-scope actions. Second, structured reasoning: agents are designed to reason through tasks in a documented, inspectable way rather than producing opaque outputs. Third, human-in-the-loop gates: consequential decisions, such as sending communications, updating financial records, or taking actions that cannot be reversed, are routed to human approval before execution. Fourth, comprehensive logging: every agent action, tool call, and decision is recorded and queryable, so when something goes wrong, the root cause can be identified precisely."}},
-        {"@type":"Question","name":"Can AI agents integrate with our existing software systems?","acceptedAnswer":{"@type":"Answer","text":"Yes. Agent systems work by calling tools, and tools are interfaces to your existing systems. We build integrations to your CRM, ERP, document management platforms, internal APIs, communication tools, and databases. The agent does not replace your systems; it orchestrates across them. Where your systems already expose APIs, integration is straightforward. Where they do not, we build lightweight integration layers that expose the capabilities the agent needs. We document all integration points and ensure they are maintainable by your internal team after handover."}},
-        {"@type":"Question","name":"What governance and oversight do you put in place for deployed agents?","acceptedAnswer":{"@type":"Answer","text":"Every production agent we deploy comes with a governance package: an audit log that records all actions and decisions, configurable alerting when the agent encounters unexpected conditions, a human escalation path for decisions above a defined confidence threshold, and a kill switch that suspends agent operation immediately without data loss. We also conduct quarterly agent reviews in which we examine the action logs, identify patterns of unexpected behaviour, and make adjustments. The governance package is documented and handed over to your team so you can operate it independently, but we remain available for ongoing support under a maintenance arrangement."}}
+        {"@type":"Question","name":"What is an AI agent and how is it different from a standard automation?","acceptedAnswer":{"@type":"Answer","text":"A traditional automation follows a fixed script: if A then B, always in that order. An AI agent can reason about a task, decompose it into steps, choose which tools to use, adapt when intermediate results are unexpected, and complete the task through a variable sequence of actions. The defining characteristic is that the agent decides what to do next at each step, within defined boundaries, rather than executing a pre-determined path. This makes agents valuable for tasks that are too variable or complex to script but too time-consuming or error-prone for humans to handle at scale."}},
+        {"@type":"Question","name":"What does human-in-the-loop mean for AI agents in production?","acceptedAnswer":{"@type":"Answer","text":"Human-in-the-loop (HITL) refers to design patterns that keep humans involved in agent decisions at defined points, rather than allowing the agent to execute autonomously without any oversight. HITL can take several forms: requiring human approval before the agent takes an irreversible action such as sending an email or modifying a record; routing the agent to a human when its confidence falls below a threshold; providing a review interface where humans can audit agent actions after they complete; and setting escalation triggers that alert supervisors when anomalies are detected. The appropriate level of human oversight depends on the stakes of each action type and the agent's demonstrated reliability in controlled testing."}},
+        {"@type":"Question","name":"How do you ensure AI agents don't take harmful or unintended actions?","acceptedAnswer":{"@type":"Answer","text":"We apply a defence-in-depth approach. First, we define explicit action boundaries in the agent's system prompt and tool definitions, so the agent cannot call tools or APIs it was not given access to. Second, we implement sandboxed testing environments where agents run against test data and simulated APIs before touching production systems. Third, we build human approval gates for high-stakes actions. Fourth, we maintain comprehensive audit logs of every agent action, including the reasoning trace that led to it. Fifth, we implement rate limits and circuit breakers so that an agent that enters an unexpected loop cannot cause cascading damage. Finally, we conduct structured red-teaming to surface failure modes before deployment."}},
+        {"@type":"Question","name":"Can AI agents integrate with our existing business systems?","acceptedAnswer":{"@type":"Answer","text":"Yes. Tool use and API integration is a core capability of the agents we build. We design agents to interact with systems through their existing APIs, webhooks, and database interfaces rather than requiring you to change your underlying systems. Common integrations include CRM platforms, ERP systems, communication tools, document management systems, data warehouses, and custom internal APIs. We build typed tool definitions with input validation and error handling so the agent degrades gracefully when an external system returns an unexpected response."}},
+        {"@type":"Question","name":"What is multi-agent architecture and when is it appropriate?","acceptedAnswer":{"@type":"Answer","text":"A multi-agent system uses several specialised AI agents working in coordination rather than a single general-purpose agent. This architecture is appropriate when a task can be decomposed into distinct sub-tasks that each require different capabilities or access levels; when parallel execution would significantly reduce task completion time; when you want to isolate the potential impact of an agent failure to one part of a workflow; or when you need to implement a supervisor-worker pattern where one agent decomposes tasks and routes them to specialist agents. Multi-agent systems are more complex to build, test, and monitor than single-agent systems, so we recommend starting with the simplest architecture that meets the requirements."}}
       ]}
     ]
   }
-  /* ---- SITE SEARCH ---- */
+  </script>
+  <script>
 var SEARCH_INDEX=[
   {title:'Who We Are',path:'/who-we-are/',group:'Company',category:'company'},
   {title:'Company Overview',path:'/who-we-are/company-overview/',group:'Company',category:'company'},
-  {title:'Core Purpose & Mission',path:'/who-we-are/core-purpose-mission/',group:'Company',category:'company'},
-  {title:'Our Values',path:'/who-we-are/our-values/',group:'Company',category:'company'},
-  {title:'Our Approach',path:'/who-we-are/our-approach/',group:'Company',category:'company'},
   {title:'Our Team',path:'/who-we-are/our-team/',group:'Company',category:'company'},
-  {title:'Why GreaterHeight',path:'/who-we-are/why-greaterheight/',group:'Company',category:'company'},
-  {title:'Careers',path:'/culture/career-opportunities/',group:'Company',category:'company'},
   {title:'Case Studies',path:'/case-studies/',group:'Company',category:'company'},
   {title:'Insights',path:'/insights/',group:'Company',category:'company'},
-  {title:'Client Testimonials',path:'/insights/testimonials/',group:'Company',category:'company'},
+  {title:'Careers',path:'/culture/career-opportunities/',group:'Company',category:'company'},
   {title:'What We Do',path:'/what-we-do/',group:'Services',category:'service'},
-  {title:'Custom Software Development',path:'/what-we-do/engineering/custom-software/',group:'Services',category:'service'},
-  {title:'Mobile App Development',path:'/what-we-do/engineering/mobile-app/',group:'Services',category:'service'},
-  {title:'Web Application Development',path:'/what-we-do/engineering/web-application/',group:'Services',category:'service'},
-  {title:'Cross Platform App Development',path:'/what-we-do/engineering/cross-platform/',group:'Services',category:'service'},
-  {title:'MVP Development',path:'/what-we-do/engineering/mvp/',group:'Services',category:'service'},
-  {title:'SaaS Development',path:'/what-we-do/engineering/saas/',group:'Services',category:'service'},
   {title:'AI Consulting',path:'/what-we-do/ai/consulting/',group:'Services',category:'service'},
   {title:'AI-Augmented Development',path:'/what-we-do/ai/augmented-development/',group:'Services',category:'service'},
   {title:'Generative AI & LLMs',path:'/what-we-do/ai/generative-ai-llms/',group:'Services',category:'service'},
   {title:'AI Agents & Automation',path:'/what-we-do/ai/agents-automation/',group:'Services',category:'service'},
+  {title:'Production Assurance',path:'/what-we-do/ai/production-assurance/',group:'Services',category:'service'},
+  {title:'Custom Software Development',path:'/what-we-do/engineering/custom-software/',group:'Services',category:'service'},
+  {title:'Mobile App Development',path:'/what-we-do/engineering/mobile-app/',group:'Services',category:'service'},
+  {title:'Web Application Development',path:'/what-we-do/engineering/web-application/',group:'Services',category:'service'},
+  {title:'MVP Development',path:'/what-we-do/engineering/mvp/',group:'Services',category:'service'},
+  {title:'SaaS Development',path:'/what-we-do/engineering/saas/',group:'Services',category:'service'},
   {title:'Data Engineering',path:'/what-we-do/data/engineering/',group:'Services',category:'service'},
-  {title:'Analytics & Business Intelligence',path:'/what-we-do/data/analytics-bi/',group:'Services',category:'service'},
-  {title:'Cloud Migration',path:'/what-we-do/data/cloud-migration/',group:'Services',category:'service'},
-  {title:'Cloud & DevOps',path:'/what-we-do/data/cloud-devops/',group:'Services',category:'service'},
-  {title:'Digital Transformation',path:'/what-we-do/enterprise/digital-transformation/',group:'Services',category:'service'},
-  {title:'Legacy Modernisation',path:'/what-we-do/enterprise/legacy-modernisation/',group:'Services',category:'service'},
-  {title:'IT Strategy Consulting',path:'/what-we-do/enterprise/consulting/',group:'Services',category:'service'},
-  {title:'Blockchain',path:'/what-we-do/enterprise/blockchain/',group:'Services',category:'service'},
-  {title:'Internet of Things (IoT)',path:'/what-we-do/enterprise/iot/',group:'Services',category:'service'},
-  {title:'SEO — Search Engine Optimisation',path:'/what-we-do/marketing/seo/',group:'Digital Marketing',category:'service'},
-  {title:'Personal Branding',path:'/what-we-do/marketing/personal-branding/',group:'Digital Marketing',category:'service'},
-  {title:'Social Media Marketing',path:'/what-we-do/marketing/social-media/',group:'Digital Marketing',category:'service'},
-  {title:'Content Development',path:'/what-we-do/marketing/content/',group:'Digital Marketing',category:'service'},
-  {title:'PPC Advertising',path:'/what-we-do/marketing/ppc/',group:'Digital Marketing',category:'service'},
-  {title:'Online Reputation Management',path:'/what-we-do/marketing/online-reputation/',group:'Digital Marketing',category:'service'},
-  {title:'Display Advertising',path:'/what-we-do/marketing/display/',group:'Digital Marketing',category:'service'},
-  {title:'Lead Generation',path:'/what-we-do/marketing/lead-gen/',group:'Digital Marketing',category:'service'},
-  {title:'CRO — Conversion Rate Optimisation',path:'/what-we-do/marketing/cro/',group:'Digital Marketing',category:'service'},
-  {title:'Digital PR & Communication',path:'/what-we-do/digital-pr-communication/',group:'Digital Marketing',category:'service'},
-  {title:'Thought Leadership',path:'/what-we-do/digital-pr-communication/thought-leadership/',group:'Digital Marketing',category:'service'},
-  {title:'Media Placement & Pricing',path:'/what-we-do/digital-pr-communication/media-placement/',group:'Digital Marketing',category:'service'},
-  {title:'DigitalSIWES',path:'/products-solutions/digitalsiwes/',group:'Products',category:'service'},
-  {title:'SearchArtisans',path:'/products-solutions/searchartisans/',group:'Products',category:'service'},
-  {title:'eCertMan',path:'/products-solutions/ecertman/',group:'Products',category:'service'},
-  {title:'MatrimonyRoll',path:'/products-solutions/matrimonyroll/',group:'Products',category:'service'},
-  {title:'GreaterHeight Academy',path:'/products-solutions/greaterheight-academy/',group:'Products',category:'service'},
-  {title:'Personal Brand Authority — Dr. Julius Olugbade',path:'/case-studies/julius-olugbade/',group:'Case Studies',category:'client'},
-  {title:'Fintech Platform Case Study',path:'/case-studies/fintech-platform/',group:'Case Studies',category:'client'},
-  {title:'AI Telehealth Case Study',path:'/case-studies/ai-telehealth/',group:'Case Studies',category:'client'},
-  {title:'Salon Booking App Case Study',path:'/case-studies/salon-booking/',group:'Case Studies',category:'client'},
-  {title:'For Individuals',path:'/who-we-serve/individuals/',group:'Clients',category:'client'},
-  {title:'For Businesses & Startups',path:'/who-we-serve/businesses/',group:'Clients',category:'client'},
-  {title:'For Organisations',path:'/who-we-serve/organisations/',group:'Clients',category:'client'},
-  {title:'For Nations',path:'/who-we-serve/nations/',group:'Clients',category:'client'},
-  {title:'Industries',path:'/industries/',group:'Industries',category:'industry'},
-  {title:'Fintech & Banking',path:'/industries/financial-technology/',group:'Industries',category:'industry'},
-  {title:'Healthcare',path:'/industries/healthcare/',group:'Industries',category:'industry'},
-  {title:'Telecoms',path:'/industries/telecoms/',group:'Industries',category:'industry'},
-  {title:'Oil & Gas',path:'/industries/oil-gas/',group:'Industries',category:'industry'},
-  {title:'Public Sector',path:'/industries/public-sector/',group:'Industries',category:'industry'},
-  {title:'Retail & E-Commerce',path:'/industries/retail-ecommerce/',group:'Industries',category:'industry'},
-  {title:'Education & eLearning',path:'/industries/education-elearning/',group:'Industries',category:'industry'},
-  {title:'Real Estate',path:'/industries/real-estate/',group:'Industries',category:'industry'},
-  {title:'How We Do It',path:'/how-we-do-it/',group:'Approach',category:'approach'},
+  {title:'SEO',path:'/what-we-do/marketing/seo/',group:'Digital Marketing',category:'service'},
   {title:'Contact Us',path:'/contact/',group:'Contact',category:'contact'},
-  {title:'Start a Project',path:'/contact/',group:'Contact',category:'contact'},
-  {title:'Blog & Articles',path:'/insights/blog/',group:'Insights',category:'company'},
-  {title:'White Papers',path:'/insights/white-papers/',group:'Insights',category:'company'},
-  {title:'Webinars',path:'/insights/webinars/',group:'Insights',category:'company'},
-  {title:'FAQs',path:'/insights/faq/',group:'Insights',category:'company'},
 ];
-var CATEGORY_ICONS={
-  company:'<circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>',
-  service:'<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>',
-  approach:'<path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>',
-  client:'<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
-  industry:'<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>',
-  contact:'<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>',
-};
-(function(){
-  var overlay=document.getElementById('search-overlay');
-  var btn=document.getElementById('search-btn');
-  var input,results,activeIdx=-1;
-  if(!overlay)return;
-  function openSearch(){overlay.classList.add('open');overlay.setAttribute('aria-hidden','false');if(input)input.focus();document.body.style.overflow='hidden';}
-  function closeSearch(){overlay.classList.remove('open');overlay.setAttribute('aria-hidden','true');document.body.style.overflow='';if(input)input.value='';if(results)results.innerHTML='';activeIdx=-1;}
-  if(btn)btn.addEventListener('click',openSearch);
-  document.addEventListener('keydown',function(e){
-    if((e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA')||(e.ctrlKey&&e.key==='k')){e.preventDefault();openSearch();}
-    if(e.key==='Escape'&&overlay.classList.contains('open'))closeSearch();
-  });
-  overlay.addEventListener('click',function(e){if(e.target===overlay)closeSearch();});
-  overlay.querySelector('.search-esc-badge').addEventListener('click',closeSearch);
-  input=overlay.querySelector('.search-input-row input');
-  results=overlay.querySelector('.search-results');
-  function escHtml(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
-  function filter(q){
-    q=q.toLowerCase().trim();results.innerHTML='';activeIdx=-1;
-    if(!q)return;
-    var matched=SEARCH_INDEX.filter(function(item){return item.title.toLowerCase().includes(q)||item.group.toLowerCase().includes(q)||item.path.toLowerCase().includes(q);});
-    if(!matched.length){results.innerHTML='<p style="padding:1.5rem 1.25rem;color:var(--txt-3,#9A9A94);font-size:.9rem;">No results for <strong>'+escHtml(q)+'</strong></p>';return;}
-    var groups={};
-    matched.forEach(function(item){if(!groups[item.group])groups[item.group]=[];groups[item.group].push(item);});
-    Object.keys(groups).forEach(function(grp){
-      var head=document.createElement('div');head.className='search-result-group-head';head.textContent=grp;results.appendChild(head);
-      groups[grp].forEach(function(item){
-        var icon=CATEGORY_ICONS[item.category]||CATEGORY_ICONS.service;
-        var el=document.createElement('a');
-        el.className='search-result-item';
-        el.href=item.path;
-        el.setAttribute('role','option');
-        el.innerHTML='<div class="search-result-icon"><svg viewBox="0 0 24 24" aria-hidden="true">'+icon+'</svg></div>'
-          +'<div class="search-result-text"><div class="search-result-title">'+escHtml(item.title)+'</div>'
-          +'<div class="search-result-path">greaterheight.tech'+escHtml(item.path)+'</div></div>'
-          +'<span class="search-result-enter">&#8629; open</span>';
-        el.addEventListener('click',function(e){e.preventDefault();closeSearch();window.location.href=item.path;});
-        results.appendChild(el);
-      });
-    });
-  }
-  function getItems(){return Array.from(results.querySelectorAll('.search-result-item'));}
-  function setActive(idx){var items=getItems();items.forEach(function(el,i){el.classList.toggle('active',i===idx);});if(items[idx])items[idx].scrollIntoView({block:'nearest'});activeIdx=idx;}
-  input.addEventListener('input',function(){filter(input.value);});
-  overlay.addEventListener('keydown',function(e){
-    var items=getItems();
-    if(e.key==='ArrowDown'){e.preventDefault();setActive(Math.min(activeIdx+1,items.length-1));}
-    else if(e.key==='ArrowUp'){e.preventDefault();setActive(Math.max(activeIdx-1,0));}
-    else if(e.key==='Enter'&&activeIdx>=0&&items[activeIdx]){var href=items[activeIdx].href;closeSearch();window.location.href=href;}
-  });
-})();
-</script>
+var CATEGORY_ICONS={company:'<circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>',service:'<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>',contact:'<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>'};
+(function(){var overlay=document.getElementById('search-overlay');var btn=document.getElementById('search-btn');var input,results,activeIdx=-1;if(!overlay)return;function openSearch(){overlay.classList.add('open');overlay.setAttribute('aria-hidden','false');if(input)input.focus();document.body.style.overflow='hidden';}function closeSearch(){overlay.classList.remove('open');overlay.setAttribute('aria-hidden','true');document.body.style.overflow='';if(input)input.value='';if(results)results.innerHTML='';activeIdx=-1;}if(btn)btn.addEventListener('click',openSearch);document.addEventListener('keydown',function(e){if((e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA')||(e.ctrlKey&&e.key==='k')){e.preventDefault();openSearch();}if(e.key==='Escape'&&overlay.classList.contains('open'))closeSearch();});overlay.addEventListener('click',function(e){if(e.target===overlay)closeSearch();});overlay.querySelector('.search-esc-badge').addEventListener('click',closeSearch);input=overlay.querySelector('.search-input-row input');results=overlay.querySelector('.search-results');function escHtml(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}function filter(q){q=q.toLowerCase().trim();results.innerHTML='';activeIdx=-1;if(!q)return;var matched=SEARCH_INDEX.filter(function(item){return item.title.toLowerCase().includes(q)||item.group.toLowerCase().includes(q)||item.path.toLowerCase().includes(q);});if(!matched.length){results.innerHTML='<p style="padding:1.5rem 1.25rem;color:var(--txt-3,#9A9A94);font-size:.9rem;">No results for <strong>'+escHtml(q)+'</strong></p>';return;}var groups={};matched.forEach(function(item){if(!groups[item.group])groups[item.group]=[];groups[item.group].push(item);});Object.keys(groups).forEach(function(grp){var head=document.createElement('div');head.className='search-result-group-head';head.textContent=grp;results.appendChild(head);groups[grp].forEach(function(item){var icon=CATEGORY_ICONS[item.category]||CATEGORY_ICONS.service;var el=document.createElement('a');el.className='search-result-item';el.href=item.path;el.setAttribute('role','option');el.innerHTML='<div class="search-result-icon"><svg viewBox="0 0 24 24" aria-hidden="true">'+icon+'</svg></div><div class="search-result-text"><div class="search-result-title">'+escHtml(item.title)+'</div><div class="search-result-path">greaterheight.tech'+escHtml(item.path)+'</div></div><span class="search-result-enter">&#8629; open</span>';el.addEventListener('click',function(e){e.preventDefault();closeSearch();window.location.href=item.path;});results.appendChild(el);});});} function getItems(){return Array.from(results.querySelectorAll('.search-result-item'));}function setActive(idx){var items=getItems();items.forEach(function(el,i){el.classList.toggle('active',i===idx);});if(items[idx])items[idx].scrollIntoView({block:'nearest'});activeIdx=idx;}input.addEventListener('input',function(){filter(input.value);});overlay.addEventListener('keydown',function(e){var items=getItems();if(e.key==='ArrowDown'){e.preventDefault();setActive(Math.min(activeIdx+1,items.length-1));}else if(e.key==='ArrowUp'){e.preventDefault();setActive(Math.max(activeIdx-1,0));}else if(e.key==='Enter'&&activeIdx>=0&&items[activeIdx]){var href=items[activeIdx].href;closeSearch();window.location.href=href;}});})();
+  </script>
 
   <style>
-    :root {
-      --forest:#0D3D28;--forest-deep:#003020;--teal:#005A3C;--teal-mid:#1A7A5E;--teal-glow:#1EB496;--mint:#97EFC9;--teal-lite:#EAF5F1;--teal-pale:#F4FBF8;--cr:#8C0D0C;--cr-mid:#B41414;--cr-lite:#F5EDED;--cr-pale:#FDF6F6;--wine:#6B0F1A;--cream:#FDFAF4;--light:#E8E4DC;--white:#FFFFFF;--gold:#C9A84C;--amber:#D4850A;
-      --grad-hero:linear-gradient(180deg,rgba(0,30,15,.97) 0%,rgba(13,61,40,.9) 50%,rgba(0,48,32,.7) 100%);--grad-rule:linear-gradient(to right,#8C0D0C,#1EB496);--bg:#FDFAF4;--bg-alt:#F7F3EC;--bg-dark:#003020;--bg-card:#FFFFFF;--border:#E8E4DC;--txt:#2E2E2C;--txt-2:#6A6A64;--txt-3:#9A9A94;--font:"Lato",Arial,sans-serif;--r:12px;color-scheme:light;
-      --sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-5:24px;--sp-6:32px;--sp-7:48px;--sp-8:64px;--sp-9:96px;--sp-10:128px;
-      --ts-xs:.75rem;--ts-sm:.875rem;--ts-base:1rem;--ts-md:1.125rem;--ts-lg:1.25rem;--ts-xl:1.5rem;--ts-2xl:1.875rem;--ts-3xl:2.25rem;--ts-4xl:3rem;--ts-5xl:3.75rem;
-      --sh-sm:0 1px 3px rgba(0,0,0,.06),0 1px 2px rgba(0,0,0,.04);--sh-md:0 4px 16px rgba(0,0,0,.07),0 2px 6px rgba(0,0,0,.04);--sh-lg:0 12px 40px rgba(0,0,0,.09),0 4px 12px rgba(0,0,0,.05);
-      --ease-out:cubic-bezier(.16,1,.3,1);--dur-fast:220ms;--dur-med:380ms;--dur-slow:600ms;
-    }
+    :root{--forest:#0D3D28;--forest-deep:#003020;--teal:#005A3C;--teal-mid:#1A7A5E;--teal-glow:#1EB496;--mint:#97EFC9;--teal-lite:#EAF5F1;--teal-pale:#F4FBF8;--cr:#8C0D0C;--cr-mid:#B41414;--cr-lite:#F5EDED;--cr-pale:#FDF6F6;--wine:#6B0F1A;--cream:#FDFAF4;--light:#E8E4DC;--white:#FFFFFF;--gold:#C9A84C;--amber:#D4850A;--grad-hero:linear-gradient(180deg,rgba(0,30,15,.97) 0%,rgba(13,61,40,.9) 50%,rgba(0,48,32,.7) 100%);--grad-rule:linear-gradient(to right,#8C0D0C,#1EB496);--bg:#FDFAF4;--bg-alt:#F7F3EC;--bg-dark:#003020;--bg-card:#FFFFFF;--border:#E8E4DC;--txt:#2E2E2C;--txt-2:#6A6A64;--txt-3:#9A9A94;--font:"Lato",Arial,sans-serif;--r:12px;color-scheme:light;--sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-5:24px;--sp-6:32px;--sp-7:48px;--sp-8:64px;--sp-9:96px;--sp-10:128px;--ts-xs:.75rem;--ts-sm:.875rem;--ts-base:1rem;--ts-md:1.125rem;--ts-lg:1.25rem;--ts-xl:1.5rem;--ts-2xl:1.875rem;--ts-3xl:2.25rem;--ts-4xl:3rem;--ts-5xl:3.75rem;--sh-sm:0 1px 3px rgba(0,0,0,.06),0 1px 2px rgba(0,0,0,.04);--sh-md:0 4px 16px rgba(0,0,0,.07),0 2px 6px rgba(0,0,0,.04);--sh-lg:0 12px 40px rgba(0,0,0,.09),0 4px 12px rgba(0,0,0,.05);--ease-out:cubic-bezier(.16,1,.3,1);--dur-fast:220ms;--dur-med:380ms;--dur-slow:600ms;}
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
     html{scroll-behavior:smooth;font-size:16px;}
     body{font-family:var(--font);background:var(--bg);color:var(--txt);line-height:1.6;-webkit-font-smoothing:antialiased;}
-    img{max-width:100%;height:auto;display:block;}
-    a{color:inherit;text-decoration:none;}
-    ul{list-style:none;}
-    ::selection{background:var(--cr-mid);color:var(--white);}
-    :focus-visible{outline:2px solid var(--teal-glow);outline-offset:3px;}
-    .skip-link{position:absolute;top:-40px;left:16px;padding:8px 16px;background:var(--cr);color:var(--white);border-radius:0 0 8px 8px;font-size:var(--ts-sm);font-weight:700;z-index:9999;transition:top var(--dur-fast);}
-    .skip-link:focus{top:0;}
+    img{max-width:100%;height:auto;display:block;}a{color:inherit;text-decoration:none;}ul{list-style:none;}::selection{background:var(--cr-mid);color:var(--white);}:focus-visible{outline:2px solid var(--teal-glow);outline-offset:3px;}
+    .skip-link{position:absolute;top:-40px;left:16px;padding:8px 16px;background:var(--cr);color:var(--white);border-radius:0 0 8px 8px;font-size:var(--ts-sm);font-weight:700;z-index:9999;transition:top var(--dur-fast);}.skip-link:focus{top:0;}
     #scroll-progress{position:fixed;top:0;left:0;height:3px;width:0%;background:var(--grad-rule);z-index:9998;transition:width 80ms linear;}
-    #preloader{position:fixed;inset:0;background:var(--bg-dark);display:flex;align-items:center;justify-content:center;z-index:9999;transition:opacity var(--dur-slow) var(--ease-out),visibility var(--dur-slow);}
-    #preloader.hidden{opacity:0;visibility:hidden;pointer-events:none;}
-    .preloader-mark{width:52px;height:52px;background:var(--bg-dark);border-radius:10px;display:flex;align-items:center;justify-content:center;animation:preloaderPulse 1s ease-in-out infinite alternate;}
-    .preloader-mark img{width:38px;height:38px;object-fit:contain;}
-    @keyframes preloaderPulse{from{opacity:.5;transform:scale(.92);}to{opacity:1;transform:scale(1);}}
-    @media(prefers-reduced-motion:reduce){.preloader-mark{animation:none;}}
-    .site-header{position:sticky;top:0;z-index:900;background:rgba(253,250,244,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);transition:box-shadow var(--dur-fast);}
-    .site-header.scrolled{box-shadow:var(--sh-md);}
+    #preloader{position:fixed;inset:0;background:var(--bg-dark);display:flex;align-items:center;justify-content:center;z-index:9999;transition:opacity var(--dur-slow) var(--ease-out),visibility var(--dur-slow);}#preloader.hidden{opacity:0;visibility:hidden;pointer-events:none;}.preloader-mark{width:52px;height:52px;background:var(--bg-dark);border-radius:10px;display:flex;align-items:center;justify-content:center;animation:preloaderPulse 1s ease-in-out infinite alternate;}.preloader-mark img{width:38px;height:38px;object-fit:contain;}@keyframes preloaderPulse{from{opacity:.5;transform:scale(.92);}to{opacity:1;transform:scale(1);}}@media(prefers-reduced-motion:reduce){.preloader-mark{animation:none;}}
+    .site-header{position:sticky;top:0;z-index:900;background:rgba(253,250,244,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);transition:box-shadow var(--dur-fast);}.site-header.scrolled{box-shadow:var(--sh-md);}
     .header-inner{max-width:1400px;margin:0 auto;padding:0 var(--sp-6);height:72px;display:flex;align-items:center;gap:var(--sp-7);}
-    .header-logo{display:flex;align-items:center;flex-shrink:0;}
-    .logo-img{height:38px;width:auto;}
+    .header-logo{display:flex;align-items:center;flex-shrink:0;}.logo-img{height:38px;width:auto;}
     .nav-links{display:flex;align-items:center;gap:0;margin-left:auto;list-style:none;}
-    .nav-item{position:relative;}
-    .nav-item>button,.nav-item>a{display:flex;align-items:center;gap:5px;padding:10px 14px;font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--txt);border-radius:6px;transition:color var(--dur-fast),background var(--dur-fast);white-space:nowrap;cursor:pointer;background:none;border:none;font-family:var(--font);}
-    .nav-item>button:hover,.nav-item>a:hover,.nav-item>button[aria-expanded="true"]{color:var(--cr);background:var(--cr-lite);}
-    .nav-item>button svg{width:14px;height:14px;transition:transform var(--dur-fast);stroke:currentColor;fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;}
-    .nav-item>button[aria-expanded="true"] svg{transform:rotate(180deg);}
-    .mega-panel{position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%) translateY(-8px);background:var(--white);border:1px solid var(--border);border-radius:16px;box-shadow:var(--sh-lg);padding:var(--sp-6);opacity:0;visibility:hidden;pointer-events:none;transition:opacity var(--dur-med) var(--ease-out),transform var(--dur-med) var(--ease-out),visibility var(--dur-med);min-width:520px;}
-    .mega-panel.wide{min-width:640px;}
-    .mega-panel.xxwide{min-width:1060px;}
-    .nav-item[aria-expanded="true"] .mega-panel{opacity:1;visibility:visible;pointer-events:all;transform:translateX(-50%) translateY(0);}
-    .mega-cols{display:grid;gap:var(--sp-4);}
-    .mega-cols.c4{grid-template-columns:repeat(4,1fr);}
-    .mega-cols.c3{grid-template-columns:repeat(3,1fr);}
-    .mega-col-head{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--txt-3);margin-bottom:var(--sp-3);padding-bottom:var(--sp-2);border-bottom:1px solid var(--border);}
-    .mega-col-subhead{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--txt-3);margin-top:var(--sp-5);margin-bottom:var(--sp-2);}
-    .mega-links li a{display:block;padding:6px 10px;border-radius:8px;font-size:var(--ts-sm);color:var(--txt-2);transition:color var(--dur-fast),background var(--dur-fast);}
-    .mega-links li a:hover{background:var(--teal-lite);color:var(--forest);}
-    .mega-links li a[aria-current="page"]{color:var(--cr);font-weight:700;}
-    .mega-panel-hd{margin-bottom:var(--sp-5);}
-    .mega-panel-eyebrow{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--cr);margin-bottom:4px;}
-    .mega-hdesc{font-size:var(--ts-sm);color:var(--txt-2);}
-    .mega-panel-ft{margin-top:var(--sp-5);padding-top:var(--sp-4);border-top:1px solid var(--border);display:flex;align-items:center;gap:var(--sp-6);font-size:var(--ts-sm);color:var(--txt-2);}
-    .mega-cta-link{font-weight:700;color:var(--cr);white-space:nowrap;}
-    .mega-cta-link:hover{text-decoration:underline;}
-    .nav-cta .btn-primary{display:inline-flex;align-items:center;gap:6px;padding:10px 22px;background:var(--cr);color:var(--white);border-radius:8px;font-size:var(--ts-sm);font-weight:700;transition:background var(--dur-fast),transform var(--dur-fast),box-shadow var(--dur-fast);border:none;cursor:pointer;font-family:var(--font);white-space:nowrap;}
-    .nav-cta .btn-primary:hover{background:var(--cr-mid);transform:translateY(-1px);box-shadow:0 4px 14px rgba(140,13,12,.3);}
-    .nav-search-trigger button{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border:none;background:none;cursor:pointer;border-radius:6px;color:var(--txt-2);transition:color var(--dur-fast),background var(--dur-fast);}
-    .nav-search-trigger button:hover{color:var(--cr);background:var(--cr-pale);}
-    .ham-btn{display:none;background:none;border:none;cursor:pointer;padding:6px;}
-    .ham-btn svg{stroke:var(--txt);fill:none;stroke-width:2;stroke-linecap:round;}
-    #mobile-nav{display:none;position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.5);}
-    #mobile-nav.open{display:block;}
-    .mobile-drawer{position:absolute;right:0;top:0;bottom:0;width:min(360px,90vw);background:var(--white);overflow-y:auto;display:flex;flex-direction:column;}
-    .drawer-head{display:flex;align-items:center;justify-content:space-between;padding:var(--sp-5) var(--sp-6);border-bottom:1px solid var(--border);}
-    .drawer-close{background:none;border:none;cursor:pointer;padding:4px;}
-    .drawer-close svg{stroke:var(--txt);fill:none;stroke-width:2;stroke-linecap:round;width:20px;height:20px;}
-    .drawer-links{padding:var(--sp-4) var(--sp-6);}
-    .drawer-item{border-bottom:1px solid var(--border);}
-    .drawer-item>button,.drawer-item>a{display:flex;justify-content:space-between;align-items:center;width:100%;padding:14px 0;font-size:var(--ts-sm);font-weight:600;color:var(--txt);background:none;border:none;cursor:pointer;font-family:var(--font);}
-    .drawer-sub{display:none;padding-bottom:var(--sp-4);}
-    .drawer-sub.open{display:block;}
-    .drawer-sub-head{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--txt-3);margin:var(--sp-3) 0 var(--sp-2);}
-    .drawer-sub a{display:block;padding:6px 0;font-size:var(--ts-sm);color:var(--txt-2);}
-    .drawer-cta{padding:var(--sp-5) 0;}
-    .btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:12px 28px;background:var(--cr);color:var(--white);border-radius:8px;font-size:var(--ts-sm);font-weight:700;transition:background var(--dur-fast),transform var(--dur-fast),box-shadow var(--dur-fast);cursor:pointer;font-family:var(--font);}
-    .btn-primary:hover{background:var(--cr-mid);transform:translateY(-1px);box-shadow:0 4px 14px rgba(140,13,12,.3);}
-    .btn-outline{display:inline-flex;align-items:center;gap:6px;padding:12px 28px;border:2px solid rgba(255,255,255,.5);color:var(--white);border-radius:8px;font-size:var(--ts-sm);font-weight:700;transition:border-color var(--dur-fast),background var(--dur-fast);}
-    .btn-outline:hover{border-color:var(--white);background:rgba(255,255,255,.12);}
-    .btn-teal{display:inline-flex;align-items:center;gap:6px;padding:12px 28px;background:var(--teal);color:var(--white);border-radius:8px;font-size:var(--ts-sm);font-weight:700;transition:background var(--dur-fast);}
-    .btn-teal:hover{background:var(--teal-mid);}
+    .nav-item{position:relative;}.nav-item>button,.nav-item>a{display:flex;align-items:center;gap:5px;padding:10px 14px;font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--txt);border-radius:6px;transition:color var(--dur-fast),background var(--dur-fast);white-space:nowrap;cursor:pointer;background:none;border:none;font-family:var(--font);}.nav-item>button:hover,.nav-item>a:hover,.nav-item>button[aria-expanded="true"]{color:var(--cr);background:var(--cr-lite);}.nav-item>button svg{width:14px;height:14px;transition:transform var(--dur-fast);stroke:currentColor;fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;}.nav-item>button[aria-expanded="true"] svg{transform:rotate(180deg);}
+    .mega-panel{position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%) translateY(-8px);background:var(--white);border:1px solid var(--border);border-radius:16px;box-shadow:var(--sh-lg);padding:var(--sp-6);opacity:0;visibility:hidden;pointer-events:none;transition:opacity var(--dur-med) var(--ease-out),transform var(--dur-med) var(--ease-out),visibility var(--dur-med);min-width:520px;}.mega-panel.wide{min-width:640px;}.mega-panel.xxwide{min-width:1060px;}.nav-item[aria-expanded="true"] .mega-panel{opacity:1;visibility:visible;pointer-events:all;transform:translateX(-50%) translateY(0);}
+    .mega-cols{display:grid;gap:var(--sp-4);}.mega-cols.c4{grid-template-columns:repeat(4,1fr);}.mega-cols.c3{grid-template-columns:repeat(3,1fr);}.mega-col-head{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--txt-3);margin-bottom:var(--sp-3);padding-bottom:var(--sp-2);border-bottom:1px solid var(--border);}.mega-col-subhead{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--txt-3);margin-top:var(--sp-5);margin-bottom:var(--sp-2);}.mega-links li a{display:block;padding:6px 10px;border-radius:8px;font-size:var(--ts-sm);color:var(--txt-2);transition:color var(--dur-fast),background var(--dur-fast);}.mega-links li a:hover{background:var(--teal-lite);color:var(--forest);}.mega-links li a[aria-current="page"]{color:var(--cr);font-weight:700;}
+    .mega-panel-hd{margin-bottom:var(--sp-5);}.mega-panel-eyebrow{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--cr);margin-bottom:4px;}.mega-hdesc{font-size:var(--ts-sm);color:var(--txt-2);}
+    .mega-panel-ft{margin-top:var(--sp-5);padding-top:var(--sp-4);border-top:1px solid var(--border);display:flex;align-items:center;gap:var(--sp-6);font-size:var(--ts-sm);color:var(--txt-2);}.mega-cta-link{font-weight:700;color:var(--cr);white-space:nowrap;}.mega-cta-link:hover{text-decoration:underline;}
+    .nav-cta .btn-primary{display:inline-flex;align-items:center;gap:6px;padding:10px 22px;background:var(--cr);color:var(--white);border-radius:8px;font-size:var(--ts-sm);font-weight:700;transition:background var(--dur-fast),transform var(--dur-fast),box-shadow var(--dur-fast);border:none;cursor:pointer;font-family:var(--font);white-space:nowrap;}.nav-cta .btn-primary:hover{background:var(--cr-mid);transform:translateY(-1px);box-shadow:0 4px 14px rgba(140,13,12,.3);}
+    .nav-search-trigger button{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border:none;background:none;cursor:pointer;border-radius:6px;color:var(--txt-2);transition:color var(--dur-fast),background var(--dur-fast);}.nav-search-trigger button:hover{color:var(--cr);background:var(--cr-pale);}
+    .ham-btn{display:none;background:none;border:none;cursor:pointer;padding:6px;}.ham-btn svg{stroke:var(--txt);fill:none;stroke-width:2;stroke-linecap:round;}
+    #mobile-nav{display:none;position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.5);}#mobile-nav.open{display:block;}.mobile-drawer{position:absolute;right:0;top:0;bottom:0;width:min(360px,90vw);background:var(--white);overflow-y:auto;display:flex;flex-direction:column;}.drawer-head{display:flex;align-items:center;justify-content:space-between;padding:var(--sp-5) var(--sp-6);border-bottom:1px solid var(--border);}.drawer-close{background:none;border:none;cursor:pointer;padding:4px;}.drawer-close svg{stroke:var(--txt);fill:none;stroke-width:2;stroke-linecap:round;width:20px;height:20px;}.drawer-links{padding:var(--sp-4) var(--sp-6);}.drawer-item{border-bottom:1px solid var(--border);}.drawer-item>button,.drawer-item>a{display:flex;justify-content:space-between;align-items:center;width:100%;padding:14px 0;font-size:var(--ts-sm);font-weight:600;color:var(--txt);background:none;border:none;cursor:pointer;font-family:var(--font);}.drawer-sub{display:none;padding-bottom:var(--sp-4);}.drawer-sub.open{display:block;}.drawer-sub-head{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--txt-3);margin:var(--sp-3) 0 var(--sp-2);}.drawer-sub a{display:block;padding:6px 0;font-size:var(--ts-sm);color:var(--txt-2);}.drawer-cta{padding:var(--sp-5) 0;}
+    .btn-primary{display:inline-block;padding:.9rem 2.2rem;background:var(--cr);color:var(--white);border-radius:999px;font-weight:700;font-size:var(--ts-sm);text-decoration:none;transition:background var(--dur-fast);}.btn-primary:hover{background:var(--cr-mid);}
+    .btn-outline-white{display:inline-block;padding:.9rem 2.2rem;border:2px solid rgba(255,255,255,.4);color:var(--white);border-radius:999px;font-weight:600;font-size:var(--ts-sm);text-decoration:none;transition:border-color var(--dur-fast);}.btn-outline-white:hover{border-color:rgba(255,255,255,.8);}
     .wrap{max-width:1200px;margin:0 auto;padding:0 var(--sp-6);}
-    .reveal{opacity:0;transform:translateY(28px);transition:opacity var(--dur-slow) var(--ease-out),transform var(--dur-slow) var(--ease-out);}
-    .reveal.visible{opacity:1;transform:none;}
-    @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;}}
-    .eyebrow{display:inline-block;font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--cr);margin-bottom:var(--sp-3);}
-    .eyebrow-lt{color:var(--mint);}
-    .eyebrow-teal{color:var(--teal-glow);}
-    section{padding:var(--sp-10) 0;}
-    .section-head{text-align:center;max-width:700px;margin:0 auto var(--sp-8);}
-    .section-head h2{font-size:clamp(1.75rem,3vw,2.5rem);font-weight:700;color:var(--txt);line-height:1.25;margin-bottom:var(--sp-4);}
-    .section-head p{font-size:var(--ts-md);color:var(--txt-2);line-height:1.7;}
-    .rule{height:3px;width:64px;background:var(--grad-rule);border-radius:2px;margin:var(--sp-5) auto 0;}
-    .breadcrumb{padding:var(--sp-5) 0;border-bottom:1px solid var(--border);}
-    .breadcrumb nav{font-size:var(--ts-sm);color:var(--txt-3);}
-    .breadcrumb a{color:var(--txt-2);}
-    .breadcrumb a:hover{color:var(--cr);}
-    .breadcrumb .sep{margin:0 6px;}
-    .cta-band{background:var(--forest-deep);padding:var(--sp-10) var(--sp-6);text-align:center;position:relative;overflow:hidden;}
-    .cta-band::before{content:'';position:absolute;top:-80px;left:-80px;width:360px;height:360px;background:radial-gradient(circle,rgba(140,13,12,.18) 0%,transparent 70%);pointer-events:none;}
-    .cta-band::after{content:'';position:absolute;bottom:-80px;right:-80px;width:360px;height:360px;background:radial-gradient(circle,rgba(30,180,150,.12) 0%,transparent 70%);pointer-events:none;}
-    .cta-band h2{font-size:clamp(1.75rem,3.5vw,2.6rem);font-weight:700;color:var(--white);margin-bottom:var(--sp-4);position:relative;z-index:1;}
-    .cta-band p{font-size:var(--ts-md);color:rgba(255,255,255,.7);max-width:560px;margin:0 auto var(--sp-7);position:relative;z-index:1;}
-    .cta-btns{display:flex;gap:var(--sp-4);justify-content:center;flex-wrap:wrap;position:relative;z-index:1;}
-    .accordion-item{border-bottom:1px solid var(--border);}
-    .accordion-btn{display:flex;align-items:center;justify-content:space-between;width:100%;padding:var(--sp-5) 0;background:none;border:none;cursor:pointer;text-align:left;gap:var(--sp-4);font-family:var(--font);}
-    .accordion-btn h4{font-size:var(--ts-md);font-weight:600;color:var(--txt);}
-    .accordion-icon{font-size:1.4rem;font-weight:300;color:var(--cr);transition:transform var(--dur-fast);flex-shrink:0;}
-    .accordion-item.open .accordion-icon{transform:rotate(45deg);}
-    .accordion-body{display:none;padding-bottom:var(--sp-5);}
-    .accordion-item.open .accordion-body{display:block;}
-    .accordion-body p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.7;}
-    .faq-wrap{max-width:720px;margin:0 auto;}
-    footer{background:var(--wine);color:rgba(255,255,255,.88);}
-    .footer-main{padding:3.5rem 0 2.5rem;}
-    .footer-grid{display:grid;grid-template-columns:190px 1fr 1.3fr 1.3fr 1fr 1fr;gap:1.5rem;}
-    .footer-brand-logo{display:flex;align-items:center;gap:.6rem;text-decoration:none;margin-bottom:1.1rem;}
-    .footer-brand-tagline{font-style:italic;font-size:.7rem;color:var(--mint);margin-top:.15rem;letter-spacing:.02em;}
-    .footer-brand-p{font-size:.8rem;color:rgba(255,255,255,.68);line-height:1.8;margin-bottom:1rem;}
-    .footer-brand-addr{font-style:normal;font-size:.76rem;color:rgba(255,255,255,.58);line-height:2;}
-    .footer-brand-addr a{color:rgba(255,255,255,.65);text-decoration:none;transition:color .2s;}
-    .footer-brand-addr a:hover{color:var(--mint);}
-    .footer-col-head{font-size:.58rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:#fff;margin-bottom:.85rem;padding-bottom:.45rem;border-bottom:1px solid rgba(255,255,255,.14);}
-    .footer-col-list{list-style:none;padding:0;margin:0 0 .3rem;display:flex;flex-direction:column;gap:.32rem;}
-    .footer-col-list li{display:flex;align-items:baseline;gap:.32rem;font-size:.77rem;color:rgba(255,255,255,.75);}
-    .footer-col-list li::before{content:"✓";font-size:.6rem;color:var(--mint);flex-shrink:0;}
-    .footer-col-list a{color:inherit;text-decoration:none;transition:color .2s;}
-    .footer-col-list a:hover{color:var(--mint);}
-    .footer-col-subhead{font-size:.58rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:#fff;margin:1rem 0 .65rem;padding-bottom:.38rem;border-bottom:1px solid rgba(255,255,255,.1);}
-    .footer-lower{background:rgba(0,0,0,.28);padding:1.3rem 0;}
-    .footer-lower-inner{display:grid;grid-template-columns:auto 1fr;gap:3rem;align-items:start;}
-    .footer-follow-label,.footer-resources-label{font-size:.58rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:rgba(255,255,255,.65);margin-bottom:.6rem;}
-    .footer-social-row{display:flex;gap:.4rem;}
-    .footer-social-row a{width:33px;height:33px;border-radius:50%;border:1px solid rgba(255,255,255,.28);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.65);transition:background .2s,border-color .2s,color .2s;text-decoration:none;}
-    .footer-social-row a:hover{background:var(--teal);border-color:var(--teal);color:#fff;}
-    .footer-social-row svg{width:13px;height:13px;fill:currentColor;}
-    .footer-resources-links{display:flex;flex-wrap:wrap;align-items:center;gap:.08rem;font-size:.75rem;line-height:2;}
-    .footer-resources-links a{color:rgba(255,255,255,.68);text-decoration:none;transition:color .2s;}
-    .footer-resources-links a:hover{color:var(--mint);}
-    .footer-resources-links .sep{color:rgba(255,255,255,.17);padding:0 .22rem;user-select:none;}
-    .footer-copyright{background:rgba(0,0,0,.4);padding:.85rem 0;}
-    .footer-copyright-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.55rem;font-size:.71rem;color:rgba(255,255,255,.52);}
-    .footer-copyright-inner a{color:rgba(255,255,255,.65);text-decoration:none;transition:color .2s;}
-    .footer-copyright-inner a:hover{color:var(--mint);}
-    .footer-copyright-policy{display:flex;flex-wrap:wrap;gap:0;}
-    .footer-copyright-policy a{padding:0 .35rem;}
-    .footer-copyright-policy a+a::before{content:"·";color:rgba(255,255,255,.18);}
-    .wa-float{position:fixed;bottom:84px;right:24px;z-index:800;width:48px;height:48px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(37,211,102,.4);transition:transform var(--dur-fast),box-shadow var(--dur-fast);}
-    .wa-float:hover{transform:scale(1.08);box-shadow:0 6px 24px rgba(37,211,102,.5);}
-    .wa-float svg{fill:var(--white);width:26px;height:26px;}
-    #back-top{position:fixed;bottom:24px;right:24px;z-index:800;width:44px;height:44px;background:var(--cr);color:var(--white);border-radius:50%;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity var(--dur-fast),visibility var(--dur-fast),transform var(--dur-fast),background var(--dur-fast);}
-    #back-top.visible{opacity:1;visibility:visible;transform:none;}
-    #back-top:hover{background:var(--cr-mid);}
-    #back-top svg{stroke:var(--white);fill:none;stroke-width:2.5;stroke-linecap:round;width:18px;height:18px;}
-
-    /* PAGE-SPECIFIC: AI AGENTS & AUTOMATION */
-    /* Hero: diagonal split — dark left panel clips into image on right */
-    .hero{position:relative;overflow:hidden;min-height:88vh;display:grid;grid-template-columns:1fr 1fr;}
-    .hero-panel{background:var(--forest-deep);display:flex;flex-direction:column;justify-content:center;padding:var(--sp-10) var(--sp-8) var(--sp-10) max(var(--sp-8),calc(50vw - 600px + var(--sp-6)));position:relative;z-index:2;clip-path:polygon(0 0,100% 0,88% 100%,0 100%);}
-    .hero-panel::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 70% at 20% 50%,rgba(30,180,150,.07) 0%,transparent 70%);pointer-events:none;}
-    .hero-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--teal-glow);margin-bottom:var(--sp-5);}
-    .hero-h1{font-size:clamp(2rem,3.6vw,3.1rem);font-weight:700;color:var(--white);line-height:1.12;margin-bottom:var(--sp-5);}
-    .hero-h1 strong{color:var(--mint);}
-    .hero-desc{font-size:var(--ts-sm);color:rgba(255,255,255,.68);line-height:1.8;margin-bottom:var(--sp-6);max-width:420px;}
-    .hero-btns{display:flex;gap:var(--sp-4);flex-wrap:wrap;}
-    .hero-metric-strip{display:flex;gap:0;margin-top:var(--sp-7);border-top:1px solid rgba(255,255,255,.12);padding-top:var(--sp-5);}
-    .hero-metric{padding-right:var(--sp-6);border-right:1px solid rgba(255,255,255,.12);margin-right:var(--sp-6);}
-    .hero-metric:last-child{border-right:none;}
-    .hero-metric-num{font-size:var(--ts-2xl);font-weight:700;color:var(--mint);line-height:1;}
-    .hero-metric-label{font-size:var(--ts-xs);color:rgba(255,255,255,.55);margin-top:4px;line-height:1.4;}
-    .hero-img{position:relative;overflow:hidden;}
-    .hero-img img{width:100%;height:100%;object-fit:cover;opacity:.90;}
-    /* Agent taxonomy grid: 2×2 */
-    .taxonomy-section{background:var(--white);padding:var(--sp-10) 0;}
-    .taxonomy-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--border);border-radius:var(--r);overflow:hidden;margin-top:var(--sp-7);}
-    .taxonomy-card{padding:var(--sp-7) var(--sp-7);position:relative;border-right:1px solid var(--border);border-bottom:1px solid var(--border);}
-    .taxonomy-card:nth-child(2n){border-right:none;}
-    .taxonomy-card:nth-child(3),.taxonomy-card:nth-child(4){border-bottom:none;}
-    .taxonomy-num{font-size:4.5rem;font-weight:700;line-height:1;color:rgba(13,61,40,.05);position:absolute;top:var(--sp-5);right:var(--sp-6);}
-    .taxonomy-icon{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;margin-bottom:var(--sp-5);}
-    .taxonomy-icon.green{background:var(--teal-pale);}
-    .taxonomy-icon.red{background:var(--cr-pale);}
-    .taxonomy-icon.amber{background:#FDF7EE;}
-    .taxonomy-icon.blue{background:#EEF4FD;}
-    .taxonomy-title{font-size:var(--ts-xl);font-weight:700;color:var(--txt);margin-bottom:var(--sp-3);}
-    .taxonomy-desc{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.75;margin-bottom:var(--sp-5);}
-    .taxonomy-examples{display:flex;flex-direction:column;gap:var(--sp-2);}
-    .taxonomy-example{font-size:var(--ts-xs);color:var(--txt-2);display:flex;gap:var(--sp-2);}
-    .taxonomy-example::before{content:"→";color:var(--cr);font-weight:700;flex-shrink:0;}
-    /* ROI stats band */
-    .roi-band{background:var(--cr);padding:var(--sp-8) 0;}
-    .roi-row{display:grid;grid-template-columns:repeat(4,1fr);gap:0;}
-    .roi-item{padding:var(--sp-6);text-align:center;border-right:1px solid rgba(255,255,255,.2);}
-    .roi-item:last-child{border-right:none;}
-    .roi-num{font-size:clamp(2.2rem,4vw,3.2rem);font-weight:700;color:var(--white);line-height:1;}
-    .roi-label{font-size:var(--ts-xs);color:rgba(255,255,255,.8);margin-top:var(--sp-2);line-height:1.5;}
-    /* 5-step vertical build process */
-    .build-section{background:var(--bg-alt);padding:var(--sp-10) 0;}
-    .build-layout{display:grid;grid-template-columns:1fr 480px;gap:var(--sp-10);align-items:start;}
-    .build-steps{display:flex;flex-direction:column;gap:0;position:relative;padding-left:60px;}
-    .build-steps::before{content:'';position:absolute;left:22px;top:28px;bottom:28px;width:2px;background:linear-gradient(to bottom,var(--teal-glow),var(--cr));}
-    .build-step{position:relative;padding-bottom:var(--sp-7);}
-    .build-step:last-child{padding-bottom:0;}
-    .build-step-num{position:absolute;left:-60px;top:0;width:44px;height:44px;border-radius:50%;background:var(--white);border:2px solid var(--teal-glow);display:flex;align-items:center;justify-content:center;font-size:var(--ts-sm);font-weight:700;color:var(--teal);box-shadow:var(--sh-sm);}
-    .build-step-title{font-size:var(--ts-lg);font-weight:700;color:var(--txt);margin-bottom:var(--sp-3);}
-    .build-step-desc{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.75;margin-bottom:var(--sp-3);}
-    .build-step-out{font-size:var(--ts-xs);color:var(--teal);font-weight:700;padding:4px 10px;background:var(--teal-lite);border-radius:6px;display:inline-block;}
-    .build-img{border-radius:var(--r);overflow:hidden;box-shadow:var(--sh-lg);position:sticky;top:100px;}
-    .build-img img{width:100%;height:360px;object-fit:cover;}
-
-    @media(max-width:1024px){.hero{grid-template-columns:1fr;min-height:auto;}.hero-panel{clip-path:none;padding:var(--sp-9) var(--sp-6);}.hero-img{min-height:280px;}.taxonomy-grid{grid-template-columns:1fr;}.taxonomy-card{border-right:none;border-bottom:1px solid var(--border);}.taxonomy-card:last-child{border-bottom:none;}.taxonomy-card:nth-child(3){border-bottom:1px solid var(--border);}.roi-row{grid-template-columns:1fr 1fr;}.roi-item:nth-child(2){border-right:none;}.build-layout{grid-template-columns:1fr;}.build-img{position:static;}}
+    .reveal{opacity:0;transform:translateY(28px);transition:opacity var(--dur-slow) var(--ease-out),transform var(--dur-slow) var(--ease-out);}.reveal.visible{opacity:1;transform:none;}@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;}}
+    .breadcrumb{padding:var(--sp-5) 0;border-bottom:1px solid var(--border);}.breadcrumb nav{font-size:var(--ts-sm);color:var(--txt-3);}.breadcrumb a{color:var(--txt-2);}.breadcrumb a:hover{color:var(--cr);}.breadcrumb .sep{margin:0 6px;}
+    .container{max-width:1200px;margin:0 auto;padding:0 var(--sp-6);}
+    .page-hero.photo-hero{position:relative;overflow:hidden;background-size:cover;background-position:center top;min-height:600px;}.page-hero.photo-hero::before{content:'';position:absolute;inset:0;background:linear-gradient(108deg,rgba(5,25,15,.95) 0%,rgba(13,61,40,.85) 45%,rgba(13,61,40,.5) 72%,transparent 100%);pointer-events:none;}.page-hero.photo-hero .container{position:relative;z-index:1;}
+    .page-hero-inner{max-width:1200px;margin:0 auto;padding:112px var(--sp-6) 96px;}.page-hero-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--teal-glow);margin-bottom:var(--sp-5);}.page-hero-inner h1{font-size:clamp(2.2rem,5vw,4rem);font-weight:700;color:var(--white);line-height:1.08;margin-bottom:var(--sp-5);max-width:720px;}.page-hero-inner h1 em{font-style:normal;color:var(--mint);}.page-hero-desc{font-size:var(--ts-md);color:rgba(255,255,255,.75);line-height:1.75;margin-bottom:var(--sp-7);max-width:620px;}.page-hero-btns{display:flex;gap:var(--sp-4);flex-wrap:wrap;}
+    .stats-band{background:var(--forest);padding:var(--sp-7) 0;}.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:0;}.stat-item{text-align:center;padding:var(--sp-5) var(--sp-4);border-right:1px solid rgba(255,255,255,.08);}.stat-item:last-child{border-right:none;}.stat-number{font-size:clamp(2rem,4vw,3rem);font-weight:700;color:var(--white);line-height:1;display:block;}.stat-unit{color:var(--teal-glow);}.stat-label{font-size:var(--ts-xs);color:rgba(255,255,255,.55);text-transform:uppercase;letter-spacing:.08em;margin-top:var(--sp-2);display:block;line-height:1.5;}
+    .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-9);align-items:center;}.story-image{position:relative;border-radius:20px;overflow:hidden;min-height:420px;background:linear-gradient(135deg,var(--teal) 0%,var(--forest) 100%);}.story-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}.story-image .img-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(5,25,15,.4) 0%,transparent 60%);}.story-badge{position:absolute;bottom:var(--sp-5);left:var(--sp-5);background:rgba(5,25,15,.88);backdrop-filter:blur(8px);border:1px solid rgba(30,180,150,.35);border-radius:14px;padding:var(--sp-3) var(--sp-4);text-align:center;}.badge-num{font-size:1.8rem;font-weight:700;color:var(--white);line-height:1;}.badge-label{font-size:.68rem;color:var(--teal-glow);text-transform:uppercase;letter-spacing:.07em;margin-top:2px;}
+    .story-content .section-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--teal-glow);margin-bottom:var(--sp-3);}.story-content .section-title{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:700;color:var(--txt);line-height:1.25;margin-bottom:var(--sp-5);}.story-content p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.8;margin-bottom:var(--sp-4);}.story-content p:last-child{margin-bottom:0;}
+    .section{padding:96px 0;}.section-alt{background:var(--bg-alt);}.section-dark{background:var(--forest);color:var(--white);}
+    .section-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--teal-glow);margin-bottom:var(--sp-3);}.section-title{font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:700;color:var(--txt);line-height:1.2;margin-bottom:var(--sp-5);}.section-lead{font-size:var(--ts-base);color:var(--txt-2);line-height:1.75;max-width:700px;margin-bottom:0;}
+    .capability-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-5);margin-top:var(--sp-7);}.capability-card{background:var(--bg-card);border:1px solid var(--border);border-radius:20px;padding:var(--sp-6);display:flex;gap:var(--sp-5);align-items:flex-start;}.capability-num{font-size:2.5rem;font-weight:700;color:var(--teal-lite);line-height:1;min-width:3rem;flex-shrink:0;}.capability-body h3{font-size:var(--ts-base);font-weight:700;color:var(--txt);margin-bottom:var(--sp-2);}.capability-body p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.65;}
+    .principles-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-4);margin-top:var(--sp-6);}.principle-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:var(--sp-5);}.principle-card h4{font-size:var(--ts-sm);font-weight:700;color:var(--mint);margin-bottom:var(--sp-2);}.principle-card p{font-size:var(--ts-xs);color:rgba(255,255,255,.7);line-height:1.6;}
+    .pull-quote{border-left:4px solid var(--cr);padding:var(--sp-6) var(--sp-7);background:var(--cr-lite);border-radius:0 var(--r) var(--r) 0;}.pull-quote blockquote{font-size:clamp(1.2rem,2.5vw,1.5rem);font-weight:300;color:var(--txt);line-height:1.6;letter-spacing:-.01em;}.pull-quote blockquote strong{font-weight:700;color:var(--cr);}.pull-quote-attr{margin-top:var(--sp-3);font-size:var(--ts-sm);color:var(--txt-3);font-style:italic;}
+    .cta-band{background:var(--forest)!important;padding:96px 0!important;position:relative;overflow:hidden;}.cta-band-inner{max-width:900px;margin:0 auto;text-align:center;padding:0 var(--sp-6);position:relative;z-index:1;}.cta-band-inner h2{font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:700;color:var(--white);margin-bottom:var(--sp-5);}.cta-band-inner p{font-size:var(--ts-base);color:rgba(255,255,255,.75);line-height:1.75;margin-bottom:var(--sp-7);}.cta-pair{display:flex;gap:var(--sp-4);justify-content:center;flex-wrap:wrap;}
+    footer{background:var(--wine);color:rgba(255,255,255,.88);}.footer-main{padding:3.5rem 0 2.5rem;}.footer-grid{display:grid;grid-template-columns:190px 1fr 1.3fr 1.3fr 1fr 1fr;gap:1.5rem;}.footer-brand-logo{display:flex;align-items:center;gap:.6rem;text-decoration:none;margin-bottom:1.1rem;}.footer-brand-tagline{font-style:italic;font-size:.7rem;color:var(--mint);margin-top:.15rem;letter-spacing:.02em;}.footer-brand-p{font-size:.8rem;color:rgba(255,255,255,.68);line-height:1.8;margin-bottom:1rem;}.footer-brand-addr{font-style:normal;font-size:.76rem;color:rgba(255,255,255,.58);line-height:2;}.footer-brand-addr a{color:rgba(255,255,255,.65);text-decoration:none;transition:color .2s;}.footer-brand-addr a:hover{color:var(--mint);}.footer-col-head{font-size:.58rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:#fff;margin-bottom:.85rem;padding-bottom:.45rem;border-bottom:1px solid rgba(255,255,255,.14);}.footer-col-list{list-style:none;padding:0;margin:0 0 .3rem;display:flex;flex-direction:column;gap:.32rem;}.footer-col-list li{display:flex;align-items:baseline;gap:.32rem;font-size:.77rem;color:rgba(255,255,255,.75);}.footer-col-list li::before{content:"✓";font-size:.6rem;color:var(--mint);flex-shrink:0;}.footer-col-list a{color:inherit;text-decoration:none;transition:color .2s;}.footer-col-list a:hover{color:var(--mint);}.footer-col-subhead{font-size:.58rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:#fff;margin:1rem 0 .65rem;padding-bottom:.38rem;border-bottom:1px solid rgba(255,255,255,.1);}.footer-lower{background:rgba(0,0,0,.28);padding:1.3rem 0;}.footer-lower-inner{display:grid;grid-template-columns:auto 1fr;gap:3rem;align-items:start;}.footer-follow-label,.footer-resources-label{font-size:.58rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:rgba(255,255,255,.65);margin-bottom:.6rem;}.footer-social-row{display:flex;gap:.4rem;}.footer-social-row a{width:33px;height:33px;border-radius:50%;border:1px solid rgba(255,255,255,.28);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.65);transition:background .2s,border-color .2s,color .2s;text-decoration:none;}.footer-social-row a:hover{background:var(--teal);border-color:var(--teal);color:#fff;}.footer-social-row svg{width:13px;height:13px;fill:currentColor;}.footer-resources-links{display:flex;flex-wrap:wrap;align-items:center;gap:.08rem;font-size:.75rem;line-height:2;}.footer-resources-links a{color:rgba(255,255,255,.68);text-decoration:none;transition:color .2s;}.footer-resources-links a:hover{color:var(--mint);}.footer-resources-links .sep{color:rgba(255,255,255,.17);padding:0 .22rem;user-select:none;}.footer-copyright{background:rgba(0,0,0,.4);padding:.85rem 0;}.footer-copyright-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.55rem;font-size:.71rem;color:rgba(255,255,255,.52);}.footer-copyright-inner a{color:rgba(255,255,255,.65);text-decoration:none;transition:color .2s;}.footer-copyright-inner a:hover{color:var(--mint);}.footer-copyright-policy{display:flex;flex-wrap:wrap;gap:0;}.footer-copyright-policy a{padding:0 .35rem;}.footer-copyright-policy a+a::before{content:"·";color:rgba(255,255,255,.18);}
+    .wa-float{position:fixed;bottom:84px;right:24px;z-index:800;width:48px;height:48px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(37,211,102,.4);transition:transform var(--dur-fast),box-shadow var(--dur-fast);}.wa-float:hover{transform:scale(1.08);box-shadow:0 6px 24px rgba(37,211,102,.5);}.wa-float svg{fill:var(--white);width:26px;height:26px;}
+    #back-top{position:fixed;bottom:24px;right:24px;z-index:800;width:44px;height:44px;background:var(--cr);color:var(--white);border-radius:50%;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity var(--dur-fast),visibility var(--dur-fast),transform var(--dur-fast),background var(--dur-fast);}#back-top.visible{opacity:1;visibility:visible;transform:none;}#back-top:hover{background:var(--cr-mid);}#back-top svg{stroke:var(--white);fill:none;stroke-width:2.5;stroke-linecap:round;width:18px;height:18px;}
+    #search-overlay{position:fixed;inset:0;z-index:8000;background:rgba(10,20,40,.88);backdrop-filter:blur(6px);display:flex;align-items:flex-start;justify-content:center;padding-top:8vh;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s;}#search-overlay.open{opacity:1;visibility:visible;}.search-modal{background:#fff;border-radius:14px;width:min(840px,94vw);box-shadow:0 24px 80px rgba(0,0,0,.3);overflow:hidden;max-height:80vh;display:flex;flex-direction:column;}.search-input-row{display:flex;align-items:center;gap:.75rem;padding:1rem 1.25rem;border-bottom:1px solid var(--border);}.search-input-row svg{flex-shrink:0;color:var(--txt-3);}.search-input-row input{flex:1;border:none;outline:none;font-family:var(--font);font-size:1rem;color:var(--txt);background:transparent;}.search-input-row input::placeholder{color:var(--txt-3);}.search-esc-badge{font-family:var(--font);font-size:.72rem;border:1px solid var(--border);border-radius:5px;padding:.2rem .55rem;color:var(--txt-3);cursor:pointer;flex-shrink:0;background:none;}.search-results{overflow-y:auto;flex:1;}.search-result-group-head{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);padding:.7rem 1.25rem .3rem;background:var(--bg,#FDFAF4);}.search-result-item{display:flex;align-items:center;gap:.9rem;padding:.65rem 1.25rem;cursor:pointer;transition:background .12s;text-decoration:none;color:inherit;}.search-result-item:hover,.search-result-item.active{background:#F0F4FF;}.search-result-icon{width:34px;height:34px;border-radius:8px;background:#EEF2FF;display:flex;align-items:center;justify-content:center;flex-shrink:0;}.search-result-icon svg{width:16px;height:16px;stroke:#4F6EF7;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}.search-result-text{flex:1;min-width:0;}.search-result-title{font-size:.9rem;font-weight:600;color:var(--txt,#2E2E2C);}.search-result-path{font-size:.75rem;color:var(--txt-3,#9A9A94);margin-top:.1rem;}.search-result-enter{font-size:.72rem;color:var(--txt-3,#9A9A94);flex-shrink:0;opacity:0;white-space:nowrap;}.search-result-item.active .search-result-enter{opacity:1;}.search-kbd-bar{padding:.55rem 1.25rem;border-top:1px solid var(--border);display:flex;gap:1.2rem;font-size:.72rem;color:var(--txt-3);}.search-kbd-bar kbd{font-family:var(--font);border:1px solid var(--border);border-radius:4px;padding:.1rem .35rem;font-size:.68rem;}
     @media(max-width:900px){.nav-links{display:none;}.ham-btn{display:flex;}}
-    @media(max-width:640px){.roi-row{grid-template-columns:1fr;}.roi-item{border-right:none;border-bottom:1px solid rgba(255,255,255,.2);}.roi-item:last-child{border-bottom:none;}.hero-metric-strip{flex-direction:column;gap:var(--sp-4);}.hero-metric{border-right:none;padding-right:0;margin-right:0;border-bottom:1px solid rgba(255,255,255,.12);padding-bottom:var(--sp-4);}.hero-metric:last-child{border-bottom:none;}}
     @media(max-width:1200px){.footer-grid{grid-template-columns:1fr 1fr 1fr;}}
-    @media(max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;}.footer-lower-inner{grid-template-columns:1fr;}}
+    @media(max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;}.footer-lower-inner{grid-template-columns:1fr;}.stats-row{grid-template-columns:repeat(2,1fr);}.stat-item{border-right:none;border-bottom:1px solid rgba(255,255,255,.08);}.story-grid{grid-template-columns:1fr;}.capability-grid{grid-template-columns:1fr;}}
+    @media(max-width:1100px){.principles-grid{grid-template-columns:1fr 1fr;}}
+    @media(max-width:768px){.principles-grid{grid-template-columns:1fr;}}
     @media(max-width:540px){.footer-grid{grid-template-columns:1fr;}.footer-copyright-inner{flex-direction:column;text-align:center;}}
-  
-/* Search overlay */
-#search-overlay{position:fixed;inset:0;z-index:8000;background:rgba(10,20,40,.88);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:flex;align-items:flex-start;justify-content:center;padding-top:8vh;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s;}
-#search-overlay.open{opacity:1;visibility:visible;}
-.search-modal{background:#fff;border-radius:14px;width:min(840px,94vw);box-shadow:0 24px 80px rgba(0,0,0,.3);overflow:hidden;max-height:80vh;display:flex;flex-direction:column;}
-.search-input-row{display:flex;align-items:center;gap:.75rem;padding:1rem 1.25rem;border-bottom:1px solid var(--border);}
-.search-input-row svg{flex-shrink:0;color:var(--txt-3);}
-.search-input-row input{flex:1;border:none;outline:none;font-family:var(--font);font-size:1rem;color:var(--txt);background:transparent;}
-.search-input-row input::placeholder{color:var(--txt-3);}
-.search-esc-badge{font-family:var(--font);font-size:.72rem;border:1px solid var(--border);border-radius:5px;padding:.2rem .55rem;color:var(--txt-3);cursor:pointer;flex-shrink:0;background:none;}
-.search-results{overflow-y:auto;flex:1;}
-.search-results:empty::before{content:"Start typing to search6";display:block;padding:2rem 1.25rem;color:var(--txt-3);font-size:.9rem;}
-.search-result-group-head{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);padding:.7rem 1.25rem .3rem;background:var(--bg,#FDFAF4);}
-.search-result-item{display:flex;align-items:center;gap:.9rem;padding:.65rem 1.25rem;cursor:pointer;transition:background .12s;text-decoration:none;color:inherit;}
-.search-result-item:hover,.search-result-item.active{background:#F0F4FF;}
-.search-result-icon{width:34px;height:34px;border-radius:8px;background:#EEF2FF;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
-.search-result-icon svg{width:16px;height:16px;stroke:#4F6EF7;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
-.search-result-text{flex:1;min-width:0;}
-.search-result-title{font-size:.9rem;font-weight:600;color:var(--txt,#2E2E2C);}
-.search-result-path{font-size:.75rem;color:var(--txt-3,#9A9A94);margin-top:.1rem;}
-.search-result-enter{font-size:.72rem;color:var(--txt-3,#9A9A94);flex-shrink:0;opacity:0;white-space:nowrap;}
-.search-result-item.active .search-result-enter{opacity:1;}
-.search-kbd-bar{padding:.55rem 1.25rem;border-top:1px solid var(--border,#E8E4DC);display:flex;gap:1.2rem;font-size:.72rem;color:var(--txt-3,#9A9A94);}
-.search-kbd-bar kbd{font-family:var(--font);border:1px solid var(--border,#E8E4DC);border-radius:4px;padding:.1rem .35rem;font-size:.68rem;}
-
-</style>
+  </style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -427,16 +127,12 @@ var CATEGORY_ICONS={
     <nav id="main-nav" role="navigation" aria-label="Main navigation">
       <ul class="nav-links" role="list">
         <li class="nav-item" id="nav-who-we-are"><button aria-haspopup="true" aria-expanded="false" aria-controls="panel-who-we-are">Who We Are<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button><div class="mega-panel xxwide" id="panel-who-we-are"><div class="mega-panel-hd"><div class="mega-panel-eyebrow">Who We Are</div><div class="mega-hdesc">Over two decades of IT Consulting and Software Development</div></div><div class="mega-cols c4"><div><div class="mega-col-head">About Us</div><ul class="mega-links"><li><a href="/who-we-are/company-overview/">Company Overview</a></li><li><a href="/who-we-are/core-purpose-mission/">Core Purpose &amp; Mission</a></li><li><a href="/who-we-are/our-values/">Our Values</a></li><li><a href="/who-we-are/why-greaterheight/">Why GreaterHeight</a></li><li><a href="/who-we-are/our-team/">Our Team</a></li><li><a href="/who-we-are/our-approach/">Our Approach</a></li></ul></div><div><div class="mega-col-head">Insights</div><ul class="mega-links"><li><a href="/insights/brochure/">Brochure</a></li><li><a href="/insights/webinars/">Webinars</a></li><li><a href="/case-studies/">Case Studies</a></li><li><a href="/insights/faq/">FAQ</a></li><li><a href="/insights/white-papers/">White Papers</a></li><li><a href="/insights/testimonials/">Client Reviews &amp; Testimonials</a></li><li><a href="/insights/blog/">Blog &amp; Articles</a></li></ul></div><div><div class="mega-col-head">Become a Partner</div><ul class="mega-links"><li><a href="/partners/strategic/">Strategic Partnership</a></li><li><a href="/partners/affiliate/">Affiliate Partnership</a></li><li><a href="/partners/referral/">Referral Partnership</a></li></ul></div><div><div class="mega-col-head">Our Culture</div><ul class="mega-links"><li><a href="/culture/career-overview/">Career Overview</a></li><li><a href="/culture/career-opportunities/">Career Opportunities</a></li><li><a href="/culture/csr/">Corporate Social Responsibility</a></li></ul></div></div><div class="mega-panel-ft"><a href="/contact/" class="mega-cta-link">Talk to Us &#8594;</a></div></div></li>
-        <li class="nav-item" id="nav-what-we-do"><button aria-haspopup="true" aria-expanded="false" aria-controls="panel-what-we-do">What We Do<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button><div class="mega-panel xxwide" id="panel-what-we-do"><div class="mega-panel-hd"><div class="mega-panel-eyebrow">What We Do</div><div class="mega-hdesc">Governed delivery in the AI era.</div></div><div class="mega-cols c4"><div><div class="mega-col-head">Products &amp; Solutions</div><ul class="mega-links"><li><a href="/products/digitalsiwes/">DigitalSIWES</a></li><li><a href="/products/searchartisans/">SearchArtisans</a></li><li><a href="/products/ecertman/">eCertMan</a></li><li><a href="/products/matrimonyroll/">MatrimonyRoll</a></li><li><a href="/products/greaterheight-academy/">GreaterHeight Academy</a></li></ul><div class="mega-col-subhead">AI &amp; Automation</div><ul class="mega-links"><li><a href="/what-we-do/ai/consulting/">AI Consulting</a></li><li><a href="/what-we-do/ai/augmented-development/">AI-Augmented Development</a></li><li><a href="/what-we-do/ai/generative-ai-llms/">Generative AI &amp; LLMs</a></li><li><a href="/what-we-do/ai/agents-automation/" aria-current="page">AI Agents &amp; Automation</a></li><li><a href="/what-we-do/ai/production-assurance/">Production Assurance</a></li></ul></div><div><div class="mega-col-head">Product Engineering</div><ul class="mega-links"><li><a href="/what-we-do/engineering/custom-software/">Custom Software Development</a></li><li><a href="/what-we-do/engineering/cross-platform/">Cross Platform App Development</a></li><li><a href="/what-we-do/engineering/web-application/">Web Application Development</a></li><li><a href="/what-we-do/engineering/mobile-app/">Mobile App Development</a></li><li><a href="/what-we-do/engineering/mvp/">MVP Development</a></li><li><a href="/what-we-do/engineering/saas/">SaaS Development</a></li><li><a href="/what-we-do/engineering/maintenance/">Software App Maintenance</a></li><li><a href="/what-we-do/engineering/qa/">Quality Assurance &amp; Testing</a></li><li><a href="/what-we-do/engineering/support/">Product Maintenance &amp; Support</a></li><li><a href="/what-we-do/engineering/prototyping/">Product Prototyping</a></li></ul></div><div><div class="mega-col-head">Data &amp; Cloud</div><ul class="mega-links"><li><a href="/what-we-do/data/engineering/">Data Engineering</a></li><li><a href="/what-we-do/data/analytics-bi/">Analytics &amp; BI</a></li><li><a href="/what-we-do/data/warehouse/">Data Warehouse</a></li><li><a href="/what-we-do/data/cloud-migration/">Cloud Migration</a></li><li><a href="/what-we-do/data/cloud-devops/">Cloud &amp; DevOps</a></li><li><a href="/what-we-do/data/devops-solutions/">DevOps Solutions</a></li><li><a href="/what-we-do/data/cloud-solutions/">Cloud Solutions</a></li></ul><div class="mega-col-subhead">Enterprise &amp; Advisory</div><ul class="mega-links"><li><a href="/what-we-do/enterprise/legacy-modernisation/">Legacy Modernisation</a></li><li><a href="/what-we-do/enterprise/digital-transformation/">Digital Transformation</a></li><li><a href="/what-we-do/enterprise/consulting/">Business / Technology Consulting</a></li><li><a href="/what-we-do/enterprise/it-strategy/">IT Strategy &amp; Consulting</a></li><li><a href="/what-we-do/enterprise/iot/">Internet of Things (IoT)</a></li></ul></div><div><div class="mega-col-head">Digital Marketing</div><ul class="mega-links"><li><a href="/what-we-do/marketing/content/">Content Development Services</a></li><li><a href="/what-we-do/marketing/social-media/">Social Media Marketing</a></li><li><a href="/what-we-do/marketing/reputation/">Online Reputation Management</a></li><li><a href="/what-we-do/marketing/seo/">Search Engine Optimisation</a></li><li><a href="/what-we-do/marketing/ppc/">Pay Per Click</a></li><li><a href="/what-we-do/marketing/link-building/">Link Building Service</a></li><li><a href="/what-we-do/marketing/personal-branding/">Personal Branding</a></li><li><a href="/what-we-do/digital-pr-communication/">Digital PR &amp; Communication</a></li></ul><div class="mega-col-subhead">Processes</div><ul class="mega-links"><li><a href="/who-we-are/processes/methodology/">Development Methodology</a></li><li><a href="/who-we-are/processes/delivery-models/">Delivery Models</a></li><li><a href="/who-we-are/processes/pricing-models/">Pricing Models</a></li></ul></div></div><div class="mega-panel-ft"><p>Not sure where to start? Project Scoping is a fixed-fee 2&#8211;4 week engagement that de-risks any build.</p><a href="/contact/" class="mega-cta-link">Scope Your Project &#8594;</a></div></div></li>
+        <li class="nav-item" id="nav-what-we-do"><button aria-haspopup="true" aria-expanded="false" aria-controls="panel-what-we-do">What We Do<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button><div class="mega-panel xxwide" id="panel-what-we-do"><div class="mega-panel-hd"><div class="mega-panel-eyebrow">What We Do</div><div class="mega-hdesc">Governed delivery in the AI era.</div></div><div class="mega-cols c4"><div><div class="mega-col-head">Products &amp; Solutions</div><ul class="mega-links"><li><a href="/products/digitalsiwes/">DigitalSIWES</a></li><li><a href="/products/searchartisans/">SearchArtisans</a></li><li><a href="/products/ecertman/">eCertMan</a></li><li><a href="/products/matrimonyroll/">MatrimonyRoll</a></li><li><a href="/products/greaterheight-academy/">GreaterHeight Academy</a></li></ul><div class="mega-col-subhead">AI &amp; Automation</div><ul class="mega-links"><li><a href="/what-we-do/ai/consulting/">AI Consulting</a></li><li><a href="/what-we-do/ai/augmented-development/">AI-Augmented Development</a></li><li><a href="/what-we-do/ai/generative-ai-llms/">Generative AI &amp; LLMs</a></li><li><a href="/what-we-do/ai/agents-automation/" aria-current="page">AI Agents &amp; Automation</a></li><li><a href="/what-we-do/ai/production-assurance/">Production Assurance</a></li></ul></div><div><div class="mega-col-head">Product Engineering</div><ul class="mega-links"><li><a href="/what-we-do/engineering/custom-software/">Custom Software Development</a></li><li><a href="/what-we-do/engineering/cross-platform/">Cross Platform App Development</a></li><li><a href="/what-we-do/engineering/web-application/">Web Application Development</a></li><li><a href="/what-we-do/engineering/mobile-app/">Mobile App Development</a></li><li><a href="/what-we-do/engineering/mvp/">MVP Development</a></li><li><a href="/what-we-do/engineering/saas/">SaaS Development</a></li></ul></div><div><div class="mega-col-head">Data &amp; Cloud</div><ul class="mega-links"><li><a href="/what-we-do/data/engineering/">Data Engineering</a></li><li><a href="/what-we-do/data/analytics-bi/">Analytics &amp; BI</a></li><li><a href="/what-we-do/data/cloud-migration/">Cloud Migration</a></li><li><a href="/what-we-do/data/cloud-devops/">Cloud &amp; DevOps</a></li></ul><div class="mega-col-subhead">Enterprise &amp; Advisory</div><ul class="mega-links"><li><a href="/what-we-do/enterprise/legacy-modernisation/">Legacy Modernisation</a></li><li><a href="/what-we-do/enterprise/digital-transformation/">Digital Transformation</a></li><li><a href="/what-we-do/enterprise/consulting/">Business / Technology Consulting</a></li></ul></div><div><div class="mega-col-head">Digital Marketing</div><ul class="mega-links"><li><a href="/what-we-do/marketing/content/">Content Development Services</a></li><li><a href="/what-we-do/marketing/social-media/">Social Media Marketing</a></li><li><a href="/what-we-do/marketing/seo/">Search Engine Optimisation</a></li><li><a href="/what-we-do/marketing/ppc/">Pay Per Click</a></li><li><a href="/what-we-do/marketing/personal-branding/">Personal Branding</a></li><li><a href="/what-we-do/digital-pr-communication/">Digital PR &amp; Communication</a></li></ul></div></div><div class="mega-panel-ft"><p>Not sure where to start? Project Scoping is a fixed-fee 2&#8211;4 week engagement that de-risks any build.</p><a href="/contact/" class="mega-cta-link">Scope Your Project &#8594;</a></div></div></li>
         <li class="nav-item"><a href="/how-we-do-it/">How We Do It</a></li>
         <li class="nav-item" id="nav-who-we-serve"><button aria-haspopup="true" aria-expanded="false" aria-controls="panel-who-we-serve">Who We Serve<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button><div class="mega-panel" id="panel-who-we-serve"><div class="mega-cols"><ul class="mega-links"><li><a href="/who-we-serve/individuals">Individuals</a></li><li><a href="/who-we-serve/businesses">Businesses</a></li><li><a href="/who-we-serve/organisations">Organisations</a></li><li><a href="/who-we-serve/nations">Nations</a></li></ul></div></div></li>
-        <li class="nav-item" id="nav-industries"><button aria-haspopup="true" aria-expanded="false" aria-controls="panel-industries">Industries<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button><div class="mega-panel wide" id="panel-industries"><div class="mega-cols c3"><div><ul class="mega-links"><li><a href="/industries/agriculture">Agriculture</a></li><li><a href="/industries/media-entertainment">Media &amp; Entertainment</a></li><li><a href="/industries/education-elearning">Education &amp; eLearning</a></li><li><a href="/industries/travel-hospitality">Travel &amp; Hospitality</a></li></ul></div><div><ul class="mega-links"><li><a href="/industries/logistics">Logistics</a></li><li><a href="/industries/financial-technology">Financial Technology</a></li><li><a href="/industries/retail-ecommerce">Retail &amp; eCommerce</a></li><li><a href="/industries/healthcare">HealthCare</a></li></ul></div><div><ul class="mega-links"><li><a href="/industries/automotive">Automotive</a></li><li><a href="/industries/isvs-product-companies">ISVs &amp; Product Companies</a></li><li><a href="/industries/digital-marketing-agencies">Digital &amp; Marketing Agencies</a></li><li><a href="/industries/real-estate">Real Estate</a></li></ul></div></div></div></li>
+        <li class="nav-item" id="nav-industries"><button aria-haspopup="true" aria-expanded="false" aria-controls="panel-industries">Industries<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button><div class="mega-panel wide" id="panel-industries"><div class="mega-cols c3"><div><ul class="mega-links"><li><a href="/industries/agriculture">Agriculture</a></li><li><a href="/industries/media-entertainment">Media &amp; Entertainment</a></li><li><a href="/industries/education-elearning">Education &amp; eLearning</a></li><li><a href="/industries/travel-hospitality">Travel &amp; Hospitality</a></li></ul></div><div><ul class="mega-links"><li><a href="/industries/logistics">Logistics</a></li><li><a href="/industries/financial-technology">Financial Technology</a></li><li><a href="/industries/retail-ecommerce">Retail &amp; eCommerce</a></li><li><a href="/industries/healthcare">HealthCare</a></li></ul></div><div><ul class="mega-links"><li><a href="/industries/automotive">Automotive</a></li><li><a href="/industries/real-estate">Real Estate</a></li><li><a href="/industries/oil-gas">Oil &amp; Gas</a></li></ul></div></div></div></li>
         <li class="nav-item"><a href="/contact/">Where We Are</a></li>
-        <li class="nav-item nav-search-trigger">
-        <button id="search-btn" aria-label="Search site" aria-haspopup="dialog" aria-controls="search-overlay">
-          <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
-        </button>
-      </li>
+        <li class="nav-item nav-search-trigger"><button id="search-btn" aria-label="Search site" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg></button></li>
         <li class="nav-item nav-cta"><a href="/contact" class="btn-primary">Start a Project</a></li>
       </ul>
     </nav>
@@ -448,8 +144,8 @@ var CATEGORY_ICONS={
   <div class="mobile-drawer">
     <div class="drawer-head"><a href="/" aria-label="GreaterHeight home"><img src="/assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="140" height="38" class="logo-img"></a><button class="drawer-close" id="drawer-close" aria-label="Close navigation"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div>
     <nav class="drawer-links" aria-label="Mobile navigation">
-      <div class="drawer-item"><button onclick="toggleDrawer(this)">Who We Are <span>+</span></button><div class="drawer-sub"><div class="drawer-sub-head">About Us</div><a href="/who-we-are/company-overview">Company Overview</a><a href="/who-we-are/our-team">Our Team</a></div></div>
-      <div class="drawer-item"><button onclick="toggleDrawer(this)">What We Do <span>+</span></button><div class="drawer-sub"><div class="drawer-sub-head">AI &amp; Automation</div><a href="/what-we-do/ai/consulting/">AI Consulting</a><a href="/what-we-do/ai/augmented-development/">AI-Augmented Development</a><a href="/what-we-do/ai/generative-ai-llms/">Generative AI &amp; LLMs</a><a href="/what-we-do/ai/agents-automation/" aria-current="page">AI Agents &amp; Automation</a><a href="/what-we-do/ai/production-assurance/">Production Assurance</a><div class="drawer-sub-head">Product Engineering</div><a href="/what-we-do/engineering/custom-software">Custom Software Development</a><a href="/what-we-do/engineering/prototyping">Product Prototyping</a><div class="drawer-sub-head">Digital PR &amp; Communication</div><a href="/what-we-do/digital-pr-communication/">About e-PR</a><a href="/what-we-do/digital-pr-communication/thought-leadership/">Thought Leadership</a><a href="/what-we-do/digital-pr-communication/media-placement/">Media Placement</a><a href="/what-we-do/digital-pr-communication/bundles/">PR Bundles</a></div></div>
+      <div class="drawer-item"><button onclick="toggleDrawer(this)">Who We Are <span>+</span></button><div class="drawer-sub"><a href="/who-we-are/company-overview">Company Overview</a><a href="/who-we-are/our-team">Our Team</a></div></div>
+      <div class="drawer-item"><button onclick="toggleDrawer(this)">What We Do <span>+</span></button><div class="drawer-sub"><div class="drawer-sub-head">AI &amp; Automation</div><a href="/what-we-do/ai/consulting/">AI Consulting</a><a href="/what-we-do/ai/augmented-development/">AI-Augmented Development</a><a href="/what-we-do/ai/generative-ai-llms/">Generative AI &amp; LLMs</a><a href="/what-we-do/ai/agents-automation/" aria-current="page">AI Agents &amp; Automation</a><a href="/what-we-do/ai/production-assurance/">Production Assurance</a><div class="drawer-sub-head">Product Engineering</div><a href="/what-we-do/engineering/custom-software">Custom Software Development</a><a href="/what-we-do/engineering/saas">SaaS Development</a></div></div>
       <div class="drawer-item"><a href="/how-we-do-it/">How We Do It</a></div>
       <div class="drawer-item"><a href="/contact/">Where We Are</a></div>
       <div class="drawer-cta"><a href="/contact" class="btn-primary" style="width:100%;">Start a Project</a></div>
@@ -458,436 +154,321 @@ var CATEGORY_ICONS={
 </div>
 
 <main id="main">
-  <div class="breadcrumb"><div class="wrap"><nav aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/what-we-do/">What We Do</a><span class="sep">/</span><a href="/what-we-do/ai/">AI &amp; Automation</a><span class="sep">/</span><span>AI Agents &amp; Automation</span></nav></div></div>
+  <div class="breadcrumb"><div class="container"><nav aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/what-we-do/">What We Do</a><span class="sep">/</span><a href="/what-we-do/ai/">AI &amp; Automation</a><span class="sep">/</span><span>AI Agents &amp; Automation</span></nav></div></div>
 
-  <!-- HERO: DIAGONAL SPLIT -->
-  <div class="hero" aria-labelledby="hero-h1">
-    <div class="hero-panel">
-      <div class="hero-label reveal">AI &amp; Automation</div>
-      <h1 id="hero-h1" class="hero-h1 reveal" style="transition-delay:.06s;">Autonomous agents that act, decide, and <strong>deliver</strong></h1>
-      <p class="hero-desc reveal" style="transition-delay:.12s;">We design and deploy AI agent systems that handle complex, multi-step operational tasks without requiring a person to orchestrate every move. These are not chatbots. They are decision-making systems that call your tools, read your data, and take governed action on your behalf.</p>
-      <div class="hero-btns reveal" style="transition-delay:.18s;">
-        <a href="/contact" class="btn-primary">Discuss Agent Requirements</a>
-        <a href="#taxonomy" class="btn-outline">Agent Categories</a>
-      </div>
-      <div class="hero-metric-strip reveal" style="transition-delay:.24s;">
-        <div class="hero-metric">
-          <div class="hero-metric-num">80%</div>
-          <div class="hero-metric-label">reduction in manual<br>task handling time</div>
-        </div>
-        <div class="hero-metric">
-          <div class="hero-metric-num">24/7</div>
-          <div class="hero-metric-label">operational coverage<br>without shift costs</div>
-        </div>
-        <div class="hero-metric">
-          <div class="hero-metric-num">3–6×</div>
-          <div class="hero-metric-label">throughput on complex<br>research tasks</div>
+  <section class="page-hero photo-hero reveal" style="background-image:url('/assets/images/what-we-do/ai/agents-automation/hero-bg.jpg');" aria-labelledby="hero-h1">
+    <div class="container">
+      <div class="page-hero-inner">
+        <p class="page-hero-label">AI &amp; Automation</p>
+        <h1 id="hero-h1">Autonomous AI agents that execute <em>complex workflows</em> reliably</h1>
+        <p class="page-hero-desc">We design and build AI agents that reason, plan, and act across multi-step business processes, with tool use, API integration, human oversight controls, and full audit trails built in from the start.</p>
+        <div class="page-hero-btns">
+          <a href="/contact" class="btn-primary">Start an Agent Engagement</a>
+          <a href="/what-we-do/ai/generative-ai-llms/" class="btn-outline-white">Generative AI &amp; LLMs</a>
         </div>
       </div>
     </div>
-    <div class="hero-img">
-      <img src="/assets/images/ai/agents-automation/hero.jpg" alt="A software engineer in a modern office monitoring an AI agent workflow on a large screen showing interconnected task nodes and real-time status indicators, with a secondary laptop displaying logs" loading="eager" onerror="this.style.opacity='0'">
+  </section>
+
+  <div class="stats-band">
+    <div class="container">
+      <div class="stats-row">
+        <div class="stat-item"><span class="stat-number">Multi<span class="stat-unit">-Step</span></span><span class="stat-label">Workflow Automation Across Systems &amp; APIs</span></div>
+        <div class="stat-item"><span class="stat-number">HITL<span class="stat-unit"></span></span><span class="stat-label">Human-in-the-Loop at Every High-Stakes Decision</span></div>
+        <div class="stat-item"><span class="stat-number">Full<span class="stat-unit"></span></span><span class="stat-label">Audit Trail on Every Agent Action</span></div>
+        <div class="stat-item"><span class="stat-number">0<span class="stat-unit">%</span></span><span class="stat-label">Unconstrained Agent Actions in Production</span></div>
+      </div>
     </div>
   </div>
 
-  <!-- AGENT TAXONOMY -->
-  <section class="taxonomy-section" id="taxonomy" aria-labelledby="taxonomy-h2">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">What We Build</span>
-        <h2 id="taxonomy-h2">Four categories of agent. Each solves a different kind of operational problem.</h2>
-        <p>AI agents are not a single technology. They are a family of system architectures, each suited to a different class of task. We select the right architecture for your process, not the most fashionable one.</p>
-        <div class="rule"></div>
+  <section class="section reveal">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-image">
+          <img src="/assets/images/what-we-do/ai/agents-automation/story.jpg" alt="A diagram of an AI agent workflow with human approval checkpoints illustrated on a whiteboard" loading="lazy" onerror="this.style.opacity='0'">
+          <div class="img-overlay"></div>
+          <div class="story-badge">
+            <div class="badge-num" style="font-size:1.1rem;font-weight:700;">HITL</div>
+            <div class="badge-label">Oversight by Design</div>
+          </div>
+        </div>
+        <div class="story-content">
+          <p class="section-label">Our Approach</p>
+          <h2 class="section-title">Autonomous action requires deliberate boundaries. We design both together.</h2>
+          <p>An AI agent that can take action on your behalf is only valuable if you can trust what it will do. The most common failure mode in agent projects is not poor reasoning: it is insufficient boundary design. An agent given access to production systems without explicit action constraints, approval gates, and observability tools is not an automation. It is a liability.</p>
+          <p>Our agent architecture always starts with the boundary layer: which actions is this agent permitted to take, which require human approval, and which are out of scope entirely. The agent's reasoning and tool use operate within those constraints. We instrument every action with audit logging, so the reasoning trace that led to any agent decision can be reviewed and understood after the fact.</p>
+          <p>From single-agent workflows handling a contained business process to multi-agent systems coordinating specialist sub-agents in parallel, we design the right level of complexity for the task, not the most sophisticated one that could technically be built.</p>
+        </div>
       </div>
-      <div class="taxonomy-grid">
-        <div class="taxonomy-card reveal">
-          <div class="taxonomy-num">01</div>
-          <div class="taxonomy-icon green">&#129504;</div>
-          <div class="taxonomy-title">Cognitive Automation</div>
-          <p class="taxonomy-desc">Agents that read, reason, and extract. They work through unstructured content — documents, emails, reports — and produce structured outputs that your downstream systems can consume. The automation that handles things your rule-based tools cannot.</p>
-          <div class="taxonomy-examples">
-            <div class="taxonomy-example">Contract review and clause extraction against a predefined schema</div>
-            <div class="taxonomy-example">Financial report summarisation with anomaly flagging</div>
-            <div class="taxonomy-example">Supplier proposal scoring against weighted evaluation criteria</div>
+    </div>
+  </section>
+
+  <section class="section section-alt reveal">
+    <div class="container">
+      <p class="section-label">What We Build</p>
+      <h2 class="section-title">Six capability areas in AI Agents &amp; Automation</h2>
+      <p class="section-lead">From the boundary definition to production observability, every component of the agent stack is designed for reliability, auditability, and controlled autonomy.</p>
+      <div class="capability-grid">
+        <div class="capability-card">
+          <div class="capability-num">01</div>
+          <div class="capability-body">
+            <h3>Autonomous AI Agent Development</h3>
+            <p>Design and development of single-agent systems for complex, multi-step tasks: document processing workflows, research and synthesis agents, customer support triage agents, and operational automation. We define action boundaries, tool access, escalation triggers, and audit logging as core components of every agent build.</p>
           </div>
         </div>
-        <div class="taxonomy-card reveal" style="transition-delay:.08s;">
-          <div class="taxonomy-num">02</div>
-          <div class="taxonomy-icon red">&#9881;</div>
-          <div class="taxonomy-title">Process Automation</div>
-          <p class="taxonomy-desc">Agents that move through your existing software systems, filling forms, triggering actions, updating records, and completing workflows that currently require a person to log in and click through several screens. The human remains in the loop for approvals, not execution.</p>
-          <div class="taxonomy-examples">
-            <div class="taxonomy-example">Invoice ingestion, three-way match, and ERP posting</div>
-            <div class="taxonomy-example">New employee onboarding across HR, IT, and payroll systems</div>
-            <div class="taxonomy-example">Regulatory filing preparation and submission verification</div>
+        <div class="capability-card">
+          <div class="capability-num">02</div>
+          <div class="capability-body">
+            <h3>Multi-Agent System Architecture</h3>
+            <p>Design and implementation of multi-agent systems where a supervisor agent decomposes tasks and routes them to specialist sub-agents for parallel execution. We architect the coordination layer, the communication protocol between agents, the error propagation strategy, and the human escalation path when any agent encounters an ambiguous state.</p>
           </div>
         </div>
-        <div class="taxonomy-card reveal" style="transition-delay:.08s;">
-          <div class="taxonomy-num">03</div>
-          <div class="taxonomy-icon amber">&#128172;</div>
-          <div class="taxonomy-title">Conversational Agents</div>
-          <p class="taxonomy-desc">Agents that handle customer or employee queries across the full depth of your operational knowledge — not just frequently asked questions, but complex, context-dependent requests that require checking live data, escalating conditionally, and updating records as a result of the interaction.</p>
-          <div class="taxonomy-examples">
-            <div class="taxonomy-example">Customer service agents with live order and account access</div>
-            <div class="taxonomy-example">Internal HR policy and benefits query handling</div>
-            <div class="taxonomy-example">Technical support triage with escalation routing</div>
+        <div class="capability-card">
+          <div class="capability-num">03</div>
+          <div class="capability-body">
+            <h3>Business Process Automation</h3>
+            <p>AI-driven automation of business processes that are too complex, variable, or judgment-intensive for traditional rule-based automation. We map the process, identify where human judgment is genuinely needed versus where it is merely habitual, design the agent to handle the former autonomously, and build structured handoffs for the latter.</p>
           </div>
         </div>
-        <div class="taxonomy-card reveal" style="transition-delay:.16s;">
-          <div class="taxonomy-num">04</div>
-          <div class="taxonomy-icon blue">&#128279;</div>
-          <div class="taxonomy-title">Orchestration Agents</div>
-          <p class="taxonomy-desc">Agents that coordinate other agents, tools, and human workers to complete long-running, multi-stage tasks. They break a complex goal into sub-tasks, assign them to specialist agents or systems, monitor progress, handle failures, and assemble the final result. The highest-leverage architecture for complex operations.</p>
-          <div class="taxonomy-examples">
-            <div class="taxonomy-example">Multi-source market research compiled into a structured report</div>
-            <div class="taxonomy-example">End-to-end procurement from request through vendor shortlist to PO</div>
-            <div class="taxonomy-example">Competitive intelligence gathering, analysis, and briefing generation</div>
+        <div class="capability-card">
+          <div class="capability-num">04</div>
+          <div class="capability-body">
+            <h3>Tool Use &amp; API Integration</h3>
+            <p>Design and implementation of the tool layer that gives agents the ability to interact with your existing systems: CRM, ERP, databases, communication platforms, internal APIs, and third-party services. We define typed tool schemas with input validation, error handling, and retry logic so agents degrade gracefully when an external system misbehaves.</p>
+          </div>
+        </div>
+        <div class="capability-card">
+          <div class="capability-num">05</div>
+          <div class="capability-body">
+            <h3>Agent Monitoring &amp; Observability</h3>
+            <p>Instrumentation, logging, and dashboarding for production agent systems: reasoning trace capture, action audit logs, success and failure rate tracking, latency monitoring, cost per task analysis, and anomaly detection that alerts when an agent's behaviour deviates from its baseline. We make agent systems as observable as any other production service.</p>
+          </div>
+        </div>
+        <div class="capability-card">
+          <div class="capability-num">06</div>
+          <div class="capability-body">
+            <h3>Workflow Orchestration</h3>
+            <p>Design and implementation of the orchestration layer that sequences agent tasks, manages state across long-running workflows, handles failures and retries, and integrates agent-driven steps into your existing process and notification systems. We use proven orchestration patterns so your agent workflows are maintainable, not monolithic.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ROI BAND -->
-  <div class="roi-band" aria-label="Automation impact statistics">
-    <div class="wrap">
-      <div class="roi-row">
-        <div class="roi-item reveal">
-          <div class="roi-num">68%</div>
-          <div class="roi-label">of enterprise knowledge work involves tasks that AI agents can handle autonomously or with minimal oversight</div>
+  <section class="section section-dark reveal">
+    <div class="container">
+      <p class="section-label">How We Work</p>
+      <h2 class="section-title" style="color:var(--white);">Six principles that govern every agent engagement</h2>
+      <div class="principles-grid">
+        <div class="principle-card">
+          <h4>Boundaries Before Autonomy</h4>
+          <p>We define what the agent is permitted to do before we build what it can do. Action constraints, approval gates, and out-of-scope definitions are written before the first line of agent code. The boundary layer is not a safety afterthought — it is the first design artefact.</p>
         </div>
-        <div class="roi-item reveal" style="transition-delay:.08s;">
-          <div class="roi-num">4.2×</div>
-          <div class="roi-label">average return on agent automation investment in year two, after implementation and tuning costs</div>
+        <div class="principle-card">
+          <h4>Sandboxed Testing First</h4>
+          <p>Every agent is validated against test data and simulated APIs in an isolated environment before it touches any production system. We run structured red-teaming to surface failure modes, edge cases, and unexpected loops before deployment, not after.</p>
         </div>
-        <div class="roi-item reveal" style="transition-delay:.16s;">
-          <div class="roi-num">91%</div>
-          <div class="roi-label">of unstructured document processing errors eliminated when agents replace manual review for high-volume workflows</div>
+        <div class="principle-card">
+          <h4>Audit by Default</h4>
+          <p>Every agent action, including the reasoning trace that led to it, is logged in a form that can be reviewed and understood by a human. We treat agent observability as a production requirement, not an optional enhancement. If an agent cannot explain what it did and why, it cannot go to production.</p>
         </div>
-        <div class="roi-item reveal" style="transition-delay:.24s;">
-          <div class="roi-num">16 wks</div>
-          <div class="roi-label">typical time from engagement start to first agent operating in production on a well-scoped process</div>
+        <div class="principle-card">
+          <h4>Human Escalation Paths</h4>
+          <p>Every agent system we build has a defined escalation path for decisions that exceed the agent's confidence threshold or action scope. Escalation is not a fallback — it is a designed feature. We instrument escalation triggers and monitor escalation rates to understand when a workflow needs retraining or scope adjustment.</p>
         </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- BUILD PROCESS -->
-  <section class="build-section" id="process" aria-labelledby="build-h2">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">How We Build</span>
-        <h2 id="build-h2">Five stages from process selection to production</h2>
-        <p>Agent projects fail most often not because the technology does not work, but because the process selected was not understood thoroughly before the agent was designed. Our methodology puts process clarity first.</p>
-        <div class="rule"></div>
-      </div>
-      <div class="build-layout">
-        <div class="build-steps">
-          <div class="build-step reveal">
-            <div class="build-step-num">1</div>
-            <div class="build-step-title">Process Discovery</div>
-            <p class="build-step-desc">We map your candidate process end to end: inputs, outputs, decision points, exception handling, and the downstream systems it touches. We identify the cases the agent will handle confidently, the cases it should escalate, and the edge cases that must be explicitly designed for. Discovery typically takes one to two weeks and produces a process specification that the entire build team works from.</p>
-            <div class="build-step-out">Output: Process spec + escalation matrix</div>
-          </div>
-          <div class="build-step reveal" style="transition-delay:.06s;">
-            <div class="build-step-num">2</div>
-            <div class="build-step-title">Tool and Integration Design</div>
-            <p class="build-step-desc">An agent is only as useful as the tools it can call. We identify every system the agent needs to read from or write to, design the integration layer, and specify the exact permissions the agent will hold in each system. We apply the principle of least privilege throughout: agents receive only the access they need to complete their defined tasks.</p>
-            <div class="build-step-out">Output: Integration architecture + permission model</div>
-          </div>
-          <div class="build-step reveal" style="transition-delay:.12s;">
-            <div class="build-step-num">3</div>
-            <div class="build-step-title">Agent Architecture Build</div>
-            <p class="build-step-desc">We build the agent reasoning layer, tool calling interfaces, and orchestration logic. We set up the prompt structures, the context management approach, the tool calling patterns, and the output formatting. We build a testing harness from the outset so every iteration can be evaluated against a consistent set of real-world test cases derived from your actual historical data.</p>
-            <div class="build-step-out">Output: Functioning agent in a staging environment</div>
-          </div>
-          <div class="build-step reveal" style="transition-delay:.18s;">
-            <div class="build-step-num">4</div>
-            <div class="build-step-title">Evaluation and Red-Teaming</div>
-            <p class="build-step-desc">Before any agent touches production data, we run a structured evaluation programme: accuracy testing against known-answer cases, adversarial testing to find inputs the agent handles badly, and load testing to ensure performance holds under real operational volumes. We also test the escalation paths explicitly, verifying that the agent passes cases to humans correctly and that those human queues function as designed.</p>
-            <div class="build-step-out">Output: Evaluation report + performance baseline</div>
-          </div>
-          <div class="build-step reveal" style="transition-delay:.24s;">
-            <div class="build-step-num">5</div>
-            <div class="build-step-title">Production Deployment and Handover</div>
-            <p class="build-step-desc">We deploy the agent with a full governance package: audit logging, alerting, a human review queue, and a kill switch. We run a parallel period in which the agent operates alongside the existing process so discrepancies can be caught before the agent runs independently. Handover includes documentation, training for your team, and a support arrangement for the first three months of independent operation.</p>
-            <div class="build-step-out">Output: Production agent + governance documentation</div>
-          </div>
+        <div class="principle-card">
+          <h4>Simplest Architecture That Works</h4>
+          <p>Multi-agent systems are more complex to build, test, monitor, and debug than single-agent systems. We use the simplest architecture that meets the requirements. We introduce additional agents when a task genuinely requires specialist capabilities or parallel execution, not because the architecture is more impressive.</p>
         </div>
-        <div class="build-img reveal" style="transition-delay:.08s;">
-          <img src="/assets/images/ai/agents-automation/process.jpg" alt="Two software engineers at adjacent desks in a collaborative workspace, reviewing an agent workflow diagram displayed on a wall monitor, with one pointing at a flow diagram and the other taking notes on a laptop" loading="lazy" onerror="this.style.opacity='0'">
+        <div class="principle-card">
+          <h4>Circuit Breakers and Rate Limits</h4>
+          <p>An agent that enters an unexpected loop can cause cascading damage across integrated systems if nothing stops it. We build circuit breakers, rate limits, and cost caps into every agent system so that a failure stays contained. Recovery from a contained failure is an engineering problem. Recovery from an unconstrained runaway agent is a business crisis.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- FAQ -->
-  <section aria-labelledby="faq-h2" style="background:var(--white);">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">Common Questions</span>
-        <h2 id="faq-h2">What teams typically want to know before starting</h2>
-        <div class="rule"></div>
-      </div>
-      <div class="faq-wrap">
-        <div class="accordion-item open reveal">
-          <button class="accordion-btn" onclick="toggleAccordion(this)" aria-expanded="true"><h4>What is an AI agent and how is it different from a chatbot?</h4><span class="accordion-icon">+</span></button>
-          <div class="accordion-body"><p>A chatbot is a conversation interface that responds to user inputs within a session. An AI agent is an autonomous system that perceives its environment, decides what actions to take, executes those actions using tools and APIs, and monitors the outcomes, all without requiring a human to direct each step. Agents can run multi-step tasks over extended periods, use external tools to retrieve information and update systems, and adapt their approach based on intermediate results. The key distinction is agency: a chatbot waits to be told what to say next; an agent determines what to do next on its own.</p></div>
-        </div>
-        <div class="accordion-item reveal" style="transition-delay:.04s;">
-          <button class="accordion-btn" onclick="toggleAccordion(this)" aria-expanded="false"><h4>What kinds of business processes are suitable for AI agents?</h4><span class="accordion-icon">+</span></button>
-          <div class="accordion-body"><p>Processes that benefit from AI agents share certain characteristics: they involve multiple sequential steps, they require accessing and synthesising information from more than one source, they currently depend on a skilled person to co-ordinate the steps, and they occur frequently enough that the automation investment is justified. Examples include supplier invoice processing and reconciliation, customer query resolution spanning multiple internal systems, research and due diligence requiring document and database access, monitoring workflows that need to respond to changing conditions, and content operations involving gathering, processing, and publishing information. We assess your candidate processes for agent suitability before designing a system.</p></div>
-        </div>
-        <div class="accordion-item reveal" style="transition-delay:.08s;">
-          <button class="accordion-btn" onclick="toggleAccordion(this)" aria-expanded="false"><h4>How do you ensure AI agents make reliable decisions?</h4><span class="accordion-icon">+</span></button>
-          <div class="accordion-body"><p>Reliability in agent systems comes from four practices. First, constrained tool access: agents are given only the tools they need for their task, with explicit permission boundaries that prevent out-of-scope actions. Second, structured reasoning: agents are designed to reason through tasks in a documented, inspectable way rather than producing opaque outputs. Third, human-in-the-loop gates: consequential decisions, such as sending communications, updating financial records, or taking actions that cannot be reversed, are routed to human approval before execution. Fourth, comprehensive logging: every agent action, tool call, and decision is recorded and queryable, so when something goes wrong, the root cause can be identified precisely.</p></div>
-        </div>
-        <div class="accordion-item reveal" style="transition-delay:.12s;">
-          <button class="accordion-btn" onclick="toggleAccordion(this)" aria-expanded="false"><h4>Can AI agents integrate with our existing software systems?</h4><span class="accordion-icon">+</span></button>
-          <div class="accordion-body"><p>Yes. Agent systems work by calling tools, and tools are interfaces to your existing systems. We build integrations to your CRM, ERP, document management platforms, internal APIs, communication tools, and databases. The agent does not replace your systems; it orchestrates across them. Where your systems already expose APIs, integration is straightforward. Where they do not, we build lightweight integration layers that expose the capabilities the agent needs. We document all integration points and ensure they are maintainable by your internal team after handover.</p></div>
-        </div>
-        <div class="accordion-item reveal" style="transition-delay:.16s;">
-          <button class="accordion-btn" onclick="toggleAccordion(this)" aria-expanded="false"><h4>What governance and oversight do you put in place for deployed agents?</h4><span class="accordion-icon">+</span></button>
-          <div class="accordion-body"><p>Every production agent we deploy comes with a governance package: an audit log recording all actions and decisions, configurable alerting when the agent encounters unexpected conditions, a human escalation path for decisions above a defined confidence threshold, and a kill switch that suspends agent operation immediately without data loss. We also conduct quarterly agent reviews examining action logs, identifying patterns of unexpected behaviour, and making adjustments. The governance package is documented and handed over to your team so you can operate it independently, and we remain available for ongoing support under a maintenance arrangement.</p></div>
-        </div>
+  <section class="section reveal">
+    <div class="container">
+      <div class="pull-quote">
+        <blockquote>An agent that can take action on your behalf is only valuable if you can trust what it will do. That trust is earned through <strong>deliberate boundary design, audit logging, and structured testing</strong>, not through capability alone.</blockquote>
+        <p class="pull-quote-attr">GreaterHeight Technologies, AI Agents Practice</p>
       </div>
     </div>
   </section>
 
-  <!-- CTA -->
-  <div class="cta-band">
-    <div class="reveal">
-      <span class="eyebrow eyebrow-lt">Build Your First Agent</span>
-      <h2>Start with the process that costs you the most today</h2>
-      <p>The right starting point for an agent project is a single, high-frequency operational process that your team finds time-consuming, error-prone, or difficult to scale. We help you identify it, assess its agent suitability, and scope the build in a focused two-hour discovery workshop.</p>
-      <div class="cta-btns">
-        <a href="/contact" class="btn-primary">Book a Discovery Workshop</a>
-        <a href="/what-we-do/ai/production-assurance/" class="btn-outline">Production Assurance</a>
+  <section class="cta-band reveal">
+    <div class="cta-band-inner">
+      <h2>Ready to build an AI agent that handles your most complex workflows?</h2>
+      <p>Every agent engagement begins with a workflow mapping session: understanding the process, identifying where human judgment is genuinely needed, and designing the boundary layer before any code is written. The first session is about clarity, not code.</p>
+      <div class="cta-pair">
+        <a href="/contact" class="btn-primary">Start an Agent Engagement</a>
+        <a href="/what-we-do/ai/production-assurance/" class="btn-outline-white">Production Assurance</a>
       </div>
     </div>
-  </div>
+  </section>
 </main>
 
 <footer>
-
-  <!-- ── Main footer body ───────────────────────── -->
-  <div class="footer-main">
-    <div class="wrap footer-grid">
-
-      <!-- Col 1: Brand -->
-      <div>
-        <a href="/" class="footer-brand-logo" aria-label="GreaterHeight home">
-          <img src="/assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="160" height="44" class="logo-img">
-        </a>
-        <div class="footer-brand-tagline">...helping you succeed</div>
-        <p class="footer-brand-p">AI-augmented engineering teams that ship production software. Lagos, Nigeria — serving the world.</p>
-        <address class="footer-brand-addr">
-          17B Debo Aina Street, Omole Phase 1<br>
-          Ikeja, Lagos, Nigeria<br>
-          <a href="tel:+2349139999700">+234 913 999 9700</a><br>
-          <a href="mailto:info@mail.greaterheight.tech">info@mail.greaterheight.tech</a>
-        </address>
-      </div>
-
-      <!-- Col 2: Company -->
-      <div>
-        <div class="footer-col-head">Company</div>
-        <ul class="footer-col-list">
-          <li><a href="/who-we-are/company-overview/">Who We Are</a></li>
-          <li><a href="/who-we-are/core-purpose-mission/">Purpose &amp; Mission</a></li>
-          <li><a href="/who-we-are/our-team/">Leadership Team</a></li>
-          <li><a href="/case-studies/">Case Studies</a></li>
-          <li><a href="/insights/">Insights</a></li>
-          <li><a href="/culture/career-opportunities/">Careers</a></li>
-          <li><a href="/insights/testimonials/">Clients &amp; Testimonials</a></li>
-        </ul>
-      </div>
-
-      <!-- Col 3: Our Expertise -->
-      <div>
-        <div class="footer-col-head">Our Expertise</div>
-        <ul class="footer-col-list">
-          <li><a href="/what-we-do/engineering/custom-software/">Software Product Engineering</a></li>
-          <li><a href="/what-we-do/engineering/mobile-app/">Application Development</a></li>
-          <li><a href="/what-we-do/engineering/web-application/">Web Application Development</a></li>
-          <li><a href="/what-we-do/engineering/cross-platform/">Cross Platform App Development</a></li>
-          <li><a href="/what-we-do/enterprise/digital-transformation/">Digital Transformation</a></li>
-          <li><a href="/what-we-do/data/engineering/">Data Science &amp; Engineering</a></li>
-          <li><a href="/what-we-do/data/cloud-migration/">Cloud Services</a></li>
-          <li><a href="/what-we-do/ai/agents-automation/">Artificial Intelligence &amp; ML</a></li>
-          <li><a href="/what-we-do/enterprise/blockchain/">Blockchain</a></li>
-          <li><a href="/what-we-do/enterprise/iot/">Internet of Things (IoT)</a></li>
-        </ul>
-      </div>
-
-      <!-- Col 4: Digital Marketing -->
-      <div>
-        <div class="footer-col-head">Digital Marketing</div>
-        <ul class="footer-col-list">
-          <li><a href="/what-we-do/marketing/content/">Content Development Services</a></li>
-          <li><a href="/what-we-do/marketing/social-media/">Social Media Marketing</a></li>
-          <li><a href="/what-we-do/marketing/online-reputation/">Online Reputation Management</a></li>
-          <li><a href="/what-we-do/marketing/seo/">Search Engine Optimisation</a></li>
-          <li><a href="/what-we-do/marketing/ppc/">Pay-Per-Click (PPC)</a></li>
-          <li><a href="/what-we-do/marketing/link-building/">Link Building Service</a></li>
-          <li><a href="/what-we-do/marketing/display/">Display Advertising Campaigns</a></li>
-          <li><a href="/what-we-do/marketing/lead-gen/">Lead Gen Campaign</a></li>
-          <li><a href="/what-we-do/marketing/cro/">Conversion Rate Optimisation</a></li>
-          <li><a href="/what-we-do/marketing/pr/">Digital PR &amp; Communication</a></li>
-          <li><a href="/what-we-do/marketing/personal-branding/">Personal Branding</a></li>
-        </ul>
-      </div>
-
-      <!-- Col 5: e-PR & Communication -->
-      <div>
-        <div class="footer-col-head">e-PR &amp; Communication</div>
-        <ul class="footer-col-list">
-          <li><a href="/what-we-do/digital-pr-communication/">About e-PR</a></li>
-          <li><a href="/what-we-do/digital-pr-communication/thought-leadership/">Thought Leadership</a></li>
-          <li><a href="/what-we-do/digital-pr-communication/media-placement/">Media Placement &amp; Pricing</a></li>
-          <li><a href="/what-we-do/digital-pr-communication/quarterly-retainer/">Quarterly Retainer</a></li>
-          <li><a href="/what-we-do/digital-pr-communication/bundles/">Package Bundles</a></li>
-          <li><a href="/what-we-do/digital-pr-communication/blog-network/">Blog Network</a></li>
-          <li><a href="/what-we-do/digital-pr-communication/blog/">Blog and Articles</a></li>
-        </ul>
-      </div>
-
-      <!-- Col 6: Clients + Industries -->
-      <div>
-        <div class="footer-col-head">Clients We Serve</div>
-        <ul class="footer-col-list">
-          <li><a href="/who-we-serve/businesses/">For Startups</a></li>
-          <li><a href="/who-we-serve/businesses/">For Enterprises</a></li>
-        </ul>
-        <div class="footer-col-subhead">Industries</div>
-        <ul class="footer-col-list">
-          <li><a href="/industries/financial-technology/">Fintech</a></li>
-          <li><a href="/industries/financial-technology/">Banking</a></li>
-          <li><a href="/industries/healthcare/">Healthcare</a></li>
-          <li><a href="/industries/telecoms/">Telecommunications</a></li>
-          <li><a href="/industries/oil-gas/">Oil &amp; Gas</a></li>
-          <li><a href="/industries/public-sector/">Public Sector</a></li>
-          <li><a href="/industries/retail-ecommerce/">E-Commerce</a></li>
-          <li><a href="/industries/education-elearning/">Education</a></li>
-        </ul>
-      </div>
-
+  <div class="footer-main"><div class="container"><div class="footer-grid">
+    <div>
+      <a class="footer-brand-logo" href="/"><img src="/assets/images/logo/greaterheight-logo-white.png" alt="GreaterHeight Technologies" width="130" height="34"></a>
+      <p class="footer-brand-tagline">Governed Delivery in the AI Era</p>
+      <p class="footer-brand-p">GreaterHeight Technologies Limited is a Lagos-based IT consulting and software development firm serving businesses, organisations, and institutions since 2010.</p>
+      <address class="footer-brand-addr">
+        <span>Lagos, Nigeria</span><br>
+        <a href="mailto:hello@greaterheight.tech">hello@greaterheight.tech</a><br>
+        <a href="tel:+2348037254xxxx">+234 803 725 4xxx</a>
+      </address>
     </div>
-  </div>
-
-  <!-- ── Social + Resources ─────────────────────── -->
-  <div class="footer-lower">
-    <div class="wrap footer-lower-inner">
-      <div>
-        <div class="footer-follow-label">Follow Us</div>
-        <div class="footer-social-row">
-          <a href="https://www.facebook.com/greaterheighttech" target="_blank" rel="noopener" aria-label="Facebook">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
-          </a>
-          <a href="https://twitter.com/greaterheightng" target="_blank" rel="noopener" aria-label="X / Twitter">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
-          </a>
-          <a href="https://www.linkedin.com/company/greaterheight-tech" target="_blank" rel="noopener" aria-label="LinkedIn">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-          </a>
-          <a href="https://www.instagram.com/greaterheighttech" target="_blank" rel="noopener" aria-label="Instagram">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-          </a>
-          <a href="https://www.youtube.com/@greaterheighttech" target="_blank" rel="noopener" aria-label="YouTube">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
-          </a>
-        </div>
-      </div>
-      <div>
-        <div class="footer-resources-label">Resources &amp; Other Useful Links</div>
-        <div class="footer-resources-links">
-          <a href="/insights/blog/">Blog and Articles</a><span class="sep">|</span>
-          <a href="/insights/events/">Events, News &amp; Technologies</a><span class="sep">|</span>
-          <a href="/insights/white-papers/">White Papers</a><span class="sep">|</span>
-          <a href="/insights/webinars/">Webinar for Learning</a><span class="sep">|</span>
-          <a href="/insights/brochure/">Brochure</a><span class="sep">|</span>
-          <a href="/insights/videos/">Videos Articles for Learning</a><br>
-          <a href="/partners/">Become a Partner</a><span class="sep">|</span>
-          <a href="/why-nigeria/">Why Nigeria?</a><span class="sep">|</span>
-          <a href="/insights/faq/">FAQs</a><span class="sep">|</span>
-          <a href="/legal/disclaimer/">Disclaimer</a><span class="sep">|</span>
-          <a href="/legal/gdpr/">GDPR Compliance</a>
-        </div>
+    <div>
+      <div class="footer-col-head">Company</div>
+      <ul class="footer-col-list">
+        <li><a href="/who-we-are/company-overview/">Company Overview</a></li>
+        <li><a href="/who-we-are/core-purpose-mission/">Core Purpose &amp; Mission</a></li>
+        <li><a href="/who-we-are/our-values/">Our Values</a></li>
+        <li><a href="/who-we-are/our-team/">Our Team</a></li>
+        <li><a href="/who-we-are/our-approach/">Our Approach</a></li>
+        <li><a href="/case-studies/">Case Studies</a></li>
+        <li><a href="/insights/blog/">Blog &amp; Articles</a></li>
+        <li><a href="/contact/">Contact Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-head">Our Expertise</div>
+      <ul class="footer-col-list">
+        <li><a href="/what-we-do/ai/consulting/">AI Consulting</a></li>
+        <li><a href="/what-we-do/ai/augmented-development/">AI-Augmented Development</a></li>
+        <li><a href="/what-we-do/ai/generative-ai-llms/">Generative AI &amp; LLMs</a></li>
+        <li><a href="/what-we-do/ai/agents-automation/">AI Agents &amp; Automation</a></li>
+        <li><a href="/what-we-do/ai/production-assurance/">Production Assurance</a></li>
+        <li><a href="/what-we-do/engineering/custom-software/">Custom Software Development</a></li>
+        <li><a href="/what-we-do/engineering/saas/">SaaS Development</a></li>
+        <li><a href="/what-we-do/data/engineering/">Data Engineering</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-head">Digital Marketing</div>
+      <ul class="footer-col-list">
+        <li><a href="/what-we-do/marketing/content/">Content Development</a></li>
+        <li><a href="/what-we-do/marketing/social-media/">Social Media Marketing</a></li>
+        <li><a href="/what-we-do/marketing/seo/">Search Engine Optimisation</a></li>
+        <li><a href="/what-we-do/marketing/ppc/">Pay Per Click</a></li>
+        <li><a href="/what-we-do/marketing/personal-branding/">Personal Branding</a></li>
+      </ul>
+      <div class="footer-col-subhead">Enterprise &amp; Advisory</div>
+      <ul class="footer-col-list">
+        <li><a href="/what-we-do/enterprise/legacy-modernisation/">Legacy Modernisation</a></li>
+        <li><a href="/what-we-do/enterprise/digital-transformation/">Digital Transformation</a></li>
+        <li><a href="/what-we-do/enterprise/consulting/">Technology Consulting</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-head">e-PR &amp; Communication</div>
+      <ul class="footer-col-list">
+        <li><a href="/what-we-do/digital-pr-communication/">Digital PR &amp; Communication</a></li>
+        <li><a href="/insights/white-papers/">White Papers</a></li>
+        <li><a href="/insights/webinars/">Webinars</a></li>
+        <li><a href="/insights/testimonials/">Client Testimonials</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-head">Clients &amp; Industries</div>
+      <ul class="footer-col-list">
+        <li><a href="/who-we-serve/individuals">Individuals</a></li>
+        <li><a href="/who-we-serve/businesses">Businesses</a></li>
+        <li><a href="/who-we-serve/organisations">Organisations</a></li>
+        <li><a href="/industries/financial-technology">FinTech</a></li>
+        <li><a href="/industries/healthcare">HealthCare</a></li>
+        <li><a href="/industries/education-elearning">Education &amp; eLearning</a></li>
+        <li><a href="/industries/oil-gas">Oil &amp; Gas</a></li>
+        <li><a href="/industries/retail-ecommerce">Retail &amp; eCommerce</a></li>
+      </ul>
+    </div>
+  </div></div></div>
+  <div class="footer-lower"><div class="container"><div class="footer-lower-inner">
+    <div>
+      <div class="footer-follow-label">Follow Us</div>
+      <div class="footer-social-row">
+        <a href="https://linkedin.com/company/greaterheight-technologies" aria-label="LinkedIn" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+        <a href="https://twitter.com/greaterheightng" aria-label="Twitter / X" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.747l7.73-8.835L1.254 2.25H8.08l4.253 5.622L18.244 2.25z"/></svg></a>
+        <a href="https://facebook.com/greaterheighttech" aria-label="Facebook" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
       </div>
     </div>
-  </div>
-
-  <!-- ── Copyright bar ──────────────────────────── -->
-  <div class="footer-copyright">
-    <div class="wrap footer-copyright-inner">
-      <span>&copy; 2026 GreaterHeight Technologies. All Rights Reserved.</span>
-      <div class="footer-copyright-policy">
-        <a href="/legal/privacy-policy/">Privacy Policy</a>
-        <a href="/legal/terms/">Terms of Use</a>
-        <a href="/legal/disclaimer/">Disclaimer</a>
-        <a href="/legal/cookies/">Cookie Policy</a>
+    <div>
+      <div class="footer-resources-label">Resources &amp; Links</div>
+      <div class="footer-resources-links">
+        <a href="/insights/brochure/">Brochure</a><span class="sep">|</span>
+        <a href="/insights/faq/">FAQ</a><span class="sep">|</span>
+        <a href="/partners/referral/">Referral Programme</a><span class="sep">|</span>
+        <a href="/culture/career-opportunities/">Careers</a><span class="sep">|</span>
+        <a href="/culture/csr/">CSR</a><span class="sep">|</span>
+        <a href="/how-we-do-it/">How We Do It</a><span class="sep">|</span>
+        <a href="/contact/">Contact</a>
       </div>
-      <span>Developed by <a href="/">GreaterHeight Technologies</a></span>
     </div>
-  </div>
-
+  </div></div></div>
+  <div class="footer-copyright"><div class="container"><div class="footer-copyright-inner">
+    <span>&copy; 2010&#8211;2026 GreaterHeight Technologies Limited. All rights reserved.</span>
+    <div class="footer-copyright-policy">
+      <a href="/legal/privacy-policy/">Privacy Policy</a>
+      <a href="/legal/terms-of-service/">Terms of Service</a>
+      <a href="/legal/cookie-policy/">Cookie Policy</a>
+    </div>
+  </div></div></div>
 </footer>
 
-<!-- Search overlay -->
+<a class="wa-float" href="https://wa.me/2348037254000" aria-label="Chat on WhatsApp" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.998 2C6.477 2 2 6.484 2 12.017c0 1.99.531 3.853 1.456 5.455L2 22l4.644-1.42A9.98 9.98 0 0 0 11.998 22C17.52 22 22 17.516 22 11.983 22 6.456 17.52 2 11.998 2zm0 18.188a8.153 8.153 0 0 1-4.17-1.146l-.301-.178-3.1.948.986-3.016-.196-.309A8.14 8.14 0 0 1 3.845 12c0-4.502 3.654-8.163 8.153-8.163 4.5 0 8.153 3.661 8.153 8.163 0 4.502-3.653 8.188-8.153 8.188z"/></svg></a>
+<button id="back-top" aria-label="Back to top"><svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg></button>
+
 <div id="search-overlay" role="dialog" aria-modal="true" aria-label="Site search" aria-hidden="true">
   <div class="search-modal">
-    <div class="search-input-row">
-      <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
-      <input type="search" placeholder="Search services, solutions, roles, pages..." autocomplete="off" spellcheck="false" aria-label="Search">
-      <button class="search-esc-badge" aria-label="Close search">esc</button>
-    </div>
-    <div class="search-results" role="listbox" aria-live="polite"></div>
-    <div class="search-kbd-bar" aria-hidden="true">
-      <span><kbd>&#8593;</kbd><kbd>&#8595;</kbd> navigate</span>
-      <span><kbd>&#8629;</kbd> open</span>
-      <span><kbd>esc</kbd> close</span>
-      <span><kbd>/</kbd> or <kbd>Ctrl K</kbd> to open</span>
-    </div>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg><input type="search" placeholder="Search pages and services&hellip;" autocomplete="off" aria-label="Search site"><button class="search-esc-badge">ESC</button></div>
+    <div class="search-results" role="listbox" aria-label="Search results"></div>
+    <div class="search-kbd-bar"><span><kbd>&#8593;</kbd><kbd>&#8595;</kbd> navigate</span><span><kbd>Enter</kbd> open</span><span><kbd>ESC</kbd> close</span></div>
   </div>
 </div>
 
-
-
-<a href="https://wa.me/2349139999700" class="wa-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.94 12.94 0 00-.569-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.096.541 4.064 1.489 5.776L0 24l6.395-1.676A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.007-1.37l-.36-.213-3.733.978.996-3.643-.234-.374A9.818 9.818 0 1112 21.818z"/></svg></a>
-<button id="back-top" aria-label="Back to top"><svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg></button>
-
 <script>
 (function(){
-'use strict';
-var preloader=document.getElementById('preloader');
-function hidePreloader(){if(preloader)preloader.classList.add('hidden');}
-if(sessionStorage.getItem('gh_visited')||window.matchMedia('(prefers-reduced-motion:reduce)').matches){hidePreloader();}
-else{setTimeout(hidePreloader,1100);sessionStorage.setItem('gh_visited','1');}
-var prog=document.getElementById('scroll-progress');var backTop=document.getElementById('back-top');var hdr=document.getElementById('site-header');
-function onScroll(){var total=document.documentElement.scrollHeight-window.innerHeight;if(prog)prog.style.width=(total>0?(window.scrollY/total)*100:0)+'%';if(backTop){backTop.classList.toggle('visible',window.scrollY>400);}if(hdr){hdr.classList.toggle('scrolled',window.scrollY>10);}}
-window.addEventListener('scroll',onScroll,{passive:true});
-if(backTop)backTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
-var navItems=document.querySelectorAll('.nav-item[id]');
-function closeAll(){navItems.forEach(function(ni){ni.setAttribute('aria-expanded','false');var b=ni.querySelector('button');if(b)b.setAttribute('aria-expanded','false');var p=ni.querySelector('.mega-panel');if(p)p.style.transform='';})}
-navItems.forEach(function(item){var btn=item.querySelector('button');var panel=item.querySelector('.mega-panel');if(!btn||!panel)return;function clampOpen(){var r=btn.getBoundingClientRect();var c=r.left+r.width/2;var w=parseFloat(getComputedStyle(panel).minWidth)||280;var vw=document.documentElement.clientWidth;var m=16;var l=c-w/2;var ri=c+w/2;var sh=0;if(l<m)sh=m-l;else if(ri>vw-m)sh=(vw-m)-ri;panel.style.transform=sh?'translateX(calc(-50% + '+Math.round(sh)+'px)) translateY(0)':'';item.setAttribute('aria-expanded','true');btn.setAttribute('aria-expanded','true');}var t;function close(){t=setTimeout(function(){item.setAttribute('aria-expanded','false');btn.setAttribute('aria-expanded','false');panel.style.transform='';},150);}item.addEventListener('mouseenter',function(){clearTimeout(t);clampOpen();});item.addEventListener('mouseleave',close);panel.addEventListener('mouseenter',function(){clearTimeout(t);});panel.addEventListener('mouseleave',close);btn.addEventListener('click',function(){var ex=btn.getAttribute('aria-expanded')==='true';closeAll();if(!ex)clampOpen();});btn.addEventListener('keydown',function(e){if(e.key==='Escape'){close();btn.focus();}});panel.addEventListener('keydown',function(e){if(e.key==='Escape'){close();btn.focus();}});});
-document.addEventListener('click',function(e){if(!e.target.closest('.nav-item'))closeAll();});
-var hamBtn=document.getElementById('ham-btn');var mobileNav=document.getElementById('mobile-nav');var drawerClose=document.getElementById('drawer-close');
-function openMobile(){mobileNav.classList.add('open');hamBtn.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';}
-function closeMobile(){mobileNav.classList.remove('open');hamBtn.setAttribute('aria-expanded','false');document.body.style.overflow='';}
-if(hamBtn)hamBtn.addEventListener('click',openMobile);if(drawerClose)drawerClose.addEventListener('click',closeMobile);if(mobileNav)mobileNav.addEventListener('click',function(e){if(e.target===mobileNav)closeMobile();});
-document.addEventListener('keydown',function(e){if(e.key==='Escape'&&mobileNav&&mobileNav.classList.contains('open'))closeMobile();});
-window.toggleDrawer=function(btn){var sub=btn.nextElementSibling;var isOpen=sub.classList.contains('open');document.querySelectorAll('.drawer-sub.open').forEach(function(s){s.classList.remove('open');});if(!isOpen)sub.classList.add('open');};
-if(window.matchMedia('(prefers-reduced-motion:reduce)').matches){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('visible');});}
-else{var ro=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');ro.unobserve(e.target);}});},{threshold:0.1});document.querySelectorAll('.reveal').forEach(function(el){ro.observe(el);});}
-window.toggleAccordion=function(btn){var item=btn.closest('.accordion-item');var isOpen=item.classList.contains('open');document.querySelectorAll('.accordion-item.open').forEach(function(el){el.classList.remove('open');el.querySelector('.accordion-btn').setAttribute('aria-expanded','false');});if(!isOpen){item.classList.add('open');btn.setAttribute('aria-expanded','true');}};
-})();
-</script>
-<script>
-if ('serviceWorker' in navigator) {
-  window.addEventListener('load', function () {
-    navigator.serviceWorker.register('/sw.js');
+  var header=document.getElementById('site-header');
+  var progress=document.getElementById('scroll-progress');
+  var backTop=document.getElementById('back-top');
+  var preloader=document.getElementById('preloader');
+  window.addEventListener('load',function(){if(preloader)preloader.classList.add('hidden');});
+  window.addEventListener('scroll',function(){
+    var st=window.scrollY;
+    var dh=document.documentElement.scrollHeight-window.innerHeight;
+    if(progress)progress.style.width=(dh>0?(st/dh*100):0)+'%';
+    if(header)header.classList.toggle('scrolled',st>50);
+    if(backTop)backTop.classList.toggle('visible',st>400);
+  },{passive:true});
+  if(backTop)backTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  var hamBtn=document.getElementById('ham-btn');
+  var mobileNav=document.getElementById('mobile-nav');
+  var drawerClose=document.getElementById('drawer-close');
+  function openMobileNav(){mobileNav.classList.add('open');hamBtn.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';}
+  function closeMobileNav(){mobileNav.classList.remove('open');hamBtn.setAttribute('aria-expanded','false');document.body.style.overflow='';}
+  if(hamBtn)hamBtn.addEventListener('click',openMobileNav);
+  if(drawerClose)drawerClose.addEventListener('click',closeMobileNav);
+  if(mobileNav)mobileNav.addEventListener('click',function(e){if(e.target===mobileNav)closeMobileNav();});
+  window.toggleDrawer=function(btn){var sub=btn.nextElementSibling;var isOpen=sub.classList.toggle('open');btn.querySelector('span').textContent=isOpen?'−':'+';};
+  var navItems=document.querySelectorAll('.nav-item[id]');
+  navItems.forEach(function(item){
+    var btn=item.querySelector('button[aria-haspopup]');
+    var panel=item.querySelector('.mega-panel');
+    if(!btn||!panel)return;
+    var closeTimer;
+    function openPanel(){clearTimeout(closeTimer);panel.parentElement.setAttribute('aria-expanded','true');btn.setAttribute('aria-expanded','true');}
+    function closePanel(){closeTimer=setTimeout(function(){panel.parentElement.setAttribute('aria-expanded','false');btn.setAttribute('aria-expanded','false');},120);}
+    item.addEventListener('mouseenter',openPanel);
+    item.addEventListener('mouseleave',closePanel);
+    btn.addEventListener('click',function(){var expanded=btn.getAttribute('aria-expanded')==='true';if(expanded)closePanel();else openPanel();});
+    document.addEventListener('click',function(e){if(!item.contains(e.target))closePanel();});
   });
-}
+  var revealEls=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}});},{threshold:.08});revealEls.forEach(function(el){io.observe(el);});}else{revealEls.forEach(function(el){el.classList.add('visible');});}
+})();
 </script>
 </body>
 </html>
