@@ -795,7 +795,7 @@ blockquote cite{
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why do most cloud migration projects in Nigeria go over budget?",
+      "name": "Why do most <a href="/what-we-do/data-cloud/cloud-migration/">cloud migration projects</a> in Nigeria go over budget?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary drivers are underestimated data migration complexity, unplanned downtime during cutover, and licensing costs that were not fully scoped during initial planning. Nigerian enterprises often migrate without a thorough inventory of all running workloads, leading to surprise costs when dependencies surface mid-project. A phased migration plan with a detailed cost model built before the first workload moves is the most effective remedy."
@@ -1302,7 +1302,7 @@ blockquote cite{
     <span>The Short Version</span>
   </div>
   <ul class="tldr-list">
-    <li>Most Nigerian cloud migrations fail due to insufficient planning and change management, not technology failures.</li>
+    <li>Most Nigerian <a href="/what-we-do/data-cloud/cloud-migration/">cloud migrations</a> fail due to insufficient planning and change management, not technology failures.</li>
     <li>Skipping the discovery and assessment phase is the single most common cause of cost and schedule overruns.</li>
     <li>Exchange rate exposure on dollar-priced cloud services is a risk that Nigerian CFOs often do not plan for.</li>
     <li>A phased migration approach, starting with low-risk workloads, consistently outperforms "big bang" migrations.</li>
@@ -1334,7 +1334,7 @@ blockquote cite{
 
 <div class="box note">
   <span class="box-label">Nigeria Connectivity Note</span>
-  <p>Latency between Lagos and hyperscaler regions in Europe (average 150ms) or the US (average 220ms) is real and measurable. Applications that make synchronous API calls across that link on every user action will feel slow regardless of server performance. Design for data locality: cache aggressively, batch cross-region calls, and prefer asynchronous patterns wherever the user journey allows.</p>
+  <p>Latency between Lagos and hyperscaler regions in Europe (average 150ms) or the US (average 220ms) is real and measurable. Applications that make synchronous API calls across that link on every user action will feel slow regardless of server performance. Design for data locality: cache aggressively, <a href="/what-we-do/data-cloud/data-engineering/">batch cross-region calls</a>, and prefer asynchronous patterns wherever the user journey allows.</p>
 </div>
 
         <p>Cloud migration in Nigeria operates in a different connectivity environment than cloud migration in Western Europe or North America. Network connectivity in Lagos, Abuja, and Port Harcourt is significantly better than a decade ago, but it is not uniform, and it is not reliable in the way that cloud-dependent architectures often assume. Applications that were designed for local network access can perform significantly worse when served from a cloud data centre, even one with a regional presence.</p>
