@@ -970,7 +970,48 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 @media(max-width:540px){.footer-offices-inner{grid-template-columns:1fr 1fr;}.footer-grid{grid-template-columns:1fr;}.footer-copyright-inner{flex-direction:column;text-align:center;}}
 footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-area-inset-left,0px));padding-right:max(1.5rem,env(safe-area-inset-right,0px));}
 
-    </style>
+    
+.page-hero.photo-hero{background-size:cover;background-position:center top;min-height:600px;}.page-hero.photo-hero .container{position:relative;z-index:1;}
+.page-hero.photo-hero::before{background:linear-gradient(108deg,rgba(5,25,15,.95) 0%,rgba(13,61,40,.85) 45%,rgba(13,61,40,.5) 72%,transparent 100%);}
+.stats-band{background:var(--forest);padding:var(--sp-7) 0;}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:0;}
+.stat-item{text-align:center;padding:var(--sp-5) var(--sp-4);border-right:1px solid rgba(255,255,255,.08);}
+.stat-item:last-child{border-right:none;}
+.stat-number{font-size:clamp(2rem,4vw,3rem);font-weight:700;color:var(--white);line-height:1;display:block;}
+.stat-unit{color:var(--teal-glow);}
+.stat-label{font-size:var(--ts-xs);color:rgba(255,255,255,.55);text-transform:uppercase;letter-spacing:.08em;margin-top:var(--sp-2);display:block;line-height:1.5;}
+.story-badge .badge-num{font-size:2rem;font-weight:700;color:var(--white);line-height:1;}
+.story-badge .badge-label{font-size:var(--ts-xs);color:var(--mint);text-transform:uppercase;letter-spacing:.07em;margin-top:3px;}
+.section{padding:96px 0;}
+.section-alt{background:var(--bg-alt);}
+.section-dark{background:var(--forest);color:var(--white);}
+.section-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--teal-glow);margin-bottom:var(--sp-3);}
+.section-title{font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:700;color:var(--txt);line-height:1.2;margin-bottom:var(--sp-5);}
+.section-lead{font-size:var(--ts-base);color:var(--txt-2);line-height:1.75;max-width:700px;margin-bottom:0;}
+.capability-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-5);margin-top:var(--sp-7);}
+.capability-card{background:var(--bg-card);border:1px solid var(--border);border-radius:20px;padding:var(--sp-6);display:flex;gap:var(--sp-5);align-items:flex-start;}
+.capability-num{font-size:2.5rem;font-weight:700;color:var(--teal-lite);line-height:1;min-width:3rem;flex-shrink:0;}
+.capability-body h3{font-size:var(--ts-base);font-weight:700;color:var(--txt);margin-bottom:var(--sp-2);}
+.capability-body p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.65;}
+.principles-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-4);margin-top:var(--sp-6);}
+.principle-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:var(--sp-5);}
+.principle-card h4{font-size:var(--ts-sm);font-weight:700;color:var(--mint);margin-bottom:var(--sp-2);}
+.principle-card p{font-size:var(--ts-xs);color:rgba(255,255,255,.7);line-height:1.6;}
+.pull-quote{border-left:4px solid var(--cr);padding:var(--sp-6) var(--sp-7);background:var(--cr-lite);border-radius:0 var(--r) var(--r) 0;}
+.pull-quote blockquote{font-size:clamp(1.2rem,2.5vw,1.5rem);font-weight:300;color:var(--txt);line-height:1.6;letter-spacing:-.01em;}
+.pull-quote blockquote strong{font-weight:700;color:var(--cr);}
+.pull-quote-attr{margin-top:var(--sp-3);font-size:var(--ts-sm);color:var(--txt-3);font-style:italic;}
+.cta-band-inner{max-width:900px;margin:0 auto;text-align:center;padding:0 var(--sp-6);position:relative;z-index:1;display:block !important;}
+.cta-band-inner h2{font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:700;color:var(--white);margin-bottom:var(--sp-5);text-align:center;max-width:none;}
+.cta-band-inner p{font-size:var(--ts-base);color:rgba(255,255,255,.75);line-height:1.75;margin-bottom:var(--sp-7);}
+.cta-pair{display:flex;gap:var(--sp-4);justify-content:center;flex-wrap:wrap;}
+.btn-outline-white{display:inline-block;padding:.9rem 2.2rem;border:2px solid rgba(255,255,255,.4);color:var(--white);border-radius:999px;font-weight:600;font-size:var(--ts-sm);text-decoration:none;transition:border-color var(--dur-fast);}
+.btn-outline-white:hover{border-color:rgba(255,255,255,.8);}
+@media(max-width:1100px){.principles-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:900px){.stats-row{grid-template-columns:repeat(2,1fr);}.stat-item{border-right:none;border-bottom:1px solid rgba(255,255,255,.08);}.capability-grid{grid-template-columns:1fr;}}
+@media(max-width:768px){.principles-grid{grid-template-columns:1fr;}}
+
+</style>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -1344,201 +1385,215 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
        MAIN CONTENT
   ============================================================ -->
   <main id="main-content">
+  <div class="breadcrumb"><div class="wrap"><nav aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/who-we-are/">Who We Are</a><span class="sep">/</span><span>Our Culture</span></nav></div></div>
 
-
-    <!-- PAGE HERO -->
-    <section class="page-hero" aria-labelledby="hero-heading">
+  <!-- HERO -->
+  <section class="page-hero photo-hero reveal" style="background-image:url('/assets/images/who-we-are/our-culture/hero-bg.jpg');" aria-labelledby="hero-heading">
+    <div class="container">
       <div class="page-hero-inner">
-        <div class="hero-copy">
-          <p class="hero-eyebrow">Our Culture</p>
-          <h1 id="hero-heading">
-            People first.<br>
-            <strong>Always.</strong>
-          </h1>
-          <p class="page-hero-lead">
-            GreaterHeight was built on a conviction that the best technology comes from people who feel respected, challenged, and purposefully engaged. Our culture is not a policy document — it is the daily practice of how we hire, collaborate, grow, and serve.
-          </p>
-          <div class="hero-meta" role="list">
-            <div class="hero-meta-item" role="listitem">
-              <span class="hero-meta-value">15<em>+</em></span>
-              <span class="hero-meta-label">Years Building Together</span>
-            </div>
-            <div class="hero-meta-item" role="listitem">
-              <span class="hero-meta-value">4</span>
-              <span class="hero-meta-label">Global Offices</span>
-            </div>
-            <div class="hero-meta-item" role="listitem">
-              <span class="hero-meta-value">100<em>%</em></span>
-              <span class="hero-meta-label">Remote-Capable Roles</span>
-            </div>
-          </div>
-        </div>
-        <div class="hero-visual" aria-hidden="true">
-          <div class="hero-card-stack">
-            <div class="hero-fact-card">
-              <p class="fact-label">Our Belief</p>
-              <p>A firm that treats its people well builds technology that treats clients well. The two are inseparable.</p>
-            </div>
-            <div class="hero-fact-card">
-              <p class="fact-label">How We Work</p>
-              <p>Collaborative. Disciplined. Curious. We bring those three qualities to every team, every project, every conversation.</p>
-            </div>
-          </div>
+        <p class="page-hero-label">Who We Are</p>
+        <h1 id="hero-heading">People first.<br><em>Always.</em></h1>
+        <p class="page-hero-desc">GreaterHeight was built on a conviction that the best technology comes from people who feel respected, challenged, and purposefully engaged. Our culture is not a policy document: it is the daily practice of how we hire, collaborate, grow, and serve.</p>
+        <div class="page-hero-btns">
+          <a href="/who-we-are/careers/" class="btn-primary">Join Our Team</a>
+          <a href="/who-we-are/our-team/" class="btn-outline-white">Meet the Team</a>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- CULTURE STATEMENT -->
-    <section class="section" aria-labelledby="culture-heading">
-      <div class="container">
-        <div class="story-grid reveal">
-          <div class="story-image" role="img" aria-label="GreaterHeight Technologies team members collaborating in a bright, open workspace in Lagos">
-            <img src="../../../assets/images/hero/our-culture-story.jpg" alt="GreaterHeight Technologies team in collaborative session" width="800" height="600" loading="lazy">
-            <div class="img-overlay"></div>
-            <div class="story-badge">
-              <p class="badge-num">People</p>
-              <p class="badge-label">Our greatest asset</p>
-            </div>
-          </div>
-          <div class="story-content">
-            <p class="section-label">Culture Statement</p>
-            <div class="rule-line"></div>
-            <h2 class="section-title" id="culture-heading">Where purpose meets professionalism</h2>
-            <p>
-              GreaterHeight is a firm of builders — engineers, strategists, designers, and analysts who chose this work because they believe technology done well genuinely changes outcomes for clients and communities.
-            </p>
-            <p>
-              We operate with discipline without being rigid, and with warmth without being informal about our standards. The best work happens where both exist together.
-            </p>
-            <p>
-              From Lagos to London, New York to Dubai, the same culture travels with us. Geographic distance does not dilute it. Our practices — how we onboard new team members, how we run projects, how we handle setbacks — are consistent because they are intentional, not accidental.
-            </p>
-          </div>
+  <!-- STATS BAND -->
+  <div class="stats-band">
+    <div class="container">
+      <div class="stats-row">
+        <div class="stat-item">
+          <span class="stat-number">15<span class="stat-unit">+</span></span>
+          <span class="stat-label">Years Building Together</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">100<span class="stat-unit">%</span></span>
+          <span class="stat-label">Remote-Capable Roles</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">4</span>
+          <span class="stat-label">Global Offices</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">People<span class="stat-unit">.</span></span>
+          <span class="stat-label">Our Greatest Asset</span>
         </div>
       </div>
-    </section>
+    </div>
+  </div>
 
-    <!-- HOW WE WORK -->
-    <section class="section section-alt" aria-labelledby="how-we-work-heading">
-      <div class="container">
-        <div class="reveal">
-          <p class="section-label">How We Work</p>
-          <div class="rule-line"></div>
-          <h2 class="section-title" id="how-we-work-heading">The practices that shape our teams</h2>
-          <p class="section-lead">
-            Culture is not what we say about ourselves — it is how we behave when no one is watching and under pressure.
-          </p>
+  <!-- CULTURE STATEMENT -->
+  <section class="section reveal">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-image">
+          <img src="/assets/images/who-we-are/our-culture/story.jpg" alt="GreaterHeight Technologies team members collaborating in a bright, open workspace in Lagos" loading="lazy" onerror="this.style.opacity='0'">
+          <div class="img-overlay"></div>
+          <div class="story-badge">
+            <div class="badge-num">People</div>
+            <div class="badge-label">Our Greatest Asset</div>
+          </div>
         </div>
-        <div class="values-strip">
-          <div class="value-card reveal">
-            <div class="value-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-            </div>
+        <div class="story-content">
+          <p class="section-label">Culture Statement</p>
+          <h2 class="section-title">Where purpose meets professionalism</h2>
+          <p>GreaterHeight is a firm of builders: engineers, strategists, designers, and analysts who chose this work because they believe technology done well genuinely changes outcomes for clients and communities.</p>
+          <p>We operate with discipline without being rigid, and with warmth without being informal about our standards. The best work happens where both exist together.</p>
+          <p>From Lagos to London, New York to Dubai, the same culture travels with us. Geographic distance does not dilute it. Our practices (how we onboard new team members, how we run projects, how we handle setbacks) are consistent because they are intentional, not accidental.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW WE WORK: capability grid -->
+  <section class="section section-alt">
+    <div class="container">
+      <p class="section-label reveal">How We Work</p>
+      <h2 class="section-title reveal">The practices that shape our teams</h2>
+      <p class="section-lead reveal">Culture is not what we say about ourselves. It is how we behave under pressure and when no one is watching.</p>
+      <div class="capability-grid">
+        <div class="capability-card reveal" style="transition-delay:0s;">
+          <div class="capability-num">01</div>
+          <div class="capability-body">
             <h3>Radical Collaboration</h3>
             <p>No one person has the full picture. We structure work around small, cross-functional teams who share context freely and challenge each other respectfully.</p>
           </div>
-          <div class="value-card reveal">
-            <div class="value-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-            </div>
+        </div>
+        <div class="capability-card reveal" style="transition-delay:0.07s;">
+          <div class="capability-num">02</div>
+          <div class="capability-body">
             <h3>Clear Ownership</h3>
             <p>Every task, decision, and deliverable has an owner. We do not hide behind committees. Responsibility is accepted publicly and protected by the team around it.</p>
           </div>
-          <div class="value-card reveal">
-            <div class="value-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
-            </div>
+        </div>
+        <div class="capability-card reveal" style="transition-delay:0.14s;">
+          <div class="capability-num">03</div>
+          <div class="capability-body">
             <h3>Continuous Learning</h3>
             <p>Technology does not stand still. Neither do we. Every team member has access to learning resources, internal knowledge-sharing sessions, and support for certifications.</p>
           </div>
-          <div class="value-card reveal">
-            <div class="value-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
-            </div>
+        </div>
+        <div class="capability-card reveal" style="transition-delay:0.21s;">
+          <div class="capability-num">04</div>
+          <div class="capability-body">
             <h3>Honest Dialogue</h3>
-            <p>Problems raised early are problems solved cheaply. We have built a culture where bad news travels upward quickly and is received without penalty — because surprises are far more costly than candour.</p>
+            <p>Problems raised early are problems solved cheaply. We have built a culture where bad news travels upward quickly and is received without penalty, because surprises are far more costly than candour.</p>
+          </div>
+        </div>
+        <div class="capability-card reveal" style="transition-delay:0.28s;">
+          <div class="capability-num">05</div>
+          <div class="capability-body">
+            <h3>Disciplined Delivery</h3>
+            <p>We hold ourselves to the same standards we set for clients. Deadlines are respected, commitments are kept, and when something changes, the people who need to know are told immediately.</p>
+          </div>
+        </div>
+        <div class="capability-card reveal" style="transition-delay:0.35s;">
+          <div class="capability-num">06</div>
+          <div class="capability-body">
+            <h3>Purposeful Engagement</h3>
+            <p>We hire people who care about the work, not just the role. That sense of purpose produces higher standards, deeper problem-solving, and teams that push each other to do better.</p>
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- DIVERSITY & INCLUSION -->
-    <section class="section" aria-labelledby="diversity-heading">
-      <div class="container">
-        <div class="reveal">
-          <p class="section-label">Diversity &amp; Inclusion</p>
-          <div class="rule-line"></div>
-          <h2 class="section-title" id="diversity-heading">Built from Africa. Open to the world.</h2>
-          <p class="section-lead">
-            Our Lagos roots give us a perspective that is rare in global technology: we build from the majority world, not toward it. That perspective makes our teams and our products stronger.
-          </p>
+  <!-- DIVERSITY AND INCLUSION: dark section with principles grid -->
+  <section class="section-dark">
+    <div class="container">
+      <p class="section-label reveal">Diversity &amp; Inclusion</p>
+      <h2 class="section-title reveal" style="color:var(--white);">Built from Africa. Open to the world.</h2>
+      <p class="section-lead reveal" style="color:rgba(255,255,255,.75);">Our Lagos roots give us a perspective that is rare in global technology: we build from the majority world, not toward it. That perspective makes our teams and our products stronger.</p>
+      <div class="principles-grid">
+        <div class="principle-card">
+          <h4>African-Born, Globally Connected</h4>
+          <p>Our primary talent base is Nigerian. Our client base is international. We carry no inferiority about origin and no complacency about quality.</p>
         </div>
-        <div class="reach-grid reveal" style="margin-top:var(--sp-6);">
-          <div class="reach-card" style="border-color:rgba(30,180,150,.3);">
-            <p style="font-size:2rem;margin-bottom:var(--sp-3);" aria-hidden="true">🌍</p>
-            <p class="reach-country">African-Born, Globally Connected</p>
-            <p class="reach-detail">Our primary talent base is Nigerian. Our client base is international. We carry no inferiority about origin and no complacency about quality.</p>
-          </div>
-          <div class="reach-card" style="border-color:rgba(30,180,150,.3);">
-            <p style="font-size:2rem;margin-bottom:var(--sp-3);" aria-hidden="true">⚖️</p>
-            <p class="reach-country">Merit Above All</p>
-            <p class="reach-detail">Roles are earned through demonstrated capability and professional conduct. Background, network, and tenure do not substitute for contribution.</p>
-          </div>
-          <div class="reach-card" style="border-color:rgba(30,180,150,.3);">
-            <p style="font-size:2rem;margin-bottom:var(--sp-3);" aria-hidden="true">🤝</p>
-            <p class="reach-country">Inclusive Teams</p>
-            <p class="reach-detail">We hire across gender, geography, and experience level. What we require of everyone is the same: curiosity, integrity, and the will to deliver.</p>
-          </div>
-          <div class="reach-card" style="border-color:rgba(30,180,150,.3);">
-            <p style="font-size:2rem;margin-bottom:var(--sp-3);" aria-hidden="true">📈</p>
-            <p class="reach-country">Internal Mobility</p>
-            <p class="reach-detail">We promote from within wherever possible. Capability developed inside GreaterHeight should find its highest expression inside GreaterHeight first.</p>
-          </div>
+        <div class="principle-card">
+          <h4>Merit Above All</h4>
+          <p>Roles are earned through demonstrated capability and professional conduct. Background, network, and tenure do not substitute for contribution.</p>
+        </div>
+        <div class="principle-card">
+          <h4>Inclusive Teams</h4>
+          <p>We hire across gender, geography, and experience level. What we require of everyone is the same: curiosity, integrity, and the will to deliver.</p>
+        </div>
+        <div class="principle-card">
+          <h4>Internal Mobility</h4>
+          <p>We promote from within wherever possible. Capability developed inside GreaterHeight should find its highest expression inside GreaterHeight first.</p>
+        </div>
+        <div class="principle-card">
+          <h4>Community Investment</h4>
+          <p>Through GreaterHeight Academy, graduate internships, and pro-bono advisory, we return capability to the ecosystem we draw from.</p>
+        </div>
+        <div class="principle-card">
+          <h4>Psychological Safety</h4>
+          <p>Team members disagree with leadership, raise concerns, and report errors without fear of penalty. That safety is not stated in a policy. It is demonstrated in how we respond.</p>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- CSR TEASER -->
-    <section class="section section-teal" aria-labelledby="csr-heading">
-      <div class="container">
-        <div class="reveal">
-          <p class="section-label">Corporate Responsibility</p>
-          <div class="rule-line"></div>
-          <h2 class="section-title" id="csr-heading">Technology in the service of community</h2>
-          <p class="section-lead">
-            GreaterHeight's commitment to Africa extends beyond commercial engagements. Through deliberate programmes in technology education, skills development, and community investment, we put capability back into the ecosystem we draw from.
-          </p>
+  <!-- PULL QUOTE -->
+  <section class="section">
+    <div class="container">
+      <div class="pull-quote reveal">
+        <blockquote>A firm that treats its people well builds technology that treats clients well. <strong>The two are inseparable.</strong> We are not generous with our people to retain them. We are generous because we believe it produces better engineering.</blockquote>
+        <p class="pull-quote-attr">GreaterHeight Technologies, Culture Statement</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CSR TEASER -->
+  <section class="section section-alt">
+    <div class="container">
+      <p class="section-label reveal">Corporate Responsibility</p>
+      <h2 class="section-title reveal">Technology in the service of community</h2>
+      <p class="section-lead reveal">GreaterHeight's commitment to Africa extends beyond commercial engagements. Through deliberate programmes in technology education, skills development, and community investment, we put capability back into the ecosystem we draw from.</p>
+      <div class="principles-grid" style="margin-top:var(--sp-7);">
+        <div class="principle-card" style="background:var(--bg-card);border-color:var(--border);">
+          <h4 style="color:var(--teal);">GreaterHeight Academy</h4>
+          <p style="color:var(--txt-2);">Free and subsidised technology training for young Nigerians who cannot afford commercial bootcamp prices.</p>
         </div>
-        <div class="sector-grid reveal">
-          <div class="sector-item"><div class="sector-dot" aria-hidden="true"></div><span class="sector-name">GreaterHeight Academy — free and subsidised tech training</span></div>
-          <div class="sector-item"><div class="sector-dot" aria-hidden="true"></div><span class="sector-name">Graduate internship &amp; apprenticeship programme</span></div>
-          <div class="sector-item"><div class="sector-dot" aria-hidden="true"></div><span class="sector-name">Pro-bono technology advisory for NGOs</span></div>
-          <div class="sector-item"><div class="sector-dot" aria-hidden="true"></div><span class="sector-name">Mentorship for early-career technology professionals</span></div>
-          <div class="sector-item"><div class="sector-dot" aria-hidden="true"></div><span class="sector-name">Community digital literacy initiatives</span></div>
-          <div class="sector-item"><div class="sector-dot" aria-hidden="true"></div><span class="sector-name">Environmental responsibility in office operations</span></div>
+        <div class="principle-card" style="background:var(--bg-card);border-color:var(--border);">
+          <h4 style="color:var(--teal);">Graduate Internship Programme</h4>
+          <p style="color:var(--txt-2);">Structured apprenticeships that move graduates from academic knowledge to professional practice inside a real engineering team.</p>
         </div>
-        <div style="margin-top:var(--sp-6);">
-          <a href="/culture/csr/" class="btn-cta reveal">Read our CSR commitments</a>
+        <div class="principle-card" style="background:var(--bg-card);border-color:var(--border);">
+          <h4 style="color:var(--teal);">Pro-Bono Advisory</h4>
+          <p style="color:var(--txt-2);">Technology strategy and advisory support for NGOs that cannot afford commercial consulting rates but need the same quality of thinking.</p>
+        </div>
+        <div class="principle-card" style="background:var(--bg-card);border-color:var(--border);">
+          <h4 style="color:var(--teal);">Mentorship Programme</h4>
+          <p style="color:var(--txt-2);">Senior team members mentor early-career technology professionals navigating the first three years of a technical career in Africa.</p>
+        </div>
+        <div class="principle-card" style="background:var(--bg-card);border-color:var(--border);">
+          <h4 style="color:var(--teal);">Digital Literacy Initiatives</h4>
+          <p style="color:var(--txt-2);">Community digital literacy programmes that expand access to basic digital skills in underserved communities across Lagos and beyond.</p>
+        </div>
+        <div class="principle-card" style="background:var(--bg-card);border-color:var(--border);">
+          <h4 style="color:var(--teal);">Environmental Responsibility</h4>
+          <p style="color:var(--txt-2);">Responsible procurement, reduced paper waste, energy-efficient office operations, and a commitment to reducing our environmental footprint.</p>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- CTA BAND -->
-    <section class="cta-band" aria-labelledby="cta-heading">
-      <div class="cta-band-inner">
-        <div>
-          <h2 id="cta-heading">This culture is built by the people who join it.</h2>
-          <p>If what you have read here resonates, explore our open opportunities.</p>
-        </div>
-        <div class="cta-pair">
-          <a href="/who-we-are/current-openings/" class="btn-primary">See Open Roles</a>
-          <a href="/who-we-are/career-overview/" class="btn-outline-white">Career Overview</a>
-        </div>
+  <!-- CTA BAND -->
+  <section class="cta-band" style="background:var(--forest) !important;padding:96px 0 !important;">
+    <div class="cta-band-inner">
+      <h2>This culture is built by the people who join it.</h2>
+      <p>If what you have read here resonates, explore our open opportunities and see where you fit.</p>
+      <div class="cta-pair">
+        <a href="/who-we-are/careers/" class="btn-primary">See Open Roles</a>
+        <a href="/who-we-are/our-team/" class="btn-outline-white">Meet the Team</a>
       </div>
-    </section>
-
-  </main>
-  </main>
+    </div>
+  </section>
+</main>
 
   <!-- ============================================================
        FOOTER

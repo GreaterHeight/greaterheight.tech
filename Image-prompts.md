@@ -3408,3 +3408,19 @@ Prompt: Portrait-orientation editorial photograph for a product prototyping stor
 Path: /assets/images/what-we-do/engineering/prototyping/story.jpg
 Dimensions: 1200 × 800 px minimum, 3:2 landscape
 Placement: Story grid — left column image beside "One question, one prototype, one clear answer" copy
+
+## who-we-are/our-culture/hero-bg.jpg
+
+Page Name: Our Culture — GreaterHeight Technologies
+Prompt: A wide-angle editorial photograph of a diverse, professional team gathered around a large wooden table in a bright, modern co-working space in Lagos, Nigeria. Warm natural light streams through floor-to-ceiling windows behind them. Team members of varying ages and backgrounds are engaged in animated discussion — some leaning forward, others gesturing — with laptops, printed documents, and sticky-note boards visible. The atmosphere conveys intellectual energy, trust, and belonging. No text overlays. Colour palette: warm mid-tones, forest greens, and cream — consistent with the GreaterHeight brand. Shot in a photojournalistic, editorial style.
+Path: assets/images/who-we-are/our-culture/hero-bg.jpg
+Dimensions: 1920 × 1080px (16:9 landscape)
+Placement: Hero section background image with dark gradient overlay. Face and focal point in the right-centre of the frame to avoid being obscured by the left-aligned headline text.
+
+## who-we-are/our-culture/story.jpg
+
+Page Name: Our Culture — Our Story Section
+Prompt: A candid photograph of three or four GreaterHeight Technologies team members in a relaxed, informal moment — laughing or sharing a quiet exchange — in a bright open-plan office or outdoor terrace in Lagos. The image conveys warmth, authenticity, and the feel of people who genuinely enjoy working together. Visible details might include a laptop screen, a cup of coffee, or a whiteboard in the background. No staged poses; documentary-style lighting. Colour temperature is warm and inviting. The image should work well cropped to a square or portrait ratio for the story grid panel.
+Path: assets/images/who-we-are/our-culture/story.jpg
+Dimensions: 800 × 900px (portrait, ~8:9)
+Placement: Story section — right column of a two-column grid alongside the culture narrative text. Should feel human and relational, not corporate.
