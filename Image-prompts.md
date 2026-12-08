@@ -3263,3 +3263,64 @@ Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian AI engineer
 Path: /assets/images/insights/rag-pipelines-thumb.jpg
 Dimensions: 400 × 225 px minimum, 16:9 landscape
 Placement: Related article thumbnail — RAG Pipelines in Production
+
+---
+
+## [industries/oil-gas/hero-bg.jpg]
+Page Name: /industries/oil-gas/
+Prompt: Wide-angle editorial photograph of an active offshore oil platform or onshore refinery facility in Nigeria — the kind of large-scale energy infrastructure that characterises the Niger Delta. Shot during daylight with a slight overcast sky. The scene shows industrial towers, pipework, and control systems — engineering scale communicated visually. No people front and centre; the subject is the infrastructure itself. Shot with a wide lens to emphasise depth and industrial complexity. The image should feel authoritative, serious, and large-scale — not promotional. No logos or identifiable operator branding visible.
+
+Path: /assets/images/industries/oil-gas/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Oil & Gas industry page
+
+---
+
+## [industries/oil-gas/oil-operations.jpg]
+Page Name: /industries/oil-gas/
+Prompt: Editorial documentary photograph of two or three Nigerian petroleum engineers or operations professionals in a modern field operations control room. The professionals (mix of genders, 30s to 50s, in company-branded PPE or smart workwear) are reviewing real-time data on large monitor arrays showing pipeline pressure readings, production rates, and system status dashboards. One is seated and gesturing at the screen; another stands behind, reviewing a printed log. The room has the dense instrumentation and monitor banks of a real SCADA or DCS control environment. Lighting is a mix of ambient room light and monitor glow. Shot from behind and slightly to the side, capturing both the people and the screens. No colour grade. The image conveys operational discipline and technical depth.
+
+Path: /assets/images/industries/oil-gas/oil-operations.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside "Technology That Keeps Operations Running" copy
+
+---
+
+## [industries/public-sector/hero-bg.jpg]
+Page Name: /industries/public-sector/
+Prompt: Wide-angle editorial photograph of a modern Nigerian government building interior — the operations floor of a ministry or state agency headquarters. Large open-plan workspace with government staff at workstations, screens showing data dashboards or citizen service portals. Clean, contemporary fit-out: not dilapidated, not gleaming corporate. The kind of space a well-funded federal ministry or Lagos State agency might occupy today. Natural light from high windows combined with overhead diffused lighting. Shot at a mid-range angle across the floor. No posing. The image communicates organised, professional public sector activity — not a press photo op.
+
+Path: /assets/images/industries/public-sector/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Public Sector industry page
+
+---
+
+## [industries/public-sector/story.jpg]
+Page Name: /industries/public-sector/
+Prompt: Editorial photograph of two or three African government officials or public sector IT professionals in a modern operations room — a ministry or agency digital services centre — reviewing large monitor screens showing a government citizen services portal or public data dashboard. The professionals are Black African, mix of genders, early 30s to mid-40s, in formal or smart-casual professional attire. One is pointing at the screen, another is taking notes. The screens show a clean government portal interface with no identifiable branding. Shot at a natural mid-distance, slightly to the side. Good office lighting. No dramatic post-processing. The image conveys careful, deliberate attention to public digital infrastructure — not a photo op.
+
+Path: /assets/images/industries/public-sector/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside "Government Technology That Earns Trust" copy
+
+---
+
+## [industries/telecoms/hero-bg.jpg]
+Page Name: /industries/telecoms/
+Prompt: Wide-angle editorial photograph of telecommunications infrastructure in Nigeria — a base station tower or network operations centre exterior, shot at dusk or in overcast daylight. The tower is surrounded by equipment cabinets and power systems. The scene should communicate scale, density, and technical complexity — the physical reality of running a mobile network. Shot wide, with the tower prominent against the sky. No people. No operator branding visible. The mood is authoritative and engineering-focused, not promotional.
+
+Path: /assets/images/industries/telecoms/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Telecoms industry page
+
+---
+
+## [industries/telecoms/story.jpg]
+Page Name: /industries/telecoms/
+Prompt: Editorial documentary photograph of two Nigerian telecoms engineers (a man and a woman, 30s, in smart workwear) in a network operations centre. They are seated at a workstation bank with multiple monitors showing live network performance dashboards — signal quality heat maps, call drop rates, throughput graphs. One is on a headset; the other is annotating a printed NOC report. The room has the characteristic dense monitor wall and low ambient lighting of a 24/7 operations environment. Shot from a slight angle, capturing both engineers and the monitor wall clearly. No colour grade. The image conveys 24/7 operational vigilance and deep technical monitoring capability.
+
+Path: /assets/images/industries/telecoms/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside "Mission-Critical Software for Nigeria's Networks" copy
+
