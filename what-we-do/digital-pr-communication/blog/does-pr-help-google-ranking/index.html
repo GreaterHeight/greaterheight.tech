@@ -235,7 +235,88 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 .inline-img{margin:2.25rem 0;border-radius:8px;overflow:hidden;border:1px solid rgba(0,0,0,.08)}
 .inline-img img{width:100%;height:auto;display:block;min-height:220px;object-fit:cover;background:#F7F3EC}
 .inline-img figcaption{font-size:.8rem;color:#6B6B67;padding:.5rem .85rem;font-style:italic;border-top:1px solid rgba(0,0,0,.08);background:#F7F3EC;line-height:1.5}
-</style>
+    /* AEO: In-short summary box */
+    .in-short{background:var(--teal-pale,#F4FBF8);border-left:4px solid var(--teal-glow,#1EB496);border-radius:0 8px 8px 0;padding:var(--sp-5) var(--sp-6);margin:0 0 var(--sp-8);}
+    .in-short-label{font-size:var(--ts-xs);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-mid,#1A7A5E);margin-bottom:var(--sp-2);}
+    .in-short p{font-size:var(--ts-md);color:var(--txt-2);line-height:1.7;margin:0;}
+      /* FAQ accordion */
+    .faq-list{margin:var(--sp-5) 0;}
+    .faq-item{border:1px solid var(--border);border-radius:8px;margin-bottom:var(--sp-3);overflow:hidden;}
+    .faq-q{width:100%;background:none;border:none;padding:var(--sp-4) var(--sp-5);display:flex;justify-content:space-between;align-items:center;gap:var(--sp-4);font-size:var(--ts-md);font-weight:600;color:var(--txt);text-align:left;cursor:pointer;}
+    .faq-q:hover{background:var(--teal-pale);}
+    .faq-q svg{flex-shrink:0;width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;transition:transform .2s;}
+    .faq-item.open .faq-q{background:var(--teal-pale);}
+    .faq-item.open .faq-q svg{transform:rotate(180deg);}
+    .faq-a{display:none;padding:0 var(--sp-5) var(--sp-4);font-size:var(--ts-md);color:var(--txt-2);line-height:1.7;}
+    .faq-item.open .faq-a{display:block;}
+  </style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does a press release itself improve Google rankings?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A press release submitted to a wire service does not directly improve rankings. What matters is whether that press release leads to genuine editorial coverage on authoritative websites that link back to yours. The coverage is the SEO asset, not the release itself."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What type of media coverage has the most SEO value?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Editorial coverage on high-authority news and industry publication websites, with a do-follow link pointing to your site. The higher the domain authority of the publication, the more weight that link carries in search engine algorithms."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can negative PR coverage harm our search rankings?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Negative coverage creates reputational problems but does not directly harm rankings unless it leads to fewer people clicking on your result or a surge of negative brand searches. Focus on generating positive coverage that displaces the negative in results rather than trying to remove it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many press releases should we issue per month for SEO benefit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Quality matters far more than quantity. One piece of coverage in a reputable publication is worth far more than ten press releases submitted to wire services. Focus on pitching stories that journalists actually want to run rather than issuing frequent announcements."
+      }
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Does PR Help Your Google Ranking? What to Expect and What Not To",
+  "url": "https://greaterheight.tech/what-we-do/digital-pr-communication/blog/does-pr-help-google-ranking/",
+  "image": "https://greaterheight.tech/assets/images/digital-pr-blog/dpr-article-19.jpg",
+  "datePublished": "2026-11-08",
+  "dateModified": "2026-11-08",
+  "author": {
+    "@type": "Person",
+    "name": "Segun Samuel",
+    "url": "https://greaterheight.tech/who-we-are/segun-samuel/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "GreaterHeight Technologies",
+    "url": "https://greaterheight.tech",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://greaterheight.tech/assets/images/greaterheight-logo.svg"
+    }
+  }
+}
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -291,6 +372,11 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   </div>
 
   <div class="article-body">
+
+<div class="in-short" role="note" aria-label="Summary">
+  <div class="in-short-label">In short</div>
+  <p>PR and search rankings are more directly connected than most business owners realise, but the mechanism is not what most people assume. It is not the press release itself that moves rankings; it is the quality of the coverage and the links it generates. This article explains the relationship and how to run PR campaigns that deliver genuine SEO value.</p>
+</div>
     <p>Press releases can help your Google ranking, but not in the way most people assume. This article explains what actually happens when your story goes live across Nigeria's editorial platforms ,  and what you should not expect.</p>
 
 <h2>How Editorial Placements Affect SEO</h2>
@@ -348,6 +434,27 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 <li>Place consistently, not in one burst ,  Google rewards sustained editorial presence</li>
 </ul>
 <p>Our team can advise on how to structure your press releases for maximum SEO benefit as part of the brief review process.</p>
+  <section aria-labelledby="faq-heading">
+    <h2 id="faq-heading">Frequently Asked Questions</h2>
+    <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">Does a press release itself improve Google rankings?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">A press release submitted to a wire service does not directly improve rankings. What matters is whether that press release leads to genuine editorial coverage on authoritative websites that link back to yours. The coverage is the SEO asset, not the release itself.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">What type of media coverage has the most SEO value?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Editorial coverage on high-authority news and industry publication websites, with a do-follow link pointing to your site. The higher the domain authority of the publication, the more weight that link carries in search engine algorithms.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">Can negative PR coverage harm our search rankings?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Negative coverage creates reputational problems but does not directly harm rankings unless it leads to fewer people clicking on your result or a surge of negative brand searches. Focus on generating positive coverage that displaces the negative in results rather than trying to remove it.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">How many press releases should we issue per month for SEO benefit?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Quality matters far more than quantity. One piece of coverage in a reputable publication is worth far more than ten press releases submitted to wire services. Focus on pitching stories that journalists actually want to run rather than issuing frequent announcements.</div>
+    </div>
+    </div>
+  </section>
   </div>
 
   <section style="background:var(--bg-alt);padding:var(--sp-10) 0;">
@@ -727,6 +834,23 @@ if ('serviceWorker' in navigator) {
     navigator.serviceWorker.register('/sw.js');
   });
 }
+</script>
+
+<script>
+  document.querySelectorAll('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(i => {
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
 </script>
 </body>
 </html>

@@ -745,7 +745,48 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 #back-top{position:fixed;bottom:5.5rem;right:2rem;z-index:500;width:40px;height:40px;border-radius:50%;background:var(--forest);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s;cursor:pointer;border:none;}
 #back-top.visible{opacity:1;pointer-events:auto;}
 #back-top svg{width:16px;height:16px;stroke:#fff;fill:none;stroke-width:2.5;}
+      .in-short{background:var(--teal-pale,#F4FBF8);border-left:4px solid var(--teal-glow,#1EB496);border-radius:0 8px 8px 0;padding:var(--sp-5) var(--sp-6);margin:0 0 var(--sp-8);}.in-short-label{font-size:var(--ts-xs);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-mid,#1A7A5E);margin-bottom:var(--sp-2);}.in-short p{font-size:var(--ts-md);color:var(--txt-2);line-height:1.7;margin:0;}
   </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Which AI coding tools are most used by African engineering teams?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "GitHub Copilot remains the most widely adopted among teams we have worked with, primarily because enterprise licensing is straightforward and the VS Code integration is mature. Cursor is growing rapidly among individual developers and smaller teams. Teams working on Python-heavy data and AI workloads often adopt Codeium or use API-level access to Claude or GPT-4 for more complex generation tasks. The tool landscape is changing quickly."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does internet connectivity affect AI tool adoption in African markets?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Significantly. AI coding tools with cloud-based inference introduce latency that varies with connectivity quality, and in a session that is frequently interrupted by connectivity drops, the user experience degrades enough to reduce adoption. Teams in Lagos using fibre connections report much stronger adoption than teams relying on 4G or shared connections. This is one reason some teams have moved toward API-level integration where they can batch requests, rather than relying on real-time inline suggestions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the ROI case for AI tooling adoption in an African engineering context?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The honest answer is that the ROI case is strongest for teams in a specific profile: those with moderate to high developer costs, significant boilerplate-heavy workloads, and the operational capacity to implement structured review. Teams with very junior-heavy compositions or working primarily in highly domain-specific or legacy contexts may find the investment in prompting infrastructure and review overhead outweighs the generation gains in the near term. The case gets stronger over 18 to 24 months as teams develop their own conventions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does AI assistance replace the need to hire more engineers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Based on what we have observed, no. Teams that have treated AI productivity gains as a reason to reduce hiring have consistently ended up with quality and delivery problems within twelve to eighteen months. The more accurate framing is that AI assistance allows the same engineering team to handle a broader scope of work, or to close certain categories of work (documentation, test coverage, boilerplate) without diverting senior capacity from higher-value tasks. It raises the ceiling of what a team can produce; it does not reduce the floor of what a team needs."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -1205,6 +1246,10 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 
         <!-- BODY -->
         <article class="article-body" id="article-body">
+        <div class="in-short" role="note" aria-label="Summary">
+          <div class="in-short-label">In short</div>
+          <p>AI tooling is being adopted by engineering teams across Africa, with code assistants and cloud-based models becoming standard workflow tools in larger organisations. Adoption works best when teams adapt tool configurations for bandwidth constraints and treat AI as an assistant to skilled developers rather than a replacement. GreaterHeight Technologies sees the strongest productivity gains where AI handles repetitive code generation and documentation while engineers focus on architecture and business-specific logic.</p>
+        </div>
 
           <p>Across engineering offices in Lagos, Nairobi, Accra, and Johannesburg, the conversation has shifted. AI is no longer a speculative topic. It is part of daily workflow for a growing share of software teams. But production adoption looks very different from what the global narrative suggests, and understanding that gap matters for anyone building technology in African market conditions.</p>
 

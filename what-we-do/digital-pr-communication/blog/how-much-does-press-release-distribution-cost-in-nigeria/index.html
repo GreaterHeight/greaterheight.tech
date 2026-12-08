@@ -233,7 +233,88 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 .inline-img{margin:2.25rem 0;border-radius:8px;overflow:hidden;border:1px solid rgba(0,0,0,.08)}
 .inline-img img{width:100%;height:auto;display:block;min-height:220px;object-fit:cover;background:#F7F3EC}
 .inline-img figcaption{font-size:.8rem;color:#6B6B67;padding:.5rem .85rem;font-style:italic;border-top:1px solid rgba(0,0,0,.08);background:#F7F3EC;line-height:1.5}
-</style>
+    /* AEO: In-short summary box */
+    .in-short{background:var(--teal-pale,#F4FBF8);border-left:4px solid var(--teal-glow,#1EB496);border-radius:0 8px 8px 0;padding:var(--sp-5) var(--sp-6);margin:0 0 var(--sp-8);}
+    .in-short-label{font-size:var(--ts-xs);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-mid,#1A7A5E);margin-bottom:var(--sp-2);}
+    .in-short p{font-size:var(--ts-md);color:var(--txt-2);line-height:1.7;margin:0;}
+      /* FAQ accordion */
+    .faq-list{margin:var(--sp-5) 0;}
+    .faq-item{border:1px solid var(--border);border-radius:8px;margin-bottom:var(--sp-3);overflow:hidden;}
+    .faq-q{width:100%;background:none;border:none;padding:var(--sp-4) var(--sp-5);display:flex;justify-content:space-between;align-items:center;gap:var(--sp-4);font-size:var(--ts-md);font-weight:600;color:var(--txt);text-align:left;cursor:pointer;}
+    .faq-q:hover{background:var(--teal-pale);}
+    .faq-q svg{flex-shrink:0;width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;transition:transform .2s;}
+    .faq-item.open .faq-q{background:var(--teal-pale);}
+    .faq-item.open .faq-q svg{transform:rotate(180deg);}
+    .faq-a{display:none;padding:0 var(--sp-5) var(--sp-4);font-size:var(--ts-md);color:var(--txt-2);line-height:1.7;}
+    .faq-item.open .faq-a{display:block;}
+  </style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the average cost of a press release in Nigeria?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Costs vary widely. DIY distribution to a journalist list you build yourself costs only your time. Local PR agencies typically charge between N50,000 and N500,000 per release depending on targeting and reach. International wire services add significantly more. Most businesses find a mid-tier agency arrangement most cost-effective for consistent coverage."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it worth paying for a press release wire service in Nigeria?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "International wire services provide syndication reach but limited engagement from Nigerian media specifically. For reaching Nigerian journalists and publications, a targeted outreach campaign built on personal relationships outperforms a wire drop in most cases. Wire services add value for international visibility."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should a press release distribution budget include beyond writing costs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Budget for distribution to a qualified journalist list, media monitoring to track coverage, and follow-up time to respond to journalist queries. Many businesses underestimate the follow-up cost and miss coverage opportunities because enquiries go unanswered."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a startup distribute press releases effectively without a PR agency?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, with investment in time. Build a targeted list of journalists who cover your sector, write to their specific interests, and follow up personally. The relationship-building takes months but produces better results than mass distribution and costs significantly less than agency retainers."
+      }
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How Much Does Press Release Distribution Cost in Nigeria?",
+  "url": "https://greaterheight.tech/what-we-do/digital-pr-communication/blog/how-much-does-press-release-distribution-cost-in-nigeria/",
+  "image": "https://greaterheight.tech/assets/images/digital-pr-blog/dpr-article-21.jpg",
+  "datePublished": "2026-10-18",
+  "dateModified": "2026-10-18",
+  "author": {
+    "@type": "Person",
+    "name": "Segun Samuel",
+    "url": "https://greaterheight.tech/who-we-are/segun-samuel/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "GreaterHeight Technologies",
+    "url": "https://greaterheight.tech",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://greaterheight.tech/assets/images/greaterheight-logo.svg"
+    }
+  }
+}
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -289,6 +370,11 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   </div>
 
   <div class="article-body">
+
+<div class="in-short" role="note" aria-label="Summary">
+  <div class="in-short-label">In short</div>
+  <p>Press release distribution costs in Nigeria range widely depending on whether you use a wire service, a local distribution platform, or a PR agency — and the most expensive option is not always the most effective. This article breaks down the realistic cost ranges, what each option delivers, and how to allocate budget wisely.</p>
+</div>
     <p>Press release distribution pricing in Nigeria is inconsistent and often opaque. Some services quote package prices without explaining what is included; others price by outlet but do not disclose the outlets. This article gives you a clear picture of what distribution actually costs, what determines the price, and how to get the best value for your budget.</p>
 
 <h2>The Two Pricing Models</h2>
@@ -711,6 +797,27 @@ Reputable distribution services, including GreaterHeight, guarantee publication 
 
 <p><strong>Should I pay for writing or supply my own press release?</strong><br>
 If you have in-house marketing or PR staff who understand the inverted pyramid structure, Nigerian English conventions, and what makes a story appealing to Nigerian editors, writing the release in-house and paying only for distribution is cost-effective. If writing is not a core competency, the ₦30,000 to ₦50,000 cost of professional press release writing is worth paying: a poorly structured release reduces placement rates across all outlets in the distribution, making the total investment less efficient.</p>
+  <section aria-labelledby="faq-heading">
+    <h2 id="faq-heading">Frequently Asked Questions</h2>
+    <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">What is the average cost of a press release in Nigeria?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Costs vary widely. DIY distribution to a journalist list you build yourself costs only your time. Local PR agencies typically charge between N50,000 and N500,000 per release depending on targeting and reach. International wire services add significantly more. Most businesses find a mid-tier agency arrangement most cost-effective for consistent coverage.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">Is it worth paying for a press release wire service in Nigeria?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">International wire services provide syndication reach but limited engagement from Nigerian media specifically. For reaching Nigerian journalists and publications, a targeted outreach campaign built on personal relationships outperforms a wire drop in most cases. Wire services add value for international visibility.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">What should a press release distribution budget include beyond writing costs?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Budget for distribution to a qualified journalist list, media monitoring to track coverage, and follow-up time to respond to journalist queries. Many businesses underestimate the follow-up cost and miss coverage opportunities because enquiries go unanswered.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">Can a startup distribute press releases effectively without a PR agency?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Yes, with investment in time. Build a targeted list of journalists who cover your sector, write to their specific interests, and follow up personally. The relationship-building takes months but produces better results than mass distribution and costs significantly less than agency retainers.</div>
+    </div>
+    </div>
+  </section>
   </div>
 
   <section style="background:var(--bg-alt);padding:var(--sp-10) 0;">
@@ -1090,6 +1197,23 @@ if ('serviceWorker' in navigator) {
     navigator.serviceWorker.register('/sw.js');
   });
 }
+</script>
+
+<script>
+  document.querySelectorAll('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(i => {
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
 </script>
 </body>
 </html>

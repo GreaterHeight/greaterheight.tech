@@ -788,6 +788,54 @@ blockquote cite{
   color:var(--teal,#005A3C);
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is a monolith always the wrong choice for a new Nigerian tech startup?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. A well-structured monolith is frequently the right choice for teams of fewer than ten engineers building a product that has not yet validated its core user value. The operational overhead of microservices (service discovery, distributed tracing, inter-service authentication, independent deployment pipelines) consumes engineering capacity that early-stage teams need for product iteration. Many successful Nigerian tech companies, including early versions of products now serving millions of users, started as monoliths and decomposed selectively as growth demanded it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the most common sign that a monolith needs to be decomposed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The clearest signal is when different parts of the codebase need to scale independently for cost or reliability reasons, or when two teams are blocked from deploying because they share the same codebase and deployment pipeline. Deployment frequency dropping despite increased team size is a leading indicator: it means the coupling in the monolith is absorbing productivity. Database contention (one slow query degrading the entire application) is another frequently cited trigger for service extraction."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How should a Nigerian tech company decide which services to extract first?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Extract services that are genuinely independent in business domain terms, have clearly defined interfaces, and face distinct scaling requirements from the rest of the application. Good candidates include authentication and identity, notification delivery, payment processing, and reporting or analytics. Poor candidates are business core logic that is deeply coupled to the main data model: extracting these creates chatty inter-service calls that often perform worse than the monolith they replaced."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the typical team size needed to manage a microservices architecture effectively?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A commonly referenced heuristic is the 'two-pizza rule': each service should be owned by a team small enough to be fed by two pizzas (roughly five to eight people). More practically, each service needs at least two engineers who understand it well enough to maintain it and respond to incidents. For ten microservices, that implies twenty engineers at minimum who are genuinely comfortable in the services they own. Many Nigerian companies discover they have more services than their team size can support sustainably."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do microservices affect database design for Nigerian fintech or e-commerce platforms?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The principle of service autonomy implies that each microservice owns its own database (or schema), so it can evolve independently without coordinating schema changes with other teams. This creates challenges for reporting and analytics that need to join data across service boundaries. The recommended pattern is event sourcing or change data capture: services publish events when their data changes, and a dedicated analytics service (or data warehouse) subscribes to those events and builds a queryable unified view. This separates operational concerns (service autonomy) from analytical concerns (unified reporting) cleanly."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 

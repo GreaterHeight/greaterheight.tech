@@ -788,6 +788,54 @@ blockquote cite{
   color:var(--teal,#005A3C);
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What counts as 'low bandwidth' when designing for African mobile users?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A practical threshold is designing for reliable performance at 2G speeds (around 100 to 250 kbps) with intermittent signal drops. Even in cities like Lagos where 4G is widely available, users frequently move between signal zones or share a limited data plan across multiple people. Apps that assume consistent high-speed connectivity fail during these gaps. Test on throttled connections (not just fast Wi-Fi) before any release."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I reduce app bundle size without sacrificing functionality?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Several techniques compound well: tree-shake unused code aggressively, use modern image formats (WebP or AVIF instead of JPEG or PNG), implement code splitting so only the current screen's code loads immediately, replace heavy JavaScript libraries with smaller alternatives or native browser APIs where available, and compress all static assets. For React or Vue apps, lighthouse audits on a throttled connection will surface the highest-impact optimisations first."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I build a Progressive Web App or a native app for the African market?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Progressive Web Apps (PWAs) have a compelling value proposition for African markets specifically: they are installable without an app store, work offline or on intermittent connections via service workers, and avoid the data cost of a full native app download. Where the user journey requires deep device integration (camera-heavy workflows, biometric authentication, background processing), native remains preferable. For most content-driven or transactional apps, a PWA delivers a better experience per kilobyte."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How should payment integration be handled for low-data environments?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Design payment flows to complete in the minimum number of network round-trips, cache non-sensitive form state so a dropped connection does not force the user to restart, and display clear feedback on each step so users know the request is in progress even on a slow connection. Integrate with payment processors that have local infrastructure (Paystack, Flutterwave) rather than those routing through European or American servers, as latency is a material factor in payment conversion rates."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What tools help simulate low-bandwidth conditions during development?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Chrome DevTools' Network panel lets you throttle to 2G, 3G, and other presets. Tools like `tc` (Linux traffic control) simulate latency and packet loss at the OS level for more realistic testing. WebPageTest.org provides real-world connection tests from different locations. Lighthouse (built into Chrome DevTools) scores your app against performance, accessibility, and PWA criteria with specific recommendations."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 

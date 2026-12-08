@@ -235,7 +235,88 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 .inline-img{margin:2.25rem 0;border-radius:8px;overflow:hidden;border:1px solid rgba(0,0,0,.08)}
 .inline-img img{width:100%;height:auto;display:block;min-height:220px;object-fit:cover;background:#F7F3EC}
 .inline-img figcaption{font-size:.8rem;color:#6B6B67;padding:.5rem .85rem;font-style:italic;border-top:1px solid rgba(0,0,0,.08);background:#F7F3EC;line-height:1.5}
-</style>
+    /* AEO: In-short summary box */
+    .in-short{background:var(--teal-pale,#F4FBF8);border-left:4px solid var(--teal-glow,#1EB496);border-radius:0 8px 8px 0;padding:var(--sp-5) var(--sp-6);margin:0 0 var(--sp-8);}
+    .in-short-label{font-size:var(--ts-xs);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-mid,#1A7A5E);margin-bottom:var(--sp-2);}
+    .in-short p{font-size:var(--ts-md);color:var(--txt-2);line-height:1.7;margin:0;}
+      /* FAQ accordion */
+    .faq-list{margin:var(--sp-5) 0;}
+    .faq-item{border:1px solid var(--border);border-radius:8px;margin-bottom:var(--sp-3);overflow:hidden;}
+    .faq-q{width:100%;background:none;border:none;padding:var(--sp-4) var(--sp-5);display:flex;justify-content:space-between;align-items:center;gap:var(--sp-4);font-size:var(--ts-md);font-weight:600;color:var(--txt);text-align:left;cursor:pointer;}
+    .faq-q:hover{background:var(--teal-pale);}
+    .faq-q svg{flex-shrink:0;width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;transition:transform .2s;}
+    .faq-item.open .faq-q{background:var(--teal-pale);}
+    .faq-item.open .faq-q svg{transform:rotate(180deg);}
+    .faq-a{display:none;padding:0 var(--sp-5) var(--sp-4);font-size:var(--ts-md);color:var(--txt-2);line-height:1.7;}
+    .faq-item.open .faq-a{display:block;}
+  </style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is a realistic timeline for getting published in a major Nigerian publication?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For a well-prepared pitch to a tier-one Nigerian publication, expect two to six weeks from first contact to published article. If the story requires investigation or editorial scheduling, it can take two to three months. Building a prior relationship with the journalist shortens this significantly."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do some press releases get published immediately while others wait weeks?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Timing matters enormously. A story tied to a current news cycle or a trending topic can be published within 24 to 48 hours. A story that requires the editor to find space in an upcoming issue, or that needs fact-checking, will take longer. Lead time management is a core PR skill."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many follow-ups should we send after pitching a story?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "One follow-up email after five to seven business days is standard practice. A second follow-up after another week is acceptable. Beyond that, you risk damaging the relationship. If there is no response after two follow-ups, move on to the next outlet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does having a PR agency speed up publication timelines?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Agencies with established relationships at target publications can shorten timelines by routing pitches through known contacts. The relationship quality matters more than the agency's size. A smaller boutique with strong local media relationships often outperforms a large generalist firm."
+      }
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How Long Does It Take to Get Published, and What Happens After You Pay?",
+  "url": "https://greaterheight.tech/what-we-do/digital-pr-communication/blog/how-long-does-it-take-to-get-published/",
+  "image": "https://greaterheight.tech/assets/images/digital-pr-blog/dpr-article-20.jpg",
+  "datePublished": "2026-11-14",
+  "dateModified": "2026-11-14",
+  "author": {
+    "@type": "Person",
+    "name": "Segun Samuel",
+    "url": "https://greaterheight.tech/who-we-are/segun-samuel/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "GreaterHeight Technologies",
+    "url": "https://greaterheight.tech",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://greaterheight.tech/assets/images/greaterheight-logo.svg"
+    }
+  }
+}
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -291,6 +372,11 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   </div>
 
   <div class="article-body">
+
+<div class="in-short" role="note" aria-label="Summary">
+  <div class="in-short-label">In short</div>
+  <p>Getting published in a reputable outlet typically takes longer than most founders and executives expect, and the timelines vary dramatically by outlet type, story angle, and how well-prepared your pitch is. Understanding what drives these timelines helps you plan your PR calendar realistically. This article gives you an honest breakdown of what to expect.</p>
+</div>
     <p>When clients ask this question, they usually mean two things: how long from payment to publication, and what happens between those two points. Here is the honest answer.</p>
 
 <h2>The Short Answer</h2>
@@ -345,6 +431,27 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 
 <h2>Ready to Start?</h2>
 <p>Submitting your brief takes about ten minutes. Our editorial team will review it and come back to you with a placement plan ,  before any payment is required.</p>
+  <section aria-labelledby="faq-heading">
+    <h2 id="faq-heading">Frequently Asked Questions</h2>
+    <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">What is a realistic timeline for getting published in a major Nigerian publication?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">For a well-prepared pitch to a tier-one Nigerian publication, expect two to six weeks from first contact to published article. If the story requires investigation or editorial scheduling, it can take two to three months. Building a prior relationship with the journalist shortens this significantly.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">Why do some press releases get published immediately while others wait weeks?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Timing matters enormously. A story tied to a current news cycle or a trending topic can be published within 24 to 48 hours. A story that requires the editor to find space in an upcoming issue, or that needs fact-checking, will take longer. Lead time management is a core PR skill.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">How many follow-ups should we send after pitching a story?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">One follow-up email after five to seven business days is standard practice. A second follow-up after another week is acceptable. Beyond that, you risk damaging the relationship. If there is no response after two follow-ups, move on to the next outlet.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">Does having a PR agency speed up publication timelines?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Agencies with established relationships at target publications can shorten timelines by routing pitches through known contacts. The relationship quality matters more than the agency's size. A smaller boutique with strong local media relationships often outperforms a large generalist firm.</div>
+    </div>
+    </div>
+  </section>
   </div>
 
   <section style="background:var(--bg-alt);padding:var(--sp-10) 0;">
@@ -724,6 +831,23 @@ if ('serviceWorker' in navigator) {
     navigator.serviceWorker.register('/sw.js');
   });
 }
+</script>
+
+<script>
+  document.querySelectorAll('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(i => {
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
 </script>
 </body>
 </html>

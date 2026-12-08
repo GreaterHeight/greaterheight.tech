@@ -788,6 +788,54 @@ blockquote cite{
   color:var(--teal,#005A3C);
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How many engineers does a Nigerian fintech startup typically need at launch?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A lean but functional founding engineering team can launch with four to six engineers: one or two senior backend engineers familiar with financial data models and regulatory requirements, one frontend or mobile engineer, one DevOps or platform engineer, and a quality assurance engineer. Attempting to build with fewer than this count usually results in deferred testing and infrastructure corners that become expensive problems as the user base grows. A founding CTO who codes is a force multiplier at this stage."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the most common engineering mistake Nigerian fintech companies make at Series A?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Scaling the team faster than the codebase can absorb new engineers. If your architecture is monolithic and your documentation is thin, adding ten engineers creates communication overhead and merge conflicts that slow delivery. The productive path is to invest six to eight weeks in developer experience improvement (documentation, CI/CD pipeline, automated testing coverage) before scaling headcount, so each additional engineer contributes net positive velocity rather than management burden."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How should a Nigerian fintech company approach CBN compliance in its engineering?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Build compliance as infrastructure rather than a checklist. This means data classification schemes that tag regulated data at ingestion, audit log pipelines that capture every mutation on financial records, encryption key management that meets CBN standards, and access control reviews built into sprint cycles rather than done pre-audit only. Working with a compliance engineer or compliance-aware architect from the beginning is cheaper than retrofitting these concerns into an existing system."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should we build in-house or outsource our core banking integration?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Core banking API integrations are mission-critical enough that you need engineers who understand the integration deeply, can debug production issues at any hour, and can extend it as your product evolves. Pure outsourcing of this layer creates dangerous vendor dependency. The most effective arrangement is a hybrid: bring in a specialist to build the initial integration and document it thoroughly, then hand over ownership to an in-house engineer who maintains and extends it. Never have a critical financial integration where only an external party understands how it works."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do Nigerian fintech companies handle the talent shortage for senior engineers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Several strategies have proven effective: structured mentorship programmes that promote mid-level engineers to senior level (a 12 to 18-month investment that retains engineers better than salary alone), remote hiring across Nigeria and the diaspora (Lagos salary expectations do not apply uniformly to engineers outside the city), equity compensation structures that compete with international offers for strong candidates, and partnerships with technical communities (Stack Overflow, Andela alumni networks, university engineering departments) to build a consistent talent pipeline rather than hiring only reactively."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 

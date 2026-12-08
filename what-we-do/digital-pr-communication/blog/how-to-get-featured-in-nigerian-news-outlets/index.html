@@ -233,7 +233,88 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 .inline-img{margin:2.25rem 0;border-radius:8px;overflow:hidden;border:1px solid rgba(0,0,0,.08)}
 .inline-img img{width:100%;height:auto;display:block;min-height:220px;object-fit:cover;background:#F7F3EC}
 .inline-img figcaption{font-size:.8rem;color:#6B6B67;padding:.5rem .85rem;font-style:italic;border-top:1px solid rgba(0,0,0,.08);background:#F7F3EC;line-height:1.5}
-</style>
+    /* AEO: In-short summary box */
+    .in-short{background:var(--teal-pale,#F4FBF8);border-left:4px solid var(--teal-glow,#1EB496);border-radius:0 8px 8px 0;padding:var(--sp-5) var(--sp-6);margin:0 0 var(--sp-8);}
+    .in-short-label{font-size:var(--ts-xs);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-mid,#1A7A5E);margin-bottom:var(--sp-2);}
+    .in-short p{font-size:var(--ts-md);color:var(--txt-2);line-height:1.7;margin:0;}
+      /* FAQ accordion */
+    .faq-list{margin:var(--sp-5) 0;}
+    .faq-item{border:1px solid var(--border);border-radius:8px;margin-bottom:var(--sp-3);overflow:hidden;}
+    .faq-q{width:100%;background:none;border:none;padding:var(--sp-4) var(--sp-5);display:flex;justify-content:space-between;align-items:center;gap:var(--sp-4);font-size:var(--ts-md);font-weight:600;color:var(--txt);text-align:left;cursor:pointer;}
+    .faq-q:hover{background:var(--teal-pale);}
+    .faq-q svg{flex-shrink:0;width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;transition:transform .2s;}
+    .faq-item.open .faq-q{background:var(--teal-pale);}
+    .faq-item.open .faq-q svg{transform:rotate(180deg);}
+    .faq-a{display:none;padding:0 var(--sp-5) var(--sp-4);font-size:var(--ts-md);color:var(--txt-2);line-height:1.7;}
+    .faq-item.open .faq-a{display:block;}
+  </style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What makes a story newsworthy to Nigerian journalists?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nigerian journalists respond to stories with clear local relevance, concrete data, a specific human angle, or connection to a current national conversation. Generic business announcements rarely gain traction. Stories that explain something happening in the Nigerian economy or society, or that challenge a common assumption, tend to perform best."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should we approach journalists or editors directly?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Approach journalists directly for news stories and feature pitches. Approach editors for opinion pieces, columns, or high-level relationship building. Build the journalist relationship first; editorial goodwill follows from consistent, accurate, timely information."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do we build a media contact list for Nigerian outlets?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start by identifying the specific journalists who cover your sector in target publications. Follow them on Twitter and LinkedIn, engage with their existing work genuinely before you pitch, and use their published byline email or social contact rather than generic newsroom addresses."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it acceptable to offer payment for editorial coverage in Nigeria?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Paying for editorial coverage is not standard practice at reputable Nigerian publications and can permanently damage your relationship with a journalist if offered. Sponsored content, clearly labelled as such, is a legitimate alternative when you need guaranteed placement. Keep editorial and commercial relationships clearly separated."
+      }
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Get Featured in Nigerian News Outlets (Step by Step)",
+  "url": "https://greaterheight.tech/what-we-do/digital-pr-communication/blog/how-to-get-featured-in-nigerian-news-outlets/",
+  "image": "https://greaterheight.tech/assets/images/digital-pr-blog/dpr-article-22.jpg",
+  "datePublished": "2026-11-01",
+  "dateModified": "2026-11-01",
+  "author": {
+    "@type": "Person",
+    "name": "Segun Samuel",
+    "url": "https://greaterheight.tech/who-we-are/segun-samuel/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "GreaterHeight Technologies",
+    "url": "https://greaterheight.tech",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://greaterheight.tech/assets/images/greaterheight-logo.svg"
+    }
+  }
+}
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -289,6 +370,11 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   </div>
 
   <div class="article-body">
+
+<div class="in-short" role="note" aria-label="Summary">
+  <div class="in-short-label">In short</div>
+  <p>Getting featured in Nigerian news outlets is achievable, but it requires understanding how Nigerian journalists work, what makes a story newsworthy in this market, and how to build relationships before you need them. This article gives you a practical guide for earning consistent media coverage in Nigeria.</p>
+</div>
     <p>Getting featured in Nigerian media is not about luck or connections. It follows a process that any brand or individual can learn. This guide walks you through it, step by step.</p>
 
 <h2>Step 1: Know Which Outlets Fit Your Story</h2>
@@ -658,6 +744,27 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 </div>
 
 <p><strong>Expecting coverage to appear immediately.</strong> Nigerian newspapers have editorial lead times that vary by outlet and section. A press release submitted on Monday may not appear until Thursday. A submission to a weekly supplement may wait two weeks for the next edition. Following up after 24 hours to ask why the story has not appeared suggests inexperience and places pressure on editors who may respond by deprioritising future submissions from the same sender. Understand the outlet's typical lead times before you follow up.</p>
+  <section aria-labelledby="faq-heading">
+    <h2 id="faq-heading">Frequently Asked Questions</h2>
+    <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">What makes a story newsworthy to Nigerian journalists?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Nigerian journalists respond to stories with clear local relevance, concrete data, a specific human angle, or connection to a current national conversation. Generic business announcements rarely gain traction. Stories that explain something happening in the Nigerian economy or society, or that challenge a common assumption, tend to perform best.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">Should we approach journalists or editors directly?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Approach journalists directly for news stories and feature pitches. Approach editors for opinion pieces, columns, or high-level relationship building. Build the journalist relationship first; editorial goodwill follows from consistent, accurate, timely information.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">How do we build a media contact list for Nigerian outlets?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Start by identifying the specific journalists who cover your sector in target publications. Follow them on Twitter and LinkedIn, engage with their existing work genuinely before you pitch, and use their published byline email or social contact rather than generic newsroom addresses.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">Is it acceptable to offer payment for editorial coverage in Nigeria?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Paying for editorial coverage is not standard practice at reputable Nigerian publications and can permanently damage your relationship with a journalist if offered. Sponsored content, clearly labelled as such, is a legitimate alternative when you need guaranteed placement. Keep editorial and commercial relationships clearly separated.</div>
+    </div>
+    </div>
+  </section>
   </div>
 
   <section style="background:var(--bg-alt);padding:var(--sp-10) 0;">
@@ -1037,6 +1144,23 @@ if ('serviceWorker' in navigator) {
     navigator.serviceWorker.register('/sw.js');
   });
 }
+</script>
+
+<script>
+  document.querySelectorAll('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(i => {
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
 </script>
 </body>
 </html>

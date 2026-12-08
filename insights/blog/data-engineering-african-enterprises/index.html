@@ -788,6 +788,54 @@ blockquote cite{
   color:var(--teal,#005A3C);
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the first data infrastructure investment an African enterprise should make?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Before data warehousing or analytics, invest in data quality and collection consistency. Many African enterprises have years of data in disparate systems, spreadsheets, and manual records with no common identifiers, inconsistent formatting, and significant gaps. Building a data catalogue and data quality framework first ensures that subsequent investments in warehousing and analytics are built on data you can actually trust. Without this foundation, dashboards show figures that contradict each other and erode executive confidence in data-driven decision making."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should we build our data platform on-premise or in the cloud?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For most African enterprises starting or modernising their data infrastructure, cloud-based data platforms are more practical: they eliminate the capital expenditure of physical hardware, scale elastically with data volume growth, and reduce the operational burden of maintaining infrastructure. The main arguments for on-premise are data sovereignty requirements in regulated sectors and connectivity challenges in locations where cloud access is unreliable. A hybrid approach where operational data remains on-premise but analytics workloads run in the cloud is feasible and common."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does it take to build a functional data warehouse for a mid-sized Nigerian company?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A minimal viable data warehouse (covering the two or three most important data sources and the highest-priority reporting use cases) can be operational in four to eight weeks with an experienced team. A comprehensive enterprise data warehouse covering all major data sources and departments typically takes six to eighteen months. The largest time variable is source system access and data quality remediation, not the warehouse build itself. Expect at least twice as long for each source system that lacks an API or has poorly documented data structures."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How should African companies handle data privacy compliance in their pipelines?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Build privacy controls into your pipeline architecture rather than applying them after the fact. This means data classification at ingestion (tagging PII and sensitive business data), purpose limitation controls that restrict which pipelines can access which data classes, automated data retention and deletion policies, and audit logging of who accessed sensitive data and when. In Nigeria, the Nigeria Data Protection Regulation (NDPR) and its successor framework (NDPA) set the legal baseline. Sector-specific regulation (CBN, NCC, NAFDAC) adds additional requirements in those industries."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the typical return on investment for a data engineering project in Africa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Direct returns are difficult to generalise because they depend on what decisions the data enables. However, common measurable outcomes include: inventory and procurement cost reduction of 10 to 25% from better demand forecasting, revenue lift of 5 to 15% from customer analytics that improve targeting or retention, and operational efficiency gains from real-time operational dashboards that surface inefficiencies previously invisible to management. The clearest ROI cases are in companies where manual reporting was consuming significant staff time, since automation of that reporting alone often pays for the initial infrastructure investment."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 

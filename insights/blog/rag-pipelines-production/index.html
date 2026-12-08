@@ -788,6 +788,54 @@ blockquote cite{
   color:var(--teal,#005A3C);
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the difference between a RAG prototype and a production RAG pipeline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A prototype typically uses a single vector store, a fixed chunking strategy, and one language model with no fallback, running on a laptop or low-cost cloud instance. A production pipeline adds retrieval quality monitoring (tracking answer relevance and faithfulness scores), cost controls on inference, latency budgets enforced at the API layer, automated re-indexing when source documents change, error handling and fallback strategies when retrieval fails, and observability instrumentation so issues surface before users complain."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I evaluate whether my RAG pipeline is actually retrieving relevant context?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use a combination of offline and online evaluation. Offline: build a golden dataset of questions with known correct answers drawn from your document corpus, then measure retrieval recall (does the correct chunk appear in the top-k results?), answer faithfulness (is the generated answer supported by the retrieved context?), and answer relevance (does the answer address the question?). Online: log queries and responses, sample them for human review, and track user satisfaction signals like follow-up questions or explicit corrections."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What chunking strategy works best for technical documentation in RAG?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No single chunking strategy works best universally. Sentence-level chunks preserve grammatical coherence but lose surrounding context. Fixed-size chunks (512 or 1024 tokens) are predictable but split concepts arbitrarily. Semantic chunking (splitting at section boundaries or paragraph breaks) preserves conceptual units at the cost of variable chunk sizes. For technical documentation, recursive character splitting with overlap (200 to 400 tokens of overlap between chunks) is a reasonable default that preserves enough context for retrieval without excessive duplication."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How should I handle multi-language documents in an African RAG deployment?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Choose embedding models that perform well on your languages. Many popular embedding models were trained primarily on English and perform poorly on Yoruba, Igbo, Hausa, Swahili, or Pidgin. Test embedding models explicitly on your target languages using translation pairs before committing to them in your pipeline. Multilingual embedding models (such as multilingual-e5 or cohere-multilingual) are more computationally expensive but handle language mixing more gracefully. Store language metadata with each chunk to enable language-aware retrieval filtering."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When should a team switch from RAG to fine-tuning?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "RAG is preferable when your knowledge base changes frequently (documents are updated or new ones added regularly), when the knowledge domain is too large to fit into a fine-tuning dataset, or when you need citations and source attribution in responses. Fine-tuning is preferable when you need the model to adopt a specific tone or communication style consistently, when task-specific performance matters more than factual breadth, or when inference latency and cost are critical and you want a smaller specialised model. For most enterprise knowledge base use cases, RAG with a well-tuned retrieval layer outperforms fine-tuning alone."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 

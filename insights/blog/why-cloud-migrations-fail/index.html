@@ -788,6 +788,54 @@ blockquote cite{
   color:var(--teal,#005A3C);
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why do most cloud migration projects in Nigeria go over budget?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The primary drivers are underestimated data migration complexity, unplanned downtime during cutover, and licensing costs that were not fully scoped during initial planning. Nigerian enterprises often migrate without a thorough inventory of all running workloads, leading to surprise costs when dependencies surface mid-project. A phased migration plan with a detailed cost model built before the first workload moves is the most effective remedy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should we lift and shift, or refactor our applications before migrating?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Lift-and-shift is faster and cheaper in the short term but often locks you into the same inefficiencies on more expensive cloud infrastructure. Refactoring takes longer but positions you to benefit from cloud-native features like auto-scaling and managed services. For most Nigerian enterprises, a hybrid approach works well: lift-and-shift non-critical systems first to build experience and demonstrate ROI, then refactor the workloads where cloud-native architecture delivers clear business value."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long should a cloud migration realistically take for a mid-sized Nigerian company?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A properly planned migration for a mid-sized organisation (50 to 500 employees, 10 to 50 applications) typically spans 12 to 24 months when done correctly. Attempts to compress this timeline below six months almost always result in security gaps, skipped testing, and reliability issues post-migration. The duration depends heavily on the state of your existing infrastructure documentation and the complexity of integrations between systems."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the biggest security risk introduced by cloud migrations?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Misconfigured access controls are the leading security risk. During migrations, teams frequently grant overly broad permissions to meet deadlines, intending to tighten them later. Those overly permissive configurations often remain indefinitely. Establishing a least-privilege access policy before migration and running automated compliance checks throughout the process is more effective than post-migration auditing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is a local or international cloud provider better for Nigerian businesses?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "This depends on your data residency requirements, latency needs, and budget. International hyperscalers (AWS, Azure, GCP) offer the broadest service catalogue and the most mature tooling. Local or regional providers may better satisfy data sovereignty requirements where regulation requires Nigerian data to remain in-country. Many enterprises run a hybrid arrangement: sensitive workloads on compliant local infrastructure, commodity workloads on hyperscaler infrastructure where cost and feature richness favour it."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 

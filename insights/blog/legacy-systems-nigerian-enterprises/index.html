@@ -788,6 +788,54 @@ blockquote cite{
   color:var(--teal,#005A3C);
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do we know when it is time to replace a legacy system rather than maintain it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Three indicators reliably signal replacement is preferable to maintenance: the system's vendor has ended support (or the team that built it has left and taken undocumented knowledge with them), the cost of maintaining and patching the system exceeds 60 to 70% of what a modern replacement would cost annually, or the system is actively blocking growth because it cannot integrate with modern services or handle current data volumes. Any one of these individually warrants a serious modernisation conversation. All three together make the case compelling."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the strangler fig pattern and when should Nigerian enterprises use it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The strangler fig pattern involves incrementally replacing a legacy system by routing specific functions to new microservices or modules while the legacy system continues running. Over time, the new system 'strangles' the old one until it handles all functionality and the legacy system can be decommissioned. This approach is preferable to a 'big bang' replacement for most Nigerian enterprises because it allows the team to learn as they go, reduces the risk of a catastrophic failure at cutover, and allows the business to continue operating throughout the transition."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How should we handle data migration from a legacy system?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Data migration from legacy systems is typically the highest-risk phase of any modernisation project. Best practice involves four stages: discovery (documenting what data exists, in what formats, and with what quality issues), cleansing (correcting errors, normalising formats, and resolving duplicates before migration rather than after), migration (moving data with validation checks at each step, not as a single batch), and reconciliation (verifying that data in the new system matches the source, not just in record count but in business-critical field values). Running the old and new systems in parallel for a period of time allows discrepancies to surface before the old system is decommissioned."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What budget should a Nigerian enterprise allocate for a legacy modernisation project?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A conservative rule of thumb for a full-stack modernisation (new application, database migration, integration rebuild, and training) is 20 to 30% of the system's annual business value over three to five years. For a system supporting N500 million in annual revenue, that is N100 to 150 million as a reasonable investment ceiling. Projects that try to modernise on 5 to 10% of that figure almost always cut corners on testing and change management, which creates reliability problems and low adoption of the new system."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do we manage the human side of legacy system replacement?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many modernisation projects technically succeed but commercially fail because users resist the new system and find workarounds that recreate the old ways of working. Effective change management starts before the technical work: involve end users in requirements gathering (they often know the system's current failure modes better than IT does), communicate the rationale for change clearly, run training in small groups rather than mass sessions, and designate internal champions in each department who become the first line of support for their colleagues."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
