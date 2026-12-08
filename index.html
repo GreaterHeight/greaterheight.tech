@@ -306,14 +306,7 @@ nav{position:sticky;top:0;z-index:100;background:rgba(253,250,244,.96);backdrop-
 .hero-btns{display:flex;gap:1rem;flex-wrap:wrap;}
 .hero .btn-outline{border-color:rgba(255,255,255,.35);color:rgba(255,255,255,.88);}
 .hero .btn-outline:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.65);color:#fff;}
-.hero-logos{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
-.hero-logo-box{border-radius:var(--r);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(8px);aspect-ratio:1.4;display:flex;align-items:center;justify-content:center;padding:1.2rem;position:relative;overflow:hidden;transition:background .2s,border-color .2s;}
-.hero-logo-box:hover{background:rgba(255,255,255,.12);border-color:rgba(30,180,150,.35);}
-.hero-logo-box::before{content:'';position:absolute;inset:0;background:rgba(30,180,150,.04);}
-.hero-logo-box span{font-family:var(--font);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.65);text-align:center;position:relative;z-index:1;}
-.hero-logo-box .badge-icon{position:absolute;right:.7rem;top:.7rem;width:20px;height:20px;opacity:.4;}
-.hero-logo-box .badge-icon svg{width:20px;height:20px;stroke:var(--teal-glow);fill:none;stroke-width:1.5;}
-@media(max-width:768px){.hero-inner{grid-template-columns:1fr;}.hero-logos{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:768px){.hero-inner{grid-template-columns:1fr;}}
 
 /* =============================================
    TICKER
@@ -1288,7 +1281,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
           <li>Tech debt accumulating and blocking velocity</li>
           <li>No end-to-end ownership of delivery</li>
         </ul>
-        <a href="/services/delivery-pods" class="sol-link">Delivery Pods →</a>
+        <a href="/who-we-are/processes/delivery-models/" class="sol-link">View Delivery Models →</a>
       </div>
       <div class="sol-card reveal" role="listitem" style="transition-delay:.14s;">
         <div class="sol-icon"><svg viewBox="0 0 24 24"><path d="M12 2a2 2 0 012 2c0 .74-.4 1.39-1 1.73V7h1a7 7 0 017 7h1a1 1 0 010 2h-1v1a2 2 0 01-2 2H5a2 2 0 01-2-2v-1H2a1 1 0 010-2h1a7 7 0 017-7h1V5.73A2 2 0 0110 4a2 2 0 012-2z"/></svg></div>
@@ -1302,13 +1295,13 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
       </div>
       <div class="sol-card hidden reveal" role="listitem">
         <div class="sol-icon"><svg viewBox="0 0 24 24"><path d="M12 2a2 2 0 012 2c0 .74-.4 1.39-1 1.73V7h1a7 7 0 017 7h1a1 1 0 010 2h-1v1a2 2 0 01-2 2H5a2 2 0 01-2-2v-1H2a1 1 0 010-2h1a7 7 0 017-7h1V5.73A2 2 0 0110 4a2 2 0 012-2z"/></svg></div>
-        <h3>You need to build with AI — now</h3>
+        <h3>You need to build with AI, now</h3>
         <ul>
           <li>Board pressure to ship AI features this quarter</li>
           <li>No in-house ML expertise to execute</li>
           <li>Prototypes that never reach production</li>
         </ul>
-        <a href="/services/ai-engineering" class="sol-link">AI Engineering →</a>
+        <a href="/what-we-do/ai/" class="sol-link">AI Engineering →</a>
       </div>
       <div class="sol-card hidden reveal" role="listitem">
         <div class="sol-icon"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="9" height="9"/><rect x="13" y="2" width="9" height="9"/><rect x="13" y="13" width="9" height="9"/><rect x="2" y="13" width="9" height="9"/></svg></div>
@@ -1318,7 +1311,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
           <li>No team available for modernisation work</li>
           <li>Risk of business disruption during migration</li>
         </ul>
-        <a href="/services/it-consulting" class="sol-link">IT Consulting →</a>
+        <a href="/what-we-do/enterprise-advisory/legacy-modernisation/" class="sol-link">Legacy Modernisation →</a>
       </div>
       <div class="sol-card hidden reveal" role="listitem">
         <div class="sol-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32"/></svg></div>
@@ -1404,52 +1397,55 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   <div class="wrap">
     <div class="sec-head centre reveal">
       <span class="eyebrow">How We Work Together</span>
-      <h2 id="models-h2">Engagement models built for <span class="hl">every stage</span></h2>
-      <p>Whether you need one engineer next week or a dedicated centre of excellence, we have a proven engagement model that fits.</p>
+      <h2 id="models-h2">The right engagement model for <span class="hl">your situation</span></h2>
+      <p>The commercial model governs the structure of the engagement. The right choice depends on how well-defined your requirements are and how long you need us.</p>
     </div>
     <div class="models-grid">
       <div class="model-card reveal">
         <div class="card-top">
-          <div class="badge">Dedicated Team</div>
+          <div class="badge">Ongoing</div>
         </div>
-        <h3>Offsite Delivery</h3>
-        <p>Your engineering function, run from GreaterHeight's Lagos office. A dedicated team that works like a remote branch of your engineering department: fixed monthly rate, full transparency.</p>
+        <h3>Dedicated Team</h3>
+        <p>A full cross-functional team working exclusively on your product. Managed by GreaterHeight, integrated into your roadmap and business priorities, functioning as an embedded extension of your organisation.</p>
         <ul>
-          <li>Team works exclusively on your product</li>
-          <li>Fixed monthly rate covering team, infrastructure, and management</li>
-          <li>Transparent velocity reporting and direct communication</li>
+          <li>Full-time team allocated exclusively to your product</li>
+          <li>Monthly retainer with clear SLAs and velocity reporting</li>
+          <li>Team composition adapts as the product evolves</li>
           <li>Scales with your roadmap without recruitment overhead</li>
         </ul>
-        <div class="card-footer">Best for: long-term product companies, remote-first organisations</div>
+        <div class="card-footer">Best for: product companies with ongoing development needs</div>
       </div>
       <div class="model-card highlighted reveal" style="transition-delay:.09s;">
         <div class="card-top">
-          <div class="badge">Most Popular</div>
+          <div class="badge">Project-Based</div>
         </div>
-        <h3>Delivery Pods</h3>
-        <p>A self-managing, cross-functional squad that takes end-to-end ownership of a product or feature stream — from design to deployment.</p>
+        <h3>Fixed-Scope Project</h3>
+        <p>A defined deliverable, agreed timeline, and fixed price. Scope, acceptance criteria, and change-request process are established before work begins. We absorb scope risk; you have full cost certainty from day one.</p>
         <ul>
-          <li>5–12 engineers, PM, QA, DevOps</li>
-          <li>Weekly sprint demos &amp; SLA reporting</li>
-          <li>Predictable per-sprint pricing</li>
-          <li>Scales up or down by sprint</li>
+          <li>Requires a completed Discovery Sprint before sign-off</li>
+          <li>Defined deliverable, timeline, and acceptance criteria</li>
+          <li>Formal change-request process for any scope evolution</li>
+          <li>Milestone-based payment schedule available</li>
         </ul>
-        <div class="card-footer">Best for: product companies, funded startups</div>
+        <div class="card-footer">Best for: well-understood, clearly bounded deliverables</div>
       </div>
       <div class="model-card reveal" style="transition-delay:.18s;">
         <div class="card-top">
-          <div class="badge">Full Transfer</div>
+          <div class="badge">Start Here</div>
         </div>
-        <h3>Co-Development</h3>
-        <p>GreaterHeight builds and operates the platform, customises it to your specifications, then transfers full ownership (platform, codebase, and infrastructure) at a defined maturity point.</p>
+        <h3>Discovery Sprint</h3>
+        <p>A structured two-to-four week engagement producing requirements documentation, architecture recommendations, realistic estimates, and a delivery roadmap. The prerequisite for any fixed-price build, and strongly recommended before any major investment.</p>
         <ul>
-          <li>Built and operated by GreaterHeight from the ground up</li>
-          <li>Customisation throughout the operation phase</li>
-          <li>Full transfer of platform, IP, and infrastructure at maturity</li>
-          <li>Transfer timeline and milestones set in engagement terms</li>
+          <li>Fixed fee: typically two to four weeks</li>
+          <li>Deliverables: requirements, architecture, estimate, roadmap</li>
+          <li>De-risks any subsequent fixed-price or time-and-materials build</li>
+          <li>Can be conducted independently of any subsequent engagement</li>
         </ul>
-        <div class="card-footer">Best for: organisations investing in a long-term technology asset</div>
+        <div class="card-footer">Best for: new projects, complex problems, or before any major build</div>
       </div>
+    </div>
+    <div style="text-align:center;margin-top:2.5rem;">
+      <a href="/who-we-are/processes/delivery-models/" class="btn btn-outline">View All Delivery Models</a>
     </div>
   </div>
 </section>
