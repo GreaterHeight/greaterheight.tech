@@ -3424,3 +3424,119 @@ Prompt: A candid photograph of three or four GreaterHeight Technologies team mem
 Path: assets/images/who-we-are/our-culture/story.jpg
 Dimensions: 800 × 900px (portrait, ~8:9)
 Placement: Story section — right column of a two-column grid alongside the culture narrative text. Should feel human and relational, not corporate.
+
+---
+
+# Image Prompts — Data & Cloud Pages (Corrected Paths)
+## GreaterHeight Technologies — Premium Page Rebuild
+
+**Note:** Earlier entries in this file for Data Engineering, Data Warehouse, Cloud Migration, Cloud & DevOps, DevOps Solutions, and Cloud Solutions used incorrect asset paths. The entries below are authoritative and match the actual `src` and `style` attributes in the HTML pages. All images should feature Black African professionals in realistic Lagos or other African city working environments. No dramatic studio lighting. Photojournalism or editorial documentary style.
+
+---
+
+## [what-we-do/data/engineering/hero-bg.jpg]
+Page Name: /what-we-do/data/engineering/
+Prompt: Wide-format documentary photograph for a data engineering services hero. Two Black African software engineers — one man in his 30s, one woman in her late 20s — sit side by side at a large curved monitor in a modern Lagos tech office. The monitor shows a data pipeline dashboard with green and teal progress bars, table row counts, and job-status indicators. The man is pointing at the screen while the woman has her hands on the keyboard. Natural daylight from large windows on the right side of frame. Office environment has exposed concrete ceiling, standing desks, green potted plants. Candid working moment, not staged. Colour accents: teal screen glow, forest green plants in background. Dark left-side gradient space for headline text overlay.
+Path: /assets/images/what-we-do/data/engineering/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Data Engineering service page. Gradient overlay covers the left 60%; keep the right side (engineers and monitor) well-lit and clearly visible.
+
+---
+
+## [what-we-do/data/engineering/story.jpg]
+Page Name: /what-we-do/data/engineering/
+Prompt: Portrait editorial photograph for a data engineering story section. Three Black African data professionals in a bright open-plan office gathered around a laptop and printed schema diagrams spread on a desk. One woman and two men, late 20s to early 40s, business-casual attire. The woman writes notes on a whiteboard in the background while the men study the diagram. Natural light from a window to the left. Real working environment: coffee cups, notebooks, cables on the desk. No dramatic colour grading. Shot from a 45-degree angle at standing height. Subject matter matches the story title: "Data that arrives late, broken, or undocumented is not data you can act on."
+Path: /assets/images/what-we-do/data/engineering/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside data engineering narrative copy.
+
+---
+
+## [what-we-do/data/warehouse/hero-bg.jpg]
+Page Name: /what-we-do/data/warehouse/
+Prompt: Wide-format editorial photograph for a data warehouse services hero. A Black African woman in her late 30s is seated at a large widescreen monitor in a quiet, well-lit office. The monitor shows a database schema diagram with tables and relationships alongside a Power BI or Looker dashboard with bar charts and KPI tiles. She leans slightly forward, studying the screen with focused attention. Business formal attire, natural light from the window behind and to the left. Organised desk: notebook, pen, water glass. Background softly out of focus — open-plan office with green plants and forest green wall. Shot from slightly to the right at eye level. Colour accents: forest green in background, teal glow from the monitor. Dark left-side space for headline text overlay.
+Path: /assets/images/what-we-do/data/warehouse/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Data Warehouse service page. Gradient overlay covers the left 60%; right side (analyst and monitor) must be clearly visible.
+
+---
+
+## [what-we-do/data/warehouse/story.jpg]
+Page Name: /what-we-do/data/warehouse/
+Prompt: Portrait editorial photograph for a data warehouse story section. A Black African man in his early 40s, in a smart dark blazer, reviewing printed reports and an open laptop in a modern boardroom. He is seated at a long table with dashboard charts visible on the laptop screen. Two colleagues, one man and one woman both Black African, are partially visible in the background in conversation. Natural window light. Shot from a 3/4 angle. Real corporate setting, not a photostudio. Colour accents: teal screen glow, forest green furniture or plants. Subject matter matches the story title: "A data warehouse is only as useful as the model underneath it."
+Path: /assets/images/what-we-do/data/warehouse/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside data warehouse narrative copy.
+
+---
+
+## [what-we-do/data/cloud-migration/hero-bg.jpg]
+Page Name: /what-we-do/data/cloud-migration/
+Prompt: Wide-format editorial photograph for a cloud migration services hero. A team of three Black African professionals — two men and one woman, 30s to 40s — gathered around a large curved monitor in a modern open-plan office. The central screen displays a network topology diagram showing on-premises servers connected by animated arrows to cloud resource icons (generic, no legible vendor logos). One person points at the diagram while the others lean in slightly, all in relaxed business attire. Floor-to-ceiling windows behind them, soft afternoon daylight. Background shows other workstations and a glass-walled meeting room. Purposeful, collaborative mood. Dark left gradient space for headline text overlay. No text overlays, no watermarks.
+Path: /assets/images/what-we-do/data/cloud-migration/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Cloud Migration service page. Gradient covers left 60%; right side (team and monitor) clearly visible.
+
+---
+
+## [what-we-do/data/cloud-migration/story.jpg]
+Page Name: /what-we-do/data/cloud-migration/
+Prompt: Portrait editorial photograph for a cloud migration story section. A Black African man in his 50s, in a dark fitted shirt and glasses, sits across a wide table from two colleagues — a younger Black African woman with natural hair and a Black African man in his late 30s — in a bright conference room with large windows. Printed migration-planning documents and a laptop are spread on the table. The man is speaking while the others listen attentively, one taking handwritten notes. Natural daylight through the windows. A working session, not a posed meeting. Subject matter matches the story title: "Migration risk is not a reason to stay on legacy infrastructure. It is a reason to plan better."
+Path: /assets/images/what-we-do/data/cloud-migration/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside cloud migration narrative copy.
+
+---
+
+## [what-we-do/data/cloud-devops/hero-bg.jpg]
+Page Name: /what-we-do/data/cloud-devops/
+Prompt: Wide-format editorial photograph for a Cloud & DevOps services hero. A Black African software engineer in her late 20s sits at a wide standing desk with two monitors. The left monitor shows a CI/CD pipeline dashboard with green build-status indicators and a deployment timeline. The right monitor displays a code editor with YAML configuration files open. She wears headphones resting around her neck and a casual long-sleeve top. The desk faces a wall of windows in a co-working-style office, daylight falling across the workspace. A second engineer, a Black African man, is visible slightly out of focus in the background at his own workstation. Dark left gradient space for headline text. No text overlays, no watermarks.
+Path: /assets/images/what-we-do/data/cloud-devops/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Cloud & DevOps service page. Gradient covers left 60%; right side (engineer and monitors) clearly visible.
+
+---
+
+## [what-we-do/data/cloud-devops/story.jpg]
+Page Name: /what-we-do/data/cloud-devops/
+Prompt: Portrait editorial photograph for a Cloud & DevOps story section. A small DevOps team of four Black African professionals in a casual stand-up around a wall-mounted monitor showing a Kanban board and a monitoring dashboard with green metrics. The team includes two women and two men ranging from mid-20s to mid-40s, dressed in everyday tech-company attire — jeans, plain shirts, one person in a hoodie. One person holds a coffee mug; another points at the board. Warm natural light streams through a nearby window. Informal team area with exposed-brick or painted-concrete walls and a whiteboard visible at the edge of frame. A real daily standup, not a posed photograph. Subject matter matches the story title: "Infrastructure that is not in code is infrastructure you cannot reliably reproduce."
+Path: /assets/images/what-we-do/data/cloud-devops/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside Cloud & DevOps narrative copy.
+
+---
+
+## [what-we-do/data/devops-solutions/hero-bg.jpg]
+Page Name: /what-we-do/data/devops-solutions/
+Prompt: Wide-format documentary photograph for a DevOps Solutions services hero. A busy open-plan DevOps engineering floor inside a real African tech company office in Lagos. Mid-afternoon natural light pouring through large windows behind the team. Four Black African software engineers working at adjacent standing desks covered in multiple monitors showing terminal windows, Kubernetes dashboards, and pipeline graphs. The engineers are in their late 20s and 30s, dressed in smart-casual — one woman in a printed blouse, two men in collared shirts, one man in a plain t-shirt. Desks show real workday clutter: coffee mugs, notebooks with handwritten notes, laptop bags. Monitors show real CLI output and green build-pass indicators. Background has exposed concrete pillars and a glass-walled conference room with a whiteboard covered in flow diagrams. Warm ambient office light mixed with the blue glow from screens. Dark left gradient space for headline text. Colour-accurate, editorial look, not advertising.
+Path: /assets/images/what-we-do/data/devops-solutions/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — DevOps Solutions service page. Gradient covers left 60%; right side (team and monitors) clearly visible.
+
+---
+
+## [what-we-do/data/devops-solutions/story.jpg]
+Page Name: /what-we-do/data/devops-solutions/
+Prompt: Portrait editorial photograph for a DevOps Solutions story section. A Black African male software engineer in his early 30s seated at a single workstation, deeply focused on a terminal session. Taken from a 45-degree side angle, slightly over the shoulder so the monitor is partially visible — showing a dark-themed IDE with a CI/CD pipeline YAML file open and green test-run status in a panel. He wears a plain dark long-sleeve shirt. His desk has a mechanical keyboard, a printed checklist with pencil marks, a half-drunk glass of water, and a small succulent plant. Background is softly out of focus — open-plan office with other engineers visible as blurred shapes. Window to his left side creates soft natural side-light across his face and forearms. Natural skin tones, no post-processing filters. Subject matter matches the story title: "The teams that ship fastest are not the ones taking the most risks. They are the ones who have made shipping safe."
+Path: /assets/images/what-we-do/data/devops-solutions/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside DevOps Solutions narrative copy.
+
+---
+
+## [what-we-do/data/cloud-solutions/hero-bg.jpg]
+Page Name: /what-we-do/data/cloud-solutions/
+Prompt: Wide-format editorial photograph for a Cloud Solutions services hero. A cloud strategy review meeting inside a modern African business office in Lagos. Three Black African professionals — two women and one man, all in their 30s — gathered around a large conference table covered in printed architecture diagrams and laptops. One woman is standing and pointing at a large monitor mounted on the wall showing a cloud cost dashboard with real-looking bar charts and account spending graphs. The seated man has a notebook open and is writing. The other woman is leaning forward looking at her laptop. Everyone is dressed in professional business-casual: blazers, smart tops. The room has floor-to-ceiling windows behind them letting in soft overcast daylight. A glass wall with a frosted company name in the background. The table has bottled water, printed documents, and a central power strip. Realistic office environment, not advertising. Dark left gradient space for headline text.
+Path: /assets/images/what-we-do/data/cloud-solutions/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Cloud Solutions service page. Gradient covers left 60%; right side (team and monitor) clearly visible.
+
+---
+
+## [what-we-do/data/cloud-solutions/story.jpg]
+Page Name: /what-we-do/data/cloud-solutions/
+Prompt: Portrait editorial photograph for a Cloud Solutions story section. A Black African woman cloud architect in her mid-30s, seated at a desk reviewing a printed cloud architecture diagram. She holds a pen and is annotating the page — her expression is focused and calm. She is wearing a dark blazer over a white top. The diagram on the desk shows interconnected cloud service boxes, real-looking but generic (no specific vendor logos in legible detail). To her side is an open laptop with a browser showing a cost breakdown table. Her desk has a notepad, printed SLA documents, and a coffee cup. The room is a small private office with a window to her left providing soft, slightly overcast natural light. Bookshelves with folders in the background, out of focus. No dramatic shadows, no fill light, no professional studio setup. Natural skin tones, no filters. Subject matter matches the story title: "Most organisations move to the cloud. Far fewer extract what the cloud actually promised."
+Path: /assets/images/what-we-do/data/cloud-solutions/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside Cloud Solutions narrative copy.
+
