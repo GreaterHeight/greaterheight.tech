@@ -3540,3 +3540,112 @@ Path: /assets/images/what-we-do/data/cloud-solutions/story.jpg
 Dimensions: 1200 × 800 px minimum, 3:2 landscape
 Placement: Story grid — left column image beside Cloud Solutions narrative copy.
 
+
+---
+
+## [partners/strategic/hero-bg.jpg]
+Page Name: /partners/strategic/
+Prompt: Wide-format editorial photograph for a Strategic Partnership hero. A formal business partnership discussion inside a modern Lagos corporate boardroom. Two Black African senior professionals — a man and a woman, both in their 40s — are seated across a wide table from two counterparts. The man on the left wears a dark suit and is leaning forward across the table, extending his hand to shake with the man opposite him, who is also in a dark suit. The woman beside him looks on with composed confidence. The table has open laptops, a printed partnership proposal document, and glasses of water. Floor-to-ceiling windows behind the table let in strong afternoon Lagos daylight. The room has a polished corporate finish — dark wood conference table, white ceiling with recessed lighting, a wall-mounted screen in the background showing a presentation slide. A warm-toned, collaborative atmosphere with gravitas. Dark left gradient space for headline text. No text overlays, no watermarks.
+Path: /assets/images/partners/strategic/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Strategic Partnership page. Gradient covers left 60%; right side (table, professionals, handshake) clearly visible.
+
+---
+
+## [partners/strategic/story.jpg]
+Page Name: /partners/strategic/
+Prompt: Portrait editorial photograph for a Strategic Partnership story section. A Black African male executive in his late 40s, in a fitted dark blazer, is seated at a conference table reviewing a printed strategic partnership framework document. He holds a pen and is making notes in the margin — expression focused, deliberate. Across the table, partially visible, are two colleagues listening. The document on the table shows logos-free partnership tier charts and revenue-sharing columns. Natural window light from the left side of the frame. A cup of coffee, a closed laptop, and a notepad are on the table. The room is a corporate meeting space with frosted glass walls. No studio lighting, no dramatic shadows. Real business setting. Subject matter matches the story title: "Strategic partnership is not a commercial arrangement. It is a mutual commitment to building something neither party could build alone."
+Path: /assets/images/partners/strategic/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside strategic partnership narrative copy.
+
+---
+
+## [partners/affiliate/hero-bg.jpg]
+Page Name: /partners/affiliate/
+Prompt: Wide-format editorial photograph for an Affiliate Partnership hero. A Black African entrepreneur in her early 30s, working from a bright home-office setup in Lagos. She sits at a modern desk facing two screens. The left screen shows a referral dashboard with a commission tracker and a simple affiliate performance graph. The right screen shows a client communications interface. She is dressed in a smart blouse and appears animated — mid-sentence in a video call with someone whose blurred face is visible on screen. The desk has a notepad with handwritten figures, a smartphone face-up, a stylish coffee mug, and a small potted plant. Light streams through a large window to her right. The room has clean walls, a bookshelf visible in the background, and an overall sense of a successful independent professional working from a well-appointed space. Dark left gradient space for headline text. No text overlays, no watermarks.
+Path: /assets/images/partners/affiliate/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Affiliate Partnership page. Gradient covers left 60%; right side (desk, entrepreneur, monitors) clearly visible.
+
+---
+
+## [partners/affiliate/story.jpg]
+Page Name: /partners/affiliate/
+Prompt: Portrait editorial photograph for an Affiliate Partnership story section. A Black African woman in her mid-30s, seated at a café table in a bright modern Lagos workspace. She has a laptop open showing an affiliate referral tracking interface — simple charts showing clicks, conversions, and commissions. She holds a coffee cup in one hand and is scrolling with the other, expression relaxed and satisfied. She is dressed casually in a colourful top. The café environment has exposed brick walls, pendant lighting, and blurred patrons in the background. Natural light from a nearby window. The scene suggests a lifestyle of professional flexibility — earning by referring good clients. Subject matter matches the story title: "You already know the businesses that need better technology. Affiliate partnership turns that knowledge into income."
+Path: /assets/images/partners/affiliate/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside affiliate partnership narrative copy.
+
+---
+
+## [partners/referral/hero-bg.jpg]
+Page Name: /partners/referral/
+Prompt: Wide-format editorial photograph for a Referral Partnership hero. A casual introductory meeting in a bright open-plan Lagos co-working space. A Black African man in his late 30s — the referral partner — is standing beside a table, gesturing as he introduces two other professionals to each other: a Black African woman in a smart blazer representing GreaterHeight Technologies, and a Black African male business owner in his 40s. The referral partner has the body language of a trusted connector — open, warm, confident. The woman from GreaterHeight is leaning in slightly with an attentive expression, extending her hand. The business owner is engaged, one hand on the table. The table has coffees, a printed company brochure, and business cards. Warm-toned interior with large windows, plants, and other co-working activity in the background. Dark left gradient space for headline text. No text overlays, no watermarks.
+Path: /assets/images/partners/referral/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Referral Partnership page. Gradient covers left 60%; right side (the three-way introduction) clearly visible.
+
+---
+
+## [partners/referral/story.jpg]
+Page Name: /partners/referral/
+Prompt: Portrait editorial photograph for a Referral Partnership story section. Two Black African professionals — a man and a woman, both in their 30s — are seated at a small table in a modern business lounge, mid-conversation. The man is speaking and the woman is listening with a notepad open, pen in hand. The table has two coffees and a printed one-page document, suggesting a quick informal briefing. Both are smartly dressed — the man in a collared shirt, the woman in a blazer. Warm ambient lighting. The setting feels like a trusted peer-to-peer meeting: low-key, collegial, substantive. Background is a softly out-of-focus co-working lobby with plants and seating. No dramatic composition, no staged expressions. Subject matter matches the story title: "Some of the best client relationships in Lagos started because someone trusted the person they referred. We honour that with how we work."
+Path: /assets/images/partners/referral/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside referral partnership narrative copy.
+
+---
+
+## [culture/career-overview/hero-bg.jpg]
+Page Name: /culture/career-overview/
+Prompt: Wide-format editorial photograph for a Career Overview hero. The inside of the GreaterHeight Technologies Lagos office during an ordinary working afternoon. Five Black African technology professionals — three men and two women, ages ranging from late 20s to mid-40s — are spread across an open-plan floor. Some are seated at their workstations with monitors showing code editors and dashboards; two are standing near a glass partition talking through a printed flow diagram. Everyone is dressed in everyday tech-company attire: smart-casual, some with company lanyards. The floor has open-plan desks, a large monitor mounted on a wall showing a Kanban board, and scattered personal touches — plants, branded mugs, printed notes. Floor-to-ceiling windows with Lagos cityscape visible at distance. Mid-afternoon natural light mixed with ceiling ambient. Dark left gradient space for headline text. No text overlays, no watermarks.
+Path: /assets/images/culture/career-overview/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Career Overview culture page. Gradient covers left 60%; right side (office floor, team activity) clearly visible.
+
+---
+
+## [culture/career-overview/story.jpg]
+Page Name: /culture/career-overview/
+Prompt: Portrait editorial photograph for a Career Overview story section. A Black African woman data engineer in her early 30s is seated at a standing desk adjusted to sitting height, working on two monitors. The left monitor shows a SQL query in a dark-theme IDE; the right shows a data pipeline visualisation. She is leaning back slightly in her chair with a thoughtful expression — pen in hand, thinking through a problem. She wears a plain long-sleeve top and her hair is in a natural style. The desk has a small succulent, a branded mug, sticky notes on the monitor bezel, and a printed ERD diagram to her right. Colleagues are visible in the blurred background. Soft natural light from large windows to her left. No studio lighting, no fill light. The image should feel like it was taken by a documentary photographer who was invited into the office. Subject matter matches the story title: "Professional development at GreaterHeight is not a benefit listed at the bottom of a job description. It is the method."
+Path: /assets/images/culture/career-overview/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside career overview narrative copy.
+
+---
+
+## [culture/career-opportunities/hero-bg.jpg]
+Page Name: /culture/career-opportunities/
+Prompt: Wide-format editorial photograph for a Career Opportunities hero. A GreaterHeight Technologies team hiring event or technical skills assessment in a modern Lagos office. Six Black African candidates — a mix of men and women in their mid-20s to early 30s — are seated at individual workstations around a large open table, each with a laptop and printed assessment paper. A facilitator, a Black African woman in her 40s in a blazer, stands at the front of the room reviewing notes on a clipboard. The room has good natural light from large windows, a wall-mounted monitor showing a timer and company branding (no text legible), and a corporate but relaxed atmosphere. The candidates are dressed in business-casual. Some are typing, some reviewing printed materials, one has headphones on. The image communicates structured opportunity, not stressful exam. Dark left gradient space for headline text. No text overlays, no watermarks.
+Path: /assets/images/culture/career-opportunities/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Career Opportunities culture page. Gradient covers left 60%; right side (candidates, facilitator) clearly visible.
+
+---
+
+## [culture/career-opportunities/story.jpg]
+Page Name: /culture/career-opportunities/
+Prompt: Portrait editorial photograph for a Career Opportunities story section. A Black African male software engineer in his late 20s is seated at a table in a small meeting room, mid-interview with a Black African woman interviewer in her late 30s across from him. He is talking, gesturing with his hands, expression open and confident. She is listening, with a notepad and pen, maintaining warm eye contact. On the table between them: a laptop with his portfolio work visible (code or a project screen, not legible), a glass of water for each, and a printed CV facedown. The room has a glass wall behind her, through which a busy team floor is visible. Natural light through the glass. The mood is collaborative, not interrogatory. No staged expressions or performative body language. Subject matter matches the story title: "Every person who works at GreaterHeight Technologies was once on the outside of the team, wondering if they had what it takes. Most of them had more."
+Path: /assets/images/culture/career-opportunities/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside career opportunities narrative copy.
+
+---
+
+## [culture/csr/hero-bg.jpg]
+Page Name: /culture/csr/
+Prompt: Wide-format editorial photograph for a Corporate Social Responsibility hero. A GreaterHeight Technologies technology skills training session for young Nigerians in an airy Lagos venue — a university lecture room, a community centre, or a large modern co-working space. Twenty or more participants aged 17 to 25, majority Black African, are seated in rows at tables with laptops open, attending to a Black African male facilitator in his 30s who stands at the front beside a large projected screen showing a beginner-friendly Python code exercise (not legible in detail). Some participants are typing, some are listening, some are showing their screen to a neighbour. The energy is engaged and purposeful — a real learning environment, not a photostoot. The room has natural light through windows, a whiteboard with handwritten notes at one side, and printed handout materials visible on the tables. The image should feel documentary, not promotional. Dark left gradient space for headline text. No text overlays, no watermarks.
+Path: /assets/images/culture/csr/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Corporate Social Responsibility culture page. Gradient covers left 60%; right side (training room, participants, facilitator) clearly visible.
+
+---
+
+## [culture/csr/story.jpg]
+Page Name: /culture/csr/
+Prompt: Portrait editorial photograph for a CSR story section. A Black African GreaterHeight Technologies team member in her mid-30s — dressed in a branded company polo shirt — is kneeling beside the desk of a young Nigerian student aged around 19, in a classroom setting. She is pointing at something on his laptop screen — an IDE or a web development exercise — and he is leaning forward intently, pen in hand. The student is wearing plain casual clothes. Other students are visible in the background at their own laptops, some with a second GreaterHeight team member assisting. The classroom has natural light, a whiteboard at the front with printed slides tacked beside it, and an atmosphere of concentrated learning. The image is taken from a mid-angle — not overhead, not too close — capturing the mentoring dynamic clearly. Real venue, not a photo studio. Subject matter matches the story title: "We built this firm in Lagos. The responsibility to contribute to the ecosystem that shaped us does not expire."
+Path: /assets/images/culture/csr/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside CSR narrative copy.
+
