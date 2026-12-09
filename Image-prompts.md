@@ -3145,64 +3145,64 @@ Page Name: /insights/blog/15-years-it-consulting-lagos/
 Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A GreaterHeight Technologies senior IT consultant (Nigerian man, late 40s, smart casual shirt, reading glasses on the desk) reviews a printed timeline of technology milestones spanning two decades, spread across a modern Lagos office table. His laptop is open beside him, showing a project management dashboard. Through the window behind him, the Lagos cityscape is visible in soft afternoon light. His expression is reflective and assured. Overhead diffused office lighting with warm afternoon sunlight from the right. Shot from a slight low angle, capturing the consultant, the timeline papers, and the laptop in a wide frame. No colour grade. Scene reads clearly at 16:9 thumbnail size. Colour accents: a teal (#005A3C) branded coffee cup on the desk; a small forest-green (#0D3D28) plant in the background.
 
 Path: /assets/images/insights/15-years-lagos-thumb.jpg
-Dimensions: 400 × 225 px minimum, 16:9 landscape
-Placement: Related article thumbnail — 15 Years of IT Consulting in Lagos
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (hero image and og:image)
+Placement: Article hero image, og:image and twitter:image for "15 Years of IT Consulting in Lagos", also reused as the related-article card thumbnail. Used by the page automatically once saved at the Path above.
 
 ## [insights/cloud-migration-thumb.jpg]
 Page Name: /insights/blog/why-cloud-migrations-fail/
-Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A Nigerian DevOps engineer (woman, early 30s, smart casual) sits at a standing desk in a Nigerian tech office, staring at a large monitor showing a cloud migration dashboard with multiple red error indicators and a failed status panel (partial services migrated, others stuck). Her expression is focused and analytical, not panicked; she is mid-diagnosis, one hand on the keyboard. A second monitor shows a command-line terminal with logs scrolling. Overhead diffused office lighting. Shot from a slight low angle across the desk, capturing her face, the screens, and the error indicators clearly. No colour grade. Scene reads at 16:9 thumbnail size. Colour accents: a teal (#005A3C) branded water bottle on the desk; forest-green (#0D3D28) accent strip on the monitor stand.
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A Nigerian DevOps engineer (woman, early 30s, smart casual) sits at a standing desk in a Nigerian tech office, staring at a large monitor showing a cloud migration dashboard with multiple red error indicators and a failed status panel (partial services migrated, others stuck). Her expression is focused and analytical, not panicked; she is mid-diagnosis, one hand on the keyboard. A second monitor shows a command-line terminal with logs scrolling. Overhead diffused office lighting. Shot from a slight low angle across the desk, capturing her face, the screens, and the error indicators clearly. No colour grade. Subject sits in the middle two-thirds of the frame so the image survives the 1.91:1 social crop, the 2:1 article hero crop and the 400 × 225 related-card crop. A sticky note has peeled halfway off the monitor bezel. Colour accents: a teal (#005A3C) branded water bottle on the desk; forest-green (#0D3D28) accent strip on the monitor stand.
 
 Path: /assets/images/insights/cloud-migration-thumb.jpg
-Dimensions: 400 × 225 px minimum, 16:9 landscape
-Placement: Related article thumbnail — Why Cloud Migrations Fail
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (hero image and og:image)
+Placement: Article hero image, og:image and twitter:image for "Why Cloud Migrations Fail", also reused as the related-article card thumbnail. Used by the page automatically once saved at the Path above.
 
 ## [insights/data-engineering-thumb.jpg]
 Page Name: /insights/blog/data-engineering-african-enterprises/
-Prompt: Editorial photograph, 50mm lens, full-frame DSLR. Two Nigerian data engineers (man, early 30s; woman, late 20s, both in smart casual) are collaborating at a large monitor displaying an Apache Airflow DAG diagram: a data pipeline with clearly visible nodes for ingestion, transformation, and serving. The man is pointing at a specific node while the woman holds a notebook with handwritten schema notes. The office has an open-plan modern feel with exposed ceiling and cable management visible. Natural light from a large window on the left, supplemented by overhead diffused lighting. Shot from behind the engineers at a slight angle, capturing both faces and the pipeline diagram on screen. No colour grade. Scene reads at 16:9 thumbnail size. Colour accents: a teal (#005A3C) branded mug on the desk; forest-green (#0D3D28) plant in the background corner.
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. Two Nigerian data engineers (man, early 30s; woman, late 20s, both in smart casual) are collaborating at a large monitor displaying an Apache Airflow DAG diagram: a data pipeline with clearly visible nodes for ingestion, transformation, and serving. The man is pointing at a specific node while the woman holds a notebook with handwritten schema notes. The office has an open-plan modern feel with exposed ceiling and cable management visible. Natural light from a large window on the left, supplemented by overhead diffused lighting. Shot from behind the engineers at a slight angle, capturing both faces and the pipeline diagram on screen. No colour grade. Subject sits in the middle two-thirds of the frame so the image survives the 1.91:1 social crop, the 2:1 article hero crop and the 400 × 225 related-card crop. A cable is looped untidily behind the desk and one notebook page is dog-eared. Colour accents: a teal (#005A3C) branded mug on the desk; forest-green (#0D3D28) plant in the background corner.
 
 Path: /assets/images/insights/data-engineering-thumb.jpg
-Dimensions: 400 × 225 px minimum, 16:9 landscape
-Placement: Related article thumbnail — Data Engineering for African Enterprises
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (hero image and og:image)
+Placement: Article hero image, og:image and twitter:image for "Data Engineering for African Enterprises", also reused as the related-article card thumbnail. Used by the page automatically once saved at the Path above.
 
 ## [insights/fintech-nigeria-thumb.jpg]
 Page Name: /insights/blog/fintech-nigeria-software-teams/
-Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A four-person Nigerian fintech engineering team (two men, two women, ages 25 to 38, smart casual) in a sprint standup around a whiteboard in a modern Lagos fintech office. The whiteboard shows a Kanban board with columns: To Do, In Progress, Review, Done. One woman at the front is speaking, gesturing at a card on the board. The others are engaged and attentive, some holding laptops or tablets. The office background shows exposed brick and ceiling-mounted air conditioning, giving a startup-style environment feel. Overhead diffused lighting with daylight from a side window. Shot from a slight low angle across the room capturing all four team members and the whiteboard. No colour grade. Scene reads at 16:9 thumbnail size. Colour accents: a teal (#005A3C) accent stripe on the whiteboard frame; forest-green (#0D3D28) plant in the background.
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A four-person Nigerian fintech engineering team (two men, two women, ages 25 to 38, smart casual) in a sprint standup around a whiteboard in a modern Lagos fintech office. The whiteboard shows a Kanban board with columns: To Do, In Progress, Review, Done. One woman at the front is speaking, gesturing at a card on the board. The others are engaged and attentive, some holding laptops or tablets. The office background shows exposed brick and ceiling-mounted air conditioning, giving a startup-style environment feel. Overhead diffused lighting with daylight from a side window. Shot from a slight low angle across the room capturing all four team members and the whiteboard. No colour grade. Subject sits in the middle two-thirds of the frame so the image survives the 1.91:1 social crop, the 2:1 article hero crop and the 400 × 225 related-card crop. Marker smudges edge the whiteboard and one card hangs slightly off-square. Colour accents: a teal (#005A3C) accent stripe on the whiteboard frame; forest-green (#0D3D28) plant in the background.
 
 Path: /assets/images/insights/fintech-nigeria-thumb.jpg
-Dimensions: 400 × 225 px minimum, 16:9 landscape
-Placement: Related article thumbnail — Engineering Teams for Nigerian Fintech
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (hero image and og:image)
+Placement: Article hero image, og:image and twitter:image for "Engineering Teams for Nigerian Fintech", also reused as the related-article card thumbnail. Used by the page automatically once saved at the Path above.
 
 ## [insights/legacy-systems-thumb.jpg]
 Page Name: /insights/blog/legacy-systems-nigerian-enterprises/
-Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian enterprise IT architect (man, 50s, formal shirt, no tie) stands in front of two side-by-side screens in a corporate server room antechamber. The left screen shows an old green-on-black terminal interface with legacy COBOL-style output: text-only, dense, monospaced. The right screen shows a modern microservices dashboard with a clean React-style UI. He is looking at both screens thoughtfully, arms crossed lightly, slightly turned toward the camera. Overhead fluorescent lighting typical of a server room corridor; a slight cold blue cast is acceptable. Shot from a low angle capturing both screens and the architect clearly. No colour grade. Scene reads at 16:9 thumbnail size. Colour accents: a teal (#005A3C) lanyard on the architect; forest-green (#0D3D28) cable management clips on the racks behind.
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian enterprise IT architect (man, 50s, formal shirt, no tie) stands in front of two side-by-side screens in a corporate server room antechamber. The left screen shows an old green-on-black terminal interface with legacy COBOL-style output: text-only, dense, monospaced. The right screen shows a modern microservices dashboard with a clean React-style UI. He is looking at both screens thoughtfully, arms crossed lightly, slightly turned toward the camera. Overhead fluorescent lighting typical of a server room corridor. Shot from a low angle capturing both screens and the architect clearly. No colour grade. Subject sits in the middle two-thirds of the frame so the image survives the 1.91:1 social crop, the 2:1 article hero crop and the 400 × 225 related-card crop. A strip of tape holds a label on the old monitor and the keyboard shows worn keys. Colour accents: a teal (#005A3C) lanyard on the architect; forest-green (#0D3D28) cable management clips on the racks behind.
 
 Path: /assets/images/insights/legacy-systems-thumb.jpg
-Dimensions: 400 × 225 px minimum, 16:9 landscape
-Placement: Related article thumbnail — Legacy Systems in Nigerian Enterprises
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (hero image and og:image)
+Placement: Article hero image, og:image and twitter:image for "Legacy Systems in Nigerian Enterprises", also reused as the related-article card thumbnail. Used by the page automatically once saved at the Path above.
 
 ## [insights/microservices-thumb.jpg]
 Page Name: /insights/blog/microservices-vs-monolith/
-Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A Nigerian software architect (woman, late 30s, smart blazer) stands at a glass whiteboard in a modern tech office, drawing a service architecture diagram with markers. The diagram shows two columns: left labelled "Monolith" with a single large block; right labelled "Microservices" with multiple smaller interconnected boxes and arrows. She is mid-stroke, her expression engaged and explanatory. A male colleague (Nigerian, early 30s) sits slightly to one side watching and holding a laptop with a system diagram open. Natural light from a large window behind her, overhead diffused office lighting from the front. Shot from a slight low angle capturing both subjects and the full whiteboard. No colour grade. Scene reads at 16:9 thumbnail size. Colour accents: a teal (#005A3C) marker used for the microservices column; forest-green (#0D3D28) accent chair in the background.
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A Nigerian software architect (woman, late 30s, smart blazer) stands at a glass whiteboard in a modern tech office, drawing a service architecture diagram with markers. The diagram shows two columns: left labelled "Monolith" with a single large block; right labelled "Microservices" with multiple smaller interconnected boxes and arrows. She is mid-stroke, her expression engaged and explanatory. A male colleague (Nigerian, early 30s) sits slightly to one side watching and holding a laptop with a system diagram open. Natural light from a large window behind her, overhead diffused office lighting from the front. Shot from a slight low angle capturing both subjects and the full whiteboard. No colour grade. Subject sits in the middle two-thirds of the frame so the image survives the 1.91:1 social crop, the 2:1 article hero crop and the 400 × 225 related-card crop. Dry-erase ink streaks the glass and a marker sits uncapped on the ledge. Colour accents: a teal (#005A3C) marker used for the microservices column; forest-green (#0D3D28) accent chair in the background.
 
 Path: /assets/images/insights/microservices-thumb.jpg
-Dimensions: 400 × 225 px minimum, 16:9 landscape
-Placement: Related article thumbnail — Microservices vs Monolith
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (hero image and og:image)
+Placement: Article hero image, og:image and twitter:image for "Microservices vs Monolith", also reused as the related-article card thumbnail. Used by the page automatically once saved at the Path above.
 
 ## [insights/mobile-first-thumb.jpg]
 Page Name: /insights/blog/mobile-first-low-bandwidth/
-Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A Nigerian mobile developer (man, late 20s, smart casual) tests an app on a mid-range Android smartphone while sitting at a desk in a Lagos workspace. His laptop screen behind him shows a Figma mobile UI design and Chrome DevTools open to the Network tab, displaying low-bandwidth throttling settings. The phone displays the app under test: a clean, text-first interface with minimal images, optimised for data saving. His expression is concentrated, one hand holding the phone, one on the keyboard. Overhead diffused office lighting. Shot from across the desk at eye level, capturing both the phone screen and the laptop screens clearly in the same frame. No colour grade. Scene reads at 16:9 thumbnail size. Colour accents: a teal (#005A3C) branded phone case; forest-green (#0D3D28) succulent on the windowsill behind.
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A Nigerian mobile developer (man, late 20s, smart casual) tests an app on a mid-range Android smartphone while sitting at a desk in a Lagos workspace. His laptop screen behind him shows a Figma mobile UI design and Chrome DevTools open to the Network tab, displaying low-bandwidth throttling settings. The phone displays the app under test: a clean, text-first interface with minimal images, optimised for data saving. His expression is concentrated, one hand holding the phone, one on the keyboard. Overhead diffused office lighting. Shot from across the desk at eye level, capturing both the phone screen and the laptop screens clearly in the same frame. No colour grade. Subject sits in the middle two-thirds of the frame so the image survives the 1.91:1 social crop, the 2:1 article hero crop and the 400 × 225 related-card crop. The phone screen has a hairline scuff and a charging cable trails across the desk. Colour accents: a teal (#005A3C) branded phone case; forest-green (#0D3D28) succulent on the windowsill behind.
 
 Path: /assets/images/insights/mobile-first-thumb.jpg
-Dimensions: 400 × 225 px minimum, 16:9 landscape
-Placement: Related article thumbnail — Building Mobile-First for Low-Bandwidth Africa
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (hero image and og:image)
+Placement: Article hero image, og:image and twitter:image for "Building Mobile-First for Low-Bandwidth Africa", also reused as the related-article card thumbnail. Used by the page automatically once saved at the Path above.
 
 ## [insights/rag-pipelines-thumb.jpg]
 Page Name: /insights/blog/rag-pipelines-production/
-Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian AI engineer (woman, early 30s, smart casual) reviews a Retrieval-Augmented Generation pipeline output on a large monitor in a modern Lagos tech office. The screen shows a split view: left panel displaying retrieved document chunks with relevance scores highlighted; right panel showing the final LLM-generated answer. She leans slightly forward, one hand on the mouse, expression analytical. A second monitor behind shows a vector database (Pinecone or similar) dashboard with document counts and embedding metrics. Overhead diffused office lighting with a slight glow from both monitors. Shot from a slight low angle across the desk, capturing her face and both screens clearly. No colour grade. Scene reads at 16:9 thumbnail size. Colour accents: a teal (#005A3C) branded mug on the corner of the desk; a forest-green (#0D3D28) potted plant on the shelf above the monitors.
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian AI engineer (woman, early 30s, smart casual) reviews a Retrieval-Augmented Generation pipeline output on a large monitor in a modern Lagos tech office. The screen shows a split view: left panel displaying retrieved document chunks with relevance scores highlighted; right panel showing the final LLM-generated answer. She leans slightly forward, one hand on the mouse, expression analytical. A second monitor behind shows a vector database (Pinecone or similar) dashboard with document counts and embedding metrics. Overhead diffused office lighting. Shot from a slight low angle across the desk, capturing her face and both screens clearly. No colour grade. Subject sits in the middle two-thirds of the frame so the image survives the 1.91:1 social crop, the 2:1 article hero crop and the 400 × 225 related-card crop. A half-finished glass of water leaves a ring on a stack of printouts. Colour accents: a teal (#005A3C) branded mug on the corner of the desk; a forest-green (#0D3D28) potted plant on the shelf above the monitors.
 
 Path: /assets/images/insights/rag-pipelines-thumb.jpg
-Dimensions: 400 × 225 px minimum, 16:9 landscape
-Placement: Related article thumbnail — RAG Pipelines in Production
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (hero image and og:image)
+Placement: Article hero image, og:image and twitter:image for "RAG Pipelines in Production", also reused as the related-article card thumbnail. Used by the page automatically once saved at the Path above.
 
 ---
 
@@ -3589,3 +3589,53 @@ Path: /assets/images/culture/csr/story.jpg
 Dimensions: 1200 × 800 px minimum, 3:2 landscape
 Placement: Story grid — left column image beside CSR narrative copy.
 
+
+
+---
+
+# Digital PR Articles: Missing Hero and OG Images (19 to 23)
+
+## [digital-pr-blog/dpr-article-19.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/does-pr-help-google-ranking/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A Nigerian marketing manager (woman, mid-30s, smart casual blouse) sits at a desk in a small Lagos office, comparing a printed screenshot of a Google search results page with the laptop in front of her. On the printout one result, a news article about her company, is circled in pen; the page text is too small to read and no real publication names or logos are visible. She is mid-thought, pen resting against her lip, looking at the printout rather than the camera. Overcast daylight from a window on her left, plus standard office overhead lighting. Shot at eye level from across the desk, her face, the circled printout and the laptop all in frame. A half-finished cup of tea has left a ring on the desk and a sticky note is stuck crookedly to the laptop lid. Colour accents: a forest-green (#0D3D28) notebook or folder in frame and one teal (#005A3C) item such as a mug, lanyard or pen. No dramatic lighting, no colour grade, no neon or screen glow. Nigerian professional context, real people doing real work, not posed for the camera.
+Path: /assets/images/digital-pr-blog/dpr-article-19.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (hero image and og:image)
+Placement: Article hero image, og:image and twitter:image for "Does PR Help Your Google Ranking? What to Expect and What Not To". Subject sits in the middle two-thirds of the frame so it survives the 1.91:1 social crop and the 2:1 article hero crop. Used by the page automatically once saved at the Path above.
+
+---
+
+## [digital-pr-blog/dpr-article-20.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/how-long-does-it-take-to-get-published/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A Nigerian PR coordinator (man, early 30s, collared shirt, sleeves rolled) stands at a wall-mounted whiteboard in a small Yaba, Lagos agency office, drawing a marker line across a hand-drawn publication timeline of days and stages. A laptop on the desk behind him shows an email thread (illegible) and his phone lies face up beside it. He is half-turned toward the camera, mid-stroke, concentrating. Natural window light from the right with standard overhead office lighting. Shot from a slight distance so the timeline, the coordinator and the desk read together. A wall fan sits in the corner of the frame and a strip of tape is peeling at the corner of the whiteboard. Colour accents: a forest-green (#0D3D28) notebook or folder in frame and one teal (#005A3C) item such as a mug, lanyard or pen. No dramatic lighting, no colour grade, no neon or screen glow. Nigerian professional context, real people doing real work, not posed for the camera.
+Path: /assets/images/digital-pr-blog/dpr-article-20.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (hero image and og:image)
+Placement: Article hero image, og:image and twitter:image for "How Long Does It Take to Get Published, and What Happens After You Pay?". Subject sits in the middle two-thirds of the frame so it survives the 1.91:1 social crop and the 2:1 article hero crop. Used by the page automatically once saved at the Path above.
+
+---
+
+## [digital-pr-blog/dpr-article-21.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/how-much-does-press-release-distribution-cost-in-nigeria/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A Nigerian business owner (man, mid-40s, smart casual shirt) and a PR consultant (woman, late 30s, blazer) sit across a small meeting table in a Lagos office, working through a printed price sheet together. She points at one line with a pen while he holds a handheld calculator, brow slightly raised, weighing the figure. A notepad between them has handwritten naira amounts partly circled (illegible at this scale). Window light from the side plus standard office overhead lighting. Shot at table height from the end of the table so both faces and the price sheet are visible. A water bottle has left condensation rings on the table and the price sheet has a crease down its middle. Colour accents: a forest-green (#0D3D28) notebook or folder in frame and one teal (#005A3C) item such as a mug, lanyard or pen. No dramatic lighting, no colour grade, no neon or screen glow. Nigerian professional context, real people doing real work, not posed for the camera.
+Path: /assets/images/digital-pr-blog/dpr-article-21.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (hero image and og:image)
+Placement: Article hero image, og:image and twitter:image for "How Much Does Press Release Distribution Cost in Nigeria?". Subject sits in the middle two-thirds of the frame so it survives the 1.91:1 social crop and the 2:1 article hero crop. Used by the page automatically once saved at the Path above.
+
+---
+
+## [digital-pr-blog/dpr-article-22.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/how-to-get-featured-in-nigerian-news-outlets/
+Prompt: Documentary photograph on location, 35mm lens, full-frame DSLR. A Nigerian founder (woman, early 30s, smart casual jacket) stands at a roadside newspaper stand in Lagos holding up a folded printed newspaper, reading a story on the inside page with a quiet, surprised half-smile. Mastheads, headlines and logos are not legible and no real publication is identifiable. The stand's rack of papers and magazines fills the background, and a vendor is partly visible, out of focus. Overcast daylight, soft and even, no direct sun. Shot at eye level from a slight angle. The newspaper is creased from handling, a corner of the rack is held with tape, and a small amount of street dust is visible on the stand. Colour accents: a forest-green (#0D3D28) notebook or folder in frame and one teal (#005A3C) item such as a mug, lanyard or pen. No dramatic lighting, no colour grade, no neon or screen glow. Nigerian professional context, real people doing real work, not posed for the camera.
+Path: /assets/images/digital-pr-blog/dpr-article-22.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (hero image and og:image)
+Placement: Article hero image, og:image and twitter:image for "How to Get Featured in Nigerian News Outlets (Step by Step)". Subject sits in the middle two-thirds of the frame so it survives the 1.91:1 social crop and the 2:1 article hero crop. Used by the page automatically once saved at the Path above.
+
+---
+
+## [digital-pr-blog/dpr-article-23.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/press-release-vs-sponsored-post-vs-oped/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR, shot from a raised three-quarter angle. A Nigerian communications manager (man, early 40s, collared shirt) sits at a desk with three printed documents laid side by side in front of him: a one-page press release, a sponsored-article layout with a photo block, and an opinion piece with a byline box. All text is illegible. He holds a pen over the middle document, undecided, looking from one page to the next. Window light from the left plus standard office overhead lighting. His laptop is open but pushed to the side. A coffee ring marks the press release, a paperclip holds one page, and pencil scribbles run down the margin of the op-ed draft. Colour accents: a forest-green (#0D3D28) notebook or folder in frame and one teal (#005A3C) item such as a mug, lanyard or pen. No dramatic lighting, no colour grade, no neon or screen glow. Nigerian professional context, real people doing real work, not posed for the camera.
+Path: /assets/images/digital-pr-blog/dpr-article-23.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (hero image and og:image)
+Placement: Article hero image, og:image and twitter:image for "Press Release vs Sponsored Post vs Op-Ed: Which One Do You Need?". Subject sits in the middle two-thirds of the frame so it survives the 1.91:1 social crop and the 2:1 article hero crop. Used by the page automatically once saved at the Path above.
+
+---
