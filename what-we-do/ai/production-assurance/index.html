@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#003020">
-  <title>Production Assurance | AI &amp; Automation | GreaterHeight Technologies</title>
-  <meta name="description" content="Production Assurance for AI systems by GreaterHeight Technologies. Monitoring, evaluation, and governance frameworks that keep your AI systems reliable, accurate, and compliant after deployment.">
+  <meta name="theme-color" content="#003020">
+  <title>AI Production Assurance | GreaterHeight Technologies</title>
+  <meta name="description" content="AI production assurance and MLOps by GreaterHeight Technologies. We monitor model performance, detect drift, automate retraining pipelines, and maintain AI audit trails so your systems stay accurate and compliant after deployment.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://greaterheight.tech/what-we-do/ai/production-assurance/">
-<link rel="manifest" href="/site.webmanifest">
+  <link rel="manifest" href="/site.webmanifest">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://greaterheight.tech/what-we-do/ai/production-assurance/">
-  <meta property="og:title" content="Production Assurance | AI &amp; Automation | GreaterHeight Technologies">
-  <meta property="og:description" content="AI systems degrade silently after deployment. GreaterHeight's Production Assurance programme keeps your AI performing, governed, and trustworthy in live environments.">
-  <meta property="og:image" content="https://greaterheight.tech/assets/images/og/og-production-assurance.jpg">
+  <meta property="og:title" content="AI Production Assurance | GreaterHeight Technologies">
+  <meta property="og:description" content="AI systems degrade silently after deployment. We build the monitoring, drift detection, retraining pipelines, and compliance logging that keep your AI reliable and accountable in production.">
+  <meta property="og:image" content="https://greaterheight.tech/assets/images/og/og-ai-production-assurance.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="/assets/images/logo/favicon.png">
   <link rel="apple-touch-icon" href="/assets/images/icons/apple-touch-icon.png">
@@ -27,410 +27,94 @@
     "@graph": [
       {"@type":"Organization","@id":"https://greaterheight.tech/#organization","name":"GreaterHeight Technologies Limited","url":"https://greaterheight.tech"},
       {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},{"@type":"ListItem","position":2,"name":"What We Do","item":"https://greaterheight.tech/what-we-do/"},{"@type":"ListItem","position":3,"name":"AI & Automation","item":"https://greaterheight.tech/what-we-do/ai/"},{"@type":"ListItem","position":4,"name":"Production Assurance","item":"https://greaterheight.tech/what-we-do/ai/production-assurance/"}]},
-      {"@type":"Service","name":"Production Assurance for AI Systems","description":"Monitoring, evaluation, and governance frameworks that keep AI systems reliable, accurate, and compliant after deployment. Includes performance drift detection, hallucination testing, human-in-the-loop controls, and regulatory compliance support.","provider":{"@id":"https://greaterheight.tech/#organization"},"url":"https://greaterheight.tech/what-we-do/ai/production-assurance/"},
+      {"@type":"Service","name":"AI Production Assurance","description":"Model performance monitoring, data and concept drift detection, A/B testing and model comparison, retraining pipeline automation, AI audit and compliance logging, and alerting and incident response. We build the operational infrastructure that keeps AI systems accurate, reliable, and accountable after deployment.","provider":{"@id":"https://greaterheight.tech/#organization"},"url":"https://greaterheight.tech/what-we-do/ai/production-assurance/"},
       {"@type":"FAQPage","mainEntity":[
-        {"@type":"Question","name":"Why do AI systems need ongoing monitoring after deployment?","acceptedAnswer":{"@type":"Answer","text":"Unlike traditional software, AI systems do not fail in obvious ways. A rule-based system either executes its logic or throws an exception; an AI model degrades gradually and silently. The underlying language model may be updated by the provider, changing output behaviour without notice. The distribution of real-world inputs your system receives shifts away from your training and evaluation data as usage patterns evolve. Adversarial users find prompts that expose edge-case behaviours. Factual information referenced in your system prompt becomes outdated. These are not theoretical risks; they are the normal lifecycle of an AI system in production. Without a monitoring programme, you discover these issues from user complaints rather than from your own instruments."}},
-        {"@type":"Question","name":"What is model drift and how do you detect it?","acceptedAnswer":{"@type":"Answer","text":"Model drift is a change in the statistical properties of a model's outputs over time. It has two main forms. Data drift occurs when the inputs the system receives in production differ from the inputs it was designed and evaluated for — the vocabulary, the complexity, the topic mix, or the user intent all shift gradually as the product reaches new user segments. Concept drift occurs when the underlying relationship the model learned becomes less valid — a customer support model trained on queries from one year ago may perform poorly on a query mix that reflects new product features. We detect drift using an automated evaluation harness that runs a fixed set of reference test cases against the live system on a scheduled basis. When the pass rate on any test category drops below a threshold, we receive an alert and investigate."}},
-        {"@type":"Question","name":"What is included in a Production Assurance retainer?","acceptedAnswer":{"@type":"Answer","text":"A Production Assurance retainer covers five things: continuous automated evaluation (a scheduled evaluation suite that runs your system against a maintained set of test cases and flags regressions), performance monitoring (latency, cost, and availability dashboards with alerting), incident response (a defined SLA for investigation and remediation when an alert fires), governance reporting (a monthly report documenting system performance, test results, any incidents, and recommended changes), and prompt and configuration management (version-controlled management of your system prompt and configuration, with a change log and the ability to roll back). Retainers are scoped to the number of AI systems covered and the complexity of the evaluation suite, and are renewed quarterly."}},
-        {"@type":"Question","name":"How do you handle hallucinations and factual inaccuracy in production?","acceptedAnswer":{"@type":"Answer","text":"Hallucinations — outputs that are confidently stated but factually incorrect — are managed through a combination of system design and ongoing evaluation. At the system design level, we use retrieval-augmented generation to ground the model's answers in verifiable source documents, we design output formats that make claims attributable to sources, and we build confidence thresholds that route low-confidence outputs to human review rather than directly to users. At the evaluation level, we maintain a set of factual accuracy test cases that are run on a scheduled basis. When factual accuracy scores drop, we investigate whether the issue is in the retrieval layer, the prompt, or the model, and address accordingly. For regulated industries, we maintain an audit trail of citations that connects every AI-generated claim to the source document that supports it."}},
-        {"@type":"Question","name":"Can you help us meet AI governance and regulatory requirements?","acceptedAnswer":{"@type":"Answer","text":"Yes. AI governance requirements vary by jurisdiction and industry. We help organisations map their AI use cases to applicable regulatory frameworks, document the controls they have in place, and produce the audit evidence those frameworks require. This includes maintaining records of model versions and configuration changes, documenting evaluation methodology and results, recording human oversight decisions, and producing risk assessments for AI systems that make or influence consequential decisions. For organisations in sectors with explicit AI-related obligations — financial services, healthcare, education — we build the governance programme against the specific requirements of those frameworks rather than a generic model."}}
+        {"@type":"Question","name":"What is model drift and why does it matter?","acceptedAnswer":{"@type":"Answer","text":"Model drift is the degradation of an AI model's performance over time, caused by changes in the real-world data it encounters in production. There are two types: data drift, where the statistical distribution of input data changes (for example, a fraud detection model encounters transaction patterns it was not trained on); and concept drift, where the relationship between inputs and the correct output changes (for example, what constitutes a suspicious transaction shifts as fraud tactics evolve). Both types cause a model to become progressively less accurate without producing any visible errors. Without monitoring, organisations often discover drift only after it has already caused significant business harm."}},
+        {"@type":"Question","name":"How do you detect when an AI model is degrading in production?","acceptedAnswer":{"@type":"Answer","text":"We implement three layers of monitoring. First, we track ground-truth performance metrics: for models where the correct output can be verified, we measure accuracy, precision, recall, and other task-specific metrics against labelled samples from production data on a continuous basis. Second, we monitor input data distributions using statistical tests that detect when production inputs are diverging from the training distribution, flagging potential data drift before it affects measured performance. Third, we monitor output distributions: when the model's predicted distribution shifts without a corresponding change in input distribution, this often indicates concept drift. These three layers together give early warning of degradation before it reaches a level that causes visible business impact."}},
+        {"@type":"Question","name":"What is a retraining pipeline and when should it be triggered?","acceptedAnswer":{"@type":"Answer","text":"A retraining pipeline is an automated system that collects new labelled training data, prepares it, trains a new version of the model, evaluates it against a held-out test set, and promotes it to production if it passes evaluation criteria. Retraining triggers can be time-based (retrain monthly), performance-based (retrain when measured accuracy drops below a threshold), distribution-based (retrain when input drift exceeds a statistical threshold), or manual (retrain on demand when a significant real-world event changes the business context). We design retraining pipelines that are automated where the triggers are well-understood, and human-gated where model updates carry significant business risk."}},
+        {"@type":"Question","name":"What does AI audit and compliance logging cover?","acceptedAnswer":{"@type":"Answer","text":"AI audit logging creates a verifiable record of how an AI system made its decisions over time. For regulatory compliance purposes, this typically includes: logging every model prediction with its input, output, confidence score, and model version at the time; recording model version history with deployment dates and the evaluation results that justified each deployment; maintaining data lineage records for training data; and providing an audit trail of model changes and the approvals that authorised them. The specific requirements depend on your industry and jurisdiction: financial services, healthcare, and regulated sectors each have their own standards. We implement logging architectures that satisfy the requirements you face, with the ability to produce compliance reports on demand."}},
+        {"@type":"Question","name":"How is AI production assurance different from standard software monitoring?","acceptedAnswer":{"@type":"Answer","text":"Standard software monitoring tells you when a system is failing: response times are high, error rates have increased, a service is down. AI production assurance must also detect when a system is producing wrong outputs that look correct. A model that predicts the wrong outcome returns a valid prediction — there is no exception to catch, no 500 error to alert on. This silent degradation requires a fundamentally different monitoring approach: statistical distribution testing, ground-truth performance tracking, and business-metric correlation analysis. Additionally, AI systems require model versioning and rollback capabilities that standard software deployments do not need, and compliance documentation requirements that go beyond standard operational logs."}}
       ]}
     ]
   }
-  /* ---- SITE SEARCH ---- */
+  </script>
+  <script>
 var SEARCH_INDEX=[
   {title:'Who We Are',path:'/who-we-are/',group:'Company',category:'company'},
   {title:'Company Overview',path:'/who-we-are/company-overview/',group:'Company',category:'company'},
-  {title:'Core Purpose & Mission',path:'/who-we-are/core-purpose-mission/',group:'Company',category:'company'},
-  {title:'Our Values',path:'/who-we-are/our-values/',group:'Company',category:'company'},
-  {title:'Our Approach',path:'/who-we-are/our-approach/',group:'Company',category:'company'},
   {title:'Our Team',path:'/who-we-are/our-team/',group:'Company',category:'company'},
-  {title:'Why GreaterHeight',path:'/who-we-are/why-greaterheight/',group:'Company',category:'company'},
-  {title:'Careers',path:'/culture/career-opportunities/',group:'Company',category:'company'},
   {title:'Case Studies',path:'/case-studies/',group:'Company',category:'company'},
   {title:'Insights',path:'/insights/',group:'Company',category:'company'},
-  {title:'Client Testimonials',path:'/insights/testimonials/',group:'Company',category:'company'},
+  {title:'Careers',path:'/culture/career-opportunities/',group:'Company',category:'company'},
   {title:'What We Do',path:'/what-we-do/',group:'Services',category:'service'},
-  {title:'Custom Software Development',path:'/what-we-do/engineering/custom-software/',group:'Services',category:'service'},
-  {title:'Mobile App Development',path:'/what-we-do/engineering/mobile-app/',group:'Services',category:'service'},
-  {title:'Web Application Development',path:'/what-we-do/engineering/web-application/',group:'Services',category:'service'},
-  {title:'Cross Platform App Development',path:'/what-we-do/engineering/cross-platform/',group:'Services',category:'service'},
-  {title:'MVP Development',path:'/what-we-do/engineering/mvp/',group:'Services',category:'service'},
-  {title:'SaaS Development',path:'/what-we-do/engineering/saas/',group:'Services',category:'service'},
   {title:'AI Consulting',path:'/what-we-do/ai/consulting/',group:'Services',category:'service'},
   {title:'AI-Augmented Development',path:'/what-we-do/ai/augmented-development/',group:'Services',category:'service'},
   {title:'Generative AI & LLMs',path:'/what-we-do/ai/generative-ai-llms/',group:'Services',category:'service'},
   {title:'AI Agents & Automation',path:'/what-we-do/ai/agents-automation/',group:'Services',category:'service'},
+  {title:'Production Assurance',path:'/what-we-do/ai/production-assurance/',group:'Services',category:'service'},
+  {title:'Custom Software Development',path:'/what-we-do/engineering/custom-software/',group:'Services',category:'service'},
+  {title:'Mobile App Development',path:'/what-we-do/engineering/mobile-app/',group:'Services',category:'service'},
+  {title:'Web Application Development',path:'/what-we-do/engineering/web-application/',group:'Services',category:'service'},
+  {title:'MVP Development',path:'/what-we-do/engineering/mvp/',group:'Services',category:'service'},
+  {title:'SaaS Development',path:'/what-we-do/engineering/saas/',group:'Services',category:'service'},
   {title:'Data Engineering',path:'/what-we-do/data/engineering/',group:'Services',category:'service'},
-  {title:'Analytics & Business Intelligence',path:'/what-we-do/data/analytics-bi/',group:'Services',category:'service'},
-  {title:'Cloud Migration',path:'/what-we-do/data/cloud-migration/',group:'Services',category:'service'},
-  {title:'Cloud & DevOps',path:'/what-we-do/data/cloud-devops/',group:'Services',category:'service'},
-  {title:'Digital Transformation',path:'/what-we-do/enterprise/digital-transformation/',group:'Services',category:'service'},
-  {title:'Legacy Modernisation',path:'/what-we-do/enterprise/legacy-modernisation/',group:'Services',category:'service'},
-  {title:'IT Strategy Consulting',path:'/what-we-do/enterprise/consulting/',group:'Services',category:'service'},
-  {title:'Blockchain',path:'/what-we-do/enterprise/blockchain/',group:'Services',category:'service'},
-  {title:'Internet of Things (IoT)',path:'/what-we-do/enterprise/iot/',group:'Services',category:'service'},
-  {title:'SEO — Search Engine Optimisation',path:'/what-we-do/marketing/seo/',group:'Digital Marketing',category:'service'},
-  {title:'Personal Branding',path:'/what-we-do/marketing/personal-branding/',group:'Digital Marketing',category:'service'},
-  {title:'Social Media Marketing',path:'/what-we-do/marketing/social-media/',group:'Digital Marketing',category:'service'},
-  {title:'Content Development',path:'/what-we-do/marketing/content/',group:'Digital Marketing',category:'service'},
-  {title:'PPC Advertising',path:'/what-we-do/marketing/ppc/',group:'Digital Marketing',category:'service'},
-  {title:'Online Reputation Management',path:'/what-we-do/marketing/online-reputation/',group:'Digital Marketing',category:'service'},
-  {title:'Display Advertising',path:'/what-we-do/marketing/display/',group:'Digital Marketing',category:'service'},
-  {title:'Lead Generation',path:'/what-we-do/marketing/lead-gen/',group:'Digital Marketing',category:'service'},
-  {title:'CRO — Conversion Rate Optimisation',path:'/what-we-do/marketing/cro/',group:'Digital Marketing',category:'service'},
-  {title:'Digital PR & Communication',path:'/what-we-do/digital-pr-communication/',group:'Digital Marketing',category:'service'},
-  {title:'Thought Leadership',path:'/what-we-do/digital-pr-communication/thought-leadership/',group:'Digital Marketing',category:'service'},
-  {title:'Media Placement & Pricing',path:'/what-we-do/digital-pr-communication/media-placement/',group:'Digital Marketing',category:'service'},
-  {title:'DigitalSIWES',path:'/products-solutions/digitalsiwes/',group:'Products',category:'service'},
-  {title:'SearchArtisans',path:'/products-solutions/searchartisans/',group:'Products',category:'service'},
-  {title:'eCertMan',path:'/products-solutions/ecertman/',group:'Products',category:'service'},
-  {title:'MatrimonyRoll',path:'/products-solutions/matrimonyroll/',group:'Products',category:'service'},
-  {title:'GreaterHeight Academy',path:'/products-solutions/greaterheight-academy/',group:'Products',category:'service'},
-  {title:'Personal Brand Authority — Dr. Julius Olugbade',path:'/case-studies/julius-olugbade/',group:'Case Studies',category:'client'},
-  {title:'Fintech Platform Case Study',path:'/case-studies/fintech-platform/',group:'Case Studies',category:'client'},
-  {title:'AI Telehealth Case Study',path:'/case-studies/ai-telehealth/',group:'Case Studies',category:'client'},
-  {title:'Salon Booking App Case Study',path:'/case-studies/salon-booking/',group:'Case Studies',category:'client'},
-  {title:'For Individuals',path:'/who-we-serve/individuals/',group:'Clients',category:'client'},
-  {title:'For Businesses & Startups',path:'/who-we-serve/businesses/',group:'Clients',category:'client'},
-  {title:'For Organisations',path:'/who-we-serve/organisations/',group:'Clients',category:'client'},
-  {title:'For Nations',path:'/who-we-serve/nations/',group:'Clients',category:'client'},
-  {title:'Industries',path:'/industries/',group:'Industries',category:'industry'},
-  {title:'Fintech & Banking',path:'/industries/financial-technology/',group:'Industries',category:'industry'},
-  {title:'Healthcare',path:'/industries/healthcare/',group:'Industries',category:'industry'},
-  {title:'Telecoms',path:'/industries/telecoms/',group:'Industries',category:'industry'},
-  {title:'Oil & Gas',path:'/industries/oil-gas/',group:'Industries',category:'industry'},
-  {title:'Public Sector',path:'/industries/public-sector/',group:'Industries',category:'industry'},
-  {title:'Retail & E-Commerce',path:'/industries/retail-ecommerce/',group:'Industries',category:'industry'},
-  {title:'Education & eLearning',path:'/industries/education-elearning/',group:'Industries',category:'industry'},
-  {title:'Real Estate',path:'/industries/real-estate/',group:'Industries',category:'industry'},
-  {title:'How We Do It',path:'/how-we-do-it/',group:'Approach',category:'approach'},
+  {title:'SEO',path:'/what-we-do/marketing/seo/',group:'Digital Marketing',category:'service'},
   {title:'Contact Us',path:'/contact/',group:'Contact',category:'contact'},
-  {title:'Start a Project',path:'/contact/',group:'Contact',category:'contact'},
-  {title:'Blog & Articles',path:'/insights/blog/',group:'Insights',category:'company'},
-  {title:'White Papers',path:'/insights/white-papers/',group:'Insights',category:'company'},
-  {title:'Webinars',path:'/insights/webinars/',group:'Insights',category:'company'},
-  {title:'FAQs',path:'/insights/faq/',group:'Insights',category:'company'},
 ];
-var CATEGORY_ICONS={
-  company:'<circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>',
-  service:'<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>',
-  approach:'<path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>',
-  client:'<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
-  industry:'<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>',
-  contact:'<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>',
-};
-(function(){
-  var overlay=document.getElementById('search-overlay');
-  var btn=document.getElementById('search-btn');
-  var input,results,activeIdx=-1;
-  if(!overlay)return;
-  function openSearch(){overlay.classList.add('open');overlay.setAttribute('aria-hidden','false');if(input)input.focus();document.body.style.overflow='hidden';}
-  function closeSearch(){overlay.classList.remove('open');overlay.setAttribute('aria-hidden','true');document.body.style.overflow='';if(input)input.value='';if(results)results.innerHTML='';activeIdx=-1;}
-  if(btn)btn.addEventListener('click',openSearch);
-  document.addEventListener('keydown',function(e){
-    if((e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA')||(e.ctrlKey&&e.key==='k')){e.preventDefault();openSearch();}
-    if(e.key==='Escape'&&overlay.classList.contains('open'))closeSearch();
-  });
-  overlay.addEventListener('click',function(e){if(e.target===overlay)closeSearch();});
-  overlay.querySelector('.search-esc-badge').addEventListener('click',closeSearch);
-  input=overlay.querySelector('.search-input-row input');
-  results=overlay.querySelector('.search-results');
-  function escHtml(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
-  function filter(q){
-    q=q.toLowerCase().trim();results.innerHTML='';activeIdx=-1;
-    if(!q)return;
-    var matched=SEARCH_INDEX.filter(function(item){return item.title.toLowerCase().includes(q)||item.group.toLowerCase().includes(q)||item.path.toLowerCase().includes(q);});
-    if(!matched.length){results.innerHTML='<p style="padding:1.5rem 1.25rem;color:var(--txt-3,#9A9A94);font-size:.9rem;">No results for <strong>'+escHtml(q)+'</strong></p>';return;}
-    var groups={};
-    matched.forEach(function(item){if(!groups[item.group])groups[item.group]=[];groups[item.group].push(item);});
-    Object.keys(groups).forEach(function(grp){
-      var head=document.createElement('div');head.className='search-result-group-head';head.textContent=grp;results.appendChild(head);
-      groups[grp].forEach(function(item){
-        var icon=CATEGORY_ICONS[item.category]||CATEGORY_ICONS.service;
-        var el=document.createElement('a');
-        el.className='search-result-item';
-        el.href=item.path;
-        el.setAttribute('role','option');
-        el.innerHTML='<div class="search-result-icon"><svg viewBox="0 0 24 24" aria-hidden="true">'+icon+'</svg></div>'
-          +'<div class="search-result-text"><div class="search-result-title">'+escHtml(item.title)+'</div>'
-          +'<div class="search-result-path">greaterheight.tech'+escHtml(item.path)+'</div></div>'
-          +'<span class="search-result-enter">&#8629; open</span>';
-        el.addEventListener('click',function(e){e.preventDefault();closeSearch();window.location.href=item.path;});
-        results.appendChild(el);
-      });
-    });
-  }
-  function getItems(){return Array.from(results.querySelectorAll('.search-result-item'));}
-  function setActive(idx){var items=getItems();items.forEach(function(el,i){el.classList.toggle('active',i===idx);});if(items[idx])items[idx].scrollIntoView({block:'nearest'});activeIdx=idx;}
-  input.addEventListener('input',function(){filter(input.value);});
-  overlay.addEventListener('keydown',function(e){
-    var items=getItems();
-    if(e.key==='ArrowDown'){e.preventDefault();setActive(Math.min(activeIdx+1,items.length-1));}
-    else if(e.key==='ArrowUp'){e.preventDefault();setActive(Math.max(activeIdx-1,0));}
-    else if(e.key==='Enter'&&activeIdx>=0&&items[activeIdx]){var href=items[activeIdx].href;closeSearch();window.location.href=href;}
-  });
-})();
-</script>
+var CATEGORY_ICONS={company:'<circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>',service:'<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>',contact:'<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>'};
+(function(){var overlay=document.getElementById('search-overlay');var btn=document.getElementById('search-btn');var input,results,activeIdx=-1;if(!overlay)return;function openSearch(){overlay.classList.add('open');overlay.setAttribute('aria-hidden','false');if(input)input.focus();document.body.style.overflow='hidden';}function closeSearch(){overlay.classList.remove('open');overlay.setAttribute('aria-hidden','true');document.body.style.overflow='';if(input)input.value='';if(results)results.innerHTML='';activeIdx=-1;}if(btn)btn.addEventListener('click',openSearch);document.addEventListener('keydown',function(e){if((e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA')||(e.ctrlKey&&e.key==='k')){e.preventDefault();openSearch();}if(e.key==='Escape'&&overlay.classList.contains('open'))closeSearch();});overlay.addEventListener('click',function(e){if(e.target===overlay)closeSearch();});overlay.querySelector('.search-esc-badge').addEventListener('click',closeSearch);input=overlay.querySelector('.search-input-row input');results=overlay.querySelector('.search-results');function escHtml(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}function filter(q){q=q.toLowerCase().trim();results.innerHTML='';activeIdx=-1;if(!q)return;var matched=SEARCH_INDEX.filter(function(item){return item.title.toLowerCase().includes(q)||item.group.toLowerCase().includes(q)||item.path.toLowerCase().includes(q);});if(!matched.length){results.innerHTML='<p style="padding:1.5rem 1.25rem;color:var(--txt-3,#9A9A94);font-size:.9rem;">No results for <strong>'+escHtml(q)+'</strong></p>';return;}var groups={};matched.forEach(function(item){if(!groups[item.group])groups[item.group]=[];groups[item.group].push(item);});Object.keys(groups).forEach(function(grp){var head=document.createElement('div');head.className='search-result-group-head';head.textContent=grp;results.appendChild(head);groups[grp].forEach(function(item){var icon=CATEGORY_ICONS[item.category]||CATEGORY_ICONS.service;var el=document.createElement('a');el.className='search-result-item';el.href=item.path;el.setAttribute('role','option');el.innerHTML='<div class="search-result-icon"><svg viewBox="0 0 24 24" aria-hidden="true">'+icon+'</svg></div><div class="search-result-text"><div class="search-result-title">'+escHtml(item.title)+'</div><div class="search-result-path">greaterheight.tech'+escHtml(item.path)+'</div></div><span class="search-result-enter">&#8629; open</span>';el.addEventListener('click',function(e){e.preventDefault();closeSearch();window.location.href=item.path;});results.appendChild(el);});});} function getItems(){return Array.from(results.querySelectorAll('.search-result-item'));}function setActive(idx){var items=getItems();items.forEach(function(el,i){el.classList.toggle('active',i===idx);});if(items[idx])items[idx].scrollIntoView({block:'nearest'});activeIdx=idx;}input.addEventListener('input',function(){filter(input.value);});overlay.addEventListener('keydown',function(e){var items=getItems();if(e.key==='ArrowDown'){e.preventDefault();setActive(Math.min(activeIdx+1,items.length-1));}else if(e.key==='ArrowUp'){e.preventDefault();setActive(Math.max(activeIdx-1,0));}else if(e.key==='Enter'&&activeIdx>=0&&items[activeIdx]){var href=items[activeIdx].href;closeSearch();window.location.href=href;}});})();
+  </script>
 
   <style>
-    :root {
-      --forest:#0D3D28;--forest-deep:#003020;--teal:#005A3C;--teal-mid:#1A7A5E;--teal-glow:#1EB496;--mint:#97EFC9;--teal-lite:#EAF5F1;--teal-pale:#F4FBF8;--cr:#8C0D0C;--cr-mid:#B41414;--cr-lite:#F5EDED;--cr-pale:#FDF6F6;--wine:#6B0F1A;--cream:#FDFAF4;--light:#E8E4DC;--white:#FFFFFF;--gold:#C9A84C;--amber:#D4850A;
-      --grad-hero:linear-gradient(180deg,rgba(0,30,15,.97) 0%,rgba(13,61,40,.9) 50%,rgba(0,48,32,.7) 100%);--grad-rule:linear-gradient(to right,#8C0D0C,#1EB496);--bg:#FDFAF4;--bg-alt:#F7F3EC;--bg-dark:#003020;--bg-card:#FFFFFF;--border:#E8E4DC;--txt:#2E2E2C;--txt-2:#6A6A64;--txt-3:#9A9A94;--font:"Lato",Arial,sans-serif;--r:12px;color-scheme:light;
-      --sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-5:24px;--sp-6:32px;--sp-7:48px;--sp-8:64px;--sp-9:96px;--sp-10:128px;
-      --ts-xs:.75rem;--ts-sm:.875rem;--ts-base:1rem;--ts-md:1.125rem;--ts-lg:1.25rem;--ts-xl:1.5rem;--ts-2xl:1.875rem;--ts-3xl:2.25rem;--ts-4xl:3rem;--ts-5xl:3.75rem;
-      --sh-sm:0 1px 3px rgba(0,0,0,.06),0 1px 2px rgba(0,0,0,.04);--sh-md:0 4px 16px rgba(0,0,0,.07),0 2px 6px rgba(0,0,0,.04);--sh-lg:0 12px 40px rgba(0,0,0,.09),0 4px 12px rgba(0,0,0,.05);
-      --ease-out:cubic-bezier(.16,1,.3,1);--dur-fast:220ms;--dur-med:380ms;--dur-slow:600ms;
-    }
+    :root{--forest:#0D3D28;--forest-deep:#003020;--teal:#005A3C;--teal-mid:#1A7A5E;--teal-glow:#1EB496;--mint:#97EFC9;--teal-lite:#EAF5F1;--teal-pale:#F4FBF8;--cr:#8C0D0C;--cr-mid:#B41414;--cr-lite:#F5EDED;--cr-pale:#FDF6F6;--wine:#6B0F1A;--cream:#FDFAF4;--light:#E8E4DC;--white:#FFFFFF;--gold:#C9A84C;--amber:#D4850A;--grad-hero:linear-gradient(180deg,rgba(0,30,15,.97) 0%,rgba(13,61,40,.9) 50%,rgba(0,48,32,.7) 100%);--grad-rule:linear-gradient(to right,#8C0D0C,#1EB496);--bg:#FDFAF4;--bg-alt:#F7F3EC;--bg-dark:#003020;--bg-card:#FFFFFF;--border:#E8E4DC;--txt:#2E2E2C;--txt-2:#6A6A64;--txt-3:#9A9A94;--font:"Lato",Arial,sans-serif;--r:12px;color-scheme:light;--sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-5:24px;--sp-6:32px;--sp-7:48px;--sp-8:64px;--sp-9:96px;--sp-10:128px;--ts-xs:.75rem;--ts-sm:.875rem;--ts-base:1rem;--ts-md:1.125rem;--ts-lg:1.25rem;--ts-xl:1.5rem;--ts-2xl:1.875rem;--ts-3xl:2.25rem;--ts-4xl:3rem;--ts-5xl:3.75rem;--sh-sm:0 1px 3px rgba(0,0,0,.06),0 1px 2px rgba(0,0,0,.04);--sh-md:0 4px 16px rgba(0,0,0,.07),0 2px 6px rgba(0,0,0,.04);--sh-lg:0 12px 40px rgba(0,0,0,.09),0 4px 12px rgba(0,0,0,.05);--ease-out:cubic-bezier(.16,1,.3,1);--dur-fast:220ms;--dur-med:380ms;--dur-slow:600ms;}
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
     html{scroll-behavior:smooth;font-size:16px;}
     body{font-family:var(--font);background:var(--bg);color:var(--txt);line-height:1.6;-webkit-font-smoothing:antialiased;}
-    img{max-width:100%;height:auto;display:block;}
-    a{color:inherit;text-decoration:none;}
-    ul{list-style:none;}
-    ::selection{background:var(--cr-mid);color:var(--white);}
-    :focus-visible{outline:2px solid var(--teal-glow);outline-offset:3px;}
-    .skip-link{position:absolute;top:-40px;left:16px;padding:8px 16px;background:var(--cr);color:var(--white);border-radius:0 0 8px 8px;font-size:var(--ts-sm);font-weight:700;z-index:9999;transition:top var(--dur-fast);}
-    .skip-link:focus{top:0;}
+    img{max-width:100%;height:auto;display:block;}a{color:inherit;text-decoration:none;}ul{list-style:none;}::selection{background:var(--cr-mid);color:var(--white);}:focus-visible{outline:2px solid var(--teal-glow);outline-offset:3px;}
+    .skip-link{position:absolute;top:-40px;left:16px;padding:8px 16px;background:var(--cr);color:var(--white);border-radius:0 0 8px 8px;font-size:var(--ts-sm);font-weight:700;z-index:9999;transition:top var(--dur-fast);}.skip-link:focus{top:0;}
     #scroll-progress{position:fixed;top:0;left:0;height:3px;width:0%;background:var(--grad-rule);z-index:9998;transition:width 80ms linear;}
-    #preloader{position:fixed;inset:0;background:var(--bg-dark);display:flex;align-items:center;justify-content:center;z-index:9999;transition:opacity var(--dur-slow) var(--ease-out),visibility var(--dur-slow);}
-    #preloader.hidden{opacity:0;visibility:hidden;pointer-events:none;}
-    .preloader-mark{width:52px;height:52px;background:var(--bg-dark);border-radius:10px;display:flex;align-items:center;justify-content:center;animation:preloaderPulse 1s ease-in-out infinite alternate;}
-    .preloader-mark img{width:38px;height:38px;object-fit:contain;}
-    @keyframes preloaderPulse{from{opacity:.5;transform:scale(.92);}to{opacity:1;transform:scale(1);}}
-    @media(prefers-reduced-motion:reduce){.preloader-mark{animation:none;}}
-    .site-header{position:sticky;top:0;z-index:900;background:rgba(253,250,244,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);transition:box-shadow var(--dur-fast);}
-    .site-header.scrolled{box-shadow:var(--sh-md);}
+    #preloader{position:fixed;inset:0;background:var(--bg-dark);display:flex;align-items:center;justify-content:center;z-index:9999;transition:opacity var(--dur-slow) var(--ease-out),visibility var(--dur-slow);}#preloader.hidden{opacity:0;visibility:hidden;pointer-events:none;}.preloader-mark{width:52px;height:52px;background:var(--bg-dark);border-radius:10px;display:flex;align-items:center;justify-content:center;animation:preloaderPulse 1s ease-in-out infinite alternate;}.preloader-mark img{width:38px;height:38px;object-fit:contain;}@keyframes preloaderPulse{from{opacity:.5;transform:scale(.92);}to{opacity:1;transform:scale(1);}}@media(prefers-reduced-motion:reduce){.preloader-mark{animation:none;}}
+    .site-header{position:sticky;top:0;z-index:900;background:rgba(253,250,244,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);transition:box-shadow var(--dur-fast);}.site-header.scrolled{box-shadow:var(--sh-md);}
     .header-inner{max-width:1400px;margin:0 auto;padding:0 var(--sp-6);height:72px;display:flex;align-items:center;gap:var(--sp-7);}
-    .header-logo{display:flex;align-items:center;flex-shrink:0;}
-    .logo-img{height:38px;width:auto;}
+    .header-logo{display:flex;align-items:center;flex-shrink:0;}.logo-img{height:38px;width:auto;}
     .nav-links{display:flex;align-items:center;gap:0;margin-left:auto;list-style:none;}
-    .nav-item{position:relative;}
-    .nav-item>button,.nav-item>a{display:flex;align-items:center;gap:5px;padding:10px 14px;font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--txt);border-radius:6px;transition:color var(--dur-fast),background var(--dur-fast);white-space:nowrap;cursor:pointer;background:none;border:none;font-family:var(--font);}
-    .nav-item>button:hover,.nav-item>a:hover,.nav-item>button[aria-expanded="true"]{color:var(--cr);background:var(--cr-lite);}
-    .nav-item>button svg{width:14px;height:14px;transition:transform var(--dur-fast);stroke:currentColor;fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;}
-    .nav-item>button[aria-expanded="true"] svg{transform:rotate(180deg);}
-    .mega-panel{position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%) translateY(-8px);background:var(--white);border:1px solid var(--border);border-radius:16px;box-shadow:var(--sh-lg);padding:var(--sp-6);opacity:0;visibility:hidden;pointer-events:none;transition:opacity var(--dur-med) var(--ease-out),transform var(--dur-med) var(--ease-out),visibility var(--dur-med);min-width:520px;}
-    .mega-panel.wide{min-width:640px;}
-    .mega-panel.xxwide{min-width:1060px;}
-    .nav-item[aria-expanded="true"] .mega-panel{opacity:1;visibility:visible;pointer-events:all;transform:translateX(-50%) translateY(0);}
-    .mega-cols{display:grid;gap:var(--sp-4);}
-    .mega-cols.c4{grid-template-columns:repeat(4,1fr);}
-    .mega-cols.c3{grid-template-columns:repeat(3,1fr);}
-    .mega-col-head{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--txt-3);margin-bottom:var(--sp-3);padding-bottom:var(--sp-2);border-bottom:1px solid var(--border);}
-    .mega-col-subhead{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--txt-3);margin-top:var(--sp-5);margin-bottom:var(--sp-2);}
-    .mega-links li a{display:block;padding:6px 10px;border-radius:8px;font-size:var(--ts-sm);color:var(--txt-2);transition:color var(--dur-fast),background var(--dur-fast);}
-    .mega-links li a:hover{background:var(--teal-lite);color:var(--forest);}
-    .mega-links li a[aria-current="page"]{color:var(--cr);font-weight:700;}
-    .mega-panel-hd{margin-bottom:var(--sp-5);}
-    .mega-panel-eyebrow{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--cr);margin-bottom:4px;}
-    .mega-hdesc{font-size:var(--ts-sm);color:var(--txt-2);}
-    .mega-panel-ft{margin-top:var(--sp-5);padding-top:var(--sp-4);border-top:1px solid var(--border);display:flex;align-items:center;gap:var(--sp-6);font-size:var(--ts-sm);color:var(--txt-2);}
-    .mega-cta-link{font-weight:700;color:var(--cr);white-space:nowrap;}
-    .mega-cta-link:hover{text-decoration:underline;}
-    .nav-cta .btn-primary{display:inline-flex;align-items:center;gap:6px;padding:10px 22px;background:var(--cr);color:var(--white);border-radius:8px;font-size:var(--ts-sm);font-weight:700;transition:background var(--dur-fast),transform var(--dur-fast),box-shadow var(--dur-fast);border:none;cursor:pointer;font-family:var(--font);white-space:nowrap;}
-    .nav-cta .btn-primary:hover{background:var(--cr-mid);transform:translateY(-1px);box-shadow:0 4px 14px rgba(140,13,12,.3);}
-    .nav-search-trigger button{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border:none;background:none;cursor:pointer;border-radius:6px;color:var(--txt-2);transition:color var(--dur-fast),background var(--dur-fast);}
-    .nav-search-trigger button:hover{color:var(--cr);background:var(--cr-pale);}
-    .ham-btn{display:none;background:none;border:none;cursor:pointer;padding:6px;}
-    .ham-btn svg{stroke:var(--txt);fill:none;stroke-width:2;stroke-linecap:round;}
-    #mobile-nav{display:none;position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.5);}
-    #mobile-nav.open{display:block;}
-    .mobile-drawer{position:absolute;right:0;top:0;bottom:0;width:min(360px,90vw);background:var(--white);overflow-y:auto;display:flex;flex-direction:column;}
-    .drawer-head{display:flex;align-items:center;justify-content:space-between;padding:var(--sp-5) var(--sp-6);border-bottom:1px solid var(--border);}
-    .drawer-close{background:none;border:none;cursor:pointer;padding:4px;}
-    .drawer-close svg{stroke:var(--txt);fill:none;stroke-width:2;stroke-linecap:round;width:20px;height:20px;}
-    .drawer-links{padding:var(--sp-4) var(--sp-6);}
-    .drawer-item{border-bottom:1px solid var(--border);}
-    .drawer-item>button,.drawer-item>a{display:flex;justify-content:space-between;align-items:center;width:100%;padding:14px 0;font-size:var(--ts-sm);font-weight:600;color:var(--txt);background:none;border:none;cursor:pointer;font-family:var(--font);}
-    .drawer-sub{display:none;padding-bottom:var(--sp-4);}
-    .drawer-sub.open{display:block;}
-    .drawer-sub-head{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--txt-3);margin:var(--sp-3) 0 var(--sp-2);}
-    .drawer-sub a{display:block;padding:6px 0;font-size:var(--ts-sm);color:var(--txt-2);}
-    .drawer-cta{padding:var(--sp-5) 0;}
-    .btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:12px 28px;background:var(--cr);color:var(--white);border-radius:8px;font-size:var(--ts-sm);font-weight:700;transition:background var(--dur-fast),transform var(--dur-fast),box-shadow var(--dur-fast);cursor:pointer;font-family:var(--font);}
-    .btn-primary:hover{background:var(--cr-mid);transform:translateY(-1px);box-shadow:0 4px 14px rgba(140,13,12,.3);}
-    .btn-outline{display:inline-flex;align-items:center;gap:6px;padding:12px 28px;border:2px solid rgba(255,255,255,.5);color:var(--white);border-radius:8px;font-size:var(--ts-sm);font-weight:700;transition:border-color var(--dur-fast),background var(--dur-fast);}
-    .btn-outline:hover{border-color:var(--white);background:rgba(255,255,255,.12);}
-    .btn-teal{display:inline-flex;align-items:center;gap:6px;padding:12px 28px;background:var(--teal);color:var(--white);border-radius:8px;font-size:var(--ts-sm);font-weight:700;transition:background var(--dur-fast);}
-    .btn-teal:hover{background:var(--teal-mid);}
+    .nav-item{position:relative;}.nav-item>button,.nav-item>a{display:flex;align-items:center;gap:5px;padding:10px 14px;font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--txt);border-radius:6px;transition:color var(--dur-fast),background var(--dur-fast);white-space:nowrap;cursor:pointer;background:none;border:none;font-family:var(--font);}.nav-item>button:hover,.nav-item>a:hover,.nav-item>button[aria-expanded="true"]{color:var(--cr);background:var(--cr-lite);}.nav-item>button svg{width:14px;height:14px;transition:transform var(--dur-fast);stroke:currentColor;fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;}.nav-item>button[aria-expanded="true"] svg{transform:rotate(180deg);}
+    .mega-panel{position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%) translateY(-8px);background:var(--white);border:1px solid var(--border);border-radius:16px;box-shadow:var(--sh-lg);padding:var(--sp-6);opacity:0;visibility:hidden;pointer-events:none;transition:opacity var(--dur-med) var(--ease-out),transform var(--dur-med) var(--ease-out),visibility var(--dur-med);min-width:520px;}.mega-panel.wide{min-width:640px;}.mega-panel.xxwide{min-width:1060px;}.nav-item[aria-expanded="true"] .mega-panel{opacity:1;visibility:visible;pointer-events:all;transform:translateX(-50%) translateY(0);}
+    .mega-cols{display:grid;gap:var(--sp-4);}.mega-cols.c4{grid-template-columns:repeat(4,1fr);}.mega-cols.c3{grid-template-columns:repeat(3,1fr);}.mega-col-head{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--txt-3);margin-bottom:var(--sp-3);padding-bottom:var(--sp-2);border-bottom:1px solid var(--border);}.mega-col-subhead{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--txt-3);margin-top:var(--sp-5);margin-bottom:var(--sp-2);}.mega-links li a{display:block;padding:6px 10px;border-radius:8px;font-size:var(--ts-sm);color:var(--txt-2);transition:color var(--dur-fast),background var(--dur-fast);}.mega-links li a:hover{background:var(--teal-lite);color:var(--forest);}.mega-links li a[aria-current="page"]{color:var(--cr);font-weight:700;}
+    .mega-panel-hd{margin-bottom:var(--sp-5);}.mega-panel-eyebrow{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--cr);margin-bottom:4px;}.mega-hdesc{font-size:var(--ts-sm);color:var(--txt-2);}
+    .mega-panel-ft{margin-top:var(--sp-5);padding-top:var(--sp-4);border-top:1px solid var(--border);display:flex;align-items:center;gap:var(--sp-6);font-size:var(--ts-sm);color:var(--txt-2);}.mega-cta-link{font-weight:700;color:var(--cr);white-space:nowrap;}.mega-cta-link:hover{text-decoration:underline;}
+    .nav-cta .btn-primary{display:inline-flex;align-items:center;gap:6px;padding:10px 22px;background:var(--cr);color:var(--white);border-radius:8px;font-size:var(--ts-sm);font-weight:700;transition:background var(--dur-fast),transform var(--dur-fast),box-shadow var(--dur-fast);border:none;cursor:pointer;font-family:var(--font);white-space:nowrap;}.nav-cta .btn-primary:hover{background:var(--cr-mid);transform:translateY(-1px);box-shadow:0 4px 14px rgba(140,13,12,.3);}
+    .nav-search-trigger button{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border:none;background:none;cursor:pointer;border-radius:6px;color:var(--txt-2);transition:color var(--dur-fast),background var(--dur-fast);}.nav-search-trigger button:hover{color:var(--cr);background:var(--cr-pale);}
+    .ham-btn{display:none;background:none;border:none;cursor:pointer;padding:6px;}.ham-btn svg{stroke:var(--txt);fill:none;stroke-width:2;stroke-linecap:round;}
+    #mobile-nav{display:none;position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.5);}#mobile-nav.open{display:block;}.mobile-drawer{position:absolute;right:0;top:0;bottom:0;width:min(360px,90vw);background:var(--white);overflow-y:auto;display:flex;flex-direction:column;}.drawer-head{display:flex;align-items:center;justify-content:space-between;padding:var(--sp-5) var(--sp-6);border-bottom:1px solid var(--border);}.drawer-close{background:none;border:none;cursor:pointer;padding:4px;}.drawer-close svg{stroke:var(--txt);fill:none;stroke-width:2;stroke-linecap:round;width:20px;height:20px;}.drawer-links{padding:var(--sp-4) var(--sp-6);}.drawer-item{border-bottom:1px solid var(--border);}.drawer-item>button,.drawer-item>a{display:flex;justify-content:space-between;align-items:center;width:100%;padding:14px 0;font-size:var(--ts-sm);font-weight:600;color:var(--txt);background:none;border:none;cursor:pointer;font-family:var(--font);}.drawer-sub{display:none;padding-bottom:var(--sp-4);}.drawer-sub.open{display:block;}.drawer-sub-head{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--txt-3);margin:var(--sp-3) 0 var(--sp-2);}.drawer-sub a{display:block;padding:6px 0;font-size:var(--ts-sm);color:var(--txt-2);}.drawer-cta{padding:var(--sp-5) 0;}
+    .btn-primary{display:inline-block;padding:.9rem 2.2rem;background:var(--cr);color:var(--white);border-radius:999px;font-weight:700;font-size:var(--ts-sm);text-decoration:none;transition:background var(--dur-fast);}.btn-primary:hover{background:var(--cr-mid);}
+    .btn-outline-white{display:inline-block;padding:.9rem 2.2rem;border:2px solid rgba(255,255,255,.4);color:var(--white);border-radius:999px;font-weight:600;font-size:var(--ts-sm);text-decoration:none;transition:border-color var(--dur-fast);}.btn-outline-white:hover{border-color:rgba(255,255,255,.8);}
     .wrap{max-width:1200px;margin:0 auto;padding:0 var(--sp-6);}
-    .reveal{opacity:0;transform:translateY(28px);transition:opacity var(--dur-slow) var(--ease-out),transform var(--dur-slow) var(--ease-out);}
-    .reveal.visible{opacity:1;transform:none;}
-    @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;}}
-    .eyebrow{display:inline-block;font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--cr);margin-bottom:var(--sp-3);}
-    .eyebrow-lt{color:var(--mint);}
-    .eyebrow-teal{color:var(--teal-glow);}
-    section{padding:var(--sp-10) 0;}
-    .section-head{text-align:center;max-width:700px;margin:0 auto var(--sp-8);}
-    .section-head h2{font-size:clamp(1.75rem,3vw,2.5rem);font-weight:700;color:var(--txt);line-height:1.25;margin-bottom:var(--sp-4);}
-    .section-head p{font-size:var(--ts-md);color:var(--txt-2);line-height:1.7;}
-    .rule{height:3px;width:64px;background:var(--grad-rule);border-radius:2px;margin:var(--sp-5) auto 0;}
-    .breadcrumb{padding:var(--sp-5) 0;border-bottom:1px solid var(--border);}
-    .breadcrumb nav{font-size:var(--ts-sm);color:var(--txt-3);}
-    .breadcrumb a{color:var(--txt-2);}
-    .breadcrumb a:hover{color:var(--cr);}
-    .breadcrumb .sep{margin:0 6px;}
-    .cta-band{background:var(--forest-deep);padding:var(--sp-10) var(--sp-6);text-align:center;position:relative;overflow:hidden;}
-    .cta-band::before{content:'';position:absolute;top:-80px;left:-80px;width:360px;height:360px;background:radial-gradient(circle,rgba(140,13,12,.18) 0%,transparent 70%);pointer-events:none;}
-    .cta-band::after{content:'';position:absolute;bottom:-80px;right:-80px;width:360px;height:360px;background:radial-gradient(circle,rgba(30,180,150,.12) 0%,transparent 70%);pointer-events:none;}
-    .cta-band h2{font-size:clamp(1.75rem,3.5vw,2.6rem);font-weight:700;color:var(--white);margin-bottom:var(--sp-4);position:relative;z-index:1;}
-    .cta-band p{font-size:var(--ts-md);color:rgba(255,255,255,.7);max-width:560px;margin:0 auto var(--sp-7);position:relative;z-index:1;}
-    .cta-btns{display:flex;gap:var(--sp-4);justify-content:center;flex-wrap:wrap;position:relative;z-index:1;}
-    .accordion-item{border-bottom:1px solid var(--border);}
-    .accordion-btn{display:flex;align-items:center;justify-content:space-between;width:100%;padding:var(--sp-5) 0;background:none;border:none;cursor:pointer;text-align:left;gap:var(--sp-4);font-family:var(--font);}
-    .accordion-btn h4{font-size:var(--ts-md);font-weight:600;color:var(--txt);}
-    .accordion-icon{font-size:1.4rem;font-weight:300;color:var(--cr);transition:transform var(--dur-fast);flex-shrink:0;}
-    .accordion-item.open .accordion-icon{transform:rotate(45deg);}
-    .accordion-body{display:none;padding-bottom:var(--sp-5);}
-    .accordion-item.open .accordion-body{display:block;}
-    .accordion-body p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.7;}
-    .faq-wrap{max-width:720px;margin:0 auto;}
-    footer{background:var(--wine);color:rgba(255,255,255,.88);}
-    .footer-main{padding:3.5rem 0 2.5rem;}
-    .footer-grid{display:grid;grid-template-columns:190px 1fr 1.3fr 1.3fr 1fr 1fr;gap:1.5rem;}
-    .footer-brand-logo{display:flex;align-items:center;gap:.6rem;text-decoration:none;margin-bottom:1.1rem;}
-    .footer-brand-tagline{font-style:italic;font-size:.7rem;color:var(--mint);margin-top:.15rem;letter-spacing:.02em;}
-    .footer-brand-p{font-size:.8rem;color:rgba(255,255,255,.68);line-height:1.8;margin-bottom:1rem;}
-    .footer-brand-addr{font-style:normal;font-size:.76rem;color:rgba(255,255,255,.58);line-height:2;}
-    .footer-brand-addr a{color:rgba(255,255,255,.65);text-decoration:none;transition:color .2s;}
-    .footer-brand-addr a:hover{color:var(--mint);}
-    .footer-col-head{font-size:.58rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:#fff;margin-bottom:.85rem;padding-bottom:.45rem;border-bottom:1px solid rgba(255,255,255,.14);}
-    .footer-col-list{list-style:none;padding:0;margin:0 0 .3rem;display:flex;flex-direction:column;gap:.32rem;}
-    .footer-col-list li{display:flex;align-items:baseline;gap:.32rem;font-size:.77rem;color:rgba(255,255,255,.75);}
-    .footer-col-list li::before{content:"✓";font-size:.6rem;color:var(--mint);flex-shrink:0;}
-    .footer-col-list a{color:inherit;text-decoration:none;transition:color .2s;}
-    .footer-col-list a:hover{color:var(--mint);}
-    .footer-col-subhead{font-size:.58rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:#fff;margin:1rem 0 .65rem;padding-bottom:.38rem;border-bottom:1px solid rgba(255,255,255,.1);}
-    .footer-lower{background:rgba(0,0,0,.28);padding:1.3rem 0;}
-    .footer-lower-inner{display:grid;grid-template-columns:auto 1fr;gap:3rem;align-items:start;}
-    .footer-follow-label,.footer-resources-label{font-size:.58rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:rgba(255,255,255,.65);margin-bottom:.6rem;}
-    .footer-social-row{display:flex;gap:.4rem;}
-    .footer-social-row a{width:33px;height:33px;border-radius:50%;border:1px solid rgba(255,255,255,.28);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.65);transition:background .2s,border-color .2s,color .2s;text-decoration:none;}
-    .footer-social-row a:hover{background:var(--teal);border-color:var(--teal);color:#fff;}
-    .footer-social-row svg{width:13px;height:13px;fill:currentColor;}
-    .footer-resources-links{display:flex;flex-wrap:wrap;align-items:center;gap:.08rem;font-size:.75rem;line-height:2;}
-    .footer-resources-links a{color:rgba(255,255,255,.68);text-decoration:none;transition:color .2s;}
-    .footer-resources-links a:hover{color:var(--mint);}
-    .footer-resources-links .sep{color:rgba(255,255,255,.17);padding:0 .22rem;user-select:none;}
-    .footer-copyright{background:rgba(0,0,0,.4);padding:.85rem 0;}
-    .footer-copyright-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.55rem;font-size:.71rem;color:rgba(255,255,255,.52);}
-    .footer-copyright-inner a{color:rgba(255,255,255,.65);text-decoration:none;transition:color .2s;}
-    .footer-copyright-inner a:hover{color:var(--mint);}
-    .footer-copyright-policy{display:flex;flex-wrap:wrap;gap:0;}
-    .footer-copyright-policy a{padding:0 .35rem;}
-    .footer-copyright-policy a+a::before{content:"·";color:rgba(255,255,255,.18);}
-    .wa-float{position:fixed;bottom:84px;right:24px;z-index:800;width:48px;height:48px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(37,211,102,.4);transition:transform var(--dur-fast),box-shadow var(--dur-fast);}
-    .wa-float:hover{transform:scale(1.08);box-shadow:0 6px 24px rgba(37,211,102,.5);}
-    .wa-float svg{fill:var(--white);width:26px;height:26px;}
-    #back-top{position:fixed;bottom:24px;right:24px;z-index:800;width:44px;height:44px;background:var(--cr);color:var(--white);border-radius:50%;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity var(--dur-fast),visibility var(--dur-fast),transform var(--dur-fast),background var(--dur-fast);}
-    #back-top.visible{opacity:1;visibility:visible;transform:none;}
-    #back-top:hover{background:var(--cr-mid);}
-    #back-top svg{stroke:var(--white);fill:none;stroke-width:2.5;stroke-linecap:round;width:18px;height:18px;}
-
-    /* PAGE-SPECIFIC: PRODUCTION ASSURANCE */
-    /* Hero: full-bleed monitoring image, heavy left-side gradient, text left */
-    .hero{position:relative;overflow:hidden;min-height:90vh;display:flex;align-items:center;}
-    .hero-bg{position:absolute;inset:0;z-index:0;}
-    .hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center right;opacity:.88;}
-    .hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(to right,rgba(0,30,15,.97) 0%,rgba(0,40,25,.95) 42%,rgba(0,40,25,.82) 60%,rgba(0,30,15,.35) 85%,rgba(0,20,10,.0) 100%);}
-    .hero-content{position:relative;z-index:1;padding:var(--sp-10) max(var(--sp-6),calc(50vw - 600px + var(--sp-6)));max-width:720px;}
-    .hero-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--teal-glow);margin-bottom:var(--sp-5);}
-    .hero-h1{font-size:clamp(2rem,3.8vw,3.2rem);font-weight:700;color:var(--white);line-height:1.1;margin-bottom:var(--sp-5);}
-    .hero-h1 strong{color:var(--mint);}
-    .hero-desc{font-size:var(--ts-sm);color:rgba(255,255,255,.70);line-height:1.8;margin-bottom:var(--sp-6);max-width:480px;}
-    .hero-btns{display:flex;gap:var(--sp-4);flex-wrap:wrap;}
-    .hero-badges{display:flex;flex-wrap:wrap;gap:var(--sp-3);margin-top:var(--sp-7);}
-    .hero-badge{padding:6px 16px;border:1px solid rgba(30,180,150,.4);border-radius:999px;font-size:var(--ts-xs);color:rgba(255,255,255,.75);background:rgba(30,180,150,.08);}
-    /* Risk matrix: 3-col dark section */
-    .risk-section{background:var(--bg-dark);padding:var(--sp-10) 0;}
-    .risk-section-head{text-align:center;max-width:680px;margin:0 auto var(--sp-8);}
-    .risk-section-head h2{font-size:clamp(1.75rem,3vw,2.4rem);font-weight:700;color:var(--white);line-height:1.25;margin-bottom:var(--sp-4);}
-    .risk-section-head p{font-size:var(--ts-md);color:rgba(255,255,255,.65);line-height:1.7;}
-    .risk-rule{height:3px;width:64px;background:var(--grad-rule);border-radius:2px;margin:var(--sp-5) auto 0;}
-    .risk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.08);border-radius:var(--r);overflow:hidden;}
-    .risk-card{background:rgba(255,255,255,.04);padding:var(--sp-7) var(--sp-6);transition:background var(--dur-fast);}
-    .risk-card:hover{background:rgba(255,255,255,.07);}
-    .risk-severity{display:inline-flex;align-items:center;gap:6px;font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-bottom:var(--sp-4);padding:4px 12px;border-radius:999px;}
-    .risk-severity.high{background:rgba(140,13,12,.25);color:#F87171;}
-    .risk-severity.medium{background:rgba(212,133,10,.2);color:#FBBf24;}
-    .risk-severity.low{background:rgba(30,180,150,.2);color:var(--teal-glow);}
-    .risk-title{font-size:var(--ts-lg);font-weight:700;color:var(--white);margin-bottom:var(--sp-3);}
-    .risk-desc{font-size:var(--ts-sm);color:rgba(255,255,255,.60);line-height:1.75;margin-bottom:var(--sp-5);}
-    .risk-signals{display:flex;flex-direction:column;gap:var(--sp-2);}
-    .risk-signal{font-size:var(--ts-xs);color:rgba(255,255,255,.5);display:flex;gap:var(--sp-2);}
-    .risk-signal::before{content:"▸";color:var(--teal-glow);flex-shrink:0;}
-    /* 5-pillar framework: numbered cards in a stacked layout */
-    .pillars-section{background:var(--white);padding:var(--sp-10) 0;}
-    .pillars-list{display:grid;grid-template-columns:1fr;gap:0;border:1px solid var(--border);border-radius:var(--r);overflow:hidden;margin-top:var(--sp-7);}
-    .pillar-item{display:grid;grid-template-columns:120px 1fr auto;align-items:start;gap:0;border-bottom:1px solid var(--border);padding:var(--sp-6) var(--sp-7);}
-    .pillar-item:last-child{border-bottom:none;}
-    .pillar-num-wrap{padding-right:var(--sp-6);border-right:1px solid var(--border);}
-    .pillar-num{font-size:3.5rem;font-weight:700;line-height:1;color:rgba(13,61,40,.08);}
-    .pillar-num-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--teal);}
-    .pillar-body{padding:0 var(--sp-6);}
-    .pillar-title{font-size:var(--ts-xl);font-weight:700;color:var(--txt);margin-bottom:var(--sp-3);}
-    .pillar-desc{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.75;}
-    .pillar-features{display:flex;flex-wrap:wrap;gap:var(--sp-2);margin-top:var(--sp-4);}
-    .pillar-feat{font-size:var(--ts-xs);color:var(--teal);background:var(--teal-pale);padding:4px 12px;border-radius:999px;border:1px solid rgba(30,180,150,.2);}
-    .pillar-badge{align-self:center;padding:var(--sp-2) var(--sp-5);background:var(--teal-pale);border-radius:8px;text-align:center;}
-    .pillar-badge-val{font-size:var(--ts-2xl);font-weight:700;color:var(--teal);line-height:1;}
-    .pillar-badge-label{font-size:var(--ts-xs);color:var(--txt-2);margin-top:4px;}
-    /* SLA commitment strip */
-    .sla-strip{background:var(--teal);padding:var(--sp-7) 0;}
-    .sla-row{display:grid;grid-template-columns:repeat(4,1fr);gap:0;}
-    .sla-item{padding:var(--sp-5) var(--sp-6);border-right:1px solid rgba(255,255,255,.2);text-align:center;}
-    .sla-item:last-child{border-right:none;}
-    .sla-val{font-size:clamp(1.6rem,2.8vw,2.2rem);font-weight:700;color:var(--white);line-height:1;}
-    .sla-label{font-size:var(--ts-xs);color:rgba(255,255,255,.75);margin-top:var(--sp-2);line-height:1.4;}
-    /* Monitoring stack cards */
-    .stack-section{background:var(--bg-alt);padding:var(--sp-10) 0;}
-    .stack-layout{display:grid;grid-template-columns:480px 1fr;gap:var(--sp-9);align-items:center;}
-    .stack-img{border-radius:var(--r);overflow:hidden;box-shadow:var(--sh-lg);}
-    .stack-img img{width:100%;height:380px;object-fit:cover;}
-    .stack-cards{display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-4);}
-    .stack-card{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:var(--sp-5);box-shadow:var(--sh-sm);transition:box-shadow var(--dur-fast),border-color var(--dur-fast);}
-    .stack-card:hover{box-shadow:var(--sh-md);border-color:var(--teal-glow);}
-    .stack-icon{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;margin-bottom:var(--sp-4);}
-    .stack-icon.green{background:var(--teal-pale);}
-    .stack-icon.red{background:var(--cr-pale);}
-    .stack-icon.amber{background:#FDF7EE;}
-    .stack-icon.navy{background:#EEF0FD;}
-    .stack-card-title{font-size:var(--ts-sm);font-weight:700;color:var(--txt);margin-bottom:var(--sp-2);}
-    .stack-card-desc{font-size:var(--ts-xs);color:var(--txt-2);line-height:1.65;}
-
-    @media(max-width:1024px){.hero-bg::after{background:linear-gradient(to right,rgba(0,30,15,.97) 0%,rgba(0,40,25,.95) 50%,rgba(0,30,15,.7) 80%,rgba(0,20,10,.2) 100%);}.risk-grid{grid-template-columns:1fr;}.pillar-item{grid-template-columns:1fr;gap:var(--sp-4);}.pillar-num-wrap{padding-right:0;border-right:none;border-bottom:1px solid var(--border);padding-bottom:var(--sp-3);}.pillar-badge{align-self:flex-start;}.stack-layout{grid-template-columns:1fr;}.stack-img{order:2;}}
-    @media(max-width:900px){.nav-links{display:none;}.ham-btn{display:flex;}.sla-row{grid-template-columns:1fr 1fr;}.sla-item:nth-child(2){border-right:none;}.stack-cards{grid-template-columns:1fr;}}
-    @media(max-width:640px){.sla-row{grid-template-columns:1fr;}.sla-item{border-right:none;border-bottom:1px solid rgba(255,255,255,.2);}.sla-item:last-child{border-bottom:none;}.hero-content{padding:var(--sp-9) var(--sp-6);}}
+    .reveal{opacity:0;transform:translateY(28px);transition:opacity var(--dur-slow) var(--ease-out),transform var(--dur-slow) var(--ease-out);}.reveal.visible{opacity:1;transform:none;}@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;}}
+    .breadcrumb{padding:var(--sp-5) 0;border-bottom:1px solid var(--border);}.breadcrumb nav{font-size:var(--ts-sm);color:var(--txt-3);}.breadcrumb a{color:var(--txt-2);}.breadcrumb a:hover{color:var(--cr);}.breadcrumb .sep{margin:0 6px;}
+    .container{max-width:1200px;margin:0 auto;padding:0 var(--sp-6);}
+    .page-hero.photo-hero{position:relative;overflow:hidden;background-size:cover;background-position:center top;min-height:600px;}.page-hero.photo-hero::before{content:'';position:absolute;inset:0;background:linear-gradient(108deg,rgba(5,25,15,.95) 0%,rgba(13,61,40,.85) 45%,rgba(13,61,40,.5) 72%,transparent 100%);pointer-events:none;}.page-hero.photo-hero .container{position:relative;z-index:1;}
+    .page-hero-inner{max-width:1200px;margin:0 auto;padding:112px var(--sp-6) 96px;}.page-hero-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--teal-glow);margin-bottom:var(--sp-5);}.page-hero-inner h1{font-size:clamp(2.2rem,5vw,4rem);font-weight:700;color:var(--white);line-height:1.08;margin-bottom:var(--sp-5);max-width:720px;}.page-hero-inner h1 em{font-style:normal;color:var(--mint);}.page-hero-desc{font-size:var(--ts-md);color:rgba(255,255,255,.75);line-height:1.75;margin-bottom:var(--sp-7);max-width:620px;}.page-hero-btns{display:flex;gap:var(--sp-4);flex-wrap:wrap;}
+    .stats-band{background:var(--forest);padding:var(--sp-7) 0;}.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:0;}.stat-item{text-align:center;padding:var(--sp-5) var(--sp-4);border-right:1px solid rgba(255,255,255,.08);}.stat-item:last-child{border-right:none;}.stat-number{font-size:clamp(2rem,4vw,3rem);font-weight:700;color:var(--white);line-height:1;display:block;}.stat-unit{color:var(--teal-glow);}.stat-label{font-size:var(--ts-xs);color:rgba(255,255,255,.55);text-transform:uppercase;letter-spacing:.08em;margin-top:var(--sp-2);display:block;line-height:1.5;}
+    .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-9);align-items:center;}.story-image{position:relative;border-radius:20px;overflow:hidden;min-height:420px;background:linear-gradient(135deg,var(--teal) 0%,var(--forest) 100%);}.story-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}.story-image .img-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(5,25,15,.4) 0%,transparent 60%);}.story-badge{position:absolute;bottom:var(--sp-5);left:var(--sp-5);background:rgba(5,25,15,.88);backdrop-filter:blur(8px);border:1px solid rgba(30,180,150,.35);border-radius:14px;padding:var(--sp-3) var(--sp-4);text-align:center;}.badge-num{font-size:1.8rem;font-weight:700;color:var(--white);line-height:1;}.badge-label{font-size:.68rem;color:var(--teal-glow);text-transform:uppercase;letter-spacing:.07em;margin-top:2px;}
+    .story-content .section-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--teal-glow);margin-bottom:var(--sp-3);}.story-content .section-title{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:700;color:var(--txt);line-height:1.25;margin-bottom:var(--sp-5);}.story-content p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.8;margin-bottom:var(--sp-4);}.story-content p:last-child{margin-bottom:0;}
+    .section{padding:96px 0;}.section-alt{background:var(--bg-alt);}.section-dark{background:var(--forest);color:var(--white);}
+    .section-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--teal-glow);margin-bottom:var(--sp-3);}.section-title{font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:700;color:var(--txt);line-height:1.2;margin-bottom:var(--sp-5);}.section-lead{font-size:var(--ts-base);color:var(--txt-2);line-height:1.75;max-width:700px;margin-bottom:0;}
+    .capability-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-5);margin-top:var(--sp-7);}.capability-card{background:var(--bg-card);border:1px solid var(--border);border-radius:20px;padding:var(--sp-6);display:flex;gap:var(--sp-5);align-items:flex-start;}.capability-num{font-size:2.5rem;font-weight:700;color:var(--teal-lite);line-height:1;min-width:3rem;flex-shrink:0;}.capability-body h3{font-size:var(--ts-base);font-weight:700;color:var(--txt);margin-bottom:var(--sp-2);}.capability-body p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.65;}
+    .principles-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-4);margin-top:var(--sp-6);}.principle-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:var(--sp-5);}.principle-card h4{font-size:var(--ts-sm);font-weight:700;color:var(--mint);margin-bottom:var(--sp-2);}.principle-card p{font-size:var(--ts-xs);color:rgba(255,255,255,.7);line-height:1.6;}
+    .pull-quote{border-left:4px solid var(--cr);padding:var(--sp-6) var(--sp-7);background:var(--cr-lite);border-radius:0 var(--r) var(--r) 0;}.pull-quote blockquote{font-size:clamp(1.2rem,2.5vw,1.5rem);font-weight:300;color:var(--txt);line-height:1.6;letter-spacing:-.01em;}.pull-quote blockquote strong{font-weight:700;color:var(--cr);}.pull-quote-attr{margin-top:var(--sp-3);font-size:var(--ts-sm);color:var(--txt-3);font-style:italic;}
+    .cta-band{background:var(--forest)!important;padding:96px 0!important;position:relative;overflow:hidden;}.cta-band-inner{max-width:900px;margin:0 auto;text-align:center;padding:0 var(--sp-6);position:relative;z-index:1;}.cta-band-inner h2{font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:700;color:var(--white);margin-bottom:var(--sp-5);}.cta-band-inner p{font-size:var(--ts-base);color:rgba(255,255,255,.75);line-height:1.75;margin-bottom:var(--sp-7);}.cta-pair{display:flex;gap:var(--sp-4);justify-content:center;flex-wrap:wrap;}
+    footer{background:var(--wine);color:rgba(255,255,255,.88);}.footer-main{padding:3.5rem 0 2.5rem;}.footer-grid{display:grid;grid-template-columns:190px 1fr 1.3fr 1.3fr 1fr 1fr;gap:1.5rem;}.footer-brand-logo{display:flex;align-items:center;gap:.6rem;text-decoration:none;margin-bottom:1.1rem;}.footer-brand-tagline{font-style:italic;font-size:.7rem;color:var(--mint);margin-top:.15rem;letter-spacing:.02em;}.footer-brand-p{font-size:.8rem;color:rgba(255,255,255,.68);line-height:1.8;margin-bottom:1rem;}.footer-brand-addr{font-style:normal;font-size:.76rem;color:rgba(255,255,255,.58);line-height:2;}.footer-brand-addr a{color:rgba(255,255,255,.65);text-decoration:none;transition:color .2s;}.footer-brand-addr a:hover{color:var(--mint);}.footer-col-head{font-size:.58rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:#fff;margin-bottom:.85rem;padding-bottom:.45rem;border-bottom:1px solid rgba(255,255,255,.14);}.footer-col-list{list-style:none;padding:0;margin:0 0 .3rem;display:flex;flex-direction:column;gap:.32rem;}.footer-col-list li{display:flex;align-items:baseline;gap:.32rem;font-size:.77rem;color:rgba(255,255,255,.75);}.footer-col-list li::before{content:"✓";font-size:.6rem;color:var(--mint);flex-shrink:0;}.footer-col-list a{color:inherit;text-decoration:none;transition:color .2s;}.footer-col-list a:hover{color:var(--mint);}.footer-col-subhead{font-size:.58rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:#fff;margin:1rem 0 .65rem;padding-bottom:.38rem;border-bottom:1px solid rgba(255,255,255,.1);}.footer-lower{background:rgba(0,0,0,.28);padding:1.3rem 0;}.footer-lower-inner{display:grid;grid-template-columns:auto 1fr;gap:3rem;align-items:start;}.footer-follow-label,.footer-resources-label{font-size:.58rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:rgba(255,255,255,.65);margin-bottom:.6rem;}.footer-social-row{display:flex;gap:.4rem;}.footer-social-row a{width:33px;height:33px;border-radius:50%;border:1px solid rgba(255,255,255,.28);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.65);transition:background .2s,border-color .2s,color .2s;text-decoration:none;}.footer-social-row a:hover{background:var(--teal);border-color:var(--teal);color:#fff;}.footer-social-row svg{width:13px;height:13px;fill:currentColor;}.footer-resources-links{display:flex;flex-wrap:wrap;align-items:center;gap:.08rem;font-size:.75rem;line-height:2;}.footer-resources-links a{color:rgba(255,255,255,.68);text-decoration:none;transition:color .2s;}.footer-resources-links a:hover{color:var(--mint);}.footer-resources-links .sep{color:rgba(255,255,255,.17);padding:0 .22rem;user-select:none;}.footer-copyright{background:rgba(0,0,0,.4);padding:.85rem 0;}.footer-copyright-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.55rem;font-size:.71rem;color:rgba(255,255,255,.52);}.footer-copyright-inner a{color:rgba(255,255,255,.65);text-decoration:none;transition:color .2s;}.footer-copyright-inner a:hover{color:var(--mint);}.footer-copyright-policy{display:flex;flex-wrap:wrap;gap:0;}.footer-copyright-policy a{padding:0 .35rem;}.footer-copyright-policy a+a::before{content:"·";color:rgba(255,255,255,.18);}
+    .wa-float{position:fixed;bottom:84px;right:24px;z-index:800;width:48px;height:48px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(37,211,102,.4);transition:transform var(--dur-fast),box-shadow var(--dur-fast);}.wa-float:hover{transform:scale(1.08);box-shadow:0 6px 24px rgba(37,211,102,.5);}.wa-float svg{fill:var(--white);width:26px;height:26px;}
+    #back-top{position:fixed;bottom:24px;right:24px;z-index:800;width:44px;height:44px;background:var(--cr);color:var(--white);border-radius:50%;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity var(--dur-fast),visibility var(--dur-fast),transform var(--dur-fast),background var(--dur-fast);}#back-top.visible{opacity:1;visibility:visible;transform:none;}#back-top:hover{background:var(--cr-mid);}#back-top svg{stroke:var(--white);fill:none;stroke-width:2.5;stroke-linecap:round;width:18px;height:18px;}
+    #search-overlay{position:fixed;inset:0;z-index:8000;background:rgba(10,20,40,.88);backdrop-filter:blur(6px);display:flex;align-items:flex-start;justify-content:center;padding-top:8vh;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s;}#search-overlay.open{opacity:1;visibility:visible;}.search-modal{background:#fff;border-radius:14px;width:min(840px,94vw);box-shadow:0 24px 80px rgba(0,0,0,.3);overflow:hidden;max-height:80vh;display:flex;flex-direction:column;}.search-input-row{display:flex;align-items:center;gap:.75rem;padding:1rem 1.25rem;border-bottom:1px solid var(--border);}.search-input-row svg{flex-shrink:0;color:var(--txt-3);}.search-input-row input{flex:1;border:none;outline:none;font-family:var(--font);font-size:1rem;color:var(--txt);background:transparent;}.search-input-row input::placeholder{color:var(--txt-3);}.search-esc-badge{font-family:var(--font);font-size:.72rem;border:1px solid var(--border);border-radius:5px;padding:.2rem .55rem;color:var(--txt-3);cursor:pointer;flex-shrink:0;background:none;}.search-results{overflow-y:auto;flex:1;}.search-result-group-head{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);padding:.7rem 1.25rem .3rem;background:var(--bg,#FDFAF4);}.search-result-item{display:flex;align-items:center;gap:.9rem;padding:.65rem 1.25rem;cursor:pointer;transition:background .12s;text-decoration:none;color:inherit;}.search-result-item:hover,.search-result-item.active{background:#F0F4FF;}.search-result-icon{width:34px;height:34px;border-radius:8px;background:#EEF2FF;display:flex;align-items:center;justify-content:center;flex-shrink:0;}.search-result-icon svg{width:16px;height:16px;stroke:#4F6EF7;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}.search-result-text{flex:1;min-width:0;}.search-result-title{font-size:.9rem;font-weight:600;color:var(--txt,#2E2E2C);}.search-result-path{font-size:.75rem;color:var(--txt-3,#9A9A94);margin-top:.1rem;}.search-result-enter{font-size:.72rem;color:var(--txt-3,#9A9A94);flex-shrink:0;opacity:0;white-space:nowrap;}.search-result-item.active .search-result-enter{opacity:1;}.search-kbd-bar{padding:.55rem 1.25rem;border-top:1px solid var(--border);display:flex;gap:1.2rem;font-size:.72rem;color:var(--txt-3);}.search-kbd-bar kbd{font-family:var(--font);border:1px solid var(--border);border-radius:4px;padding:.1rem .35rem;font-size:.68rem;}
+    @media(max-width:900px){.nav-links{display:none;}.ham-btn{display:flex;}}
     @media(max-width:1200px){.footer-grid{grid-template-columns:1fr 1fr 1fr;}}
-    @media(max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;}.footer-lower-inner{grid-template-columns:1fr;}}
+    @media(max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;}.footer-lower-inner{grid-template-columns:1fr;}.stats-row{grid-template-columns:repeat(2,1fr);}.stat-item{border-right:none;border-bottom:1px solid rgba(255,255,255,.08);}.story-grid{grid-template-columns:1fr;}.capability-grid{grid-template-columns:1fr;}}
+    @media(max-width:1100px){.principles-grid{grid-template-columns:1fr 1fr;}}
+    @media(max-width:768px){.principles-grid{grid-template-columns:1fr;}}
     @media(max-width:540px){.footer-grid{grid-template-columns:1fr;}.footer-copyright-inner{flex-direction:column;text-align:center;}}
-  
-/* Search overlay */
-#search-overlay{position:fixed;inset:0;z-index:8000;background:rgba(10,20,40,.88);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:flex;align-items:flex-start;justify-content:center;padding-top:8vh;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s;}
-#search-overlay.open{opacity:1;visibility:visible;}
-.search-modal{background:#fff;border-radius:14px;width:min(840px,94vw);box-shadow:0 24px 80px rgba(0,0,0,.3);overflow:hidden;max-height:80vh;display:flex;flex-direction:column;}
-.search-input-row{display:flex;align-items:center;gap:.75rem;padding:1rem 1.25rem;border-bottom:1px solid var(--border);}
-.search-input-row svg{flex-shrink:0;color:var(--txt-3);}
-.search-input-row input{flex:1;border:none;outline:none;font-family:var(--font);font-size:1rem;color:var(--txt);background:transparent;}
-.search-input-row input::placeholder{color:var(--txt-3);}
-.search-esc-badge{font-family:var(--font);font-size:.72rem;border:1px solid var(--border);border-radius:5px;padding:.2rem .55rem;color:var(--txt-3);cursor:pointer;flex-shrink:0;background:none;}
-.search-results{overflow-y:auto;flex:1;}
-.search-results:empty::before{content:"Start typing to search6";display:block;padding:2rem 1.25rem;color:var(--txt-3);font-size:.9rem;}
-.search-result-group-head{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);padding:.7rem 1.25rem .3rem;background:var(--bg,#FDFAF4);}
-.search-result-item{display:flex;align-items:center;gap:.9rem;padding:.65rem 1.25rem;cursor:pointer;transition:background .12s;text-decoration:none;color:inherit;}
-.search-result-item:hover,.search-result-item.active{background:#F0F4FF;}
-.search-result-icon{width:34px;height:34px;border-radius:8px;background:#EEF2FF;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
-.search-result-icon svg{width:16px;height:16px;stroke:#4F6EF7;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
-.search-result-text{flex:1;min-width:0;}
-.search-result-title{font-size:.9rem;font-weight:600;color:var(--txt,#2E2E2C);}
-.search-result-path{font-size:.75rem;color:var(--txt-3,#9A9A94);margin-top:.1rem;}
-.search-result-enter{font-size:.72rem;color:var(--txt-3,#9A9A94);flex-shrink:0;opacity:0;white-space:nowrap;}
-.search-result-item.active .search-result-enter{opacity:1;}
-.search-kbd-bar{padding:.55rem 1.25rem;border-top:1px solid var(--border,#E8E4DC);display:flex;gap:1.2rem;font-size:.72rem;color:var(--txt-3,#9A9A94);}
-.search-kbd-bar kbd{font-family:var(--font);border:1px solid var(--border,#E8E4DC);border-radius:4px;padding:.1rem .35rem;font-size:.68rem;}
-
-</style>
+  </style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -443,16 +127,12 @@ var CATEGORY_ICONS={
     <nav id="main-nav" role="navigation" aria-label="Main navigation">
       <ul class="nav-links" role="list">
         <li class="nav-item" id="nav-who-we-are"><button aria-haspopup="true" aria-expanded="false" aria-controls="panel-who-we-are">Who We Are<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button><div class="mega-panel xxwide" id="panel-who-we-are"><div class="mega-panel-hd"><div class="mega-panel-eyebrow">Who We Are</div><div class="mega-hdesc">Over two decades of IT Consulting and Software Development</div></div><div class="mega-cols c4"><div><div class="mega-col-head">About Us</div><ul class="mega-links"><li><a href="/who-we-are/company-overview/">Company Overview</a></li><li><a href="/who-we-are/core-purpose-mission/">Core Purpose &amp; Mission</a></li><li><a href="/who-we-are/our-values/">Our Values</a></li><li><a href="/who-we-are/why-greaterheight/">Why GreaterHeight</a></li><li><a href="/who-we-are/our-team/">Our Team</a></li><li><a href="/who-we-are/our-approach/">Our Approach</a></li></ul></div><div><div class="mega-col-head">Insights</div><ul class="mega-links"><li><a href="/insights/brochure/">Brochure</a></li><li><a href="/insights/webinars/">Webinars</a></li><li><a href="/case-studies/">Case Studies</a></li><li><a href="/insights/faq/">FAQ</a></li><li><a href="/insights/white-papers/">White Papers</a></li><li><a href="/insights/testimonials/">Client Reviews &amp; Testimonials</a></li><li><a href="/insights/blog/">Blog &amp; Articles</a></li></ul></div><div><div class="mega-col-head">Become a Partner</div><ul class="mega-links"><li><a href="/partners/strategic/">Strategic Partnership</a></li><li><a href="/partners/affiliate/">Affiliate Partnership</a></li><li><a href="/partners/referral/">Referral Partnership</a></li></ul></div><div><div class="mega-col-head">Our Culture</div><ul class="mega-links"><li><a href="/culture/career-overview/">Career Overview</a></li><li><a href="/culture/career-opportunities/">Career Opportunities</a></li><li><a href="/culture/csr/">Corporate Social Responsibility</a></li></ul></div></div><div class="mega-panel-ft"><a href="/contact/" class="mega-cta-link">Talk to Us &#8594;</a></div></div></li>
-        <li class="nav-item" id="nav-what-we-do"><button aria-haspopup="true" aria-expanded="false" aria-controls="panel-what-we-do">What We Do<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button><div class="mega-panel xxwide" id="panel-what-we-do"><div class="mega-panel-hd"><div class="mega-panel-eyebrow">What We Do</div><div class="mega-hdesc">Governed delivery in the AI era.</div></div><div class="mega-cols c4"><div><div class="mega-col-head">Products &amp; Solutions</div><ul class="mega-links"><li><a href="/products/digitalsiwes/">DigitalSIWES</a></li><li><a href="/products/searchartisans/">SearchArtisans</a></li><li><a href="/products/ecertman/">eCertMan</a></li><li><a href="/products/matrimonyroll/">MatrimonyRoll</a></li><li><a href="/products/greaterheight-academy/">GreaterHeight Academy</a></li></ul><div class="mega-col-subhead">AI &amp; Automation</div><ul class="mega-links"><li><a href="/what-we-do/ai/consulting/">AI Consulting</a></li><li><a href="/what-we-do/ai/augmented-development/">AI-Augmented Development</a></li><li><a href="/what-we-do/ai/generative-ai-llms/">Generative AI &amp; LLMs</a></li><li><a href="/what-we-do/ai/agents-automation/">AI Agents &amp; Automation</a></li><li><a href="/what-we-do/ai/production-assurance/" aria-current="page">Production Assurance</a></li></ul></div><div><div class="mega-col-head">Product Engineering</div><ul class="mega-links"><li><a href="/what-we-do/engineering/custom-software/">Custom Software Development</a></li><li><a href="/what-we-do/engineering/cross-platform/">Cross Platform App Development</a></li><li><a href="/what-we-do/engineering/web-application/">Web Application Development</a></li><li><a href="/what-we-do/engineering/mobile-app/">Mobile App Development</a></li><li><a href="/what-we-do/engineering/mvp/">MVP Development</a></li><li><a href="/what-we-do/engineering/saas/">SaaS Development</a></li><li><a href="/what-we-do/engineering/maintenance/">Software App Maintenance</a></li><li><a href="/what-we-do/engineering/qa/">Quality Assurance &amp; Testing</a></li><li><a href="/what-we-do/engineering/support/">Product Maintenance &amp; Support</a></li><li><a href="/what-we-do/engineering/prototyping/">Product Prototyping</a></li></ul></div><div><div class="mega-col-head">Data &amp; Cloud</div><ul class="mega-links"><li><a href="/what-we-do/data/engineering/">Data Engineering</a></li><li><a href="/what-we-do/data/analytics-bi/">Analytics &amp; BI</a></li><li><a href="/what-we-do/data/warehouse/">Data Warehouse</a></li><li><a href="/what-we-do/data/cloud-migration/">Cloud Migration</a></li><li><a href="/what-we-do/data/cloud-devops/">Cloud &amp; DevOps</a></li><li><a href="/what-we-do/data/devops-solutions/">DevOps Solutions</a></li><li><a href="/what-we-do/data/cloud-solutions/">Cloud Solutions</a></li></ul><div class="mega-col-subhead">Enterprise &amp; Advisory</div><ul class="mega-links"><li><a href="/what-we-do/enterprise/legacy-modernisation/">Legacy Modernisation</a></li><li><a href="/what-we-do/enterprise/digital-transformation/">Digital Transformation</a></li><li><a href="/what-we-do/enterprise/consulting/">Business / Technology Consulting</a></li><li><a href="/what-we-do/enterprise/it-strategy/">IT Strategy &amp; Consulting</a></li><li><a href="/what-we-do/enterprise/iot/">Internet of Things (IoT)</a></li></ul></div><div><div class="mega-col-head">Digital Marketing</div><ul class="mega-links"><li><a href="/what-we-do/marketing/content/">Content Development Services</a></li><li><a href="/what-we-do/marketing/social-media/">Social Media Marketing</a></li><li><a href="/what-we-do/marketing/reputation/">Online Reputation Management</a></li><li><a href="/what-we-do/marketing/seo/">Search Engine Optimisation</a></li><li><a href="/what-we-do/marketing/ppc/">Pay Per Click</a></li><li><a href="/what-we-do/marketing/link-building/">Link Building Service</a></li><li><a href="/what-we-do/marketing/personal-branding/">Personal Branding</a></li><li><a href="/what-we-do/digital-pr-communication/">Digital PR &amp; Communication</a></li></ul><div class="mega-col-subhead">Processes</div><ul class="mega-links"><li><a href="/who-we-are/processes/methodology/">Development Methodology</a></li><li><a href="/who-we-are/processes/delivery-models/">Delivery Models</a></li><li><a href="/who-we-are/processes/pricing-models/">Pricing Models</a></li></ul></div></div><div class="mega-panel-ft"><p>Not sure where to start? Project Scoping is a fixed-fee 2&#8211;4 week engagement that de-risks any build.</p><a href="/contact/" class="mega-cta-link">Scope Your Project &#8594;</a></div></div></li>
+        <li class="nav-item" id="nav-what-we-do"><button aria-haspopup="true" aria-expanded="false" aria-controls="panel-what-we-do">What We Do<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button><div class="mega-panel xxwide" id="panel-what-we-do"><div class="mega-panel-hd"><div class="mega-panel-eyebrow">What We Do</div><div class="mega-hdesc">Governed delivery in the AI era.</div></div><div class="mega-cols c4"><div><div class="mega-col-head">Products &amp; Solutions</div><ul class="mega-links"><li><a href="/products/digitalsiwes/">DigitalSIWES</a></li><li><a href="/products/searchartisans/">SearchArtisans</a></li><li><a href="/products/ecertman/">eCertMan</a></li><li><a href="/products/matrimonyroll/">MatrimonyRoll</a></li><li><a href="/products/greaterheight-academy/">GreaterHeight Academy</a></li></ul><div class="mega-col-subhead">AI &amp; Automation</div><ul class="mega-links"><li><a href="/what-we-do/ai/consulting/">AI Consulting</a></li><li><a href="/what-we-do/ai/augmented-development/">AI-Augmented Development</a></li><li><a href="/what-we-do/ai/generative-ai-llms/">Generative AI &amp; LLMs</a></li><li><a href="/what-we-do/ai/agents-automation/">AI Agents &amp; Automation</a></li><li><a href="/what-we-do/ai/production-assurance/" aria-current="page">Production Assurance</a></li></ul></div><div><div class="mega-col-head">Product Engineering</div><ul class="mega-links"><li><a href="/what-we-do/engineering/custom-software/">Custom Software Development</a></li><li><a href="/what-we-do/engineering/cross-platform/">Cross Platform App Development</a></li><li><a href="/what-we-do/engineering/web-application/">Web Application Development</a></li><li><a href="/what-we-do/engineering/mobile-app/">Mobile App Development</a></li><li><a href="/what-we-do/engineering/mvp/">MVP Development</a></li><li><a href="/what-we-do/engineering/saas/">SaaS Development</a></li></ul></div><div><div class="mega-col-head">Data &amp; Cloud</div><ul class="mega-links"><li><a href="/what-we-do/data/engineering/">Data Engineering</a></li><li><a href="/what-we-do/data/analytics-bi/">Analytics &amp; BI</a></li><li><a href="/what-we-do/data/cloud-migration/">Cloud Migration</a></li><li><a href="/what-we-do/data/cloud-devops/">Cloud &amp; DevOps</a></li></ul><div class="mega-col-subhead">Enterprise &amp; Advisory</div><ul class="mega-links"><li><a href="/what-we-do/enterprise/legacy-modernisation/">Legacy Modernisation</a></li><li><a href="/what-we-do/enterprise/digital-transformation/">Digital Transformation</a></li><li><a href="/what-we-do/enterprise/consulting/">Business / Technology Consulting</a></li></ul></div><div><div class="mega-col-head">Digital Marketing</div><ul class="mega-links"><li><a href="/what-we-do/marketing/content/">Content Development Services</a></li><li><a href="/what-we-do/marketing/social-media/">Social Media Marketing</a></li><li><a href="/what-we-do/marketing/seo/">Search Engine Optimisation</a></li><li><a href="/what-we-do/marketing/ppc/">Pay Per Click</a></li><li><a href="/what-we-do/marketing/personal-branding/">Personal Branding</a></li><li><a href="/what-we-do/digital-pr-communication/">Digital PR &amp; Communication</a></li></ul></div></div><div class="mega-panel-ft"><p>Not sure where to start? Project Scoping is a fixed-fee 2&#8211;4 week engagement that de-risks any build.</p><a href="/contact/" class="mega-cta-link">Scope Your Project &#8594;</a></div></div></li>
         <li class="nav-item"><a href="/how-we-do-it/">How We Do It</a></li>
         <li class="nav-item" id="nav-who-we-serve"><button aria-haspopup="true" aria-expanded="false" aria-controls="panel-who-we-serve">Who We Serve<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button><div class="mega-panel" id="panel-who-we-serve"><div class="mega-cols"><ul class="mega-links"><li><a href="/who-we-serve/individuals">Individuals</a></li><li><a href="/who-we-serve/businesses">Businesses</a></li><li><a href="/who-we-serve/organisations">Organisations</a></li><li><a href="/who-we-serve/nations">Nations</a></li></ul></div></div></li>
-        <li class="nav-item" id="nav-industries"><button aria-haspopup="true" aria-expanded="false" aria-controls="panel-industries">Industries<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button><div class="mega-panel wide" id="panel-industries"><div class="mega-cols c3"><div><ul class="mega-links"><li><a href="/industries/agriculture">Agriculture</a></li><li><a href="/industries/media-entertainment">Media &amp; Entertainment</a></li><li><a href="/industries/education-elearning">Education &amp; eLearning</a></li><li><a href="/industries/travel-hospitality">Travel &amp; Hospitality</a></li></ul></div><div><ul class="mega-links"><li><a href="/industries/logistics">Logistics</a></li><li><a href="/industries/financial-technology">Financial Technology</a></li><li><a href="/industries/retail-ecommerce">Retail &amp; eCommerce</a></li><li><a href="/industries/healthcare">HealthCare</a></li></ul></div><div><ul class="mega-links"><li><a href="/industries/automotive">Automotive</a></li><li><a href="/industries/isvs-product-companies">ISVs &amp; Product Companies</a></li><li><a href="/industries/digital-marketing-agencies">Digital &amp; Marketing Agencies</a></li><li><a href="/industries/real-estate">Real Estate</a></li></ul></div></div></div></li>
+        <li class="nav-item" id="nav-industries"><button aria-haspopup="true" aria-expanded="false" aria-controls="panel-industries">Industries<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button><div class="mega-panel wide" id="panel-industries"><div class="mega-cols c3"><div><ul class="mega-links"><li><a href="/industries/agriculture">Agriculture</a></li><li><a href="/industries/media-entertainment">Media &amp; Entertainment</a></li><li><a href="/industries/education-elearning">Education &amp; eLearning</a></li><li><a href="/industries/travel-hospitality">Travel &amp; Hospitality</a></li></ul></div><div><ul class="mega-links"><li><a href="/industries/logistics">Logistics</a></li><li><a href="/industries/financial-technology">Financial Technology</a></li><li><a href="/industries/retail-ecommerce">Retail &amp; eCommerce</a></li><li><a href="/industries/healthcare">HealthCare</a></li></ul></div><div><ul class="mega-links"><li><a href="/industries/automotive">Automotive</a></li><li><a href="/industries/real-estate">Real Estate</a></li><li><a href="/industries/oil-gas">Oil &amp; Gas</a></li></ul></div></div></div></li>
         <li class="nav-item"><a href="/contact/">Where We Are</a></li>
-        <li class="nav-item nav-search-trigger">
-        <button id="search-btn" aria-label="Search site" aria-haspopup="dialog" aria-controls="search-overlay">
-          <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
-        </button>
-      </li>
+        <li class="nav-item nav-search-trigger"><button id="search-btn" aria-label="Search site" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg></button></li>
         <li class="nav-item nav-cta"><a href="/contact" class="btn-primary">Start a Project</a></li>
       </ul>
     </nav>
@@ -464,8 +144,8 @@ var CATEGORY_ICONS={
   <div class="mobile-drawer">
     <div class="drawer-head"><a href="/" aria-label="GreaterHeight home"><img src="/assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="140" height="38" class="logo-img"></a><button class="drawer-close" id="drawer-close" aria-label="Close navigation"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div>
     <nav class="drawer-links" aria-label="Mobile navigation">
-      <div class="drawer-item"><button onclick="toggleDrawer(this)">Who We Are <span>+</span></button><div class="drawer-sub"><div class="drawer-sub-head">About Us</div><a href="/who-we-are/company-overview">Company Overview</a><a href="/who-we-are/our-team">Our Team</a></div></div>
-      <div class="drawer-item"><button onclick="toggleDrawer(this)">What We Do <span>+</span></button><div class="drawer-sub"><div class="drawer-sub-head">AI &amp; Automation</div><a href="/what-we-do/ai/consulting/">AI Consulting</a><a href="/what-we-do/ai/augmented-development/">AI-Augmented Development</a><a href="/what-we-do/ai/generative-ai-llms/">Generative AI &amp; LLMs</a><a href="/what-we-do/ai/agents-automation/">AI Agents &amp; Automation</a><a href="/what-we-do/ai/production-assurance/" aria-current="page">Production Assurance</a><div class="drawer-sub-head">Product Engineering</div><a href="/what-we-do/engineering/custom-software">Custom Software Development</a><a href="/what-we-do/engineering/prototyping">Product Prototyping</a><div class="drawer-sub-head">Digital PR &amp; Communication</div><a href="/what-we-do/digital-pr-communication/">About e-PR</a><a href="/what-we-do/digital-pr-communication/thought-leadership/">Thought Leadership</a><a href="/what-we-do/digital-pr-communication/media-placement/">Media Placement</a><a href="/what-we-do/digital-pr-communication/bundles/">PR Bundles</a></div></div>
+      <div class="drawer-item"><button onclick="toggleDrawer(this)">Who We Are <span>+</span></button><div class="drawer-sub"><a href="/who-we-are/company-overview">Company Overview</a><a href="/who-we-are/our-team">Our Team</a></div></div>
+      <div class="drawer-item"><button onclick="toggleDrawer(this)">What We Do <span>+</span></button><div class="drawer-sub"><div class="drawer-sub-head">AI &amp; Automation</div><a href="/what-we-do/ai/consulting/">AI Consulting</a><a href="/what-we-do/ai/augmented-development/">AI-Augmented Development</a><a href="/what-we-do/ai/generative-ai-llms/">Generative AI &amp; LLMs</a><a href="/what-we-do/ai/agents-automation/">AI Agents &amp; Automation</a><a href="/what-we-do/ai/production-assurance/" aria-current="page">Production Assurance</a><div class="drawer-sub-head">Product Engineering</div><a href="/what-we-do/engineering/custom-software">Custom Software Development</a><a href="/what-we-do/engineering/saas">SaaS Development</a></div></div>
       <div class="drawer-item"><a href="/how-we-do-it/">How We Do It</a></div>
       <div class="drawer-item"><a href="/contact/">Where We Are</a></div>
       <div class="drawer-cta"><a href="/contact" class="btn-primary" style="width:100%;">Start a Project</a></div>
@@ -474,519 +154,321 @@ var CATEGORY_ICONS={
 </div>
 
 <main id="main">
-  <div class="breadcrumb"><div class="wrap"><nav aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/what-we-do/">What We Do</a><span class="sep">/</span><a href="/what-we-do/ai/">AI &amp; Automation</a><span class="sep">/</span><span>Production Assurance</span></nav></div></div>
+  <div class="breadcrumb"><div class="container"><nav aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/what-we-do/">What We Do</a><span class="sep">/</span><a href="/what-we-do/ai/">AI &amp; Automation</a><span class="sep">/</span><span>Production Assurance</span></nav></div></div>
 
-  <!-- HERO: FULL-BLEED, LEFT GRADIENT -->
-  <div class="hero" aria-labelledby="hero-h1">
-    <div class="hero-bg">
-      <img src="/assets/images/ai/production-assurance/hero.jpg" alt="A data centre monitoring room where a team of engineers in formal business attire reviews AI system dashboards on large wall-mounted screens showing real-time performance metrics, alert panels, and status indicators, with natural light coming through windows on the right" loading="eager" onerror="this.style.opacity='0'">
-    </div>
-    <div class="hero-content">
-      <div class="hero-label reveal">AI &amp; Automation</div>
-      <h1 id="hero-h1" class="hero-h1 reveal" style="transition-delay:.06s;">AI systems degrade silently. <strong>Yours will not.</strong></h1>
-      <p class="hero-desc reveal" style="transition-delay:.12s;">Production Assurance is the operational discipline that keeps AI systems performing, governed, and trustworthy after they go live. It is not an add-on. It is what turns a successful launch into a durable capability that your business can rely on.</p>
-      <div class="hero-btns reveal" style="transition-delay:.18s;">
-        <a href="/contact" class="btn-primary">Discuss Your AI Systems</a>
-        <a href="#pillars" class="btn-outline">The Five Pillars</a>
+  <section class="page-hero photo-hero reveal" style="background-image:url('/assets/images/what-we-do/ai/production-assurance/hero-bg.jpg');" aria-labelledby="hero-h1">
+    <div class="container">
+      <div class="page-hero-inner">
+        <p class="page-hero-label">AI &amp; Automation</p>
+        <h1 id="hero-h1">AI systems that stay <em>reliable</em> after deployment</h1>
+        <p class="page-hero-desc">We build the monitoring, drift detection, retraining pipelines, and audit infrastructure that keep AI systems accurate, compliant, and trustworthy in production, not just at launch.</p>
+        <div class="page-hero-btns">
+          <a href="/contact" class="btn-primary">Start a Production Assurance Review</a>
+          <a href="/what-we-do/ai/consulting/" class="btn-outline-white">AI Strategy First</a>
+        </div>
       </div>
-      <div class="hero-badges reveal" style="transition-delay:.24s;">
-        <span class="hero-badge">Performance Monitoring</span>
-        <span class="hero-badge">Drift Detection</span>
-        <span class="hero-badge">Governance Reporting</span>
-        <span class="hero-badge">Incident Response</span>
-        <span class="hero-badge">Regulatory Compliance Support</span>
+    </div>
+  </section>
+
+  <div class="stats-band">
+    <div class="container">
+      <div class="stats-row">
+        <div class="stat-item"><span class="stat-number">Continuous<span class="stat-unit"></span></span><span class="stat-label">Model Performance Monitoring in Production</span></div>
+        <div class="stat-item"><span class="stat-number">Drift<span class="stat-unit"> Detection</span></span><span class="stat-label">Data &amp; Concept Drift Before Business Impact</span></div>
+        <div class="stat-item"><span class="stat-number">Full<span class="stat-unit"></span></span><span class="stat-label">Model Version History &amp; Rollback Capability</span></div>
+        <div class="stat-item"><span class="stat-number">Audit<span class="stat-unit">-Ready</span></span><span class="stat-label">Compliance Logging for Regulated Environments</span></div>
       </div>
     </div>
   </div>
 
-  <!-- RISK MATRIX -->
-  <section class="risk-section" aria-labelledby="risk-h2">
-    <div class="wrap">
-      <div class="risk-section-head reveal">
-        <span class="eyebrow eyebrow-teal">What Goes Wrong</span>
-        <h2 id="risk-h2">The three risk categories that cause AI systems to fail in production</h2>
-        <p>AI failures in production are rarely dramatic. They are gradual and invisible until they produce a consequential outcome. Understanding the risk categories is the first step toward managing them.</p>
-        <div class="risk-rule"></div>
+  <section class="section reveal">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-image">
+          <img src="/assets/images/what-we-do/ai/production-assurance/story.jpg" alt="A monitoring dashboard showing AI model performance metrics and drift detection alerts" loading="lazy" onerror="this.style.opacity='0'">
+          <div class="img-overlay"></div>
+          <div class="story-badge">
+            <div class="badge-num" style="font-size:1rem;font-weight:700;line-height:1.2;">MLOps</div>
+            <div class="badge-label">Production-Grade AI Ops</div>
+          </div>
+        </div>
+        <div class="story-content">
+          <p class="section-label">Our Approach</p>
+          <h2 class="section-title">An AI system that was accurate at launch is not necessarily accurate today.</h2>
+          <p>Model drift is one of the most common and least visible problems in production AI. A model trained on last year's data encounters this year's reality. The statistical distribution of inputs shifts. Business conditions change. The world moves on, and the model stays where it was trained. The outputs remain plausible. No exception is raised. The system just becomes progressively less accurate, usually without anyone noticing until the business consequence is already significant.</p>
+          <p>Production assurance is the set of practices and infrastructure that catch this before it matters. Continuous monitoring of model outputs against ground truth where available, statistical distribution testing for data drift, automated retraining pipelines that respond to detected degradation, and audit logs that create a verifiable record of model decisions for compliance purposes.</p>
+          <p>We design production assurance infrastructure as part of every AI build, not as an add-on after launch. The monitoring layer is specified in the architecture phase, instrumented alongside the model, and operational from day one of production deployment.</p>
+        </div>
       </div>
-      <div class="risk-grid">
-        <div class="risk-card reveal">
-          <div class="risk-severity high">High risk</div>
-          <div class="risk-title">Output Quality Degradation</div>
-          <p class="risk-desc">The AI produces outputs that are factually inaccurate, contextually inappropriate, or structurally malformed. This category includes hallucinations, outdated information, and responses that fail to follow the instructions the system was designed to enforce. These failures directly affect users and may have legal, financial, or reputational consequences for the organisation.</p>
-          <div class="risk-signals">
-            <div class="risk-signal">Hallucinations increasing over time as model updates are applied by provider</div>
-            <div class="risk-signal">Factual information in the system prompt becoming outdated</div>
-            <div class="risk-signal">Output format deviating from specification as edge cases are encountered</div>
+    </div>
+  </section>
+
+  <section class="section section-alt reveal">
+    <div class="container">
+      <p class="section-label">What We Build</p>
+      <h2 class="section-title">Six capability areas in AI Production Assurance</h2>
+      <p class="section-lead">From the monitoring layer to the compliance log, we build the operational infrastructure that keeps AI systems accurate and accountable after they go live.</p>
+      <div class="capability-grid">
+        <div class="capability-card">
+          <div class="capability-num">01</div>
+          <div class="capability-body">
+            <h3>Model Performance Monitoring</h3>
+            <p>Continuous tracking of model accuracy, precision, recall, and task-specific metrics against labelled samples from production data. We build monitoring dashboards that give you a live view of how your model is performing today versus at training, with configurable alerting thresholds that trigger before degradation reaches a level of business impact.</p>
           </div>
         </div>
-        <div class="risk-card reveal" style="transition-delay:.08s;">
-          <div class="risk-severity medium">Medium risk</div>
-          <div class="risk-title">Distribution and Behaviour Drift</div>
-          <p class="risk-desc">The system was designed and evaluated for a specific range of inputs. As usage expands, the actual distribution of inputs shifts. New user segments bring different vocabulary, intent patterns, and task complexity. The system behaves well for the original user base and poorly for the new one, a discrepancy that is invisible without monitoring.</p>
-          <div class="risk-signals">
-            <div class="risk-signal">New user segments with different query patterns entering the system</div>
-            <div class="risk-signal">Seasonal or event-driven shifts in topic distribution</div>
-            <div class="risk-signal">Model provider update changing output style without changing declared version</div>
+        <div class="capability-card">
+          <div class="capability-num">02</div>
+          <div class="capability-body">
+            <h3>Data &amp; Concept Drift Detection</h3>
+            <p>Statistical testing of production input distributions against training baselines to detect data drift early, combined with output distribution monitoring to surface concept drift when the relationship between inputs and correct outputs has changed. We use population stability indices, Kolmogorov-Smirnov tests, and distribution divergence metrics appropriate to your data type and volume.</p>
           </div>
         </div>
-        <div class="risk-card reveal" style="transition-delay:.16s;">
-          <div class="risk-severity low">Operational risk</div>
-          <div class="risk-title">Cost and Performance Anomalies</div>
-          <p class="risk-desc">AI systems incur costs proportional to usage. Without monitoring, cost spikes from unexpected usage patterns, prompt injection attacks that inflate token consumption, or configuration errors that cause excessive retries go undetected until they appear on a monthly invoice. Latency degradation under load may also go unreported if users tolerate it without escalating.</p>
-          <div class="risk-signals">
-            <div class="risk-signal">Prompt injection causing inflated token usage</div>
-            <div class="risk-signal">Latency regression after model or infrastructure change</div>
-            <div class="risk-signal">Cost growth from unexpected usage patterns or misconfigured retry logic</div>
+        <div class="capability-card">
+          <div class="capability-num">03</div>
+          <div class="capability-body">
+            <h3>A/B Testing &amp; Model Comparison</h3>
+            <p>Controlled comparison of candidate model versions in production traffic before full deployment: shadow mode evaluation, traffic splitting, statistical significance testing for performance differences, and automated promotion when a challenger model meets the criteria to replace the champion. We design model comparison experiments with the statistical rigour that business-critical decisions require.</p>
+          </div>
+        </div>
+        <div class="capability-card">
+          <div class="capability-num">04</div>
+          <div class="capability-body">
+            <h3>Retraining Pipeline Automation</h3>
+            <p>Design and implementation of automated retraining pipelines: data collection from production, labelling workflows where human annotation is required, training orchestration, automated evaluation against held-out test sets, and gated promotion to production when the new model meets quality criteria. We design pipelines that are automated where appropriate and human-gated where the risk of a bad model warrants it.</p>
+          </div>
+        </div>
+        <div class="capability-card">
+          <div class="capability-num">05</div>
+          <div class="capability-body">
+            <h3>AI Audit &amp; Compliance Logging</h3>
+            <p>Structured audit logging of model predictions, model version history, training data lineage, and change approvals to satisfy regulatory requirements in financial services, healthcare, and other regulated sectors. We design logging architectures that capture what the model decided, which model version made the decision, and when, in a form that is queryable, tamper-evident, and producible for compliance review.</p>
+          </div>
+        </div>
+        <div class="capability-card">
+          <div class="capability-num">06</div>
+          <div class="capability-body">
+            <h3>Alerting &amp; Incident Response</h3>
+            <p>Alert design, notification routing, on-call runbook creation, and incident response planning for AI production failures: performance degradation alerts, drift threshold breaches, pipeline failures, and anomalous prediction patterns. We treat AI incident response as a first-class operational concern with the same rigour applied to service outages in conventional software systems.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 5-PILLAR FRAMEWORK -->
-  <section class="pillars-section" id="pillars" aria-labelledby="pillars-h2">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">The Programme</span>
-        <h2 id="pillars-h2">Five pillars of Production Assurance</h2>
-        <p>Each pillar addresses a distinct failure mode. Together they form a coherent programme that makes AI system performance visible, controllable, and auditable.</p>
-        <div class="rule"></div>
-      </div>
-      <div class="pillars-list">
-        <div class="pillar-item reveal">
-          <div class="pillar-num-wrap">
-            <div class="pillar-num">01</div>
-            <div class="pillar-num-label">Evaluate</div>
-          </div>
-          <div class="pillar-body">
-            <div class="pillar-title">Continuous Automated Evaluation</div>
-            <p class="pillar-desc">We maintain a curated set of test cases derived from your production use case. An automated evaluation harness runs these cases against the live system on a defined schedule, scoring outputs against criteria relevant to your business: factual accuracy, instruction following, output format compliance, and task completion. When scores drop below threshold on any category, the monitoring system raises an alert before users experience the degradation.</p>
-            <div class="pillar-features">
-              <span class="pillar-feat">Scheduled evaluation runs</span>
-              <span class="pillar-feat">Regression alerting</span>
-              <span class="pillar-feat">Test case library maintenance</span>
-              <span class="pillar-feat">Scoring methodology documentation</span>
-            </div>
-          </div>
-          <div class="pillar-badge">
-            <div class="pillar-badge-val">Weekly</div>
-            <div class="pillar-badge-label">minimum run frequency</div>
-          </div>
+  <section class="section section-dark reveal">
+    <div class="container">
+      <p class="section-label">How We Work</p>
+      <h2 class="section-title" style="color:var(--white);">Six principles that govern every production assurance engagement</h2>
+      <div class="principles-grid">
+        <div class="principle-card">
+          <h4>Monitoring Is Architecture</h4>
+          <p>Production assurance is not bolted on after deployment. The monitoring layer is specified in the architecture phase of every AI project we build, instrumented alongside the model, and validated before the system goes live. A model without monitoring in place on day one is a liability.</p>
         </div>
-        <div class="pillar-item reveal" style="transition-delay:.04s;">
-          <div class="pillar-num-wrap">
-            <div class="pillar-num">02</div>
-            <div class="pillar-num-label">Monitor</div>
-          </div>
-          <div class="pillar-body">
-            <div class="pillar-title">Performance and Cost Monitoring</div>
-            <p class="pillar-desc">We instrument your AI system with dashboards that track latency percentiles, token consumption, error rates, and cost per request. Anomaly detection identifies statistical outliers from baseline — a latency spike, an unexpected cost increase, or a sudden change in error rate — and triggers notifications to your team and to us. All metrics are retained with sufficient history to identify trends, not just point-in-time anomalies.</p>
-            <div class="pillar-features">
-              <span class="pillar-feat">Latency and availability dashboards</span>
-              <span class="pillar-feat">Token cost tracking</span>
-              <span class="pillar-feat">Anomaly detection</span>
-              <span class="pillar-feat">Historical trend analysis</span>
-            </div>
-          </div>
-          <div class="pillar-badge">
-            <div class="pillar-badge-val">24/7</div>
-            <div class="pillar-badge-label">monitoring coverage</div>
-          </div>
+        <div class="principle-card">
+          <h4>Silent Failure Is the Default Risk</h4>
+          <p>An AI model that is degrading in production does not raise an exception. It continues returning predictions. The degradation is invisible to conventional infrastructure monitoring. Our monitoring approaches are specifically designed for the silent failure modes of AI systems, not adapted from web service monitoring.</p>
         </div>
-        <div class="pillar-item reveal" style="transition-delay:.08s;">
-          <div class="pillar-num-wrap">
-            <div class="pillar-num">03</div>
-            <div class="pillar-num-label">Respond</div>
-          </div>
-          <div class="pillar-body">
-            <div class="pillar-title">Incident Response and Remediation</div>
-            <p class="pillar-desc">When an alert fires, we have a defined response process: triage within a committed timeframe, root cause identification, remediation recommendation, and either a hot fix or a planned maintenance window depending on severity. We maintain a version-controlled history of your system prompt and configuration so that rollback to a known-good state is always available as an immediate mitigation, regardless of the root cause.</p>
-            <div class="pillar-features">
-              <span class="pillar-feat">Defined SLA response times</span>
-              <span class="pillar-feat">Root cause analysis</span>
-              <span class="pillar-feat">Configuration rollback capability</span>
-              <span class="pillar-feat">Post-incident reports</span>
-            </div>
-          </div>
-          <div class="pillar-badge">
-            <div class="pillar-badge-val">4 hr</div>
-            <div class="pillar-badge-label">SLA for P1 triage</div>
-          </div>
+        <div class="principle-card">
+          <h4>Ground Truth Before Proxy Metrics</h4>
+          <p>Where the correct output can be verified, we monitor it. Proxy metrics such as output distribution shifts are useful early warning signals, but they are not substitutes for measuring actual accuracy against labelled production data. We design labelling workflows that create a continuous stream of ground-truth data for performance measurement.</p>
         </div>
-        <div class="pillar-item reveal" style="transition-delay:.12s;">
-          <div class="pillar-num-wrap">
-            <div class="pillar-num">04</div>
-            <div class="pillar-num-label">Govern</div>
-          </div>
-          <div class="pillar-body">
-            <div class="pillar-title">Governance and Audit Reporting</div>
-            <p class="pillar-desc">Every quarter we produce a governance report that documents system performance, test results, any incidents that occurred and how they were resolved, configuration changes made and why, and recommendations for the next period. The report is designed to satisfy internal governance requirements and, for organisations in regulated industries, to serve as a component of the audit evidence required by applicable AI governance frameworks. All change history is maintained in an immutable log.</p>
-            <div class="pillar-features">
-              <span class="pillar-feat">Quarterly performance reports</span>
-              <span class="pillar-feat">Immutable change log</span>
-              <span class="pillar-feat">Audit-ready documentation</span>
-              <span class="pillar-feat">Regulatory framework mapping</span>
-            </div>
-          </div>
-          <div class="pillar-badge">
-            <div class="pillar-badge-val">Quarterly</div>
-            <div class="pillar-badge-label">governance reports</div>
-          </div>
+        <div class="principle-card">
+          <h4>Automated Retraining, Human Approval</h4>
+          <p>Retraining pipelines should be automated where the trigger criteria are well-defined and the risk of a bad model update is managed by evaluation gates. The promotion of a retrained model to production for high-stakes applications should require human review and sign-off, not just automated evaluation scores. We design for both.</p>
         </div>
-        <div class="pillar-item reveal" style="transition-delay:.16s;">
-          <div class="pillar-num-wrap">
-            <div class="pillar-num">05</div>
-            <div class="pillar-num-label">Improve</div>
-          </div>
-          <div class="pillar-body">
-            <div class="pillar-title">Continuous Improvement and Optimisation</div>
-            <p class="pillar-desc">Production data is a source of improvement signals that evaluation alone cannot surface. We analyse patterns in real production traffic — the query types that perform poorly, the edge cases the original evaluation suite did not cover, the user segments whose needs differ from the original design — and use those signals to prioritise improvements to the system prompt, the retrieval configuration, the tool definitions, or the evaluation suite itself. Each improvement is scoped, tested against the evaluation harness before deployment, and documented in the change log.</p>
-            <div class="pillar-features">
-              <span class="pillar-feat">Production traffic analysis</span>
-              <span class="pillar-feat">Evaluation suite expansion</span>
-              <span class="pillar-feat">Prompt and configuration optimisation</span>
-              <span class="pillar-feat">Improvement prioritisation</span>
-            </div>
-          </div>
-          <div class="pillar-badge">
-            <div class="pillar-badge-val">Monthly</div>
-            <div class="pillar-badge-label">improvement cycle</div>
-          </div>
+        <div class="principle-card">
+          <h4>Rollback Is a Feature</h4>
+          <p>Every model deployment we build includes the ability to roll back to a previous model version in production, with the previous version's weights, configuration, and evaluation results retained. Rollback is not a failure path — it is a designed recovery capability that all production AI systems require.</p>
+        </div>
+        <div class="principle-card">
+          <h4>Compliance by Design</h4>
+          <p>Audit logging and compliance documentation requirements are defined at the start of a project, not retrofitted after deployment. The specific requirements vary by industry and jurisdiction: we work with your compliance team to understand the obligations before we design the logging architecture.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- SLA COMMITMENT STRIP -->
-  <div class="sla-strip" aria-label="Service level commitments">
-    <div class="wrap">
-      <div class="sla-row">
-        <div class="sla-item reveal">
-          <div class="sla-val">&lt; 4 hr</div>
-          <div class="sla-label">P1 incident triage response — a defined senior engineer begins investigation within four business hours of alert</div>
-        </div>
-        <div class="sla-item reveal" style="transition-delay:.08s;">
-          <div class="sla-val">Weekly</div>
-          <div class="sla-label">minimum automated evaluation cadence — results delivered to your team with any regressions highlighted</div>
-        </div>
-        <div class="sla-item reveal" style="transition-delay:.16s;">
-          <div class="sla-val">100%</div>
-          <div class="sla-label">configuration change coverage — every prompt, parameter, and integration change is version-controlled and reversible</div>
-        </div>
-        <div class="sla-item reveal" style="transition-delay:.24s;">
-          <div class="sla-val">Quarterly</div>
-          <div class="sla-label">governance report delivered — structured for audit use, covering performance, incidents, changes, and next steps</div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- MONITORING STACK CARDS -->
-  <section class="stack-section" id="stack" aria-labelledby="stack-h2">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">What We Instrument</span>
-        <h2 id="stack-h2">The monitoring coverage your AI system needs to be trusted in production</h2>
-        <p>Effective Production Assurance requires visibility across four distinct dimensions. A gap in any one of them creates a blind spot that can conceal a failure until it reaches users.</p>
-        <div class="rule"></div>
-      </div>
-      <div class="stack-layout">
-        <div class="stack-img reveal">
-          <img src="/assets/images/ai/production-assurance/monitoring.jpg" alt="A senior Nigerian female engineer in business casual attire reviewing a multi-panel AI monitoring dashboard on a large desktop monitor in a modern open-plan office, with real-time charts showing system health and performance metrics" loading="lazy" onerror="this.style.opacity='0'">
-        </div>
-        <div class="stack-cards">
-          <div class="stack-card reveal">
-            <div class="stack-icon green">&#128200;</div>
-            <div class="stack-card-title">Output Quality Tracking</div>
-            <p class="stack-card-desc">Automated evaluation scoring on factual accuracy, instruction adherence, format compliance, and task completion. Trend lines show whether quality is stable, improving, or degrading over time.</p>
-          </div>
-          <div class="stack-card reveal" style="transition-delay:.08s;">
-            <div class="stack-icon red">&#9881;</div>
-            <div class="stack-card-title">System Performance Metrics</div>
-            <p class="stack-card-desc">End-to-end latency across p50, p95, and p99 percentiles. API availability and error rate tracking. Throughput monitoring with baseline alerting for deviation beyond statistical norms.</p>
-          </div>
-          <div class="stack-card reveal" style="transition-delay:.08s;">
-            <div class="stack-icon amber">&#128178;</div>
-            <div class="stack-card-title">Cost and Token Analytics</div>
-            <p class="stack-card-desc">Token consumption broken down by request type, user segment, and time period. Cost-per-interaction trending. Anomaly detection for unexpected consumption spikes that could indicate injection attacks or misuse.</p>
-          </div>
-          <div class="stack-card reveal" style="transition-delay:.16s;">
-            <div class="stack-icon navy">&#128274;</div>
-            <div class="stack-card-title">Safety and Compliance Logging</div>
-            <p class="stack-card-desc">Full audit trail of inputs, outputs, and intermediate reasoning for systems where compliance requires it. Human oversight queue with volume and resolution time tracking. Policy violation detection and alerting.</p>
-          </div>
-        </div>
+  <section class="section reveal">
+    <div class="container">
+      <div class="pull-quote">
+        <blockquote>An AI model at launch is a promise. An AI model in production six months later is a question. <strong>Production assurance is how you answer it</strong>, continuously and verifiably.</blockquote>
+        <p class="pull-quote-attr">GreaterHeight Technologies, AI Production Assurance Practice</p>
       </div>
     </div>
   </section>
 
-  <!-- FAQ -->
-  <section aria-labelledby="faq-h2" style="background:var(--white);">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">Common Questions</span>
-        <h2 id="faq-h2">What teams want to understand before committing to Production Assurance</h2>
-        <div class="rule"></div>
-      </div>
-      <div class="faq-wrap">
-        <div class="accordion-item open reveal">
-          <button class="accordion-btn" onclick="toggleAccordion(this)" aria-expanded="true"><h4>Why do AI systems need ongoing monitoring after deployment?</h4><span class="accordion-icon">+</span></button>
-          <div class="accordion-body"><p>Unlike traditional software, AI systems do not fail in obvious ways. A rule-based system either executes its logic or throws an exception; an AI model degrades gradually and silently. The underlying language model may be updated by the provider, changing output behaviour without notice. The distribution of real-world inputs your system receives shifts away from your training and evaluation data as usage patterns evolve. Adversarial users find prompts that expose edge-case behaviours. Factual information referenced in your system prompt becomes outdated. These are not theoretical risks; they are the normal lifecycle of an AI system in production. Without a monitoring programme, you discover these issues from user complaints rather than from your own instruments.</p></div>
-        </div>
-        <div class="accordion-item reveal" style="transition-delay:.04s;">
-          <button class="accordion-btn" onclick="toggleAccordion(this)" aria-expanded="false"><h4>What is model drift and how do you detect it?</h4><span class="accordion-icon">+</span></button>
-          <div class="accordion-body"><p>Model drift is a change in the statistical properties of a model's outputs over time. It has two main forms. Data drift occurs when the inputs the system receives in production differ from the inputs it was designed and evaluated for — the vocabulary, the complexity, the topic mix, or the user intent all shift gradually as the product reaches new user segments. Concept drift occurs when the underlying relationship the model learned becomes less valid over time. We detect drift using an automated evaluation harness that runs a fixed set of reference test cases against the live system on a scheduled basis. When the pass rate on any test category drops below a threshold, we receive an alert and investigate.</p></div>
-        </div>
-        <div class="accordion-item reveal" style="transition-delay:.08s;">
-          <button class="accordion-btn" onclick="toggleAccordion(this)" aria-expanded="false"><h4>What is included in a Production Assurance retainer?</h4><span class="accordion-icon">+</span></button>
-          <div class="accordion-body"><p>A Production Assurance retainer covers five things: continuous automated evaluation (a scheduled evaluation suite that runs your system against a maintained set of test cases and flags regressions), performance monitoring (latency, cost, and availability dashboards with alerting), incident response (a defined SLA for investigation and remediation when an alert fires), governance reporting (a monthly report documenting system performance, test results, any incidents, and recommended changes), and prompt and configuration management (version-controlled management of your system prompt and configuration, with a change log and the ability to roll back). Retainers are scoped to the number of AI systems covered and the complexity of the evaluation suite, and are renewed quarterly.</p></div>
-        </div>
-        <div class="accordion-item reveal" style="transition-delay:.12s;">
-          <button class="accordion-btn" onclick="toggleAccordion(this)" aria-expanded="false"><h4>How do you handle hallucinations and factual inaccuracy in production?</h4><span class="accordion-icon">+</span></button>
-          <div class="accordion-body"><p>Hallucinations are managed through a combination of system design and ongoing evaluation. At the system design level, we use retrieval-augmented generation to ground the model's answers in verifiable source documents, design output formats that make claims attributable to sources, and build confidence thresholds that route low-confidence outputs to human review rather than directly to users. At the evaluation level, we maintain a set of factual accuracy test cases that are run on a scheduled basis. When factual accuracy scores drop, we investigate whether the issue is in the retrieval layer, the prompt, or the model, and address accordingly. For regulated industries, we maintain an audit trail of citations connecting every AI-generated claim to the source document that supports it.</p></div>
-        </div>
-        <div class="accordion-item reveal" style="transition-delay:.16s;">
-          <button class="accordion-btn" onclick="toggleAccordion(this)" aria-expanded="false"><h4>Can you help us meet AI governance and regulatory requirements?</h4><span class="accordion-icon">+</span></button>
-          <div class="accordion-body"><p>Yes. AI governance requirements vary by jurisdiction and industry. We help organisations map their AI use cases to applicable regulatory frameworks, document the controls they have in place, and produce the audit evidence those frameworks require. This includes maintaining records of model versions and configuration changes, documenting evaluation methodology and results, recording human oversight decisions, and producing risk assessments for AI systems that make or influence consequential decisions. For organisations in sectors with explicit AI-related obligations — financial services, healthcare, education — we build the governance programme against the specific requirements of those frameworks rather than a generic model.</p></div>
-        </div>
+  <section class="cta-band reveal">
+    <div class="cta-band-inner">
+      <h2>Is your AI system as accurate today as it was at launch?</h2>
+      <p>We start production assurance engagements with a monitoring gap assessment: reviewing your existing AI systems for drift, evaluating what is and is not being monitored, and identifying the highest-priority gaps to close. For new AI projects, we design the monitoring layer alongside the model from the first sprint.</p>
+      <div class="cta-pair">
+        <a href="/contact" class="btn-primary">Start a Production Assurance Review</a>
+        <a href="/what-we-do/ai/consulting/" class="btn-outline-white">AI Consulting</a>
       </div>
     </div>
   </section>
-
-  <!-- CTA -->
-  <div class="cta-band">
-    <div class="reveal">
-      <span class="eyebrow eyebrow-lt">Start Production Assurance</span>
-      <h2>Your AI system is live. Now keep it reliable.</h2>
-      <p>The best time to establish Production Assurance is before an incident forces you to. We start with an audit of your existing AI systems — reviewing your current monitoring, evaluating your governance posture, and identifying the highest-priority gaps. The audit typically takes one week and concludes with a recommended assurance programme scoped to your specific systems.</p>
-      <div class="cta-btns">
-        <a href="/contact" class="btn-primary">Request a System Audit</a>
-        <a href="/what-we-do/ai/" class="btn-outline">All AI Services</a>
-      </div>
-    </div>
-  </div>
 </main>
 
 <footer>
-
-  <!-- ── Main footer body ───────────────────────── -->
-  <div class="footer-main">
-    <div class="wrap footer-grid">
-
-      <!-- Col 1: Brand -->
-      <div>
-        <a href="/" class="footer-brand-logo" aria-label="GreaterHeight home">
-          <img src="/assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="160" height="44" class="logo-img">
-        </a>
-        <div class="footer-brand-tagline">...helping you succeed</div>
-        <p class="footer-brand-p">AI-augmented engineering teams that ship production software. Lagos, Nigeria — serving the world.</p>
-        <address class="footer-brand-addr">
-          17B Debo Aina Street, Omole Phase 1<br>
-          Ikeja, Lagos, Nigeria<br>
-          <a href="tel:+2349139999700">+234 913 999 9700</a><br>
-          <a href="mailto:info@mail.greaterheight.tech">info@mail.greaterheight.tech</a>
-        </address>
-      </div>
-
-      <!-- Col 2: Company -->
-      <div>
-        <div class="footer-col-head">Company</div>
-        <ul class="footer-col-list">
-          <li><a href="/who-we-are/company-overview/">Who We Are</a></li>
-          <li><a href="/who-we-are/core-purpose-mission/">Purpose &amp; Mission</a></li>
-          <li><a href="/who-we-are/our-team/">Leadership Team</a></li>
-          <li><a href="/case-studies/">Case Studies</a></li>
-          <li><a href="/insights/">Insights</a></li>
-          <li><a href="/culture/career-opportunities/">Careers</a></li>
-          <li><a href="/insights/testimonials/">Clients &amp; Testimonials</a></li>
-        </ul>
-      </div>
-
-      <!-- Col 3: Our Expertise -->
-      <div>
-        <div class="footer-col-head">Our Expertise</div>
-        <ul class="footer-col-list">
-          <li><a href="/what-we-do/engineering/custom-software/">Software Product Engineering</a></li>
-          <li><a href="/what-we-do/engineering/mobile-app/">Application Development</a></li>
-          <li><a href="/what-we-do/engineering/web-application/">Web Application Development</a></li>
-          <li><a href="/what-we-do/engineering/cross-platform/">Cross Platform App Development</a></li>
-          <li><a href="/what-we-do/enterprise/digital-transformation/">Digital Transformation</a></li>
-          <li><a href="/what-we-do/data/engineering/">Data Science &amp; Engineering</a></li>
-          <li><a href="/what-we-do/data/cloud-migration/">Cloud Services</a></li>
-          <li><a href="/what-we-do/ai/agents-automation/">Artificial Intelligence &amp; ML</a></li>
-          <li><a href="/what-we-do/enterprise/blockchain/">Blockchain</a></li>
-          <li><a href="/what-we-do/enterprise/iot/">Internet of Things (IoT)</a></li>
-        </ul>
-      </div>
-
-      <!-- Col 4: Digital Marketing -->
-      <div>
-        <div class="footer-col-head">Digital Marketing</div>
-        <ul class="footer-col-list">
-          <li><a href="/what-we-do/marketing/content/">Content Development Services</a></li>
-          <li><a href="/what-we-do/marketing/social-media/">Social Media Marketing</a></li>
-          <li><a href="/what-we-do/marketing/online-reputation/">Online Reputation Management</a></li>
-          <li><a href="/what-we-do/marketing/seo/">Search Engine Optimisation</a></li>
-          <li><a href="/what-we-do/marketing/ppc/">Pay-Per-Click (PPC)</a></li>
-          <li><a href="/what-we-do/marketing/link-building/">Link Building Service</a></li>
-          <li><a href="/what-we-do/marketing/display/">Display Advertising Campaigns</a></li>
-          <li><a href="/what-we-do/marketing/lead-gen/">Lead Gen Campaign</a></li>
-          <li><a href="/what-we-do/marketing/cro/">Conversion Rate Optimisation</a></li>
-          <li><a href="/what-we-do/marketing/pr/">Digital PR &amp; Communication</a></li>
-          <li><a href="/what-we-do/marketing/personal-branding/">Personal Branding</a></li>
-        </ul>
-      </div>
-
-      <!-- Col 5: e-PR & Communication -->
-      <div>
-        <div class="footer-col-head">e-PR &amp; Communication</div>
-        <ul class="footer-col-list">
-          <li><a href="/what-we-do/digital-pr-communication/">About e-PR</a></li>
-          <li><a href="/what-we-do/digital-pr-communication/thought-leadership/">Thought Leadership</a></li>
-          <li><a href="/what-we-do/digital-pr-communication/media-placement/">Media Placement &amp; Pricing</a></li>
-          <li><a href="/what-we-do/digital-pr-communication/quarterly-retainer/">Quarterly Retainer</a></li>
-          <li><a href="/what-we-do/digital-pr-communication/bundles/">Package Bundles</a></li>
-          <li><a href="/what-we-do/digital-pr-communication/blog-network/">Blog Network</a></li>
-          <li><a href="/what-we-do/digital-pr-communication/blog/">Blog and Articles</a></li>
-        </ul>
-      </div>
-
-      <!-- Col 6: Clients + Industries -->
-      <div>
-        <div class="footer-col-head">Clients We Serve</div>
-        <ul class="footer-col-list">
-          <li><a href="/who-we-serve/businesses/">For Startups</a></li>
-          <li><a href="/who-we-serve/businesses/">For Enterprises</a></li>
-        </ul>
-        <div class="footer-col-subhead">Industries</div>
-        <ul class="footer-col-list">
-          <li><a href="/industries/financial-technology/">Fintech</a></li>
-          <li><a href="/industries/financial-technology/">Banking</a></li>
-          <li><a href="/industries/healthcare/">Healthcare</a></li>
-          <li><a href="/industries/telecoms/">Telecommunications</a></li>
-          <li><a href="/industries/oil-gas/">Oil &amp; Gas</a></li>
-          <li><a href="/industries/public-sector/">Public Sector</a></li>
-          <li><a href="/industries/retail-ecommerce/">E-Commerce</a></li>
-          <li><a href="/industries/education-elearning/">Education</a></li>
-        </ul>
-      </div>
-
+  <div class="footer-main"><div class="container"><div class="footer-grid">
+    <div>
+      <a class="footer-brand-logo" href="/"><img src="/assets/images/logo/greaterheight-logo-white.png" alt="GreaterHeight Technologies" width="130" height="34"></a>
+      <p class="footer-brand-tagline">Governed Delivery in the AI Era</p>
+      <p class="footer-brand-p">GreaterHeight Technologies Limited is a Lagos-based IT consulting and software development firm serving businesses, organisations, and institutions since 2010.</p>
+      <address class="footer-brand-addr">
+        <span>Lagos, Nigeria</span><br>
+        <a href="mailto:hello@greaterheight.tech">hello@greaterheight.tech</a><br>
+        <a href="tel:+2348037254xxxx">+234 803 725 4xxx</a>
+      </address>
     </div>
-  </div>
-
-  <!-- ── Social + Resources ─────────────────────── -->
-  <div class="footer-lower">
-    <div class="wrap footer-lower-inner">
-      <div>
-        <div class="footer-follow-label">Follow Us</div>
-        <div class="footer-social-row">
-          <a href="https://www.facebook.com/greaterheighttech" target="_blank" rel="noopener" aria-label="Facebook">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
-          </a>
-          <a href="https://twitter.com/greaterheightng" target="_blank" rel="noopener" aria-label="X / Twitter">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
-          </a>
-          <a href="https://www.linkedin.com/company/greaterheight-tech" target="_blank" rel="noopener" aria-label="LinkedIn">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-          </a>
-          <a href="https://www.instagram.com/greaterheighttech" target="_blank" rel="noopener" aria-label="Instagram">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-          </a>
-          <a href="https://www.youtube.com/@greaterheighttech" target="_blank" rel="noopener" aria-label="YouTube">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
-          </a>
-        </div>
-      </div>
-      <div>
-        <div class="footer-resources-label">Resources &amp; Other Useful Links</div>
-        <div class="footer-resources-links">
-          <a href="/insights/blog/">Blog and Articles</a><span class="sep">|</span>
-          <a href="/insights/events/">Events, News &amp; Technologies</a><span class="sep">|</span>
-          <a href="/insights/white-papers/">White Papers</a><span class="sep">|</span>
-          <a href="/insights/webinars/">Webinar for Learning</a><span class="sep">|</span>
-          <a href="/insights/brochure/">Brochure</a><span class="sep">|</span>
-          <a href="/insights/videos/">Videos Articles for Learning</a><br>
-          <a href="/partners/">Become a Partner</a><span class="sep">|</span>
-          <a href="/why-nigeria/">Why Nigeria?</a><span class="sep">|</span>
-          <a href="/insights/faq/">FAQs</a><span class="sep">|</span>
-          <a href="/legal/disclaimer/">Disclaimer</a><span class="sep">|</span>
-          <a href="/legal/gdpr/">GDPR Compliance</a>
-        </div>
+    <div>
+      <div class="footer-col-head">Company</div>
+      <ul class="footer-col-list">
+        <li><a href="/who-we-are/company-overview/">Company Overview</a></li>
+        <li><a href="/who-we-are/core-purpose-mission/">Core Purpose &amp; Mission</a></li>
+        <li><a href="/who-we-are/our-values/">Our Values</a></li>
+        <li><a href="/who-we-are/our-team/">Our Team</a></li>
+        <li><a href="/who-we-are/our-approach/">Our Approach</a></li>
+        <li><a href="/case-studies/">Case Studies</a></li>
+        <li><a href="/insights/blog/">Blog &amp; Articles</a></li>
+        <li><a href="/contact/">Contact Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-head">Our Expertise</div>
+      <ul class="footer-col-list">
+        <li><a href="/what-we-do/ai/consulting/">AI Consulting</a></li>
+        <li><a href="/what-we-do/ai/augmented-development/">AI-Augmented Development</a></li>
+        <li><a href="/what-we-do/ai/generative-ai-llms/">Generative AI &amp; LLMs</a></li>
+        <li><a href="/what-we-do/ai/agents-automation/">AI Agents &amp; Automation</a></li>
+        <li><a href="/what-we-do/ai/production-assurance/">Production Assurance</a></li>
+        <li><a href="/what-we-do/engineering/custom-software/">Custom Software Development</a></li>
+        <li><a href="/what-we-do/engineering/saas/">SaaS Development</a></li>
+        <li><a href="/what-we-do/data/engineering/">Data Engineering</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-head">Digital Marketing</div>
+      <ul class="footer-col-list">
+        <li><a href="/what-we-do/marketing/content/">Content Development</a></li>
+        <li><a href="/what-we-do/marketing/social-media/">Social Media Marketing</a></li>
+        <li><a href="/what-we-do/marketing/seo/">Search Engine Optimisation</a></li>
+        <li><a href="/what-we-do/marketing/ppc/">Pay Per Click</a></li>
+        <li><a href="/what-we-do/marketing/personal-branding/">Personal Branding</a></li>
+      </ul>
+      <div class="footer-col-subhead">Enterprise &amp; Advisory</div>
+      <ul class="footer-col-list">
+        <li><a href="/what-we-do/enterprise/legacy-modernisation/">Legacy Modernisation</a></li>
+        <li><a href="/what-we-do/enterprise/digital-transformation/">Digital Transformation</a></li>
+        <li><a href="/what-we-do/enterprise/consulting/">Technology Consulting</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-head">e-PR &amp; Communication</div>
+      <ul class="footer-col-list">
+        <li><a href="/what-we-do/digital-pr-communication/">Digital PR &amp; Communication</a></li>
+        <li><a href="/insights/white-papers/">White Papers</a></li>
+        <li><a href="/insights/webinars/">Webinars</a></li>
+        <li><a href="/insights/testimonials/">Client Testimonials</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-head">Clients &amp; Industries</div>
+      <ul class="footer-col-list">
+        <li><a href="/who-we-serve/individuals">Individuals</a></li>
+        <li><a href="/who-we-serve/businesses">Businesses</a></li>
+        <li><a href="/who-we-serve/organisations">Organisations</a></li>
+        <li><a href="/industries/financial-technology">FinTech</a></li>
+        <li><a href="/industries/healthcare">HealthCare</a></li>
+        <li><a href="/industries/education-elearning">Education &amp; eLearning</a></li>
+        <li><a href="/industries/oil-gas">Oil &amp; Gas</a></li>
+        <li><a href="/industries/retail-ecommerce">Retail &amp; eCommerce</a></li>
+      </ul>
+    </div>
+  </div></div></div>
+  <div class="footer-lower"><div class="container"><div class="footer-lower-inner">
+    <div>
+      <div class="footer-follow-label">Follow Us</div>
+      <div class="footer-social-row">
+        <a href="https://linkedin.com/company/greaterheight-technologies" aria-label="LinkedIn" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+        <a href="https://twitter.com/greaterheightng" aria-label="Twitter / X" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.747l7.73-8.835L1.254 2.25H8.08l4.253 5.622L18.244 2.25z"/></svg></a>
+        <a href="https://facebook.com/greaterheighttech" aria-label="Facebook" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
       </div>
     </div>
-  </div>
-
-  <!-- ── Copyright bar ──────────────────────────── -->
-  <div class="footer-copyright">
-    <div class="wrap footer-copyright-inner">
-      <span>&copy; 2026 GreaterHeight Technologies. All Rights Reserved.</span>
-      <div class="footer-copyright-policy">
-        <a href="/legal/privacy-policy/">Privacy Policy</a>
-        <a href="/legal/terms/">Terms of Use</a>
-        <a href="/legal/disclaimer/">Disclaimer</a>
-        <a href="/legal/cookies/">Cookie Policy</a>
+    <div>
+      <div class="footer-resources-label">Resources &amp; Links</div>
+      <div class="footer-resources-links">
+        <a href="/insights/brochure/">Brochure</a><span class="sep">|</span>
+        <a href="/insights/faq/">FAQ</a><span class="sep">|</span>
+        <a href="/partners/referral/">Referral Programme</a><span class="sep">|</span>
+        <a href="/culture/career-opportunities/">Careers</a><span class="sep">|</span>
+        <a href="/culture/csr/">CSR</a><span class="sep">|</span>
+        <a href="/how-we-do-it/">How We Do It</a><span class="sep">|</span>
+        <a href="/contact/">Contact</a>
       </div>
-      <span>Developed by <a href="/">GreaterHeight Technologies</a></span>
     </div>
-  </div>
-
+  </div></div></div>
+  <div class="footer-copyright"><div class="container"><div class="footer-copyright-inner">
+    <span>&copy; 2010&#8211;2026 GreaterHeight Technologies Limited. All rights reserved.</span>
+    <div class="footer-copyright-policy">
+      <a href="/legal/privacy-policy/">Privacy Policy</a>
+      <a href="/legal/terms-of-service/">Terms of Service</a>
+      <a href="/legal/cookie-policy/">Cookie Policy</a>
+    </div>
+  </div></div></div>
 </footer>
 
-<!-- Search overlay -->
+<a class="wa-float" href="https://wa.me/2348037254000" aria-label="Chat on WhatsApp" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.998 2C6.477 2 2 6.484 2 12.017c0 1.99.531 3.853 1.456 5.455L2 22l4.644-1.42A9.98 9.98 0 0 0 11.998 22C17.52 22 22 17.516 22 11.983 22 6.456 17.52 2 11.998 2zm0 18.188a8.153 8.153 0 0 1-4.17-1.146l-.301-.178-3.1.948.986-3.016-.196-.309A8.14 8.14 0 0 1 3.845 12c0-4.502 3.654-8.163 8.153-8.163 4.5 0 8.153 3.661 8.153 8.163 0 4.502-3.653 8.188-8.153 8.188z"/></svg></a>
+<button id="back-top" aria-label="Back to top"><svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg></button>
+
 <div id="search-overlay" role="dialog" aria-modal="true" aria-label="Site search" aria-hidden="true">
   <div class="search-modal">
-    <div class="search-input-row">
-      <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
-      <input type="search" placeholder="Search services, solutions, roles, pages..." autocomplete="off" spellcheck="false" aria-label="Search">
-      <button class="search-esc-badge" aria-label="Close search">esc</button>
-    </div>
-    <div class="search-results" role="listbox" aria-live="polite"></div>
-    <div class="search-kbd-bar" aria-hidden="true">
-      <span><kbd>&#8593;</kbd><kbd>&#8595;</kbd> navigate</span>
-      <span><kbd>&#8629;</kbd> open</span>
-      <span><kbd>esc</kbd> close</span>
-      <span><kbd>/</kbd> or <kbd>Ctrl K</kbd> to open</span>
-    </div>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg><input type="search" placeholder="Search pages and services&hellip;" autocomplete="off" aria-label="Search site"><button class="search-esc-badge">ESC</button></div>
+    <div class="search-results" role="listbox" aria-label="Search results"></div>
+    <div class="search-kbd-bar"><span><kbd>&#8593;</kbd><kbd>&#8595;</kbd> navigate</span><span><kbd>Enter</kbd> open</span><span><kbd>ESC</kbd> close</span></div>
   </div>
 </div>
 
-
-
-<a href="https://wa.me/2349139999700" class="wa-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.94 12.94 0 00-.569-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.096.541 4.064 1.489 5.776L0 24l6.395-1.676A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.007-1.37l-.36-.213-3.733.978.996-3.643-.234-.374A9.818 9.818 0 1112 21.818z"/></svg></a>
-<button id="back-top" aria-label="Back to top"><svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg></button>
-
 <script>
 (function(){
-'use strict';
-var preloader=document.getElementById('preloader');
-function hidePreloader(){if(preloader)preloader.classList.add('hidden');}
-if(sessionStorage.getItem('gh_visited')||window.matchMedia('(prefers-reduced-motion:reduce)').matches){hidePreloader();}
-else{setTimeout(hidePreloader,1100);sessionStorage.setItem('gh_visited','1');}
-var prog=document.getElementById('scroll-progress');var backTop=document.getElementById('back-top');var hdr=document.getElementById('site-header');
-function onScroll(){var total=document.documentElement.scrollHeight-window.innerHeight;if(prog)prog.style.width=(total>0?(window.scrollY/total)*100:0)+'%';if(backTop){backTop.classList.toggle('visible',window.scrollY>400);}if(hdr){hdr.classList.toggle('scrolled',window.scrollY>10);}}
-window.addEventListener('scroll',onScroll,{passive:true});
-if(backTop)backTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
-var navItems=document.querySelectorAll('.nav-item[id]');
-function closeAll(){navItems.forEach(function(ni){ni.setAttribute('aria-expanded','false');var b=ni.querySelector('button');if(b)b.setAttribute('aria-expanded','false');var p=ni.querySelector('.mega-panel');if(p)p.style.transform='';})}
-navItems.forEach(function(item){var btn=item.querySelector('button');var panel=item.querySelector('.mega-panel');if(!btn||!panel)return;function clampOpen(){var r=btn.getBoundingClientRect();var c=r.left+r.width/2;var w=parseFloat(getComputedStyle(panel).minWidth)||280;var vw=document.documentElement.clientWidth;var m=16;var l=c-w/2;var ri=c+w/2;var sh=0;if(l<m)sh=m-l;else if(ri>vw-m)sh=(vw-m)-ri;panel.style.transform=sh?'translateX(calc(-50% + '+Math.round(sh)+'px)) translateY(0)':'';item.setAttribute('aria-expanded','true');btn.setAttribute('aria-expanded','true');}var t;function close(){t=setTimeout(function(){item.setAttribute('aria-expanded','false');btn.setAttribute('aria-expanded','false');panel.style.transform='';},150);}item.addEventListener('mouseenter',function(){clearTimeout(t);clampOpen();});item.addEventListener('mouseleave',close);panel.addEventListener('mouseenter',function(){clearTimeout(t);});panel.addEventListener('mouseleave',close);btn.addEventListener('click',function(){var ex=btn.getAttribute('aria-expanded')==='true';closeAll();if(!ex)clampOpen();});btn.addEventListener('keydown',function(e){if(e.key==='Escape'){close();btn.focus();}});panel.addEventListener('keydown',function(e){if(e.key==='Escape'){close();btn.focus();}});});
-document.addEventListener('click',function(e){if(!e.target.closest('.nav-item'))closeAll();});
-var hamBtn=document.getElementById('ham-btn');var mobileNav=document.getElementById('mobile-nav');var drawerClose=document.getElementById('drawer-close');
-function openMobile(){mobileNav.classList.add('open');hamBtn.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';}
-function closeMobile(){mobileNav.classList.remove('open');hamBtn.setAttribute('aria-expanded','false');document.body.style.overflow='';}
-if(hamBtn)hamBtn.addEventListener('click',openMobile);if(drawerClose)drawerClose.addEventListener('click',closeMobile);if(mobileNav)mobileNav.addEventListener('click',function(e){if(e.target===mobileNav)closeMobile();});
-document.addEventListener('keydown',function(e){if(e.key==='Escape'&&mobileNav&&mobileNav.classList.contains('open'))closeMobile();});
-window.toggleDrawer=function(btn){var sub=btn.nextElementSibling;var isOpen=sub.classList.contains('open');document.querySelectorAll('.drawer-sub.open').forEach(function(s){s.classList.remove('open');});if(!isOpen)sub.classList.add('open');};
-if(window.matchMedia('(prefers-reduced-motion:reduce)').matches){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('visible');});}
-else{var ro=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');ro.unobserve(e.target);}});},{threshold:0.1});document.querySelectorAll('.reveal').forEach(function(el){ro.observe(el);});}
-window.toggleAccordion=function(btn){var item=btn.closest('.accordion-item');var isOpen=item.classList.contains('open');document.querySelectorAll('.accordion-item.open').forEach(function(el){el.classList.remove('open');el.querySelector('.accordion-btn').setAttribute('aria-expanded','false');});if(!isOpen){item.classList.add('open');btn.setAttribute('aria-expanded','true');}};
-})();
-</script>
-<script>
-if ('serviceWorker' in navigator) {
-  window.addEventListener('load', function () {
-    navigator.serviceWorker.register('/sw.js');
+  var header=document.getElementById('site-header');
+  var progress=document.getElementById('scroll-progress');
+  var backTop=document.getElementById('back-top');
+  var preloader=document.getElementById('preloader');
+  window.addEventListener('load',function(){if(preloader)preloader.classList.add('hidden');});
+  window.addEventListener('scroll',function(){
+    var st=window.scrollY;
+    var dh=document.documentElement.scrollHeight-window.innerHeight;
+    if(progress)progress.style.width=(dh>0?(st/dh*100):0)+'%';
+    if(header)header.classList.toggle('scrolled',st>50);
+    if(backTop)backTop.classList.toggle('visible',st>400);
+  },{passive:true});
+  if(backTop)backTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  var hamBtn=document.getElementById('ham-btn');
+  var mobileNav=document.getElementById('mobile-nav');
+  var drawerClose=document.getElementById('drawer-close');
+  function openMobileNav(){mobileNav.classList.add('open');hamBtn.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';}
+  function closeMobileNav(){mobileNav.classList.remove('open');hamBtn.setAttribute('aria-expanded','false');document.body.style.overflow='';}
+  if(hamBtn)hamBtn.addEventListener('click',openMobileNav);
+  if(drawerClose)drawerClose.addEventListener('click',closeMobileNav);
+  if(mobileNav)mobileNav.addEventListener('click',function(e){if(e.target===mobileNav)closeMobileNav();});
+  window.toggleDrawer=function(btn){var sub=btn.nextElementSibling;var isOpen=sub.classList.toggle('open');btn.querySelector('span').textContent=isOpen?'−':'+';};
+  var navItems=document.querySelectorAll('.nav-item[id]');
+  navItems.forEach(function(item){
+    var btn=item.querySelector('button[aria-haspopup]');
+    var panel=item.querySelector('.mega-panel');
+    if(!btn||!panel)return;
+    var closeTimer;
+    function openPanel(){clearTimeout(closeTimer);panel.parentElement.setAttribute('aria-expanded','true');btn.setAttribute('aria-expanded','true');}
+    function closePanel(){closeTimer=setTimeout(function(){panel.parentElement.setAttribute('aria-expanded','false');btn.setAttribute('aria-expanded','false');},120);}
+    item.addEventListener('mouseenter',openPanel);
+    item.addEventListener('mouseleave',closePanel);
+    btn.addEventListener('click',function(){var expanded=btn.getAttribute('aria-expanded')==='true';if(expanded)closePanel();else openPanel();});
+    document.addEventListener('click',function(e){if(!item.contains(e.target))closePanel();});
   });
-}
+  var revealEls=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}});},{threshold:.08});revealEls.forEach(function(el){io.observe(el);});}else{revealEls.forEach(function(el){el.classList.add('visible');});}
+})();
 </script>
 </body>
 </html>

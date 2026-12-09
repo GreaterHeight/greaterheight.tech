@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#003020">
   <title>RAG Pipelines in Production: What Works, What Breaks, and What Nigerian Teams Get Wrong | GreaterHeight Technologies</title>
-  <meta name="description" content="Retrieval-Augmented Generation in production requires careful engineering. Here is what works, what breaks, and what Nigerian teams get wrong when building RAG systems.">
+  <meta name="description" content="RAG pipelines in production break in ways demos never show. Learn what works, what fails, and the mistakes Nigerian teams make when building RAG systems.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://greaterheight.tech/insights/blog/rag-pipelines-production/">
 
@@ -15,12 +15,16 @@
   <meta property="og:locale" content="en_GB">
   <meta property="og:url" content="https://greaterheight.tech/insights/blog/rag-pipelines-production/">
   <meta property="og:title" content="RAG Pipelines in Production: What Works, What Breaks, and What Nigerian Teams Get Wrong">
-  <meta property="og:description" content="Retrieval-Augmented Generation in production requires careful engineering. Here is what works, what breaks, and what Nigerian teams get wrong when building RAG systems.">
-  <meta property="og:image" content="https://greaterheight.tech/assets/images/insights/rag-pipelines-thumb.jpg">
+  <meta property="og:description" content="RAG pipelines in production break in ways demos never show. Learn what works, what fails, and the mistakes Nigerian teams make when building RAG systems.">
+  <meta property="og:image" content="https://greaterheight.tech/assets/images/og/default-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="RAG Pipelines in Production: What Works, What Breaks, and What Nigerian Teams Get Wrong">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="RAG Pipelines in Production: What Works, What Breaks, and What Nigerian Teams Get Wrong">
-  <meta name="twitter:description" content="Retrieval-Augmented Generation in production requires careful engineering. Here is what works, what breaks, and what Nigerian teams get wrong when building RAG systems.">
-  <meta name="twitter:image" content="https://greaterheight.tech/assets/images/insights/rag-pipelines-thumb.jpg">
+  <meta name="twitter:description" content="RAG pipelines in production break in ways demos never show. Learn what works, what fails, and the mistakes Nigerian teams make when building RAG systems.">
+  <meta name="twitter:image" content="https://greaterheight.tech/assets/images/og/default-og.jpg">
+  <meta name="twitter:image:alt" content="RAG Pipelines in Production: What Works, What Breaks, and What Nigerian Teams Get Wrong">
   <meta name="article:published_time" content="2025-06-01">
   <meta name="article:modified_time" content="2025-06-01">
   <meta name="article:author" content="Segun Samuel">
@@ -37,7 +41,7 @@
 
   <!-- Schema.org -->
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://greaterheight.tech/#organization","name":"GreaterHeight Technologies Limited","url":"https://greaterheight.tech","logo":"https://greaterheight.tech/assets/images/logo/greaterheight-logo.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},{"@type":"ListItem","position":2,"name":"Insights","item":"https://greaterheight.tech/insights/"},{"@type":"ListItem","position":3,"name":"Blog &amp; Articles","item":"https://greaterheight.tech/insights/blog/"},{"@type":"ListItem","position":4,"name":"RAG Pipelines in Production: What Works, What Breaks, and What Nigerian Teams Get Wrong","item":"https://greaterheight.tech/insights/blog/rag-pipelines-production/"}]},{"@type":"Article","headline":"RAG Pipelines in Production: What Works, What Breaks, and What Nigerian Teams Get Wrong","datePublished":"2025-06-01","dateModified":"2025-06-01","author":{"@type":"Person","name":"Segun Samuel","jobTitle":"CEO, GreaterHeight Technologies","url":"https://greaterheight.tech/about/"},"publisher":{"@id":"https://greaterheight.tech/#organization"},"image":"https://greaterheight.tech/assets/images/insights/rag-pipelines-thumb.jpg","description":"Retrieval-Augmented Generation in production requires careful engineering. Here is what works, what breaks, and what Nigerian teams get wrong when building RAG systems.","mainEntityOfPage":"https://greaterheight.tech/insights/blog/rag-pipelines-production/"}]}
+  {"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://greaterheight.tech/#organization","name":"GreaterHeight Technologies Limited","url":"https://greaterheight.tech","logo":"https://greaterheight.tech/assets/images/logo/greaterheight-logo.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},{"@type":"ListItem","position":2,"name":"Insights","item":"https://greaterheight.tech/insights/"},{"@type":"ListItem","position":3,"name":"Blog &amp; Articles","item":"https://greaterheight.tech/insights/blog/"},{"@type":"ListItem","position":4,"name":"RAG Pipelines in Production: What Works, What Breaks, and What Nigerian Teams Get Wrong","item":"https://greaterheight.tech/insights/blog/rag-pipelines-production/"}]},{"@type":"Article","headline":"RAG Pipelines in Production: What Works, What Breaks, and What Nigerian Teams Get Wrong","datePublished":"2025-06-01","dateModified":"2025-06-01","author":{"@type":"Person","name":"Segun Samuel","jobTitle":"CEO, GreaterHeight Technologies","url":"https://greaterheight.tech/about/"},"publisher":{"@id":"https://greaterheight.tech/#organization"},"image":"https://greaterheight.tech/assets/images/og/default-og.jpg","description":"RAG pipelines in production break in ways demos never show. Learn what works, what fails, and the mistakes Nigerian teams make when building RAG systems.","mainEntityOfPage":"https://greaterheight.tech/insights/blog/rag-pipelines-production/"}]}
   </script>
 
   <style>
@@ -1429,7 +1433,58 @@ blockquote cite{
         <p>A minimal RAG evaluation framework has two components: an offline evaluation dataset (a curated set of questions with expected answers and the source passages that should have been retrieved, covering representative use cases and known difficult cases) and an automated evaluation run that measures retrieval quality and answer quality against that dataset on every significant system change. Tools like RAGAS, TruLens, and DeepEval provide the framework; the work of curating a dataset specific to your domain and organisation is the investment that makes the framework valuable.</p>
         <p>Online evaluation (measuring quality in production) is the complement to offline evaluation. Implicit signals like follow-up questions (which often indicate the first answer was insufficient), user corrections, and low engagement with certain answer types provide quality signals without requiring explicit ratings. For higher-stakes enterprise contexts, a small percentage of production queries can be routed to human reviewers who provide explicit quality assessments, creating a feedback loop that drives continuous improvement. The combination of offline evaluation for controlled measurement and online evaluation for real-world signal is what production RAG systems require to improve systematically rather than by guesswork.</p>
 
-<h2 id="operational-challenges-specific-to-nigerian-enterprise-rag">Operational Challenges Specific to Nigerian Enterprise RAG</h2>
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Your Situation</th>
+        <th scope="col">Recommended Approach</th>
+        <th scope="col">Why</th>
+        <th scope="col">Common Mistake</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Static knowledge base; content changes infrequently</strong></td>
+        <td>RAG with periodic index refresh</td>
+        <td>New content is immediately available without retraining; refresh can be scheduled</td>
+        <td>Fine-tuning the model on the knowledge base, which creates a stale snapshot that cannot be updated without retraining</td>
+      </tr>
+      <tr>
+        <td><strong>Proprietary terminology or domain-specific reasoning style</strong></td>
+        <td>Fine-tuning on style + RAG on content</td>
+        <td>Fine-tuning teaches the model how to reason in your domain; RAG provides the specific facts</td>
+        <td>Using RAG alone when the base model's reasoning style does not match the domain requirement</td>
+      </tr>
+      <tr>
+        <td><strong>Sensitive documents that cannot leave your infrastructure</strong></td>
+        <td>On-premise or VPC-deployed RAG with a self-hosted embedding model</td>
+        <td>Documents never transit to an external API; control stays within the organisation</td>
+        <td>Using a public cloud RAG service for data subject to Nigerian Data Protection Act or financial sector regulations</td>
+      </tr>
+      <tr>
+        <td><strong>High query volume requiring predictable per-query cost</strong></td>
+        <td>Retrieval-only search with structured output (no LLM generation step)</td>
+        <td>Retrieval without generation is cheaper and faster; only add LLM generation where the natural-language output is necessary</td>
+        <td>Routing every query through an LLM when keyword search or structured retrieval would answer most of them</td>
+      </tr>
+      <tr>
+        <td><strong>Multi-language corpus (English, Yoruba, Igbo, Hausa, Pidgin)</strong></td>
+        <td>Multilingual embedding model; language-aware chunking strategy</td>
+        <td>Monolingual embeddings degrade significantly on Nigerian languages; chunking at sentence boundaries fails for code-mixed text</td>
+        <td>Using an English-only embedding model on mixed-language documents and attributing poor retrieval to the architecture</td>
+      </tr>
+    </tbody>
+    <caption>RAG, fine-tuning, and retrieval selection guide: match the AI approach to your actual data constraints and use case, not to what appears in popular tutorials</caption>
+  </table>
+</div>
+
+<div class="box warn">
+  <span class="box-label">Evaluation Is Not Optional</span>
+  <p>Most RAG systems deployed in Nigerian enterprises have no systematic evaluation. The team builds a retrieval pipeline, tests it manually with ten questions, and declares it ready for production. Without evaluation, there is no way to know whether retrieval quality is degrading as the document corpus grows, whether recent regulatory or policy updates are being retrieved correctly, or whether the system is producing plausible but incorrect answers on edge cases. At minimum, production RAG requires a golden evaluation set of question-answer pairs, automated retrieval quality scoring (recall at k), and a monitoring process that runs the eval set against the production system weekly. Anything less is intuition, not engineering.</p>
+</div>
+
+<h2 id="operational-challenges-specific-to-nigerian-enterprise-rag">OperationalChallenges Specific to Nigerian Enterprise RAG</h2>
         <p>Nigerian enterprises using RAG systems face some specific operational challenges. Document quality in Nigerian enterprise contexts is variable: PDFs that are scanned images rather than searchable text, documents with inconsistent formatting, and mixed-language documents (English with Pidgin explanations, or Yoruba/Hausa/Igbo terms embedded in English text) all require pre-processing attention that is often underestimated.</p>
         <p>OCR quality for scanned Nigerian documents, particularly older documents and those printed at lower quality, can be poor. Processing pipeline design should account for OCR confidence scores and have fallback handling for low-confidence extractions rather than silently ingesting poor-quality text that will produce unreliable retrieval results. Document pre-processing that includes quality checking, format normalisation, and language detection before embedding is not optional for Nigerian enterprise corpora.</p>
 

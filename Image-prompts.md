@@ -1131,16 +1131,6 @@ Placement: Story grid — right column image beside "What Pricing Transparency A
 
 ## Culture Pages
 
-## [culture/career-overview/hero-bg.jpg]
-Page Name: /culture/career-overview/
-Prompt: Wide-angle shot of a bright, open-plan technology office in Lagos. Five or six professionals — a mix of Nigerian men and women, late twenties to early forties — working at standing desks and collaborative tables. Floor-to-ceiling windows behind them show a city skyline in soft morning light. Clean contemporary design with green and neutral tones. Desks have dual monitors, notebooks, coffee cups. Mood is focused and purposeful, not posed. Shot on a 35 mm lens at f/2.8, natural light from the windows, shallow depth of field on the foreground figure.
-
-Path: /assets/images/culture/career-overview/hero-bg.jpg
-Dimensions: 1920 × 1080 px minimum, 16:9 landscape
-Placement: Full-bleed hero background image
-
----
-
 ## [culture/career-overview/team-at-work.jpg]
 Page Name: /culture/career-overview/
 Prompt: Three Nigerian professionals — two men and one woman, early thirties — gathered around a 27-inch monitor in a modern Lagos office, reviewing a project dashboard together. One seated at the desk pointing at the screen; the other two standing slightly behind, leaning in. Smart-casual business clothes. Natural window light from the left. Shot at eye level on a 50 mm lens, candid moment, not posed. Office background has plants, whiteboards, and bookshelves softly out of focus.
@@ -1161,16 +1151,6 @@ Placement: Story grid — left column image beside "What We Look For" criteria l
 
 ---
 
-## [culture/career-opportunities/hero-bg.jpg]
-Page Name: /culture/career-opportunities/
-Prompt: Wide editorial shot of a modern Nigerian technology office during an active workday. Foreground: a young Black woman, late twenties, working intently at a large monitor displaying code. Background: a diverse group of four colleagues — men and women of varying ages — collaborating at a standing meeting table with a whiteboard covered in diagrams. Bright natural light, contemporary professional feel. Shot on a 24 mm lens at f/3.5, slightly elevated angle. No props, no posed expressions.
-
-Path: /assets/images/culture/career-opportunities/hero-bg.jpg
-Dimensions: 1920 × 1080 px minimum, 16:9 landscape
-Placement: Full-bleed hero background image
-
----
-
 ## [culture/career-opportunities/graduate-track.jpg]
 Page Name: /culture/career-opportunities/
 Prompt: A young Nigerian male graduate (early twenties) seated at a workstation, looking attentively at a code review on-screen, while a senior female engineer (mid-thirties) stands beside him pointing at the monitor. Both in smart business-casual attire. Well-lit with overhead fluorescent and natural light. Notebooks, laptop, coffee mug on the desk. Shot at eye level on a 50 mm lens, candid interaction, no staged smiles. Modern open-plan office background softly out of focus.
@@ -1178,16 +1158,6 @@ Prompt: A young Nigerian male graduate (early twenties) seated at a workstation,
 Path: /assets/images/culture/career-opportunities/graduate-track.jpg
 Dimensions: 1200 × 800 px minimum, 3:2 landscape
 Placement: Split layout — left column image beside "Internships & Early Careers" copy
-
----
-
-## [culture/csr/hero-bg.jpg]
-Page Name: /culture/csr/
-Prompt: An outdoor event in Lagos — a technology skills fair or community workshop. Foreground: a Nigerian woman in her thirties, wearing a branded polo shirt, demonstrating something on a laptop to a small group of young adults seated around a table. Setting is a covered outdoor pavilion with natural daylight. Background shows more participants and banners. Shot on a 35 mm lens, f/4, candid atmosphere. Mood is engaged and community-driven, not corporate or staged.
-
-Path: /assets/images/culture/csr/hero-bg.jpg
-Dimensions: 1920 × 1080 px minimum, 16:9 landscape
-Placement: Full-bleed hero background image
 
 ---
 
@@ -1243,16 +1213,6 @@ Placement: Story grid — right column image beside "Structural commitment, not 
 
 ## Partner Pages
 
-## [partners/strategic/hero-bg.jpg]
-Page Name: /partners/strategic/
-Prompt: Wide boardroom shot in a modern corporate office — glass walls, long table, twelve upholstered chairs. Two executives visible in the foreground from the waist up: a Nigerian man (forties, dark suit) and a British South Asian woman (thirties, blazer), mid-conversation with documents and a laptop between them. Through the glass wall, Lagos office towers are visible in soft afternoon light. Shot on a 24 mm lens at f/3.2. The scene reads as a partnership meeting, not a stock-photo handshake.
-
-Path: /assets/images/partners/strategic/hero-bg.jpg
-Dimensions: 1920 × 1080 px minimum, 16:9 landscape
-Placement: Full-bleed hero background image
-
----
-
 ## [partners/strategic/alliance-meeting.jpg]
 Page Name: /partners/strategic/
 Prompt: Two senior business professionals across a meeting table: a Nigerian man (late forties, dark suit) and a British woman (early forties, tailored blazer). Both reviewing a printed proposal and a laptop together — both leaning slightly toward the document. Bright, modern boardroom with a city view out the window. Shot at eye level on a 50 mm lens, controlled room light plus natural window light. No handshake — a genuine working moment, not a posed stock photo.
@@ -1263,16 +1223,6 @@ Placement: Alliance story grid — left column image beside "What a strategic al
 
 ---
 
-## [partners/affiliate/hero-bg.jpg]
-Page Name: /partners/affiliate/
-Prompt: A Nigerian professional content creator (man, early thirties) in a well-lit modern home office. Seated at a desk with a large monitor, ring light, and professional camera on a tripod. Mid-sentence looking at camera, explaining something enthusiastically. Background: bookshelves, plant, clean neutral walls. Shot from a slight angle on a 35 mm lens, controlled studio-style lighting. Authentic and professional, not overly produced.
-
-Path: /assets/images/partners/affiliate/hero-bg.jpg
-Dimensions: 1920 × 1080 px minimum, 16:9 landscape
-Placement: Full-bleed hero background image
-
----
-
 ## [partners/affiliate/affiliate-creator.jpg]
 Page Name: /partners/affiliate/
 Prompt: A Nigerian professional (man, early thirties) films a business-focused tutorial video at a home office desk. Seated in front of a large monitor and a camera on a tripod, mid-take, speaking directly to the lens. Desk has lapel mic, notebook, coffee cup. Tidy home office with shelves and neutral-toned walls. Shot from a 3/4 angle at 50 mm lens, balanced warm room lighting and a softbox. Genuine, candid mid-take feel.
@@ -1280,16 +1230,6 @@ Prompt: A Nigerian professional (man, early thirties) films a business-focused t
 Path: /assets/images/partners/affiliate/affiliate-creator.jpg
 Dimensions: 1200 × 800 px minimum, 3:2 landscape
 Placement: Affiliate story split — right column image beside "Who Thrives in This Programme" copy
-
----
-
-## [partners/referral/hero-bg.jpg]
-Page Name: /partners/referral/
-Prompt: Two Nigerian business professionals — a man and a woman, both mid-thirties — having an informal business conversation at an outdoor café terrace in Lagos. Seated across a small table with coffees between them. One making a point while the other listens with an engaged expression. Shot on a 50 mm lens at f/2.8, natural outdoor afternoon light. Background: out-of-focus outdoor café seating and greenery. Candid moment, not posed.
-
-Path: /assets/images/partners/referral/hero-bg.jpg
-Dimensions: 1920 × 1080 px minimum, 16:9 landscape
-Placement: Full-bleed hero background image
 
 ---
 
@@ -1757,7 +1697,7 @@ Placement: Right image panel of the "What Questions We Answer" section
 Page Name: /what-we-do/ai/consulting/
 Prompt: A senior AI consultant — a Black Nigerian woman in her mid-forties, dressed in a sharp charcoal blazer over a white blouse — sits at a wide conference table in a sleek corporate meeting room in Lagos. Across from her are three business leaders listening attentively: a man in a traditional agbada taking notes on a tablet, a younger woman with natural hair in a tailored suit, and an older male executive with reading glasses. On the wall behind the consultant is a large display showing a data flow diagram with interconnected nodes labelled with AI workflow stages. The table has open laptops, printed reports, and a water carafe. Floor-to-ceiling windows behind the clients reveal a Lagos skyline at golden hour. Professional commercial photography, wide-angle editorial style, warm natural and artificial light, sharp foreground focus, slightly shallow depth of field on background.
 
-Path: /assets/images/ai/consulting/hero.jpg
+Path: /assets/images/what-we-do/ai/consulting/hero-bg.jpg
 Dimensions: 1920 × 1080 px minimum, 16:9
 Placement: Right column of the split hero — the consultant-and-client image panel filling 48% of viewport width
 
@@ -1765,7 +1705,7 @@ Placement: Right column of the split hero — the consultant-and-client image pa
 Page Name: /what-we-do/ai/consulting/
 Prompt: A close-up overhead view of a workspace during an AI readiness assessment session. A large printed audit framework is spread across a wooden desk, divided into labelled columns: Data Infrastructure, Governance, Talent, Use Cases. Post-it notes in four colours are arranged across the columns — green for ready, yellow for partial, red for gaps, blue for opportunities. Two hands are visible: one man's hand placing a yellow post-it note in the Governance column, and one woman's hand pointing to a cell in the Data Infrastructure column with a pen. Nearby on the desk are two open laptops, a coffee mug, and a ruled notebook with handwritten assessment notes. The desk is in a bright, natural-light co-working space. Commercial photography, eye-level overhead shot, clean and organised aesthetic, shallow depth of field.
 
-Path: /assets/images/ai/consulting/assessment.jpg
+Path: /assets/images/what-we-do/ai/consulting/story.jpg
 Dimensions: 1200 × 800 px minimum, 3:2
 Placement: Right image panel of the "What Our Engagement Delivers" deliverables section
 
@@ -1773,7 +1713,7 @@ Placement: Right image panel of the "What Our Engagement Delivers" deliverables 
 Page Name: /what-we-do/ai/augmented-development/
 Prompt: A software engineering team at work in a modern open-plan technology office. In the foreground, a young Black male developer in his late twenties sits at a curved desk with two monitors: the left monitor shows a code editor with an AI code completion suggestion highlighted in a teal tooltip, the right monitor displays a CI/CD pipeline dashboard with green build indicators. Beside him, a woman engineer leans over slightly, reviewing his screen and pointing at the AI suggestion. In the background, three more engineers at adjacent desks, all focused on their screens, creating an atmosphere of quiet collaborative momentum. The office has exposed brick, pendant lighting, and a glass partition wall. Professional editorial photography, natural window light mixed with warm artificial overhead light, candid team activity, sharp main subjects.
 
-Path: /assets/images/ai/augmented-development/hero.jpg
+Path: /assets/images/what-we-do/ai/augmented-development/hero-bg.jpg
 Dimensions: 1920 × 1080 px minimum, 16:9
 Placement: Full-bleed hero background image behind the glassmorphism content overlay
 
@@ -1781,7 +1721,7 @@ Placement: Full-bleed hero background image behind the glassmorphism content ove
 Page Name: /what-we-do/ai/augmented-development/
 Prompt: A pair-programming session between a GreaterHeight engineer and a client developer at a standing desk. Both are men — one in his thirties wearing a printed Ankara shirt, the other in his forties in a casual navy polo. The standing desk has a monitor showing a code review interface with AI-generated comments highlighted in yellow sidebar annotations alongside human review comments. The man in the Ankara shirt holds a stylus pen, gesturing at a specific block of code on the screen. The man in the navy polo has his arms folded, nodding and listening. The background shows a bright technology office with a floor plant and other workstations with colleagues visible but blurred. Natural daylight from large windows. Commercial photography, candid editorial style, warm tones.
 
-Path: /assets/images/ai/augmented-development/team.jpg
+Path: /assets/images/what-we-do/ai/augmented-development/story.jpg
 Dimensions: 1200 × 800 px minimum, 3:2
 Placement: Image panel within the "How It Works" process section
 
@@ -1789,7 +1729,7 @@ Placement: Image panel within the "How It Works" process section
 Page Name: /what-we-do/ai/generative-ai-llms/
 Prompt: A specialist AI engineer — a Nigerian woman in her early thirties with locs, wearing a dark teal high-neck top — sits alone in a dimly lit server room corridor. She holds an open laptop showing a JSON prompt structure and model output side by side in a split-pane terminal interface. The corridor behind her has blinking blue indicator lights on stacked server racks receding into the distance, creating a dramatic tunnel of light. Her face is lit by the glow of the laptop screen. The atmosphere is concentrated and technical. Professional editorial photography, cinematic blue and teal colour palette, wide-aperture lens with shallow depth of field, dramatic depth and bokeh on server lights.
 
-Path: /assets/images/ai/generative-ai-llms/hero.jpg
+Path: /assets/images/what-we-do/ai/generative-ai-llms/hero-bg.jpg
 Dimensions: 1920 × 1080 px minimum, 16:9
 Placement: Full-bleed dark atmospheric hero background image
 
@@ -1797,7 +1737,7 @@ Placement: Full-bleed dark atmospheric hero background image
 Page Name: /what-we-do/ai/generative-ai-llms/
 Prompt: A product team gathers around a conference table in a bright meeting room for an AI governance review. The table has four people: a senior woman in her fifties pointing at a printed AI risk assessment document, a young man across from her with a laptop open to a model evaluation dashboard, a third colleague with a physical notebook, and a fourth person at the end reviewing a slide deck on a wall-mounted screen showing an "Output Quality" chart. The slide on the screen is clean and minimal — white background, one bar chart in green, two data points in red flagged for review. The room has a large window behind the group showing soft daylight. Commercial photography, editorial documentary style, professional group dynamics, natural light dominant.
 
-Path: /assets/images/ai/generative-ai-llms/responsible.jpg
+Path: /assets/images/what-we-do/ai/generative-ai-llms/story.jpg
 Dimensions: 1200 × 800 px minimum, 3:2
 Placement: Right image column in the "Responsible by Design" section
 
@@ -1805,7 +1745,7 @@ Placement: Right image column in the "Responsible by Design" section
 Page Name: /what-we-do/ai/agents-automation/
 Prompt: A lead automation engineer — a tall Nigerian man in his late thirties in a dark long-sleeve shirt — stands confidently in front of a large wall-mounted monitor in a technology operations room. The monitor behind him shows an orchestration dashboard: multiple AI agent nodes represented as circular icons connected by animated flow lines, with status indicators (green running, yellow waiting, one red flagged). He is in mid-explanation, gesturing toward one node cluster on the screen with his right hand. Around him are other team members at workstations — a woman in glasses typing, a younger man reviewing logs on a tablet. The room has a blue-tinted ambient glow from the screens. Professional editorial photography, wide-angle, cinematic depth of field, blue and teal ambient lighting mixed with overhead warm light.
 
-Path: /assets/images/ai/agents-automation/hero.jpg
+Path: /assets/images/what-we-do/ai/agents-automation/hero-bg.jpg
 Dimensions: 1920 × 1080 px minimum, 16:9
 Placement: Right image panel of the diagonal-split hero, filling the right 50% of the viewport
 
@@ -1813,7 +1753,7 @@ Placement: Right image panel of the diagonal-split hero, filling the right 50% o
 Page Name: /what-we-do/ai/agents-automation/
 Prompt: A close-up of a technical whiteboard in a workshop session. The whiteboard shows a hand-drawn agent workflow diagram: boxes labelled "Trigger", "Agent Router", "Data Agent", "Decision Node", and "Output Handler" connected by arrows with handwritten labels — "condition met", "fetch records", "evaluate", "escalate". A male engineer's hand is mid-stroke adding a new arrow between "Decision Node" and a new box being drawn. He is holding a blue whiteboard marker. At the bottom of the whiteboard are two sticky notes — one green (approved), one orange (review). In the background, partially visible, two colleagues sit with printouts of an earlier version of the diagram. Natural light floods the room from the left. Commercial photography, candid documentary style, tight crop, shallow depth of field.
 
-Path: /assets/images/ai/agents-automation/process.jpg
+Path: /assets/images/what-we-do/ai/agents-automation/story.jpg
 Dimensions: 1200 × 800 px minimum, 3:2
 Placement: Sticky sidebar image panel within the "How We Build Your Agent" process section
 
@@ -1821,7 +1761,7 @@ Placement: Sticky sidebar image panel within the "How We Build Your Agent" proce
 Page Name: /what-we-do/ai/production-assurance/
 Prompt: A production AI monitoring engineer — a focused Black Nigerian woman in her mid-thirties wearing a crisp white shirt — sits in a modern operations centre at a curved multi-monitor workstation. The three monitors in front of her show: a live model performance dashboard with time-series accuracy charts, a drift detection alert panel with one amber warning highlighted, and an infrastructure health display with green uptime indicators. She holds a stylus and is annotating something on a tablet beside the keyboard, slightly leaning forward with professional intensity. The room behind her has other analysts at similar stations, the space softly lit with cool blue ambient overhead lighting. Reflections of data visualisations are visible on the glossy desk surface. Professional editorial photography, wide-angle, cool-toned cinematic palette, sharp foreground focus.
 
-Path: /assets/images/ai/production-assurance/hero.jpg
+Path: /assets/images/what-we-do/ai/production-assurance/hero-bg.jpg
 Dimensions: 1920 × 1080 px minimum, 16:9
 Placement: Full-bleed hero background image with heavy left-gradient overlay anchoring content on the left side
 
@@ -1829,7 +1769,7 @@ Placement: Full-bleed hero background image with heavy left-gradient overlay anc
 Page Name: /what-we-do/ai/production-assurance/
 Prompt: An overhead flat-lay of a monitoring review session. A printed AI system health report sits on a large white table, its pages showing line graphs with highlighted anomaly windows circled in red pen, and a summary table with RAG-status columns (green, amber, red dots). Beside the report is an open laptop showing a live log stream in a dark terminal interface, and a smartphone with a notification card visible reading "Latency alert — P95 response degraded." A glass of water, a yellow legal pad with handwritten notes, and a black pen complete the scene. Two pairs of hands are visible at the edges — one making notes, one scrolling on the laptop trackpad. The table is a clean white surface under even natural window light. Commercial photography, overhead shot, clean editorial style, cool natural light, sharp detail across the entire frame.
 
-Path: /assets/images/ai/production-assurance/monitoring.jpg
+Path: /assets/images/what-we-do/ai/production-assurance/story.jpg
 Dimensions: 1200 × 800 px minimum, 3:2
 Placement: Left image panel in the "Monitoring Stack" section alongside the 2x2 capability cards
 
@@ -3205,61 +3145,497 @@ Page Name: /insights/blog/15-years-it-consulting-lagos/
 Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A GreaterHeight Technologies senior IT consultant (Nigerian man, late 40s, smart casual shirt, reading glasses on the desk) reviews a printed timeline of technology milestones spanning two decades, spread across a modern Lagos office table. His laptop is open beside him, showing a project management dashboard. Through the window behind him, the Lagos cityscape is visible in soft afternoon light. His expression is reflective and assured. Overhead diffused office lighting with warm afternoon sunlight from the right. Shot from a slight low angle, capturing the consultant, the timeline papers, and the laptop in a wide frame. No colour grade. Scene reads clearly at 16:9 thumbnail size. Colour accents: a teal (#005A3C) branded coffee cup on the desk; a small forest-green (#0D3D28) plant in the background.
 
 Path: /assets/images/insights/15-years-lagos-thumb.jpg
-Dimensions: 400 × 225 px minimum, 16:9 landscape
-Placement: Related article thumbnail — 15 Years of IT Consulting in Lagos
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (hero image and og:image)
+Placement: Article hero image, og:image and twitter:image for "15 Years of IT Consulting in Lagos", also reused as the related-article card thumbnail. Used by the page automatically once saved at the Path above.
 
 ## [insights/cloud-migration-thumb.jpg]
 Page Name: /insights/blog/why-cloud-migrations-fail/
-Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A Nigerian DevOps engineer (woman, early 30s, smart casual) sits at a standing desk in a Nigerian tech office, staring at a large monitor showing a cloud migration dashboard with multiple red error indicators and a failed status panel (partial services migrated, others stuck). Her expression is focused and analytical, not panicked; she is mid-diagnosis, one hand on the keyboard. A second monitor shows a command-line terminal with logs scrolling. Overhead diffused office lighting. Shot from a slight low angle across the desk, capturing her face, the screens, and the error indicators clearly. No colour grade. Scene reads at 16:9 thumbnail size. Colour accents: a teal (#005A3C) branded water bottle on the desk; forest-green (#0D3D28) accent strip on the monitor stand.
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A Nigerian DevOps engineer (woman, early 30s, smart casual) sits at a standing desk in a Nigerian tech office, staring at a large monitor showing a cloud migration dashboard with multiple red error indicators and a failed status panel (partial services migrated, others stuck). Her expression is focused and analytical, not panicked; she is mid-diagnosis, one hand on the keyboard. A second monitor shows a command-line terminal with logs scrolling. Overhead diffused office lighting. Shot from a slight low angle across the desk, capturing her face, the screens, and the error indicators clearly. No colour grade. Subject sits in the middle two-thirds of the frame so the image survives the 1.91:1 social crop, the 2:1 article hero crop and the 400 × 225 related-card crop. A sticky note has peeled halfway off the monitor bezel. Colour accents: a teal (#005A3C) branded water bottle on the desk; forest-green (#0D3D28) accent strip on the monitor stand.
 
 Path: /assets/images/insights/cloud-migration-thumb.jpg
-Dimensions: 400 × 225 px minimum, 16:9 landscape
-Placement: Related article thumbnail — Why Cloud Migrations Fail
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (hero image and og:image)
+Placement: Article hero image, og:image and twitter:image for "Why Cloud Migrations Fail", also reused as the related-article card thumbnail. Used by the page automatically once saved at the Path above.
 
 ## [insights/data-engineering-thumb.jpg]
 Page Name: /insights/blog/data-engineering-african-enterprises/
-Prompt: Editorial photograph, 50mm lens, full-frame DSLR. Two Nigerian data engineers (man, early 30s; woman, late 20s, both in smart casual) are collaborating at a large monitor displaying an Apache Airflow DAG diagram: a data pipeline with clearly visible nodes for ingestion, transformation, and serving. The man is pointing at a specific node while the woman holds a notebook with handwritten schema notes. The office has an open-plan modern feel with exposed ceiling and cable management visible. Natural light from a large window on the left, supplemented by overhead diffused lighting. Shot from behind the engineers at a slight angle, capturing both faces and the pipeline diagram on screen. No colour grade. Scene reads at 16:9 thumbnail size. Colour accents: a teal (#005A3C) branded mug on the desk; forest-green (#0D3D28) plant in the background corner.
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. Two Nigerian data engineers (man, early 30s; woman, late 20s, both in smart casual) are collaborating at a large monitor displaying an Apache Airflow DAG diagram: a data pipeline with clearly visible nodes for ingestion, transformation, and serving. The man is pointing at a specific node while the woman holds a notebook with handwritten schema notes. The office has an open-plan modern feel with exposed ceiling and cable management visible. Natural light from a large window on the left, supplemented by overhead diffused lighting. Shot from behind the engineers at a slight angle, capturing both faces and the pipeline diagram on screen. No colour grade. Subject sits in the middle two-thirds of the frame so the image survives the 1.91:1 social crop, the 2:1 article hero crop and the 400 × 225 related-card crop. A cable is looped untidily behind the desk and one notebook page is dog-eared. Colour accents: a teal (#005A3C) branded mug on the desk; forest-green (#0D3D28) plant in the background corner.
 
 Path: /assets/images/insights/data-engineering-thumb.jpg
-Dimensions: 400 × 225 px minimum, 16:9 landscape
-Placement: Related article thumbnail — Data Engineering for African Enterprises
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (hero image and og:image)
+Placement: Article hero image, og:image and twitter:image for "Data Engineering for African Enterprises", also reused as the related-article card thumbnail. Used by the page automatically once saved at the Path above.
 
 ## [insights/fintech-nigeria-thumb.jpg]
 Page Name: /insights/blog/fintech-nigeria-software-teams/
-Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A four-person Nigerian fintech engineering team (two men, two women, ages 25 to 38, smart casual) in a sprint standup around a whiteboard in a modern Lagos fintech office. The whiteboard shows a Kanban board with columns: To Do, In Progress, Review, Done. One woman at the front is speaking, gesturing at a card on the board. The others are engaged and attentive, some holding laptops or tablets. The office background shows exposed brick and ceiling-mounted air conditioning, giving a startup-style environment feel. Overhead diffused lighting with daylight from a side window. Shot from a slight low angle across the room capturing all four team members and the whiteboard. No colour grade. Scene reads at 16:9 thumbnail size. Colour accents: a teal (#005A3C) accent stripe on the whiteboard frame; forest-green (#0D3D28) plant in the background.
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A four-person Nigerian fintech engineering team (two men, two women, ages 25 to 38, smart casual) in a sprint standup around a whiteboard in a modern Lagos fintech office. The whiteboard shows a Kanban board with columns: To Do, In Progress, Review, Done. One woman at the front is speaking, gesturing at a card on the board. The others are engaged and attentive, some holding laptops or tablets. The office background shows exposed brick and ceiling-mounted air conditioning, giving a startup-style environment feel. Overhead diffused lighting with daylight from a side window. Shot from a slight low angle across the room capturing all four team members and the whiteboard. No colour grade. Subject sits in the middle two-thirds of the frame so the image survives the 1.91:1 social crop, the 2:1 article hero crop and the 400 × 225 related-card crop. Marker smudges edge the whiteboard and one card hangs slightly off-square. Colour accents: a teal (#005A3C) accent stripe on the whiteboard frame; forest-green (#0D3D28) plant in the background.
 
 Path: /assets/images/insights/fintech-nigeria-thumb.jpg
-Dimensions: 400 × 225 px minimum, 16:9 landscape
-Placement: Related article thumbnail — Engineering Teams for Nigerian Fintech
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (hero image and og:image)
+Placement: Article hero image, og:image and twitter:image for "Engineering Teams for Nigerian Fintech", also reused as the related-article card thumbnail. Used by the page automatically once saved at the Path above.
 
 ## [insights/legacy-systems-thumb.jpg]
 Page Name: /insights/blog/legacy-systems-nigerian-enterprises/
-Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian enterprise IT architect (man, 50s, formal shirt, no tie) stands in front of two side-by-side screens in a corporate server room antechamber. The left screen shows an old green-on-black terminal interface with legacy COBOL-style output: text-only, dense, monospaced. The right screen shows a modern microservices dashboard with a clean React-style UI. He is looking at both screens thoughtfully, arms crossed lightly, slightly turned toward the camera. Overhead fluorescent lighting typical of a server room corridor; a slight cold blue cast is acceptable. Shot from a low angle capturing both screens and the architect clearly. No colour grade. Scene reads at 16:9 thumbnail size. Colour accents: a teal (#005A3C) lanyard on the architect; forest-green (#0D3D28) cable management clips on the racks behind.
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian enterprise IT architect (man, 50s, formal shirt, no tie) stands in front of two side-by-side screens in a corporate server room antechamber. The left screen shows an old green-on-black terminal interface with legacy COBOL-style output: text-only, dense, monospaced. The right screen shows a modern microservices dashboard with a clean React-style UI. He is looking at both screens thoughtfully, arms crossed lightly, slightly turned toward the camera. Overhead fluorescent lighting typical of a server room corridor. Shot from a low angle capturing both screens and the architect clearly. No colour grade. Subject sits in the middle two-thirds of the frame so the image survives the 1.91:1 social crop, the 2:1 article hero crop and the 400 × 225 related-card crop. A strip of tape holds a label on the old monitor and the keyboard shows worn keys. Colour accents: a teal (#005A3C) lanyard on the architect; forest-green (#0D3D28) cable management clips on the racks behind.
 
 Path: /assets/images/insights/legacy-systems-thumb.jpg
-Dimensions: 400 × 225 px minimum, 16:9 landscape
-Placement: Related article thumbnail — Legacy Systems in Nigerian Enterprises
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (hero image and og:image)
+Placement: Article hero image, og:image and twitter:image for "Legacy Systems in Nigerian Enterprises", also reused as the related-article card thumbnail. Used by the page automatically once saved at the Path above.
 
 ## [insights/microservices-thumb.jpg]
 Page Name: /insights/blog/microservices-vs-monolith/
-Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A Nigerian software architect (woman, late 30s, smart blazer) stands at a glass whiteboard in a modern tech office, drawing a service architecture diagram with markers. The diagram shows two columns: left labelled "Monolith" with a single large block; right labelled "Microservices" with multiple smaller interconnected boxes and arrows. She is mid-stroke, her expression engaged and explanatory. A male colleague (Nigerian, early 30s) sits slightly to one side watching and holding a laptop with a system diagram open. Natural light from a large window behind her, overhead diffused office lighting from the front. Shot from a slight low angle capturing both subjects and the full whiteboard. No colour grade. Scene reads at 16:9 thumbnail size. Colour accents: a teal (#005A3C) marker used for the microservices column; forest-green (#0D3D28) accent chair in the background.
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A Nigerian software architect (woman, late 30s, smart blazer) stands at a glass whiteboard in a modern tech office, drawing a service architecture diagram with markers. The diagram shows two columns: left labelled "Monolith" with a single large block; right labelled "Microservices" with multiple smaller interconnected boxes and arrows. She is mid-stroke, her expression engaged and explanatory. A male colleague (Nigerian, early 30s) sits slightly to one side watching and holding a laptop with a system diagram open. Natural light from a large window behind her, overhead diffused office lighting from the front. Shot from a slight low angle capturing both subjects and the full whiteboard. No colour grade. Subject sits in the middle two-thirds of the frame so the image survives the 1.91:1 social crop, the 2:1 article hero crop and the 400 × 225 related-card crop. Dry-erase ink streaks the glass and a marker sits uncapped on the ledge. Colour accents: a teal (#005A3C) marker used for the microservices column; forest-green (#0D3D28) accent chair in the background.
 
 Path: /assets/images/insights/microservices-thumb.jpg
-Dimensions: 400 × 225 px minimum, 16:9 landscape
-Placement: Related article thumbnail — Microservices vs Monolith
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (hero image and og:image)
+Placement: Article hero image, og:image and twitter:image for "Microservices vs Monolith", also reused as the related-article card thumbnail. Used by the page automatically once saved at the Path above.
 
 ## [insights/mobile-first-thumb.jpg]
 Page Name: /insights/blog/mobile-first-low-bandwidth/
-Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A Nigerian mobile developer (man, late 20s, smart casual) tests an app on a mid-range Android smartphone while sitting at a desk in a Lagos workspace. His laptop screen behind him shows a Figma mobile UI design and Chrome DevTools open to the Network tab, displaying low-bandwidth throttling settings. The phone displays the app under test: a clean, text-first interface with minimal images, optimised for data saving. His expression is concentrated, one hand holding the phone, one on the keyboard. Overhead diffused office lighting. Shot from across the desk at eye level, capturing both the phone screen and the laptop screens clearly in the same frame. No colour grade. Scene reads at 16:9 thumbnail size. Colour accents: a teal (#005A3C) branded phone case; forest-green (#0D3D28) succulent on the windowsill behind.
+Prompt: Editorial photograph, 35mm lens, full-frame DSLR. A Nigerian mobile developer (man, late 20s, smart casual) tests an app on a mid-range Android smartphone while sitting at a desk in a Lagos workspace. His laptop screen behind him shows a Figma mobile UI design and Chrome DevTools open to the Network tab, displaying low-bandwidth throttling settings. The phone displays the app under test: a clean, text-first interface with minimal images, optimised for data saving. His expression is concentrated, one hand holding the phone, one on the keyboard. Overhead diffused office lighting. Shot from across the desk at eye level, capturing both the phone screen and the laptop screens clearly in the same frame. No colour grade. Subject sits in the middle two-thirds of the frame so the image survives the 1.91:1 social crop, the 2:1 article hero crop and the 400 × 225 related-card crop. The phone screen has a hairline scuff and a charging cable trails across the desk. Colour accents: a teal (#005A3C) branded phone case; forest-green (#0D3D28) succulent on the windowsill behind.
 
 Path: /assets/images/insights/mobile-first-thumb.jpg
-Dimensions: 400 × 225 px minimum, 16:9 landscape
-Placement: Related article thumbnail — Building Mobile-First for Low-Bandwidth Africa
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (hero image and og:image)
+Placement: Article hero image, og:image and twitter:image for "Building Mobile-First for Low-Bandwidth Africa", also reused as the related-article card thumbnail. Used by the page automatically once saved at the Path above.
 
 ## [insights/rag-pipelines-thumb.jpg]
 Page Name: /insights/blog/rag-pipelines-production/
-Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian AI engineer (woman, early 30s, smart casual) reviews a Retrieval-Augmented Generation pipeline output on a large monitor in a modern Lagos tech office. The screen shows a split view: left panel displaying retrieved document chunks with relevance scores highlighted; right panel showing the final LLM-generated answer. She leans slightly forward, one hand on the mouse, expression analytical. A second monitor behind shows a vector database (Pinecone or similar) dashboard with document counts and embedding metrics. Overhead diffused office lighting with a slight glow from both monitors. Shot from a slight low angle across the desk, capturing her face and both screens clearly. No colour grade. Scene reads at 16:9 thumbnail size. Colour accents: a teal (#005A3C) branded mug on the corner of the desk; a forest-green (#0D3D28) potted plant on the shelf above the monitors.
+Prompt: Editorial photograph, 50mm lens, full-frame DSLR. A Nigerian AI engineer (woman, early 30s, smart casual) reviews a Retrieval-Augmented Generation pipeline output on a large monitor in a modern Lagos tech office. The screen shows a split view: left panel displaying retrieved document chunks with relevance scores highlighted; right panel showing the final LLM-generated answer. She leans slightly forward, one hand on the mouse, expression analytical. A second monitor behind shows a vector database (Pinecone or similar) dashboard with document counts and embedding metrics. Overhead diffused office lighting. Shot from a slight low angle across the desk, capturing her face and both screens clearly. No colour grade. Subject sits in the middle two-thirds of the frame so the image survives the 1.91:1 social crop, the 2:1 article hero crop and the 400 × 225 related-card crop. A half-finished glass of water leaves a ring on a stack of printouts. Colour accents: a teal (#005A3C) branded mug on the corner of the desk; a forest-green (#0D3D28) potted plant on the shelf above the monitors.
 
 Path: /assets/images/insights/rag-pipelines-thumb.jpg
-Dimensions: 400 × 225 px minimum, 16:9 landscape
-Placement: Related article thumbnail — RAG Pipelines in Production
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (hero image and og:image)
+Placement: Article hero image, og:image and twitter:image for "RAG Pipelines in Production", also reused as the related-article card thumbnail. Used by the page automatically once saved at the Path above.
+
+---
+
+## [industries/oil-gas/hero-bg.jpg]
+Page Name: /industries/oil-gas/
+Prompt: Wide-angle editorial photograph of an active offshore oil platform or onshore refinery facility in Nigeria — the kind of large-scale energy infrastructure that characterises the Niger Delta. Shot during daylight with a slight overcast sky. The scene shows industrial towers, pipework, and control systems — engineering scale communicated visually. No people front and centre; the subject is the infrastructure itself. Shot with a wide lens to emphasise depth and industrial complexity. The image should feel authoritative, serious, and large-scale — not promotional. No logos or identifiable operator branding visible.
+
+Path: /assets/images/industries/oil-gas/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Oil & Gas industry page
+
+---
+
+## [industries/oil-gas/oil-operations.jpg]
+Page Name: /industries/oil-gas/
+Prompt: Editorial documentary photograph of two or three Nigerian petroleum engineers or operations professionals in a modern field operations control room. The professionals (mix of genders, 30s to 50s, in company-branded PPE or smart workwear) are reviewing real-time data on large monitor arrays showing pipeline pressure readings, production rates, and system status dashboards. One is seated and gesturing at the screen; another stands behind, reviewing a printed log. The room has the dense instrumentation and monitor banks of a real SCADA or DCS control environment. Lighting is a mix of ambient room light and monitor glow. Shot from behind and slightly to the side, capturing both the people and the screens. No colour grade. The image conveys operational discipline and technical depth.
+
+Path: /assets/images/industries/oil-gas/oil-operations.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside "Technology That Keeps Operations Running" copy
+
+---
+
+## [industries/public-sector/hero-bg.jpg]
+Page Name: /industries/public-sector/
+Prompt: Wide-angle editorial photograph of a modern Nigerian government building interior — the operations floor of a ministry or state agency headquarters. Large open-plan workspace with government staff at workstations, screens showing data dashboards or citizen service portals. Clean, contemporary fit-out: not dilapidated, not gleaming corporate. The kind of space a well-funded federal ministry or Lagos State agency might occupy today. Natural light from high windows combined with overhead diffused lighting. Shot at a mid-range angle across the floor. No posing. The image communicates organised, professional public sector activity — not a press photo op.
+
+Path: /assets/images/industries/public-sector/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Public Sector industry page
+
+---
+
+## [industries/public-sector/story.jpg]
+Page Name: /industries/public-sector/
+Prompt: Editorial photograph of two or three African government officials or public sector IT professionals in a modern operations room — a ministry or agency digital services centre — reviewing large monitor screens showing a government citizen services portal or public data dashboard. The professionals are Black African, mix of genders, early 30s to mid-40s, in formal or smart-casual professional attire. One is pointing at the screen, another is taking notes. The screens show a clean government portal interface with no identifiable branding. Shot at a natural mid-distance, slightly to the side. Good office lighting. No dramatic post-processing. The image conveys careful, deliberate attention to public digital infrastructure — not a photo op.
+
+Path: /assets/images/industries/public-sector/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside "Government Technology That Earns Trust" copy
+
+---
+
+## [industries/telecoms/hero-bg.jpg]
+Page Name: /industries/telecoms/
+Prompt: Wide-angle editorial photograph of telecommunications infrastructure in Nigeria — a base station tower or network operations centre exterior, shot at dusk or in overcast daylight. The tower is surrounded by equipment cabinets and power systems. The scene should communicate scale, density, and technical complexity — the physical reality of running a mobile network. Shot wide, with the tower prominent against the sky. No people. No operator branding visible. The mood is authoritative and engineering-focused, not promotional.
+
+Path: /assets/images/industries/telecoms/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Telecoms industry page
+
+---
+
+## [industries/telecoms/story.jpg]
+Page Name: /industries/telecoms/
+Prompt: Editorial documentary photograph of two Nigerian telecoms engineers (a man and a woman, 30s, in smart workwear) in a network operations centre. They are seated at a workstation bank with multiple monitors showing live network performance dashboards — signal quality heat maps, call drop rates, throughput graphs. One is on a headset; the other is annotating a printed NOC report. The room has the characteristic dense monitor wall and low ambient lighting of a 24/7 operations environment. Shot from a slight angle, capturing both engineers and the monitor wall clearly. No colour grade. The image conveys 24/7 operational vigilance and deep technical monitoring capability.
+
+Path: /assets/images/industries/telecoms/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside "Mission-Critical Software for Nigeria's Networks" copy
+
+
+## [what-we-do/engineering/mvp/hero-bg.jpg]
+Page Name: /what-we-do/engineering/mvp/
+Prompt: Wide-format photographic hero background for an MVP development services page. A founder and engineer stand side by side at a large whiteboard covered in user journey maps and sticky notes, reviewing a minimal product scope diagram. Modern open-plan office, natural daylight from floor-to-ceiling windows. Warm green and teal accent lighting on the wall behind them. The image is designed to have a dark gradient overlay from left to right, so the left two-thirds should be darker or moodier, with the right side lighter. No text or logos visible in the image.
+Path: /assets/images/what-we-do/engineering/mvp/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — MVP Development service page
+
+## [what-we-do/engineering/mvp/story.jpg]
+Page Name: /what-we-do/engineering/mvp/
+Prompt: Portrait-orientation editorial photograph for an MVP development story section. Two founders sit across a low table with printed wireframe sketches spread between them, one annotating with a pen, the other reviewing notes on a tablet. Bright, warm-toned meeting room with exposed concrete and greenery in the background. Candid, focused energy. No text or logos visible.
+Path: /assets/images/what-we-do/engineering/mvp/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside "From hypothesis to live product" copy
+
+## [what-we-do/engineering/saas/hero-bg.jpg]
+Page Name: /what-we-do/engineering/saas/
+Prompt: Wide-format photographic hero background for a SaaS development services page. A product team gathers around a large wall-mounted monitor displaying a SaaS analytics dashboard with subscriber growth charts, MRR curves, and churn metrics. Modern boardroom with floor-to-ceiling glass and a city view. The image has a dark left gradient for text overlay. Professional, strategic mood. No text or logos on screens.
+Path: /assets/images/what-we-do/engineering/saas/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — SaaS Development service page
+
+## [what-we-do/engineering/saas/story.jpg]
+Page Name: /what-we-do/engineering/saas/
+Prompt: Portrait-orientation editorial photograph for a SaaS development story section. A lead engineer presents a multi-tenant architecture diagram on a large monitor to two attentive colleagues at a standing meeting area. Modern open-plan office with green plants, exposed ceiling, and warm overhead lighting. Architecture diagram visible but abstract. No readable text or logos.
+Path: /assets/images/what-we-do/engineering/saas/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside "SaaS architecture decisions that matter at year three" copy
+
+## [what-we-do/engineering/maintenance/hero-bg.jpg]
+Page Name: /what-we-do/engineering/maintenance/
+Prompt: Wide-format photographic hero background for a software app maintenance services page. A DevOps engineer sits at a curved desk facing four monitors showing server health dashboards: uptime indicators, response time charts, and an alert notification being acknowledged. Network operations centre aesthetic with cool blue and teal ambient lighting. Dark left gradient for text overlay. Professional, calm competence. No text or logos visible.
+Path: /assets/images/what-we-do/engineering/maintenance/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Software App Maintenance service page
+
+## [what-we-do/engineering/maintenance/story.jpg]
+Page Name: /what-we-do/engineering/maintenance/
+Prompt: Portrait-orientation editorial photograph for a software maintenance story section. A backend engineer reviews a codebase on a large monitor showing a dependency audit report with health indicators, sitting at a tidy desk in a modern office. Warm ambient lighting, plants in the background, second monitor showing uptime graphs. Focused and methodical energy. No readable text or logos.
+Path: /assets/images/what-we-do/engineering/maintenance/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside "Proactive maintenance, not emergency firefighting" copy
+
+## [what-we-do/engineering/qa/hero-bg.jpg]
+Page Name: /what-we-do/engineering/qa/
+Prompt: Wide-format photographic hero background for a QA and testing services page. A QA engineer sits at a curved dual-monitor workstation showing automated test runners and a bug tracking dashboard. One screen shows a green test suite passing, the other shows a detailed ticket. Clean office environment with teal and white tones, indirect lighting. Dark left gradient for text overlay. Precise, technical, focused. No readable text or logos.
+Path: /assets/images/what-we-do/engineering/qa/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Quality Assurance & Testing service page
+
+## [what-we-do/engineering/qa/story.jpg]
+Page Name: /what-we-do/engineering/qa/
+Prompt: Portrait-orientation editorial photograph for a QA story section. Two QA engineers at a standing desk review a printed test coverage report together, one pointing to a column of results, the other annotating. Modern office, bright natural light, calm and focused atmosphere. Test results visible but not readable. No logos.
+Path: /assets/images/what-we-do/engineering/qa/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside "Quality assurance is engineering, not inspection" copy
+
+## [what-we-do/engineering/support/hero-bg.jpg]
+Page Name: /what-we-do/engineering/support/
+Prompt: Wide-format photographic hero background for a product support services page. A support engineer at a standing desk reviews an open ticket management dashboard on two large monitors: one showing a prioritised support queue by severity, the other showing a live server health timeline with green indicators. Warm modern office, indirect lighting, calm professional environment. Dark left gradient for text overlay. No readable text or logos.
+Path: /assets/images/what-we-do/engineering/support/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Product Maintenance & Support service page
+
+## [what-we-do/engineering/support/story.jpg]
+Page Name: /what-we-do/engineering/support/
+Prompt: Portrait-orientation editorial photograph for a product support story section. A support lead presents monthly SLA performance metrics from a printed report to two stakeholders in a glass-walled meeting room. Report shows graphs and resolution time columns. Professional, structured, evidence-based meeting energy. No logos or readable text visible.
+Path: /assets/images/what-we-do/engineering/support/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside "Support structured as an operational discipline" copy
+
+## [what-we-do/engineering/prototyping/hero-bg.jpg]
+Page Name: /what-we-do/engineering/prototyping/
+Prompt: Wide-format photographic hero background for a product prototyping services page. A product designer sits at a large desk covered in hand-drawn wireframe sketches on paper, sticky notes with user flow annotations, and a laptop open to a Figma prototype. Modern studio environment with warm lighting, wooden surfaces, and a plant in the background. Dark left gradient for text overlay. Creative but structured energy. No readable text or logos.
+Path: /assets/images/what-we-do/engineering/prototyping/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Product Prototyping service page
+
+## [what-we-do/engineering/prototyping/story.jpg]
+Page Name: /what-we-do/engineering/prototyping/
+Prompt: Portrait-orientation editorial photograph for a product prototyping story section. Two designers review an interactive prototype on a large tablet, side by side at a table covered in printed wireframes and sticky note annotations. One designer gestures at the screen, the other takes notes. Bright creative studio environment, warm tones, collaborative and focused energy. No readable text or logos.
+Path: /assets/images/what-we-do/engineering/prototyping/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside "One question, one prototype, one clear answer" copy
+
+## who-we-are/our-culture/hero-bg.jpg
+
+Page Name: Our Culture — GreaterHeight Technologies
+Prompt: A wide-angle editorial photograph of a diverse, professional team gathered around a large wooden table in a bright, modern co-working space in Lagos, Nigeria. Warm natural light streams through floor-to-ceiling windows behind them. Team members of varying ages and backgrounds are engaged in animated discussion — some leaning forward, others gesturing — with laptops, printed documents, and sticky-note boards visible. The atmosphere conveys intellectual energy, trust, and belonging. No text overlays. Colour palette: warm mid-tones, forest greens, and cream — consistent with the GreaterHeight brand. Shot in a photojournalistic, editorial style.
+Path: assets/images/who-we-are/our-culture/hero-bg.jpg
+Dimensions: 1920 × 1080px (16:9 landscape)
+Placement: Hero section background image with dark gradient overlay. Face and focal point in the right-centre of the frame to avoid being obscured by the left-aligned headline text.
+
+## who-we-are/our-culture/story.jpg
+
+Page Name: Our Culture — Our Story Section
+Prompt: A candid photograph of three or four GreaterHeight Technologies team members in a relaxed, informal moment — laughing or sharing a quiet exchange — in a bright open-plan office or outdoor terrace in Lagos. The image conveys warmth, authenticity, and the feel of people who genuinely enjoy working together. Visible details might include a laptop screen, a cup of coffee, or a whiteboard in the background. No staged poses; documentary-style lighting. Colour temperature is warm and inviting. The image should work well cropped to a square or portrait ratio for the story grid panel.
+Path: assets/images/who-we-are/our-culture/story.jpg
+Dimensions: 800 × 900px (portrait, ~8:9)
+Placement: Story section — right column of a two-column grid alongside the culture narrative text. Should feel human and relational, not corporate.
+
+---
+
+# Image Prompts — Data & Cloud Pages (Corrected Paths)
+## GreaterHeight Technologies — Premium Page Rebuild
+
+**Note:** Earlier entries in this file for Data Engineering, Data Warehouse, Cloud Migration, Cloud & DevOps, DevOps Solutions, and Cloud Solutions used incorrect asset paths. The entries below are authoritative and match the actual `src` and `style` attributes in the HTML pages. All images should feature Black African professionals in realistic Lagos or other African city working environments. No dramatic studio lighting. Photojournalism or editorial documentary style.
+
+---
+
+## [what-we-do/data/engineering/hero-bg.jpg]
+Page Name: /what-we-do/data/engineering/
+Prompt: Wide-format documentary photograph for a data engineering services hero. Two Black African software engineers — one man in his 30s, one woman in her late 20s — sit side by side at a large curved monitor in a modern Lagos tech office. The monitor shows a data pipeline dashboard with green and teal progress bars, table row counts, and job-status indicators. The man is pointing at the screen while the woman has her hands on the keyboard. Natural daylight from large windows on the right side of frame. Office environment has exposed concrete ceiling, standing desks, green potted plants. Candid working moment, not staged. Colour accents: teal screen glow, forest green plants in background. Dark left-side gradient space for headline text overlay.
+Path: /assets/images/what-we-do/data/engineering/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Data Engineering service page. Gradient overlay covers the left 60%; keep the right side (engineers and monitor) well-lit and clearly visible.
+
+---
+
+## [what-we-do/data/engineering/story.jpg]
+Page Name: /what-we-do/data/engineering/
+Prompt: Portrait editorial photograph for a data engineering story section. Three Black African data professionals in a bright open-plan office gathered around a laptop and printed schema diagrams spread on a desk. One woman and two men, late 20s to early 40s, business-casual attire. The woman writes notes on a whiteboard in the background while the men study the diagram. Natural light from a window to the left. Real working environment: coffee cups, notebooks, cables on the desk. No dramatic colour grading. Shot from a 45-degree angle at standing height. Subject matter matches the story title: "Data that arrives late, broken, or undocumented is not data you can act on."
+Path: /assets/images/what-we-do/data/engineering/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside data engineering narrative copy.
+
+---
+
+## [what-we-do/data/warehouse/hero-bg.jpg]
+Page Name: /what-we-do/data/warehouse/
+Prompt: Wide-format editorial photograph for a data warehouse services hero. A Black African woman in her late 30s is seated at a large widescreen monitor in a quiet, well-lit office. The monitor shows a database schema diagram with tables and relationships alongside a Power BI or Looker dashboard with bar charts and KPI tiles. She leans slightly forward, studying the screen with focused attention. Business formal attire, natural light from the window behind and to the left. Organised desk: notebook, pen, water glass. Background softly out of focus — open-plan office with green plants and forest green wall. Shot from slightly to the right at eye level. Colour accents: forest green in background, teal glow from the monitor. Dark left-side space for headline text overlay.
+Path: /assets/images/what-we-do/data/warehouse/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Data Warehouse service page. Gradient overlay covers the left 60%; right side (analyst and monitor) must be clearly visible.
+
+---
+
+## [what-we-do/data/warehouse/story.jpg]
+Page Name: /what-we-do/data/warehouse/
+Prompt: Portrait editorial photograph for a data warehouse story section. A Black African man in his early 40s, in a smart dark blazer, reviewing printed reports and an open laptop in a modern boardroom. He is seated at a long table with dashboard charts visible on the laptop screen. Two colleagues, one man and one woman both Black African, are partially visible in the background in conversation. Natural window light. Shot from a 3/4 angle. Real corporate setting, not a photostudio. Colour accents: teal screen glow, forest green furniture or plants. Subject matter matches the story title: "A data warehouse is only as useful as the model underneath it."
+Path: /assets/images/what-we-do/data/warehouse/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside data warehouse narrative copy.
+
+---
+
+## [what-we-do/data/cloud-migration/hero-bg.jpg]
+Page Name: /what-we-do/data/cloud-migration/
+Prompt: Wide-format editorial photograph for a cloud migration services hero. A team of three Black African professionals — two men and one woman, 30s to 40s — gathered around a large curved monitor in a modern open-plan office. The central screen displays a network topology diagram showing on-premises servers connected by animated arrows to cloud resource icons (generic, no legible vendor logos). One person points at the diagram while the others lean in slightly, all in relaxed business attire. Floor-to-ceiling windows behind them, soft afternoon daylight. Background shows other workstations and a glass-walled meeting room. Purposeful, collaborative mood. Dark left gradient space for headline text overlay. No text overlays, no watermarks.
+Path: /assets/images/what-we-do/data/cloud-migration/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Cloud Migration service page. Gradient covers left 60%; right side (team and monitor) clearly visible.
+
+---
+
+## [what-we-do/data/cloud-migration/story.jpg]
+Page Name: /what-we-do/data/cloud-migration/
+Prompt: Portrait editorial photograph for a cloud migration story section. A Black African man in his 50s, in a dark fitted shirt and glasses, sits across a wide table from two colleagues — a younger Black African woman with natural hair and a Black African man in his late 30s — in a bright conference room with large windows. Printed migration-planning documents and a laptop are spread on the table. The man is speaking while the others listen attentively, one taking handwritten notes. Natural daylight through the windows. A working session, not a posed meeting. Subject matter matches the story title: "Migration risk is not a reason to stay on legacy infrastructure. It is a reason to plan better."
+Path: /assets/images/what-we-do/data/cloud-migration/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside cloud migration narrative copy.
+
+---
+
+## [what-we-do/data/cloud-devops/hero-bg.jpg]
+Page Name: /what-we-do/data/cloud-devops/
+Prompt: Wide-format editorial photograph for a Cloud & DevOps services hero. A Black African software engineer in her late 20s sits at a wide standing desk with two monitors. The left monitor shows a CI/CD pipeline dashboard with green build-status indicators and a deployment timeline. The right monitor displays a code editor with YAML configuration files open. She wears headphones resting around her neck and a casual long-sleeve top. The desk faces a wall of windows in a co-working-style office, daylight falling across the workspace. A second engineer, a Black African man, is visible slightly out of focus in the background at his own workstation. Dark left gradient space for headline text. No text overlays, no watermarks.
+Path: /assets/images/what-we-do/data/cloud-devops/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Cloud & DevOps service page. Gradient covers left 60%; right side (engineer and monitors) clearly visible.
+
+---
+
+## [what-we-do/data/cloud-devops/story.jpg]
+Page Name: /what-we-do/data/cloud-devops/
+Prompt: Portrait editorial photograph for a Cloud & DevOps story section. A small DevOps team of four Black African professionals in a casual stand-up around a wall-mounted monitor showing a Kanban board and a monitoring dashboard with green metrics. The team includes two women and two men ranging from mid-20s to mid-40s, dressed in everyday tech-company attire — jeans, plain shirts, one person in a hoodie. One person holds a coffee mug; another points at the board. Warm natural light streams through a nearby window. Informal team area with exposed-brick or painted-concrete walls and a whiteboard visible at the edge of frame. A real daily standup, not a posed photograph. Subject matter matches the story title: "Infrastructure that is not in code is infrastructure you cannot reliably reproduce."
+Path: /assets/images/what-we-do/data/cloud-devops/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside Cloud & DevOps narrative copy.
+
+---
+
+## [what-we-do/data/devops-solutions/hero-bg.jpg]
+Page Name: /what-we-do/data/devops-solutions/
+Prompt: Wide-format documentary photograph for a DevOps Solutions services hero. A busy open-plan DevOps engineering floor inside a real African tech company office in Lagos. Mid-afternoon natural light pouring through large windows behind the team. Four Black African software engineers working at adjacent standing desks covered in multiple monitors showing terminal windows, Kubernetes dashboards, and pipeline graphs. The engineers are in their late 20s and 30s, dressed in smart-casual — one woman in a printed blouse, two men in collared shirts, one man in a plain t-shirt. Desks show real workday clutter: coffee mugs, notebooks with handwritten notes, laptop bags. Monitors show real CLI output and green build-pass indicators. Background has exposed concrete pillars and a glass-walled conference room with a whiteboard covered in flow diagrams. Warm ambient office light mixed with the blue glow from screens. Dark left gradient space for headline text. Colour-accurate, editorial look, not advertising.
+Path: /assets/images/what-we-do/data/devops-solutions/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — DevOps Solutions service page. Gradient covers left 60%; right side (team and monitors) clearly visible.
+
+---
+
+## [what-we-do/data/devops-solutions/story.jpg]
+Page Name: /what-we-do/data/devops-solutions/
+Prompt: Portrait editorial photograph for a DevOps Solutions story section. A Black African male software engineer in his early 30s seated at a single workstation, deeply focused on a terminal session. Taken from a 45-degree side angle, slightly over the shoulder so the monitor is partially visible — showing a dark-themed IDE with a CI/CD pipeline YAML file open and green test-run status in a panel. He wears a plain dark long-sleeve shirt. His desk has a mechanical keyboard, a printed checklist with pencil marks, a half-drunk glass of water, and a small succulent plant. Background is softly out of focus — open-plan office with other engineers visible as blurred shapes. Window to his left side creates soft natural side-light across his face and forearms. Natural skin tones, no post-processing filters. Subject matter matches the story title: "The teams that ship fastest are not the ones taking the most risks. They are the ones who have made shipping safe."
+Path: /assets/images/what-we-do/data/devops-solutions/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside DevOps Solutions narrative copy.
+
+---
+
+## [what-we-do/data/cloud-solutions/hero-bg.jpg]
+Page Name: /what-we-do/data/cloud-solutions/
+Prompt: Wide-format editorial photograph for a Cloud Solutions services hero. A cloud strategy review meeting inside a modern African business office in Lagos. Three Black African professionals — two women and one man, all in their 30s — gathered around a large conference table covered in printed architecture diagrams and laptops. One woman is standing and pointing at a large monitor mounted on the wall showing a cloud cost dashboard with real-looking bar charts and account spending graphs. The seated man has a notebook open and is writing. The other woman is leaning forward looking at her laptop. Everyone is dressed in professional business-casual: blazers, smart tops. The room has floor-to-ceiling windows behind them letting in soft overcast daylight. A glass wall with a frosted company name in the background. The table has bottled water, printed documents, and a central power strip. Realistic office environment, not advertising. Dark left gradient space for headline text.
+Path: /assets/images/what-we-do/data/cloud-solutions/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Cloud Solutions service page. Gradient covers left 60%; right side (team and monitor) clearly visible.
+
+---
+
+## [what-we-do/data/cloud-solutions/story.jpg]
+Page Name: /what-we-do/data/cloud-solutions/
+Prompt: Portrait editorial photograph for a Cloud Solutions story section. A Black African woman cloud architect in her mid-30s, seated at a desk reviewing a printed cloud architecture diagram. She holds a pen and is annotating the page — her expression is focused and calm. She is wearing a dark blazer over a white top. The diagram on the desk shows interconnected cloud service boxes, real-looking but generic (no specific vendor logos in legible detail). To her side is an open laptop with a browser showing a cost breakdown table. Her desk has a notepad, printed SLA documents, and a coffee cup. The room is a small private office with a window to her left providing soft, slightly overcast natural light. Bookshelves with folders in the background, out of focus. No dramatic shadows, no fill light, no professional studio setup. Natural skin tones, no filters. Subject matter matches the story title: "Most organisations move to the cloud. Far fewer extract what the cloud actually promised."
+Path: /assets/images/what-we-do/data/cloud-solutions/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside Cloud Solutions narrative copy.
+
+
+---
+
+## [partners/strategic/hero-bg.jpg]
+Page Name: /partners/strategic/
+Prompt: Wide-format editorial photograph for a Strategic Partnership hero. A formal business partnership discussion inside a modern Lagos corporate boardroom. Two Black African senior professionals — a man and a woman, both in their 40s — are seated across a wide table from two counterparts. The man on the left wears a dark suit and is leaning forward across the table, extending his hand to shake with the man opposite him, who is also in a dark suit. The woman beside him looks on with composed confidence. The table has open laptops, a printed partnership proposal document, and glasses of water. Floor-to-ceiling windows behind the table let in strong afternoon Lagos daylight. The room has a polished corporate finish — dark wood conference table, white ceiling with recessed lighting, a wall-mounted screen in the background showing a presentation slide. A warm-toned, collaborative atmosphere with gravitas. Dark left gradient space for headline text. No text overlays, no watermarks.
+Path: /assets/images/partners/strategic/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Strategic Partnership page. Gradient covers left 60%; right side (table, professionals, handshake) clearly visible.
+
+---
+
+## [partners/strategic/story.jpg]
+Page Name: /partners/strategic/
+Prompt: Portrait editorial photograph for a Strategic Partnership story section. A Black African male executive in his late 40s, in a fitted dark blazer, is seated at a conference table reviewing a printed strategic partnership framework document. He holds a pen and is making notes in the margin — expression focused, deliberate. Across the table, partially visible, are two colleagues listening. The document on the table shows logos-free partnership tier charts and revenue-sharing columns. Natural window light from the left side of the frame. A cup of coffee, a closed laptop, and a notepad are on the table. The room is a corporate meeting space with frosted glass walls. No studio lighting, no dramatic shadows. Real business setting. Subject matter matches the story title: "Strategic partnership is not a commercial arrangement. It is a mutual commitment to building something neither party could build alone."
+Path: /assets/images/partners/strategic/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside strategic partnership narrative copy.
+
+---
+
+## [partners/affiliate/hero-bg.jpg]
+Page Name: /partners/affiliate/
+Prompt: Wide-format editorial photograph for an Affiliate Partnership hero. A Black African entrepreneur in her early 30s, working from a bright home-office setup in Lagos. She sits at a modern desk facing two screens. The left screen shows a referral dashboard with a commission tracker and a simple affiliate performance graph. The right screen shows a client communications interface. She is dressed in a smart blouse and appears animated — mid-sentence in a video call with someone whose blurred face is visible on screen. The desk has a notepad with handwritten figures, a smartphone face-up, a stylish coffee mug, and a small potted plant. Light streams through a large window to her right. The room has clean walls, a bookshelf visible in the background, and an overall sense of a successful independent professional working from a well-appointed space. Dark left gradient space for headline text. No text overlays, no watermarks.
+Path: /assets/images/partners/affiliate/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Affiliate Partnership page. Gradient covers left 60%; right side (desk, entrepreneur, monitors) clearly visible.
+
+---
+
+## [partners/affiliate/story.jpg]
+Page Name: /partners/affiliate/
+Prompt: Portrait editorial photograph for an Affiliate Partnership story section. A Black African woman in her mid-30s, seated at a café table in a bright modern Lagos workspace. She has a laptop open showing an affiliate referral tracking interface — simple charts showing clicks, conversions, and commissions. She holds a coffee cup in one hand and is scrolling with the other, expression relaxed and satisfied. She is dressed casually in a colourful top. The café environment has exposed brick walls, pendant lighting, and blurred patrons in the background. Natural light from a nearby window. The scene suggests a lifestyle of professional flexibility — earning by referring good clients. Subject matter matches the story title: "You already know the businesses that need better technology. Affiliate partnership turns that knowledge into income."
+Path: /assets/images/partners/affiliate/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside affiliate partnership narrative copy.
+
+---
+
+## [partners/referral/hero-bg.jpg]
+Page Name: /partners/referral/
+Prompt: Wide-format editorial photograph for a Referral Partnership hero. A casual introductory meeting in a bright open-plan Lagos co-working space. A Black African man in his late 30s — the referral partner — is standing beside a table, gesturing as he introduces two other professionals to each other: a Black African woman in a smart blazer representing GreaterHeight Technologies, and a Black African male business owner in his 40s. The referral partner has the body language of a trusted connector — open, warm, confident. The woman from GreaterHeight is leaning in slightly with an attentive expression, extending her hand. The business owner is engaged, one hand on the table. The table has coffees, a printed company brochure, and business cards. Warm-toned interior with large windows, plants, and other co-working activity in the background. Dark left gradient space for headline text. No text overlays, no watermarks.
+Path: /assets/images/partners/referral/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Referral Partnership page. Gradient covers left 60%; right side (the three-way introduction) clearly visible.
+
+---
+
+## [partners/referral/story.jpg]
+Page Name: /partners/referral/
+Prompt: Portrait editorial photograph for a Referral Partnership story section. Two Black African professionals — a man and a woman, both in their 30s — are seated at a small table in a modern business lounge, mid-conversation. The man is speaking and the woman is listening with a notepad open, pen in hand. The table has two coffees and a printed one-page document, suggesting a quick informal briefing. Both are smartly dressed — the man in a collared shirt, the woman in a blazer. Warm ambient lighting. The setting feels like a trusted peer-to-peer meeting: low-key, collegial, substantive. Background is a softly out-of-focus co-working lobby with plants and seating. No dramatic composition, no staged expressions. Subject matter matches the story title: "Some of the best client relationships in Lagos started because someone trusted the person they referred. We honour that with how we work."
+Path: /assets/images/partners/referral/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside referral partnership narrative copy.
+
+---
+
+## [culture/career-overview/hero-bg.jpg]
+Page Name: /culture/career-overview/
+Prompt: Wide-format editorial photograph for a Career Overview hero. The inside of the GreaterHeight Technologies Lagos office during an ordinary working afternoon. Five Black African technology professionals — three men and two women, ages ranging from late 20s to mid-40s — are spread across an open-plan floor. Some are seated at their workstations with monitors showing code editors and dashboards; two are standing near a glass partition talking through a printed flow diagram. Everyone is dressed in everyday tech-company attire: smart-casual, some with company lanyards. The floor has open-plan desks, a large monitor mounted on a wall showing a Kanban board, and scattered personal touches — plants, branded mugs, printed notes. Floor-to-ceiling windows with Lagos cityscape visible at distance. Mid-afternoon natural light mixed with ceiling ambient. Dark left gradient space for headline text. No text overlays, no watermarks.
+Path: /assets/images/culture/career-overview/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Career Overview culture page. Gradient covers left 60%; right side (office floor, team activity) clearly visible.
+
+---
+
+## [culture/career-overview/story.jpg]
+Page Name: /culture/career-overview/
+Prompt: Portrait editorial photograph for a Career Overview story section. A Black African woman data engineer in her early 30s is seated at a standing desk adjusted to sitting height, working on two monitors. The left monitor shows a SQL query in a dark-theme IDE; the right shows a data pipeline visualisation. She is leaning back slightly in her chair with a thoughtful expression — pen in hand, thinking through a problem. She wears a plain long-sleeve top and her hair is in a natural style. The desk has a small succulent, a branded mug, sticky notes on the monitor bezel, and a printed ERD diagram to her right. Colleagues are visible in the blurred background. Soft natural light from large windows to her left. No studio lighting, no fill light. The image should feel like it was taken by a documentary photographer who was invited into the office. Subject matter matches the story title: "Professional development at GreaterHeight is not a benefit listed at the bottom of a job description. It is the method."
+Path: /assets/images/culture/career-overview/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside career overview narrative copy.
+
+---
+
+## [culture/career-opportunities/hero-bg.jpg]
+Page Name: /culture/career-opportunities/
+Prompt: Wide-format editorial photograph for a Career Opportunities hero. A GreaterHeight Technologies team hiring event or technical skills assessment in a modern Lagos office. Six Black African candidates — a mix of men and women in their mid-20s to early 30s — are seated at individual workstations around a large open table, each with a laptop and printed assessment paper. A facilitator, a Black African woman in her 40s in a blazer, stands at the front of the room reviewing notes on a clipboard. The room has good natural light from large windows, a wall-mounted monitor showing a timer and company branding (no text legible), and a corporate but relaxed atmosphere. The candidates are dressed in business-casual. Some are typing, some reviewing printed materials, one has headphones on. The image communicates structured opportunity, not stressful exam. Dark left gradient space for headline text. No text overlays, no watermarks.
+Path: /assets/images/culture/career-opportunities/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Career Opportunities culture page. Gradient covers left 60%; right side (candidates, facilitator) clearly visible.
+
+---
+
+## [culture/career-opportunities/story.jpg]
+Page Name: /culture/career-opportunities/
+Prompt: Portrait editorial photograph for a Career Opportunities story section. A Black African male software engineer in his late 20s is seated at a table in a small meeting room, mid-interview with a Black African woman interviewer in her late 30s across from him. He is talking, gesturing with his hands, expression open and confident. She is listening, with a notepad and pen, maintaining warm eye contact. On the table between them: a laptop with his portfolio work visible (code or a project screen, not legible), a glass of water for each, and a printed CV facedown. The room has a glass wall behind her, through which a busy team floor is visible. Natural light through the glass. The mood is collaborative, not interrogatory. No staged expressions or performative body language. Subject matter matches the story title: "Every person who works at GreaterHeight Technologies was once on the outside of the team, wondering if they had what it takes. Most of them had more."
+Path: /assets/images/culture/career-opportunities/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside career opportunities narrative copy.
+
+---
+
+## [culture/csr/hero-bg.jpg]
+Page Name: /culture/csr/
+Prompt: Wide-format editorial photograph for a Corporate Social Responsibility hero. A GreaterHeight Technologies technology skills training session for young Nigerians in an airy Lagos venue — a university lecture room, a community centre, or a large modern co-working space. Twenty or more participants aged 17 to 25, majority Black African, are seated in rows at tables with laptops open, attending to a Black African male facilitator in his 30s who stands at the front beside a large projected screen showing a beginner-friendly Python code exercise (not legible in detail). Some participants are typing, some are listening, some are showing their screen to a neighbour. The energy is engaged and purposeful — a real learning environment, not a photostoot. The room has natural light through windows, a whiteboard with handwritten notes at one side, and printed handout materials visible on the tables. The image should feel documentary, not promotional. Dark left gradient space for headline text. No text overlays, no watermarks.
+Path: /assets/images/culture/csr/hero-bg.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Page hero background — Corporate Social Responsibility culture page. Gradient covers left 60%; right side (training room, participants, facilitator) clearly visible.
+
+---
+
+## [culture/csr/story.jpg]
+Page Name: /culture/csr/
+Prompt: Portrait editorial photograph for a CSR story section. A Black African GreaterHeight Technologies team member in her mid-30s — dressed in a branded company polo shirt — is kneeling beside the desk of a young Nigerian student aged around 19, in a classroom setting. She is pointing at something on his laptop screen — an IDE or a web development exercise — and he is leaning forward intently, pen in hand. The student is wearing plain casual clothes. Other students are visible in the background at their own laptops, some with a second GreaterHeight team member assisting. The classroom has natural light, a whiteboard at the front with printed slides tacked beside it, and an atmosphere of concentrated learning. The image is taken from a mid-angle — not overhead, not too close — capturing the mentoring dynamic clearly. Real venue, not a photo studio. Subject matter matches the story title: "We built this firm in Lagos. The responsibility to contribute to the ecosystem that shaped us does not expire."
+Path: /assets/images/culture/csr/story.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape
+Placement: Story grid — left column image beside CSR narrative copy.
+
+
+
+---
+
+# Digital PR Articles: Missing Hero and OG Images (19 to 23)
+
+## [digital-pr-blog/dpr-article-19.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/does-pr-help-google-ranking/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A Nigerian marketing manager (woman, mid-30s, smart casual blouse) sits at a desk in a small Lagos office, comparing a printed screenshot of a Google search results page with the laptop in front of her. On the printout one result, a news article about her company, is circled in pen; the page text is too small to read and no real publication names or logos are visible. She is mid-thought, pen resting against her lip, looking at the printout rather than the camera. Overcast daylight from a window on her left, plus standard office overhead lighting. Shot at eye level from across the desk, her face, the circled printout and the laptop all in frame. A half-finished cup of tea has left a ring on the desk and a sticky note is stuck crookedly to the laptop lid. Colour accents: a forest-green (#0D3D28) notebook or folder in frame and one teal (#005A3C) item such as a mug, lanyard or pen. No dramatic lighting, no colour grade, no neon or screen glow. Nigerian professional context, real people doing real work, not posed for the camera.
+Path: /assets/images/digital-pr-blog/dpr-article-19.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (hero image and og:image)
+Placement: Article hero image, og:image and twitter:image for "Does PR Help Your Google Ranking? What to Expect and What Not To". Subject sits in the middle two-thirds of the frame so it survives the 1.91:1 social crop and the 2:1 article hero crop. Used by the page automatically once saved at the Path above.
+
+---
+
+## [digital-pr-blog/dpr-article-20.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/how-long-does-it-take-to-get-published/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A Nigerian PR coordinator (man, early 30s, collared shirt, sleeves rolled) stands at a wall-mounted whiteboard in a small Yaba, Lagos agency office, drawing a marker line across a hand-drawn publication timeline of days and stages. A laptop on the desk behind him shows an email thread (illegible) and his phone lies face up beside it. He is half-turned toward the camera, mid-stroke, concentrating. Natural window light from the right with standard overhead office lighting. Shot from a slight distance so the timeline, the coordinator and the desk read together. A wall fan sits in the corner of the frame and a strip of tape is peeling at the corner of the whiteboard. Colour accents: a forest-green (#0D3D28) notebook or folder in frame and one teal (#005A3C) item such as a mug, lanyard or pen. No dramatic lighting, no colour grade, no neon or screen glow. Nigerian professional context, real people doing real work, not posed for the camera.
+Path: /assets/images/digital-pr-blog/dpr-article-20.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (hero image and og:image)
+Placement: Article hero image, og:image and twitter:image for "How Long Does It Take to Get Published, and What Happens After You Pay?". Subject sits in the middle two-thirds of the frame so it survives the 1.91:1 social crop and the 2:1 article hero crop. Used by the page automatically once saved at the Path above.
+
+---
+
+## [digital-pr-blog/dpr-article-21.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/how-much-does-press-release-distribution-cost-in-nigeria/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A Nigerian business owner (man, mid-40s, smart casual shirt) and a PR consultant (woman, late 30s, blazer) sit across a small meeting table in a Lagos office, working through a printed price sheet together. She points at one line with a pen while he holds a handheld calculator, brow slightly raised, weighing the figure. A notepad between them has handwritten naira amounts partly circled (illegible at this scale). Window light from the side plus standard office overhead lighting. Shot at table height from the end of the table so both faces and the price sheet are visible. A water bottle has left condensation rings on the table and the price sheet has a crease down its middle. Colour accents: a forest-green (#0D3D28) notebook or folder in frame and one teal (#005A3C) item such as a mug, lanyard or pen. No dramatic lighting, no colour grade, no neon or screen glow. Nigerian professional context, real people doing real work, not posed for the camera.
+Path: /assets/images/digital-pr-blog/dpr-article-21.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (hero image and og:image)
+Placement: Article hero image, og:image and twitter:image for "How Much Does Press Release Distribution Cost in Nigeria?". Subject sits in the middle two-thirds of the frame so it survives the 1.91:1 social crop and the 2:1 article hero crop. Used by the page automatically once saved at the Path above.
+
+---
+
+## [digital-pr-blog/dpr-article-22.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/how-to-get-featured-in-nigerian-news-outlets/
+Prompt: Documentary photograph on location, 35mm lens, full-frame DSLR. A Nigerian founder (woman, early 30s, smart casual jacket) stands at a roadside newspaper stand in Lagos holding up a folded printed newspaper, reading a story on the inside page with a quiet, surprised half-smile. Mastheads, headlines and logos are not legible and no real publication is identifiable. The stand's rack of papers and magazines fills the background, and a vendor is partly visible, out of focus. Overcast daylight, soft and even, no direct sun. Shot at eye level from a slight angle. The newspaper is creased from handling, a corner of the rack is held with tape, and a small amount of street dust is visible on the stand. Colour accents: a forest-green (#0D3D28) notebook or folder in frame and one teal (#005A3C) item such as a mug, lanyard or pen. No dramatic lighting, no colour grade, no neon or screen glow. Nigerian professional context, real people doing real work, not posed for the camera.
+Path: /assets/images/digital-pr-blog/dpr-article-22.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (hero image and og:image)
+Placement: Article hero image, og:image and twitter:image for "How to Get Featured in Nigerian News Outlets (Step by Step)". Subject sits in the middle two-thirds of the frame so it survives the 1.91:1 social crop and the 2:1 article hero crop. Used by the page automatically once saved at the Path above.
+
+---
+
+## [digital-pr-blog/dpr-article-23.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog/press-release-vs-sponsored-post-vs-oped/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR, shot from a raised three-quarter angle. A Nigerian communications manager (man, early 40s, collared shirt) sits at a desk with three printed documents laid side by side in front of him: a one-page press release, a sponsored-article layout with a photo block, and an opinion piece with a byline box. All text is illegible. He holds a pen over the middle document, undecided, looking from one page to the next. Window light from the left plus standard office overhead lighting. His laptop is open but pushed to the side. A coffee ring marks the press release, a paperclip holds one page, and pencil scribbles run down the margin of the op-ed draft. Colour accents: a forest-green (#0D3D28) notebook or folder in frame and one teal (#005A3C) item such as a mug, lanyard or pen. No dramatic lighting, no colour grade, no neon or screen glow. Nigerian professional context, real people doing real work, not posed for the camera.
+Path: /assets/images/digital-pr-blog/dpr-article-23.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (hero image and og:image)
+Placement: Article hero image, og:image and twitter:image for "Press Release vs Sponsored Post vs Op-Ed: Which One Do You Need?". Subject sits in the middle two-thirds of the frame so it survives the 1.91:1 social crop and the 2:1 article hero crop. Used by the page automatically once saved at the Path above.
+
+---

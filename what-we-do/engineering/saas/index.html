@@ -466,6 +466,63 @@ var CATEGORY_ICONS={
 .search-kbd-bar{padding:.55rem 1.25rem;border-top:1px solid var(--border,#E8E4DC);display:flex;gap:1.2rem;font-size:.72rem;color:var(--txt-3,#9A9A94);}
 .search-kbd-bar kbd{font-family:var(--font);border:1px solid var(--border,#E8E4DC);border-radius:4px;padding:.1rem .35rem;font-size:.68rem;}
 
+
+.page-hero.photo-hero{background-size:cover;background-position:center top;min-height:600px;}.page-hero.photo-hero .container{position:relative;z-index:1;}
+.page-hero.photo-hero::before{background:linear-gradient(108deg,rgba(5,25,15,.95) 0%,rgba(13,61,40,.85) 45%,rgba(13,61,40,.5) 72%,transparent 100%);}
+.stats-band{background:var(--forest);padding:var(--sp-7) 0;}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:0;}
+.stat-item{text-align:center;padding:var(--sp-5) var(--sp-4);border-right:1px solid rgba(255,255,255,.08);}
+.stat-item:last-child{border-right:none;}
+.stat-number{font-size:clamp(2rem,4vw,3rem);font-weight:700;color:var(--white);line-height:1;display:block;}
+.stat-unit{color:var(--teal-glow);}
+.stat-label{font-size:var(--ts-xs);color:rgba(255,255,255,.55);text-transform:uppercase;letter-spacing:.08em;margin-top:var(--sp-2);display:block;line-height:1.5;}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-9);align-items:center;}
+.story-grid.reverse{direction:rtl;}.story-grid.reverse>*{direction:ltr;}
+.story-image{position:relative;border-radius:20px;overflow:hidden;min-height:420px;background:linear-gradient(135deg,var(--teal) 0%,var(--forest) 100%);}
+.story-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.story-image .img-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(5,25,15,.4) 0%,transparent 60%);}
+.story-badge{position:absolute;bottom:var(--sp-5);left:var(--sp-5);background:rgba(5,25,15,.88);backdrop-filter:blur(8px);border:1px solid rgba(30,180,150,.35);border-radius:14px;padding:var(--sp-3) var(--sp-4);text-align:center;}
+.story-badge .badge-num{font-size:2rem;font-weight:700;color:var(--white);line-height:1;}
+.story-badge .badge-label{font-size:var(--ts-xs);color:var(--mint);text-transform:uppercase;letter-spacing:.07em;margin-top:3px;}
+.badge-num{font-size:1.8rem;font-weight:700;color:var(--white);line-height:1;}
+.badge-label{font-size:.68rem;color:var(--teal-glow);text-transform:uppercase;letter-spacing:.07em;margin-top:2px;}
+.story-content .section-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--teal-glow);margin-bottom:var(--sp-3);}
+.story-content .section-title{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:700;color:var(--txt);line-height:1.25;margin-bottom:var(--sp-5);}
+.story-content .section-title.light{color:var(--white);}
+.story-content p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.8;margin-bottom:var(--sp-4);}
+.story-content p:last-child{margin-bottom:0;}
+.section{padding:96px 0;}
+.section-alt{background:var(--bg-alt);}
+.section-dark{background:var(--forest);color:var(--white);}
+.section-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--teal-glow);margin-bottom:var(--sp-3);}
+.section-title{font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:700;color:var(--txt);line-height:1.2;margin-bottom:var(--sp-5);}
+.section-lead{font-size:var(--ts-base);color:var(--txt-2);line-height:1.75;max-width:700px;margin-bottom:0;}
+.capability-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-5);margin-top:var(--sp-7);}
+.capability-card{background:var(--bg-card);border:1px solid var(--border);border-radius:20px;padding:var(--sp-6);display:flex;gap:var(--sp-5);align-items:flex-start;}
+.capability-num{font-size:2.5rem;font-weight:700;color:var(--teal-lite);line-height:1;min-width:3rem;flex-shrink:0;}
+.capability-body h3{font-size:var(--ts-base);font-weight:700;color:var(--txt);margin-bottom:var(--sp-2);}
+.capability-body p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.65;}
+.principles-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-4);margin-top:var(--sp-6);}
+.principle-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:var(--sp-5);}
+.principle-card h4{font-size:var(--ts-sm);font-weight:700;color:var(--mint);margin-bottom:var(--sp-2);}
+.principle-card p{font-size:var(--ts-xs);color:rgba(255,255,255,.7);line-height:1.6;}
+.pull-quote{border-left:4px solid var(--cr);padding:var(--sp-6) var(--sp-7);background:var(--cr-lite);border-radius:0 var(--r) var(--r) 0;}
+.pull-quote blockquote{font-size:clamp(1.2rem,2.5vw,1.5rem);font-weight:300;color:var(--txt);line-height:1.6;letter-spacing:-.01em;}
+.pull-quote blockquote strong{font-weight:700;color:var(--cr);}
+.pull-quote-attr{margin-top:var(--sp-3);font-size:var(--ts-sm);color:var(--txt-3);font-style:italic;}
+.cta-band{background:var(--forest) !important;padding:96px 0 !important;position:relative;overflow:hidden;}.cta-band::before{display:none !important;}
+.cta-band-inner{max-width:900px;margin:0 auto;text-align:center;padding:0 var(--sp-6);position:relative;z-index:1;display:block !important;}
+.cta-band-inner h2{font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:700;color:var(--white);margin-bottom:var(--sp-5);text-align:center;max-width:none;}
+.cta-band-inner p{font-size:var(--ts-base);color:rgba(255,255,255,.75);line-height:1.75;margin-bottom:var(--sp-7);}
+.cta-pair{display:flex;gap:var(--sp-4);justify-content:center;flex-wrap:wrap;}
+.btn-primary{display:inline-block;padding:.9rem 2.2rem;background:var(--cr);color:var(--white);border-radius:999px;font-weight:700;font-size:var(--ts-sm);text-decoration:none;transition:background var(--dur-fast);}
+.btn-primary:hover{background:var(--cr-mid);}
+.btn-outline-white{display:inline-block;padding:.9rem 2.2rem;border:2px solid rgba(255,255,255,.4);color:var(--white);border-radius:999px;font-weight:600;font-size:var(--ts-sm);text-decoration:none;transition:border-color var(--dur-fast);}
+.btn-outline-white:hover{border-color:rgba(255,255,255,.8);}
+@media(max-width:1100px){.principles-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:900px){.stats-row{grid-template-columns:repeat(2,1fr);}.stat-item{border-right:none;border-bottom:1px solid rgba(255,255,255,.08);}.story-grid{grid-template-columns:1fr;}.capability-grid{grid-template-columns:1fr;}}
+@media(max-width:768px){.principles-grid{grid-template-columns:1fr;}}
+
 </style>
 </head>
 <body>
@@ -513,260 +570,175 @@ var CATEGORY_ICONS={
   <div class="breadcrumb"><div class="wrap"><nav aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/what-we-do/">What We Do</a><span class="sep">/</span><a href="/what-we-do/engineering/">Product Engineering</a><span class="sep">/</span><span>SaaS Development</span></nav></div></div>
 
   <!-- HERO -->
-  <section class="hero" aria-labelledby="hero-h1">
-    <div class="hero-bg">
-      <img src="/assets/images/engineering/saas/hero.jpg" alt="A product team in a modern boardroom reviewing a SaaS analytics dashboard displayed on a large wall-mounted screen, charts showing subscriber growth, MRR and churn rate" loading="eager" onerror="this.style.opacity='0'">
+  <section class="page-hero photo-hero reveal" style="background-image:url('/assets/images/what-we-do/engineering/saas/hero-bg.jpg');" aria-labelledby="hero-h1">
+    <div class="container">
+      <div class="page-hero-inner">
+        <p class="page-hero-label">Product Engineering</p>
+        <h1 id="hero-h1">SaaS platforms built to <em>scale</em><br>from day one</h1>
+        <p class="page-hero-desc">Building a SaaS product is not the same as building a web application. It demands multi-tenancy, subscription logic, usage metering, and infrastructure that grows without being rebuilt. We engineer SaaS platforms that are production-ready at launch and scale-ready by design.</p>
+        <div class="page-hero-btns">
+          <a href="/contact" class="btn-primary">Discuss Your SaaS Product</a>
+          <a href="/what-we-do/engineering/mvp/" class="btn-outline-white">MVP Development</a>
+        </div>
+      </div>
     </div>
-    <div class="hero-scroll" aria-hidden="true"></div>
-    <div class="hero-inner">
-      <div class="hero-wrap">
-        <div class="hero-label reveal"><div class="hero-label-line"></div>Product Engineering — SaaS</div>
-        <div class="hero-grid">
-          <div>
-            <h1 id="hero-h1" class="hero-h1 reveal" style="transition-delay:.06s;">Build a product that grows<br>its own <em>revenue</em></h1>
-            <p class="hero-desc reveal" style="transition-delay:.12s;">SaaS is not a technology decision — it is a business model decision. The architecture, the billing layer, the onboarding flow, and the usage instrumentation all need to be designed with recurring revenue in mind from the first sprint. We build SaaS products that are structured to retain customers, reduce churn, and scale monthly recurring revenue over time.</p>
-            <div class="hero-btns reveal" style="transition-delay:.18s;">
-              <a href="/contact" class="btn-primary">Start Your SaaS</a>
-              <a href="#pillars" class="btn-outline">What We Build</a>
+  </section>
+
+  <!-- STATS BAND -->
+  <div class="stats-band">
+    <div class="container">
+      <div class="stats-row">
+        <div class="stat-item">
+          <span class="stat-number">100%<span class="stat-unit"></span></span>
+          <span class="stat-label">Multi-Tenant Architecture</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">14+<span class="stat-unit">Yrs</span></span>
+          <span class="stat-label">Engineering Experience</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">3<span class="stat-unit"></span></span>
+          <span class="stat-label">Platforms Supported</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">SOC2<span class="stat-unit"></span></span>
+          <span class="stat-label">Security Posture Ready</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STORY -->
+  <section class="section reveal">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-image">
+          <img src="/assets/images/what-we-do/engineering/saas/story.jpg" alt="Product team reviewing a SaaS analytics dashboard showing subscriber growth and MRR metrics" loading="lazy" onerror="this.style.opacity='0'">
+          <div class="img-overlay"></div>
+          <div class="story-badge">
+            <div class="badge-num">10+</div>
+            <div class="badge-label">SaaS Platforms</div>
+          </div>
+        </div>
+        <div class="story-content">
+          <p class="section-label">Our Approach</p>
+          <h2 class="section-title">SaaS architecture decisions that matter at year three, not just at launch</h2>
+          <p>Most SaaS products hit a rebuild crisis between months twelve and twenty-four. The original architecture did not account for multi-tenancy at scale, and adding it later is not additive. We engineer for the architecture your product will need at year three, while keeping the launch scope disciplined enough to ship in months.</p>
+          <p>We cover the full SaaS stack: multi-tenant data models, subscription and billing integration, role-based access control, API-first design, usage analytics, and the operational tooling your team will need to manage and grow the platform. Every decision is documented so your team can maintain it without us.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAPABILITY GRID -->
+  <section class="section section-alt">
+    <div class="container">
+      <p class="section-label reveal">What We Build</p>
+      <h2 class="section-title reveal">Six capabilities at the core of every SaaS engagement</h2>
+      <p class="section-lead reveal">A SaaS platform is not a website with a login. These are the engineering disciplines that separate a scalable product from one that becomes a liability at growth.</p>
+      <div class="capability-grid">
+          <div class="capability-card reveal" style="transition-delay:0.00s;">
+            <div class="capability-num">01</div>
+            <div class="capability-body">
+              <h3>Multi-Tenant Architecture</h3>
+              <p>We design data isolation, tenant provisioning, and namespace management from the start. Adding multi-tenancy to a single-tenant codebase later is a rebuild, not an upgrade.</p>
             </div>
           </div>
-          <div class="hero-metrics reveal" style="transition-delay:.22s;">
-            <div class="hero-metrics-label">Why SaaS Architecture Matters from Day One</div>
-            <div class="metric-row">
-              <div class="metric-item"><div><div class="metric-label">Tenant data isolation</div><div class="metric-value">Row-level or schema-level</div></div></div>
-              <div class="metric-item"><div><div class="metric-label">Subscription billing</div><div class="metric-value">Stripe or Paystack</div></div><div class="metric-trend">From day one</div></div>
-              <div class="metric-item"><div><div class="metric-label">Activation event tracking</div><div class="metric-value">Built into onboarding</div></div></div>
-              <div class="metric-item"><div><div class="metric-label">Plan upgrade paths</div><div class="metric-value">Proration, trials, annual billing</div></div></div>
+          <div class="capability-card reveal" style="transition-delay:0.07s;">
+            <div class="capability-num">02</div>
+            <div class="capability-body">
+              <h3>Subscription and Billing Integration</h3>
+              <p>Stripe, Paystack, and Flutterwave billing, including plans, trials, upgrades, downgrades, proration, and payment failure handling. Revenue logic built to the billing provider's best practices.</p>
             </div>
           </div>
-        </div>
+          <div class="capability-card reveal" style="transition-delay:0.14s;">
+            <div class="capability-num">03</div>
+            <div class="capability-body">
+              <h3>User Management and Role-Based Access</h3>
+              <p>Hierarchical organisations, team seats, permission scopes, and SSO readiness. The access model your enterprise clients will require before they sign.</p>
+            </div>
+          </div>
+          <div class="capability-card reveal" style="transition-delay:0.21s;">
+            <div class="capability-num">04</div>
+            <div class="capability-body">
+              <h3>API-First Design and Integration Readiness</h3>
+              <p>RESTful and GraphQL APIs designed for third-party integration from day one. Webhook systems, rate limiting, versioning, and developer documentation as standard.</p>
+            </div>
+          </div>
+          <div class="capability-card reveal" style="transition-delay:0.28s;">
+            <div class="capability-num">05</div>
+            <div class="capability-body">
+              <h3>Usage Analytics and Product Intelligence</h3>
+              <p>Feature usage tracking, cohort analysis, churn signals, and the event data model that makes product decisions evidence-based rather than instinct-based.</p>
+            </div>
+          </div>
+          <div class="capability-card reveal" style="transition-delay:0.35s;">
+            <div class="capability-num">06</div>
+            <div class="capability-body">
+              <h3>Scalable Infrastructure and DevOps</h3>
+              <p>Containerised deployment, automated CI/CD pipelines, environment parity, horizontal scaling, and the monitoring stack that lets you see problems before your users do.</p>
+            </div>
+          </div>
       </div>
     </div>
   </section>
 
-  <!-- PILLARS -->
-  <section id="pillars" style="background:var(--bg-alt);" aria-labelledby="pillars-h2">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">What We Build</span>
-        <h2 id="pillars-h2">The six technical layers of a production SaaS product</h2>
-        <p>A SaaS product is not a web application with a subscription. Each of these layers is a distinct engineering domain that determines whether the product can retain customers at scale.</p>
-        <div class="rule"></div>
-      </div>
-      <div class="pillars-grid">
-        <div class="pillar-card p1 reveal">
-          <div class="pillar-icon">&#127968;</div>
-          <div class="pillar-title">Multi-tenant Architecture</div>
-          <div class="pillar-desc">Row-level or schema-level tenant isolation. Every customer's data is logically separated. Access control is enforced at the database layer, not just the application layer. Organisations, teams, and individual users modelled as a hierarchy.</div>
-        </div>
-        <div class="pillar-card p2 reveal" style="transition-delay:.06s;">
-          <div class="pillar-icon">&#128179;</div>
-          <div class="pillar-title">Subscription Billing</div>
-          <div class="pillar-desc">Stripe or Paystack integration. Subscription creation, plan changes, proration, failed payment recovery, invoice generation, free trials, usage-based billing, and annual billing discount logic. No bespoke billing reinvention.</div>
-        </div>
-        <div class="pillar-card p3 reveal" style="transition-delay:.12s;">
-          <div class="pillar-icon">&#128200;</div>
-          <div class="pillar-title">Onboarding and Activation</div>
-          <div class="pillar-desc">The guided setup sequence from account creation to first value moment. Empty states, contextual help, in-app tooltips, activation email sequences, and the instrumentation to know whether users are completing onboarding.</div>
-        </div>
-        <div class="pillar-card p4 reveal" style="transition-delay:.18s;">
-          <div class="pillar-icon">&#128202;</div>
-          <div class="pillar-title">Usage Analytics and Instrumentation</div>
-          <div class="pillar-desc">Event tracking on the behaviours that predict conversion, retention, and expansion. Feature adoption heatmaps, cohort retention reports, and admin dashboards that make product decisions data-driven rather than opinion-driven.</div>
-        </div>
-        <div class="pillar-card p5 reveal" style="transition-delay:.24s;">
-          <div class="pillar-icon">&#128275;</div>
-          <div class="pillar-title">Role-Based Access Control</div>
-          <div class="pillar-desc">Owners, admins, members, and viewer roles within each tenant. Permission checks enforced at the API layer. Audit logs for sensitive actions. SSO and directory sync for enterprise plans, where the product needs it.</div>
-        </div>
-        <div class="pillar-card p6 reveal" style="transition-delay:.30s;">
-          <div class="pillar-icon">&#128227;</div>
-          <div class="pillar-title">Notifications and Engagement</div>
-          <div class="pillar-desc">In-app notification centre, transactional email via SendGrid or Postmark, SMS or WhatsApp alerts for critical events, and usage-triggered engagement sequences. Configured per-tenant per preference, not system-wide.</div>
-        </div>
+  <!-- PRINCIPLES (DARK) -->
+  <section class="section-dark">
+    <div class="container">
+      <p class="section-label reveal">How We Work</p>
+      <h2 class="section-title reveal" style="color:var(--white);">The engineering principles behind every SaaS platform we build</h2>
+      <p class="section-lead reveal" style="color:rgba(255,255,255,.75);">SaaS products live for years. The choices made in month one determine whether the product is maintainable in year three. These are non-negotiable.</p>
+      <div class="principles-grid">
+          <div class="principle-card">
+            <h4>Data Isolation by Design</h4>
+            <p>Tenant data is isolated at the schema or row level from the first migration. Cross-tenant data exposure is the SaaS failure mode that ends products.</p>
+          </div>
+          <div class="principle-card">
+            <h4>API-First, Always</h4>
+            <p>The frontend consumes the same API as third-party integrators. No internal shortcuts that bypass the contract your clients depend on.</p>
+          </div>
+          <div class="principle-card">
+            <h4>Billing Logic in One Place</h4>
+            <p>Subscription state is a single source of truth. No billing logic scattered across controllers or triggered by frontend events.</p>
+          </div>
+          <div class="principle-card">
+            <h4>Security Posture from Sprint One</h4>
+            <p>OWASP Top 10 mitigations, secrets management, dependency scanning, and penetration-test-ready infrastructure are not retrofitted. They are part of the build.</p>
+          </div>
+          <div class="principle-card">
+            <h4>Event-Driven Instrumentation</h4>
+            <p>Every meaningful user action fires a typed event. The analytics and product intelligence layer grows with the product, not behind it.</p>
+          </div>
+          <div class="principle-card">
+            <h4>Operational Runbooks from Day One</h4>
+            <p>Every deployment, incident response, and routine maintenance task is documented before handover. Your team inherits a system they can operate.</p>
+          </div>
       </div>
     </div>
   </section>
 
-  <!-- ARCHITECTURE SPLIT — image left, dark content right -->
-  <div class="arch-split">
-    <div class="arch-img">
-      <img src="/assets/images/engineering/saas/architecture.jpg" alt="A backend engineer at a wide curved monitor reviewing a system architecture diagram showing tenant isolation layers, database schemas, and API gateway configuration in a clean dark-mode IDE" loading="lazy" onerror="this.style.opacity='0'">
-    </div>
-    <div class="arch-content reveal">
-      <span class="eyebrow eyebrow-teal">Architecture Decisions</span>
-      <h2>The choices that cannot be undone cheaply</h2>
-      <p>Some architectural decisions in a SaaS product are reversible with effort. Others are structural — reversing them means rebuilding from scratch. We make these decisions deliberately at the start, not reactively once the product has customers.</p>
-      <div class="arch-items">
-        <div class="arch-item"><div class="arch-item-num">01</div><div class="arch-item-text"><h4>Tenant isolation model</h4><p>Row-level, schema-level, or database-per-tenant. Each has cost, compliance, and scalability trade-offs. We recommend based on the target market and customer base.</p></div></div>
-        <div class="arch-item"><div class="arch-item-num">02</div><div class="arch-item-text"><h4>Subscription data model</h4><p>How plans, features, limits, and usage caps are stored and enforced. The schema here drives every billing and access-control decision for the life of the product.</p></div></div>
-        <div class="arch-item"><div class="arch-item-num">03</div><div class="arch-item-text"><h4>Soft-delete versus hard-delete</h4><p>Cancelled accounts, removed members, and deleted workspaces. SaaS products almost always need soft-delete with restoration paths for churned customers.</p></div></div>
-        <div class="arch-item"><div class="arch-item-num">04</div><div class="arch-item-text"><h4>API versioning from the start</h4><p>If the product will ever have customers who integrate with it, API versioning must be designed before the first external customer, not retrofitted after.</p></div></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- PRODUCT FLYWHEEL -->
-  <section style="background:var(--bg-alt);" aria-labelledby="flywheel-h2">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">Growth Architecture</span>
-        <h2 id="flywheel-h2">The product growth loop — built in, not bolted on</h2>
-        <p>The SaaS products that grow their own revenue have a flywheel — a cycle of acquisition, activation, retention, and expansion that reinforces itself. We engineer that loop into the product from the beginning.</p>
-        <div class="rule"></div>
-      </div>
-      <div class="flywheel-wrap">
-        <div class="flywheel-stage-col">
-          <div class="flywheel-stage reveal">
-            <div class="flywheel-stage-num">Stage 1</div>
-            <h4>Acquisition</h4>
-            <p>Self-serve sign-up. No sales call required. The product's public landing pages and free trial convert visitors into accounts without manual intervention.</p>
-          </div>
-          <div class="flywheel-stage reveal" style="transition-delay:.08s;">
-            <div class="flywheel-stage-num">Stage 2</div>
-            <h4>Activation</h4>
-            <p>The onboarding flow guides new users to their first genuine value moment. The activation event is defined, instrumented, and monitored from day one.</p>
-          </div>
-        </div>
-        <div class="flywheel-centre">
-          <div class="flywheel-centre-mark">
-            <svg viewBox="0 0 48 48"><path d="M24 8 C14 8 8 16 8 24 C8 32 14 40 24 40 C34 40 40 32 40 24" stroke-linecap="round"/><polyline points="40 14 40 24 30 24"/></svg>
-          </div>
-          <div class="flywheel-centre-label">Growth<br>Loop</div>
-        </div>
-        <div class="flywheel-stage-col">
-          <div class="flywheel-stage reveal" style="transition-delay:.16s;">
-            <div class="flywheel-stage-num">Stage 3</div>
-            <h4>Retention</h4>
-            <p>Usage analytics identify at-risk accounts before they churn. Re-engagement sequences, usage alerts, and in-app success prompts reduce involuntary churn.</p>
-          </div>
-          <div class="flywheel-stage reveal" style="transition-delay:.24s;">
-            <div class="flywheel-stage-num">Stage 4</div>
-            <h4>Expansion</h4>
-            <p>Usage-based upgrade prompts, seat-count growth, and plan-tier upsell flows mean that growing customers grow your MRR automatically, with no sales effort.</p>
-          </div>
-        </div>
+  <!-- PULL QUOTE -->
+  <section class="section">
+    <div class="container">
+      <div class="pull-quote reveal">
+        <blockquote>The SaaS products that fail to scale were not built on the wrong technology. They were built on the right technology with the wrong architecture decisions in month one, and those decisions compounded for two years.</blockquote>
+        <p class="pull-quote-attr">GreaterHeight Technologies, SaaS Engineering Practice</p>
       </div>
     </div>
   </section>
 
-  <!-- BILLING BAND -->
-  <div class="billing-band" aria-labelledby="billing-h2">
-    <div class="wrap">
-      <div class="billing-inner">
-        <div class="billing-text reveal">
-          <span class="eyebrow eyebrow-lt">Billing Infrastructure</span>
-          <h2 id="billing-h2">Billing is not a feature. It is infrastructure.</h2>
-          <p>Getting billing wrong costs you revenue in ways that are hard to attribute — failed payment recovery, proration errors on plan changes, and invoices that cannot pass a finance audit. We treat billing with the same rigour as the data model.</p>
-          <div class="billing-providers">
-            <span class="billing-provider-tag">Stripe</span>
-            <span class="billing-provider-tag">Paystack</span>
-            <span class="billing-provider-tag">Flutterwave</span>
-            <span class="billing-provider-tag">Webhooks</span>
-            <span class="billing-provider-tag">Usage metering</span>
-          </div>
-        </div>
-        <div class="billing-features reveal" style="transition-delay:.08s;">
-          <div class="billing-feature"><div class="billing-feature-icon">&#128272;</div><div><h4>Subscription lifecycle management</h4><p>Trials, conversions, upgrades, downgrades, pauses, and cancellations with correct proration logic.</p></div></div>
-          <div class="billing-feature"><div class="billing-feature-icon">&#128260;</div><div><h4>Failed payment recovery</h4><p>Automated retry schedules, dunning emails, and account grace periods that recover revenue without manual intervention.</p></div></div>
-          <div class="billing-feature"><div class="billing-feature-icon">&#128203;</div><div><h4>Invoice and tax compliance</h4><p>Legally compliant invoices with VAT/GST where applicable, and audit-ready billing records for every transaction.</p></div></div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- WHAT WE DELIVER -->
-  <section aria-labelledby="deliver-h2">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">Deliverables</span>
-        <h2 id="deliver-h2">What a completed SaaS engagement includes</h2>
-        <p>These are the components of the final product, grouped by layer. Every engagement covers the full stack — from the data model to the customer-facing onboarding screens.</p>
-        <div class="rule"></div>
-      </div>
-      <div class="delivers-grid">
-        <div class="deliver-group reveal">
-          <div class="deliver-group-head">Backend &amp; Data</div>
-          <div class="deliver-items">
-            <div class="deliver-item"><div class="deliver-tick">&#10003;</div><div class="deliver-item-text">Multi-tenant data model with isolation enforced at the database layer</div></div>
-            <div class="deliver-item"><div class="deliver-tick">&#10003;</div><div class="deliver-item-text">RESTful or GraphQL API with versioning and rate limiting</div></div>
-            <div class="deliver-item"><div class="deliver-tick">&#10003;</div><div class="deliver-item-text">Role-based access control enforced at the API layer</div></div>
-            <div class="deliver-item"><div class="deliver-tick">&#10003;</div><div class="deliver-item-text">Billing integration with subscription lifecycle management</div></div>
-            <div class="deliver-item"><div class="deliver-tick">&#10003;</div><div class="deliver-item-text">Webhook infrastructure for third-party integrations</div></div>
-            <div class="deliver-item"><div class="deliver-tick">&#10003;</div><div class="deliver-item-text">Audit log for sensitive account and data actions</div></div>
-          </div>
-        </div>
-        <div class="deliver-group reveal" style="transition-delay:.08s;">
-          <div class="deliver-group-head">Product &amp; UX</div>
-          <div class="deliver-items">
-            <div class="deliver-item"><div class="deliver-tick">&#10003;</div><div class="deliver-item-text">Self-serve sign-up and account creation flow</div></div>
-            <div class="deliver-item"><div class="deliver-tick">&#10003;</div><div class="deliver-item-text">Guided onboarding sequence to first activation event</div></div>
-            <div class="deliver-item"><div class="deliver-tick">&#10003;</div><div class="deliver-item-text">Empty states for all screens in the initial product</div></div>
-            <div class="deliver-item"><div class="deliver-tick">&#10003;</div><div class="deliver-item-text">Pricing page with plan comparison and upgrade prompts</div></div>
-            <div class="deliver-item"><div class="deliver-tick">&#10003;</div><div class="deliver-item-text">Account settings, team management, and billing portal</div></div>
-            <div class="deliver-item"><div class="deliver-tick">&#10003;</div><div class="deliver-item-text">In-app notification centre and email notification settings</div></div>
-          </div>
-        </div>
-        <div class="deliver-group reveal" style="transition-delay:.16s;">
-          <div class="deliver-group-head">Operations &amp; Growth</div>
-          <div class="deliver-items">
-            <div class="deliver-item"><div class="deliver-tick">&#10003;</div><div class="deliver-item-text">Admin dashboard: account management, usage, and subscription status</div></div>
-            <div class="deliver-item"><div class="deliver-tick">&#10003;</div><div class="deliver-item-text">Product analytics: activation rate, retention cohorts, feature adoption</div></div>
-            <div class="deliver-item"><div class="deliver-tick">&#10003;</div><div class="deliver-item-text">Activation and re-engagement email sequences</div></div>
-            <div class="deliver-item"><div class="deliver-tick">&#10003;</div><div class="deliver-item-text">Infrastructure deployment with monitoring and alerting</div></div>
-            <div class="deliver-item"><div class="deliver-tick">&#10003;</div><div class="deliver-item-text">CI/CD pipeline for safe, frequent deployments</div></div>
-            <div class="deliver-item"><div class="deliver-tick">&#10003;</div><div class="deliver-item-text">Post-launch support and four-week product review</div></div>
-          </div>
-        </div>
+  <!-- CTA BAND -->
+  <section class="cta-band">
+    <div class="cta-band-inner">
+      <h2>Let us review your SaaS architecture before you build</h2>
+      <p>A free 45-minute architecture review identifies the decisions that will cost you a rebuild in eighteen months. We flag them before the first sprint, not after.</p>
+      <div class="cta-pair">
+        <a href="/contact" class="btn-primary">Book an Architecture Review</a>
+        <a href="/what-we-do/engineering/mvp/" class="btn-outline-white">MVP Development</a>
       </div>
     </div>
   </section>
-
-  <!-- FAQ -->
-  <section style="background:var(--bg-alt);" aria-labelledby="faq-h2">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">Common Questions</span>
-        <h2 id="faq-h2">What to know before the conversation</h2>
-        <div class="rule"></div>
-      </div>
-      <div class="faq-wrap">
-        <div class="accordion-item open reveal">
-          <button class="accordion-btn" onclick="toggleAccordion(this)" aria-expanded="true"><h4>What makes a SaaS product different to build than a standard web application?</h4><span class="accordion-icon">+</span></button>
-          <div class="accordion-body"><p>A SaaS product must solve a problem that is worth paying for repeatedly, not just once. That changes the engineering priorities significantly. Multi-tenancy means the data model must enforce isolation between customers at the schema level. Billing integration is a first-class concern from day one. Onboarding must be self-serve and must guide a new user to their first moment of genuine value as quickly as possible. Usage analytics must track the behaviours that predict conversion and retention, not just page views. These are not features added late; they are architecture decisions made early.</p></div>
-        </div>
-        <div class="accordion-item reveal" style="transition-delay:.04s;">
-          <button class="accordion-btn" onclick="toggleAccordion(this)" aria-expanded="false"><h4>Should SaaS applications use shared or separate databases per tenant?</h4><span class="accordion-icon">+</span></button>
-          <div class="accordion-body"><p>The right model depends on the product's customer base and compliance requirements. Shared database with row-level tenant isolation is the most cost-effective starting point for most SaaS products and scales well through hundreds of tenants. Separate schema per tenant is appropriate when customers require demonstrable data isolation, often in regulated industries. We recommend one of these two approaches based on the product's target market and advise against hybrid models, which create operational complexity without clear benefit.</p></div>
-        </div>
-        <div class="accordion-item reveal" style="transition-delay:.08s;">
-          <button class="accordion-btn" onclick="toggleAccordion(this)" aria-expanded="false"><h4>How is billing typically handled in a SaaS product you build?</h4><span class="accordion-icon">+</span></button>
-          <div class="accordion-body"><p>We integrate with Stripe for most SaaS billing, covering subscription creation, plan changes, proration, failed payment recovery, invoice generation, and usage-based billing where required. Paystack is used for products primarily targeting Nigerian or West African customers. The billing system is one of the most consequential decisions in a SaaS build; we do not build bespoke billing logic in-house when a mature provider can handle it reliably. We spend our engineering attention on the product, not on reimplementing what Stripe already does well.</p></div>
-        </div>
-        <div class="accordion-item reveal" style="transition-delay:.12s;">
-          <button class="accordion-btn" onclick="toggleAccordion(this)" aria-expanded="false"><h4>What does GreaterHeight include in the onboarding flow?</h4><span class="accordion-icon">+</span></button>
-          <div class="accordion-body"><p>Onboarding is the period between a user creating an account and reaching their first genuine value moment. We build the account creation flow, the guided setup sequence, the empty-state design for every screen, in-app contextual help, and the activation email sequence. We also define and instrument the activation event — the specific action that tells you a user has completed onboarding — so you can measure whether the onboarding is working.</p></div>
-        </div>
-        <div class="accordion-item reveal" style="transition-delay:.16s;">
-          <button class="accordion-btn" onclick="toggleAccordion(this)" aria-expanded="false"><h4>Can you migrate an existing product to a SaaS business model?</h4><span class="accordion-icon">+</span></button>
-          <div class="accordion-body"><p>Yes. Many engagements we work on are conversions of existing software — a one-time-sale desktop application, a bespoke enterprise system, or a service-based business where the core process can be productised. We start with a product and business model audit: what the current architecture can support, what needs to change, and what the subscription pricing model will look like. The technical migration is usually straightforward; the harder work is defining the subscription tiers and what belongs in each one.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA -->
-  <div class="cta-band">
-    <div class="reveal">
-      <span class="eyebrow eyebrow-lt">Build Your SaaS</span>
-      <h2>Let us scope the architecture before you spend a sprint on the wrong model</h2>
-      <p>A 45-minute architecture conversation covers your tenant model, billing strategy, onboarding flow, and pricing structure — before any development begins.</p>
-      <div class="cta-btns">
-        <a href="/contact" class="btn-primary">Book the Architecture Call</a>
-        <a href="/what-we-do/engineering/maintenance/" class="btn-outline">Software App Maintenance</a>
-      </div>
-    </div>
-  </div>
 </main>
 
 <footer>

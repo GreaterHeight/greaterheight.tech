@@ -550,6 +550,70 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 .challenge-item h3{font-size:.95rem;font-weight:700;color:var(--forest-deep);margin-bottom:.5rem;}
 .challenge-item p{font-size:.85rem;color:var(--txt-2);line-height:1.6;margin:0;}
 
+/* ============================================================
+       PREMIUM PAGE ELEMENTS
+    ============================================================ */
+    .page-hero.photo-hero{background-size:cover;background-position:center top;min-height:600px;}.page-hero.photo-hero .container{position:relative;z-index:1;}
+.page-hero.photo-hero::before{background:linear-gradient(108deg,rgba(5,25,15,.95) 0%,rgba(13,61,40,.85) 45%,rgba(13,61,40,.5) 72%,transparent 100%);}
+.stats-band{background:var(--forest);padding:var(--sp-7) 0;}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:0;}
+.stat-item{text-align:center;padding:var(--sp-5) var(--sp-4);border-right:1px solid rgba(255,255,255,.08);}
+.stat-item:last-child{border-right:none;}
+.stat-number{font-size:clamp(2rem,4vw,3rem);font-weight:700;color:var(--white);line-height:1;display:block;}
+.stat-unit{color:var(--teal-glow);}
+.stat-label{font-size:var(--ts-xs);color:rgba(255,255,255,.55);text-transform:uppercase;letter-spacing:.08em;margin-top:var(--sp-2);display:block;line-height:1.5;}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-9);align-items:center;}
+.story-grid.reverse{direction:rtl;}.story-grid.reverse>*{direction:ltr;}
+.story-image{position:relative;border-radius:20px;overflow:hidden;min-height:420px;background:linear-gradient(135deg,var(--teal) 0%,var(--forest) 100%);}
+.story-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.story-image .img-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(5,25,15,.4) 0%,transparent 60%);}
+.story-badge{position:absolute;bottom:var(--sp-5);left:var(--sp-5);background:rgba(5,25,15,.88);backdrop-filter:blur(8px);border:1px solid rgba(30,180,150,.35);border-radius:14px;padding:var(--sp-3) var(--sp-4);text-align:center;}
+.badge-num{font-size:1.8rem;font-weight:700;color:var(--white);line-height:1;}
+.badge-label{font-size:.68rem;color:var(--teal-glow);text-transform:uppercase;letter-spacing:.07em;margin-top:2px;}
+.story-content .section-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--teal-glow);margin-bottom:var(--sp-3);}
+.story-content .section-title{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:700;color:var(--txt);line-height:1.25;margin-bottom:var(--sp-5);}
+.story-content .section-title.light{color:var(--white);}
+.story-content p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.8;margin-bottom:var(--sp-4);}
+.story-content p:last-child{margin-bottom:0;}
+.section{padding:96px 0;}
+.section-alt{background:var(--bg-alt);}
+.section-dark{background:var(--forest);color:var(--white);}
+.section-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--teal-glow);margin-bottom:var(--sp-3);}
+.section-title{font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:700;color:var(--txt);line-height:1.2;margin-bottom:var(--sp-5);}
+.section-lead{font-size:var(--ts-base);color:var(--txt-2);line-height:1.75;max-width:700px;margin-bottom:0;}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--sp-5);counter-reset:steps;margin-top:var(--sp-7);}
+.process-grid.steps-3{grid-template-columns:repeat(3,1fr);}
+.process-step{counter-increment:steps;position:relative;padding-top:3.5rem;}
+.process-step::before{content:counter(steps,decimal-leading-zero);position:absolute;top:0;left:0;font-size:2.4rem;font-weight:700;color:var(--teal-lite);line-height:1;}
+.process-step h3{font-size:var(--ts-base);font-weight:700;color:var(--txt);margin-bottom:var(--sp-2);}
+.process-step p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.6;}
+.pillar-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-5);margin-top:var(--sp-7);}
+.pillar-card{background:var(--bg-card);border:1px solid var(--border);border-radius:20px;padding:var(--sp-7) var(--sp-6);position:relative;overflow:hidden;transition:box-shadow var(--dur-med),transform var(--dur-med);}
+.pillar-card:hover{box-shadow:var(--sh-lg);transform:translateY(-4px);}
+.pillar-card::after{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:var(--grad-rule);}
+.pillar-num{font-size:3.5rem;font-weight:700;line-height:1;color:var(--teal-lite);margin-bottom:var(--sp-4);}
+.pillar-title{font-size:var(--ts-lg);font-weight:700;color:var(--txt);margin-bottom:var(--sp-3);}
+.pillar-desc{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.7;margin-bottom:var(--sp-4);}
+.pillar-list{display:flex;flex-direction:column;gap:var(--sp-2);list-style:none;}
+.pillar-list li{font-size:var(--ts-sm);color:var(--txt-2);display:flex;align-items:flex-start;gap:var(--sp-2);line-height:1.5;}
+.pillar-list li::before{content:'&#8594;';color:var(--teal-glow);flex-shrink:0;font-weight:700;}
+.pull-quote{border-left:4px solid var(--cr);padding:var(--sp-6) var(--sp-7);background:var(--cr-lite);border-radius:0 var(--r) var(--r) 0;}
+.pull-quote blockquote{font-size:clamp(1.2rem,2.5vw,1.5rem);font-weight:300;color:var(--txt);line-height:1.6;letter-spacing:-.01em;}
+.pull-quote blockquote strong{font-weight:700;color:var(--cr);}
+.pull-quote-attr{margin-top:var(--sp-3);font-size:var(--ts-sm);color:var(--txt-3);font-style:italic;}
+    .capability-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-5);margin-top:var(--sp-7);}
+.capability-card{background:var(--bg-card);border:1px solid var(--border);border-radius:20px;padding:var(--sp-6);display:flex;gap:var(--sp-5);align-items:flex-start;}
+.capability-num{font-size:2.5rem;font-weight:700;color:var(--teal-lite);line-height:1;min-width:3rem;flex-shrink:0;}
+.capability-body h3{font-size:var(--ts-base);font-weight:700;color:var(--txt);margin-bottom:var(--sp-2);}
+.capability-body p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.65;}
+.principles-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-4);margin-top:var(--sp-6);}
+.principle-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:var(--sp-5);}
+.principle-card h4{font-size:var(--ts-sm);font-weight:700;color:var(--mint);margin-bottom:var(--sp-2);}
+.principle-card p{font-size:var(--ts-xs);color:rgba(255,255,255,.7);line-height:1.6;}
+    .story-badge .badge-num{font-size:2rem;font-weight:700;color:var(--white);line-height:1;}
+    .story-badge .badge-label{font-size:var(--ts-xs);color:var(--mint);text-transform:uppercase;letter-spacing:.07em;margin-top:3px;}
+    .cta-band-inner{max-width:1400px;margin:0 auto;padding:0 var(--sp-6);display:flex;justify-content:space-between;align-items:center;gap:var(--sp-6);position:relative;z-index:1;}
+
 </style>
 </head>
 <body>
@@ -898,58 +962,168 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 </div>
 
 <main>
-  <section class="page-hero">
-    <div class="wrap">
-      <div class="eyebrow">Industry — Telecommunications</div>
-      <h1>Engineering for the Networks<br>That Connect Africa</h1>
-      <p class="hero-lead">From BSS/OSS integration to subscriber analytics and VAS platform development, GreaterHeight Technologies builds and maintains the software systems that power Nigeria's leading telecommunications operators.</p>
-      <div class="hero-cta-row">
-        <a href="/contact/" class="btn-primary">Start the Conversation</a>
-        <a href="/case-studies/" class="btn-secondary">See Case Studies</a>
+  <!-- HERO -->
+  <section class="page-hero photo-hero" style="background-image:url('/assets/images/industries/telecoms/hero-bg.jpg');background-position:center 45%;" aria-labelledby="hero-heading">
+    <div class="container">
+      <div style="max-width:720px;padding:120px 0;">
+        <span class="section-label">Industries &rsaquo; Telecommunications</span>
+        <h1 id="hero-heading" style="font-size:clamp(2.2rem,5vw,3.4rem);font-weight:800;color:var(--white);line-height:1.15;margin:var(--sp-4) 0;">Engineering for the Networks<br><span style="color:var(--mint);">That Connect Africa</span></h1>
+        <p style="font-size:var(--ts-lg);color:rgba(255,255,255,.85);line-height:1.7;max-width:600px;margin-bottom:var(--sp-7);">From BSS/OSS integration to subscriber analytics and VAS platform development, we build and maintain the software systems that power Nigeria&#8217;s leading operators.</p>
+        <div class="cta-pair" style="justify-content:flex-start;">
+          <a href="/contact/" class="btn-primary">Discuss Your Project</a>
+          <a href="#services" class="btn-outline-white">Our Services</a>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap">
-      <div class="stats-row reveal"><div class="stat-box"><div class="stat-num">8+</div><div class="stat-label">Telecoms Engagements Delivered</div></div>
-<div class="stat-box"><div class="stat-num">50M+</div><div class="stat-label">Subscribers Touched by Our Systems</div></div>
-<div class="stat-box"><div class="stat-num">99.99%</div><div class="stat-label">Network Software Availability Target</div></div>
-<div class="stat-box"><div class="stat-num">24/7</div><div class="stat-label">On-Call Support for Critical Systems</div></div></div>
+  <!-- STATS BAND -->
+  <div class="stats-band" aria-hidden="true">
+    <div class="container">
+      <div class="stats-row">
+        <div class="stat-item"><span class="stat-number">8<span class="stat-unit">+</span></span><span class="stat-label">Telecoms Engagements Delivered</span></div>
+        <div class="stat-item"><span class="stat-number">50M<span class="stat-unit">+</span></span><span class="stat-label">Subscribers Touched by Our Systems</span></div>
+        <div class="stat-item"><span class="stat-number">99.99<span class="stat-unit">%</span></span><span class="stat-label">Network Software Availability Target</span></div>
+        <div class="stat-item"><span class="stat-number">24/7</span><span class="stat-label">On-Call Support for Critical Systems</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STORY SECTION -->
+  <section class="section reveal" aria-labelledby="story-heading">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-image">
+          <img src="/assets/images/industries/telecoms/story.jpg" alt="Telecoms infrastructure and operations centre" loading="lazy">
+          <div class="img-overlay"></div>
+          <div class="story-badge">
+            <div class="badge-num">8+</div>
+            <div class="badge-label">Operator Engagements</div>
+          </div>
+        </div>
+        <div class="story-content">
+          <span class="section-label">Our Telecoms Approach</span>
+          <h2 id="story-heading" class="section-title">Mission-Critical Software for Nigeria&#8217;s Networks</h2>
+          <p>Telecoms software fails at the worst possible moment: during a campaign spike, a bill run, or a network event. The systems we build are engineered for the load profiles, failure modes, and integration landscapes specific to Nigerian operators, not imported from markets with different infrastructure realities.</p>
+          <p>We have worked with major Nigerian operators on BSS/OSS integration, subscriber analytics platforms, VAS system development, and operations tooling. That means we understand Huawei OSS environments, Amdocs BSS stacks, Nigecomsat and IHS infrastructure constraints, and the QoS expectations that NCC regulatory reporting demands.</p>
+          <p>When we build telecoms software, we build it to stay up, and to give your engineering team the visibility they need when it comes under pressure.</p>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="section section-alt">
-    <div class="wrap">
-      <h2>Telecoms Technology Challenges</h2>
-      <div class="challenge-grid"><div class="challenge-item reveal"><h3>BSS/OSS Integration Complexity</h3><p>Heterogeneous billing, provisioning, and network management systems from multiple vendors that need seamless orchestration.</p></div>
-<div class="challenge-item reveal"><h3>Subscriber Churn</h3><p>High churn in a competitive market requiring real-time analytics, personalisation engines, and targeted retention programmes.</p></div>
-<div class="challenge-item reveal"><h3>VAS Revenue Diversification</h3><p>Pressure to grow non-voice revenue through mobile money, content platforms, IoT connectivity, and enterprise data services.</p></div>
-<div class="challenge-item reveal"><h3>Network Analytics at Scale</h3><p>Processing billions of CDRs, network KPIs, and subscriber events in near real-time to drive operational and commercial decisions.</p></div>
-<div class="challenge-item reveal"><h3>Fraud Prevention</h3><p>Subscription fraud, SIM swap fraud, and roaming abuse costing operators millions annually — requiring real-time detection systems.</p></div>
-<div class="challenge-item reveal"><h3>Regulatory Compliance</h3><p>NCC licensing, QoS measurement, subscriber registration, and lawful intercept obligations requiring robust data and audit capabilities.</p></div></div>
+  <!-- CAPABILITY GRID -->
+  <section id="services" class="section section-alt reveal" aria-labelledby="cap-heading">
+    <div class="container">
+      <span class="section-label">What We Deliver</span>
+      <h2 id="cap-heading" class="section-title">Telecoms Technology Capabilities</h2>
+      <p class="section-lead">Deep technical capability across BSS/OSS, subscriber platforms, VAS, and analytics, built for the demands of Nigerian telecoms operations.</p>
+      <div class="capability-grid">
+        <div class="capability-card">
+          <div class="capability-num">01</div>
+          <div class="capability-body">
+            <h3>BSS/OSS Integration</h3>
+            <p>Orchestration across billing, provisioning, network management, and CRM systems from multiple vendors, including Huawei, Ericsson, and Amdocs environments common in Nigerian operators.</p>
+          </div>
+        </div>
+        <div class="capability-card">
+          <div class="capability-num">02</div>
+          <div class="capability-body">
+            <h3>Subscriber Analytics</h3>
+            <p>Real-time and batch analytics platforms for churn prediction, ARPU optimisation, usage pattern analysis, and personalised retention programme targeting at scale.</p>
+          </div>
+        </div>
+        <div class="capability-card">
+          <div class="capability-num">03</div>
+          <div class="capability-body">
+            <h3>VAS Platform Development</h3>
+            <p>Development and integration of value-added services: mobile money, content subscriptions, IoT connectivity management, and enterprise data services, with revenue assurance controls built in.</p>
+          </div>
+        </div>
+        <div class="capability-card">
+          <div class="capability-num">04</div>
+          <div class="capability-body">
+            <h3>Network Operations Tooling</h3>
+            <p>Custom dashboards, alerting systems, and automation tools that give NOC teams real-time network visibility aligned to your existing OSS, without replacing infrastructure that works.</p>
+          </div>
+        </div>
+        <div class="capability-card">
+          <div class="capability-num">05</div>
+          <div class="capability-body">
+            <h3>Revenue Assurance Systems</h3>
+            <p>Leakage detection, mediation reconciliation, and audit controls that protect the top line, particularly critical for VAS revenue streams where reconciliation complexity is highest.</p>
+          </div>
+        </div>
+        <div class="capability-card">
+          <div class="capability-num">06</div>
+          <div class="capability-body">
+            <h3>Regulatory &amp; NCC Reporting</h3>
+            <p>Automated QoS reporting, subscriber data compliance tooling, and audit-ready record keeping that keeps your regulatory standing clean with minimal operational burden.</p>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap">
-      <h2>Our Telecoms Capabilities</h2>
-      <div class="cards-grid"><div class="card reveal"><h3>BSS/OSS Integration</h3><p>API-led integration of billing, mediation, provisioning, and network management systems — enabling seamless end-to-end subscriber lifecycle management.</p></div>
-<div class="card reveal"><h3>VAS Platform Development</h3><p>Custom value-added service platforms — mobile content, SMS aggregation, MNO APIs, and digital financial services — built for telco-grade scale.</p></div>
-<div class="card reveal"><h3>Subscriber Analytics &amp; Churn</h3><p>ML-driven churn prediction models, segment-based personalisation engines, and next-best-action recommendation systems.</p></div>
-<div class="card reveal"><h3>Revenue Assurance</h3><p>Automated reconciliation between network, mediation, and billing systems to identify revenue leakage and reduce unbilled traffic.</p></div>
-<div class="card reveal"><h3>Fraud Management</h3><p>Real-time fraud detection systems using rule engines and ML models trained on operator-specific fraud patterns.</p></div>
-<div class="card reveal"><h3>Self-Care &amp; Retail Apps</h3><p>Customer-facing mobile apps, USSD self-service platforms, and retail agent management systems for subscriber engagement.</p></div></div>
+  <!-- PRINCIPLES (dark section) -->
+  <section class="section-dark reveal" aria-labelledby="principles-heading">
+    <div class="container">
+      <span class="section-label" style="color:var(--mint);">How We Build</span>
+      <h2 id="principles-heading" class="section-title" style="color:var(--white);">Engineering Standards for Telecoms</h2>
+      <p class="section-lead" style="color:rgba(255,255,255,.75);">Telecoms software tolerates no ambiguity about what availability means. These are the standards we build to.</p>
+      <div class="principles-grid">
+        <div class="principle-card">
+          <h4>High-Availability Architecture</h4>
+          <p>Active-active clustering, circuit breakers, and graceful degradation patterns that keep subscriber-facing services available even during partial system failures.</p>
+        </div>
+        <div class="principle-card">
+          <h4>Load-Profile Engineering</h4>
+          <p>Bill run peaks, campaign spikes, and New Year midnight loads are planned for in architecture, not discovered in production. Load tests are run before every major release.</p>
+        </div>
+        <div class="principle-card">
+          <h4>Vendor-Agnostic Integration</h4>
+          <p>We build integration layers that abstract vendor specifics so that BSS/OSS vendor changes do not require wholesale platform rewrites, protecting long-term flexibility.</p>
+        </div>
+        <div class="principle-card">
+          <h4>Revenue Assurance by Default</h4>
+          <p>Every transactional system we build includes reconciliation controls and audit trails. Revenue leakage is treated as a defect category, not a business analytics problem.</p>
+        </div>
+        <div class="principle-card">
+          <h4>NCC-Aligned Compliance</h4>
+          <p>Regulatory reporting requirements are built into data pipelines from the start, not retrofitted when an audit approaches. QoS measurement points are native, not instrumented separately.</p>
+        </div>
+        <div class="principle-card">
+          <h4>24/7 Support Engineering</h4>
+          <p>Critical telecoms systems cannot wait for business hours. Our support engagements are staffed for round-the-clock response with engineers who know the system, not a helpdesk that escalates.</p>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="cta-band reveal">
-    <div class="wrap">
-      <h2>Modernising your telecoms technology stack?</h2>
-      <p>Tell us what you're building. We'll bring the team, the methodology, and the domain knowledge.</p>
-      <div class="hero-cta-row">
-        <a href="/contact/" class="btn-primary">Get in Touch</a>
-        <a href="/case-studies/" class="btn-secondary">Our Work</a>
+  <!-- PULL QUOTE -->
+  <section class="section reveal">
+    <div class="container">
+      <div class="pull-quote">
+        <blockquote>
+          <p>In telecommunications, every second of downtime is counted in subscribers lost and revenue gone. We engineer as if that is the standard, because for our clients, it is.</p>
+          <strong class="pull-quote-attr">GreaterHeight Technologies: Telecoms Practice</strong>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="cta-band reveal" aria-label="Contact us">
+    <div class="container">
+      <div class="cta-band-inner">
+        <div>
+          <h2>Engineering a Telecoms Platform?</h2>
+          <p>Bring us the technical brief. We will scope it, staff it, and deliver it to the uptime standards your operations demand.</p>
+        </div>
+        <div class="cta-pair">
+          <a href="/contact/" class="btn-primary">Get in Touch</a>
+          <a href="/case-studies/" class="btn-outline-white">Our Work</a>
+        </div>
       </div>
     </div>
   </section>

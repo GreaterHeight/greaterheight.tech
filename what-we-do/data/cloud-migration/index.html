@@ -3,1141 +3,453 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#003020">
-  <title>Cloud Migration Services | GreaterHeight Technologies</title>
-  <meta name="description" content="Structured cloud migration with zero-surprise outcomes. GreaterHeight guides your move from on-premise or legacy cloud to modern, cost-efficient infrastructure, phase by phase.">
+  <meta name="theme-color" content="#003020">
+  <title>Cloud Migration | GreaterHeight Technologies</title>
+  <meta name="description" content="Cloud migration services by GreaterHeight Technologies. We plan and execute migrations to AWS, Azure, and GCP with zero-downtime cutover strategies, risk governance, and full post-migration validation.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://greaterheight.tech/what-we-do/data/cloud-migration/">
-<link rel="manifest" href="/site.webmanifest">
+  <link rel="manifest" href="/site.webmanifest">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://greaterheight.tech/what-we-do/data/cloud-migration/">
-  <meta property="og:title" content="Cloud Migration Services | GreaterHeight Technologies">
-  <meta property="og:description" content="Phased, de-risked cloud migration. Assess, plan, execute, cut over, and stabilise, with GreaterHeight at every step.">
-  <meta property="og:image" content="https://greaterheight.tech/assets/images/cloud-migration/hero-bg.jpg">
+  <meta property="og:title" content="Cloud Migration | GreaterHeight Technologies">
+  <meta property="og:description" content="Cloud migrations that land without disruption. AWS, Azure, and GCP migration planning and execution from GreaterHeight Technologies.">
+  <meta property="og:image" content="https://greaterheight.tech/assets/images/what-we-do/data/cloud-migration/hero-bg.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="/assets/images/logo/favicon.png">
   <link rel="apple-touch-icon" href="/assets/images/icons/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
+
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://greaterheight.tech/#organization","name":"GreaterHeight Technologies Limited","url":"https://greaterheight.tech","logo":"https://greaterheight.tech/assets/images/logo/greaterheight-logo.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},{"@type":"ListItem","position":2,"name":"What We Do","item":"https://greaterheight.tech/what-we-do/"},{"@type":"ListItem","position":3,"name":"Cloud Migration","item":"https://greaterheight.tech/what-we-do/data/cloud-migration/"}]},{"@type":"Service","name":"Cloud Migration","description":"Structured, phased cloud migration with zero-surprise outcomes. GreaterHeight guides your move from on-premise or legacy cloud to modern infrastructure.","provider":{"@id":"https://greaterheight.tech/#organization"},"serviceType":"Cloud Migration","url":"https://greaterheight.tech/what-we-do/data/cloud-migration/"}]}
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {"@type":"Organization","@id":"https://greaterheight.tech/#organization","name":"GreaterHeight Technologies Limited","url":"https://greaterheight.tech"},
+      {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},{"@type":"ListItem","position":2,"name":"What We Do","item":"https://greaterheight.tech/what-we-do/"},{"@type":"ListItem","position":3,"name":"Data & Cloud","item":"https://greaterheight.tech/what-we-do/data/"},{"@type":"ListItem","position":4,"name":"Cloud Migration","item":"https://greaterheight.tech/what-we-do/data/cloud-migration/"}]},
+      {"@type":"Service","name":"Cloud Migration","description":"Cloud migration planning and execution to AWS, Azure, and GCP. We handle lift-and-shift, re-platforming, and re-architecting migrations with zero-downtime cutover strategies, risk governance frameworks, and full post-migration validation for organisations moving from on-premises or legacy cloud environments.","provider":{"@id":"https://greaterheight.tech/#organization"},"url":"https://greaterheight.tech/what-we-do/data/cloud-migration/"},
+      {"@type":"FAQPage","mainEntity":[
+        {"@type":"Question","name":"What is the difference between lift-and-shift, re-platforming, and re-architecting?","acceptedAnswer":{"@type":"Answer","text":"These are three distinct migration strategies with different risk profiles, costs, and long-term benefits. Lift-and-shift (also called rehost) moves workloads to the cloud with minimal changes: you are running the same application on cloud infrastructure instead of on-premises hardware. It is the fastest and lowest-risk migration path, but it leaves most cloud benefits unrealised — you are paying for cloud pricing models while running on-premises architecture. Re-platforming makes targeted optimisations during migration: you change the deployment platform (moving from a self-managed database to a managed database service, for example) without changing the application's core architecture. Re-architecting rebuilds the application to fully exploit cloud-native capabilities: containers, serverless functions, managed services, event-driven architecture. It delivers the most cloud benefit but takes the longest and costs the most. We assess your workloads and recommend the right strategy for each application based on its complexity, business criticality, and the value cloud-native patterns would add."}},
+        {"@type":"Question","name":"How do you achieve zero-downtime migration for critical production systems?","acceptedAnswer":{"@type":"Answer","text":"Zero-downtime migration requires a cutover strategy designed around your system's specific architecture and traffic patterns. The core technique is parallel running: we bring the new cloud environment to full operational state while the existing system remains live, synchronise data between the two environments in near-real-time, validate the cloud environment thoroughly against the production baseline, and then cut traffic over in a controlled switch that takes seconds rather than hours. For database migrations, we use change data capture to stream every transaction from the source to the target during the synchronisation period, so the target is at most a few seconds behind when cutover happens. For web applications, we use DNS-based cutover with low TTL values, so traffic shifts quickly and can be reversed if any issue is detected. The investment is in the preparation: a cutover that takes two minutes is the result of several weeks of environment validation, rehearsal, and contingency planning."}},
+        {"@type":"Question","name":"How do you manage security and compliance during cloud migration?","acceptedAnswer":{"@type":"Answer","text":"Security during migration is an active risk, not a background concern. Data in transit during migration must be encrypted, and the migration pipeline itself must be treated as a production security boundary. We implement encryption for all data in transit, restricted network access for migration tooling, audit logging of every migration action, and credential management practices that ensure migration credentials are rotated and revoked after the migration completes. For regulated workloads, we document the migration process against your compliance framework (ISO 27001, PCI-DSS, NDPA, SOC 2) before migration begins, so you can demonstrate to auditors that the migration was conducted under controlled conditions. We also validate that the cloud environment's security posture meets your compliance requirements before cutover, not after."}},
+        {"@type":"Question","name":"What is a migration readiness assessment and do we need one?","acceptedAnswer":{"@type":"Answer","text":"A migration readiness assessment is a structured analysis of your existing infrastructure, applications, and data that produces a migration plan: which workloads to move, in which order, using which migration strategy, with what risk mitigation. It typically covers application inventory and dependency mapping, database and storage assessment, network architecture review, security and compliance requirements analysis, and total cost of ownership modelling for the target cloud environment. For organisations with more than a handful of workloads, an assessment is not optional — it is the difference between a migration that lands cleanly and one that reveals surprise dependencies in production. For a single-application migration with well-understood architecture, the assessment is lighter but still identifies the cutover strategy, the rollback plan, and the post-migration validation criteria before work begins."}},
+        {"@type":"Question","name":"What happens after the migration is complete?","acceptedAnswer":{"@type":"Answer","text":"Migration completion is not the end of the engagement. The post-migration period — typically the first 30 to 90 days after cutover — is when real production traffic hits the new environment and reveals behaviour that testing and staging environments cannot fully replicate. We provide a hyper-care period immediately after cutover during which we monitor the new environment closely, respond to any performance or availability issues, and validate that every workload is performing within acceptable parameters. After hyper-care, we transition to steady-state operations support, which typically includes cost optimisation (cloud environments often have easy wins in the first months as actual usage patterns become clear), performance tuning, and knowledge transfer to your internal team. We also decommission the source environment only after a defined holding period, so you have a rollback option available if any late-surfacing issue requires it."}}
+      ]}
+    ]
+  }
   </script>
+  <script>
+var SEARCH_INDEX=[
+  {title:'Who We Are',path:'/who-we-are/',group:'Company',category:'company'},
+  {title:'Company Overview',path:'/who-we-are/company-overview/',group:'Company',category:'company'},
+  {title:'Our Team',path:'/who-we-are/our-team/',group:'Company',category:'company'},
+  {title:'Case Studies',path:'/case-studies/',group:'Company',category:'company'},
+  {title:'Insights',path:'/insights/',group:'Company',category:'company'},
+  {title:'Careers',path:'/culture/career-opportunities/',group:'Company',category:'company'},
+  {title:'What We Do',path:'/what-we-do/',group:'Services',category:'service'},
+  {title:'AI Consulting',path:'/what-we-do/ai/consulting/',group:'Services',category:'service'},
+  {title:'Generative AI & LLMs',path:'/what-we-do/ai/generative-ai-llms/',group:'Services',category:'service'},
+  {title:'Production Assurance',path:'/what-we-do/ai/production-assurance/',group:'Services',category:'service'},
+  {title:'Data Engineering',path:'/what-we-do/data/engineering/',group:'Services',category:'service'},
+  {title:'Data Warehouse',path:'/what-we-do/data/warehouse/',group:'Services',category:'service'},
+  {title:'Analytics & BI',path:'/what-we-do/data/analytics-bi/',group:'Services',category:'service'},
+  {title:'Cloud Migration',path:'/what-we-do/data/cloud-migration/',group:'Services',category:'service'},
+  {title:'Cloud & DevOps',path:'/what-we-do/data/cloud-devops/',group:'Services',category:'service'},
+  {title:'DevOps Solutions',path:'/what-we-do/data/devops-solutions/',group:'Services',category:'service'},
+  {title:'Cloud Solutions',path:'/what-we-do/data/cloud-solutions/',group:'Services',category:'service'},
+  {title:'Custom Software Development',path:'/what-we-do/engineering/custom-software/',group:'Services',category:'service'},
+  {title:'SEO',path:'/what-we-do/marketing/seo/',group:'Digital Marketing',category:'service'},
+  {title:'Contact Us',path:'/contact/',group:'Contact',category:'contact'},
+];
+var CATEGORY_ICONS={company:'<circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>',service:'<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>',contact:'<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>'};
+(function(){var overlay=document.getElementById('search-overlay');var btn=document.getElementById('search-btn');var input,results,activeIdx=-1;if(!overlay)return;function openSearch(){overlay.classList.add('open');overlay.setAttribute('aria-hidden','false');if(input)input.focus();document.body.style.overflow='hidden';}function closeSearch(){overlay.classList.remove('open');overlay.setAttribute('aria-hidden','true');document.body.style.overflow='';if(input)input.value='';if(results)results.innerHTML='';activeIdx=-1;}if(btn)btn.addEventListener('click',openSearch);document.addEventListener('keydown',function(e){if((e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA')||(e.ctrlKey&&e.key==='k')){e.preventDefault();openSearch();}if(e.key==='Escape'&&overlay.classList.contains('open'))closeSearch();});overlay.addEventListener('click',function(e){if(e.target===overlay)closeSearch();});overlay.querySelector('.search-esc-badge').addEventListener('click',closeSearch);input=overlay.querySelector('.search-input-row input');results=overlay.querySelector('.search-results');function escHtml(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}function filter(q){q=q.toLowerCase().trim();results.innerHTML='';activeIdx=-1;if(!q)return;var matched=SEARCH_INDEX.filter(function(item){return item.title.toLowerCase().includes(q)||item.group.toLowerCase().includes(q)||item.path.toLowerCase().includes(q);});if(!matched.length){results.innerHTML='<p style="padding:1.5rem 1.25rem;color:var(--txt-3,#9A9A94);font-size:.9rem;">No results for <strong>'+escHtml(q)+'</strong></p>';return;}var groups={};matched.forEach(function(item){if(!groups[item.group])groups[item.group]=[];groups[item.group].push(item);});Object.keys(groups).forEach(function(grp){var head=document.createElement('div');head.className='search-result-group-head';head.textContent=grp;results.appendChild(head);groups[grp].forEach(function(item){var icon=CATEGORY_ICONS[item.category]||CATEGORY_ICONS.service;var el=document.createElement('a');el.className='search-result-item';el.href=item.path;el.setAttribute('role','option');el.innerHTML='<div class="search-result-icon"><svg viewBox="0 0 24 24" aria-hidden="true">'+icon+'</svg></div><div class="search-result-text"><div class="search-result-title">'+escHtml(item.title)+'</div><div class="search-result-path">greaterheight.tech'+escHtml(item.path)+'</div></div><span class="search-result-enter">&#8629; open</span>';el.addEventListener('click',function(e){e.preventDefault();closeSearch();window.location.href=item.path;});results.appendChild(el);});});} function getItems(){return Array.from(results.querySelectorAll('.search-result-item'));}function setActive(idx){var items=getItems();items.forEach(function(el,i){el.classList.toggle('active',i===idx);});if(items[idx])items[idx].scrollIntoView({block:'nearest'});activeIdx=idx;}input.addEventListener('input',function(){filter(input.value);});overlay.addEventListener('keydown',function(e){var items=getItems();if(e.key==='ArrowDown'){e.preventDefault();setActive(Math.min(activeIdx+1,items.length-1));}else if(e.key==='ArrowUp'){e.preventDefault();setActive(Math.max(activeIdx-1,0));}else if(e.key==='Enter'&&activeIdx>=0&&items[activeIdx]){var href=items[activeIdx].href;closeSearch();window.location.href=href;}});})();
+  </script>
+
   <style>
-    :root {
-      --forest:#0D3D28; --forest-deep:#003020; --teal:#005A3C; --teal-mid:#1A7A5E;
-      --teal-glow:#1EB496; --mint:#97EFC9; --teal-lite:#EAF5F1; --teal-pale:#F4FBF8;
-      --cr:#8C0D0C; --cr-mid:#B41414; --cr-lite:#F5EDED; --cr-pale:#FDF6F6;
-      --wine:#6B0F1A; --cream:#FDFAF4; --white:#FFFFFF; --gold:#C9A84C;
-      --bronze:#A0693A; --silver:#8A8FA0;
-      --grad-rule:linear-gradient(to right,#8C0D0C,#1EB496);
-      --bg:#FDFAF4; --bg-alt:#F7F3EC; --bg-dark:#003020; --bg-card:#FFFFFF;
-      --border:#E8E4DC; --txt:#2E2E2C; --txt-2:#6A6A64; --txt-3:#9A9A94;
-      --font:"Lato",Arial,sans-serif; --r:12px; color-scheme:light;
-      --sp-1:4px; --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-5:24px;
-      --sp-6:32px; --sp-7:48px; --sp-8:64px; --sp-9:96px; --sp-10:128px;
-      --ts-xs:.75rem; --ts-sm:.875rem; --ts-base:1rem; --ts-md:1.125rem;
-      --ts-lg:1.25rem; --ts-xl:1.5rem; --ts-2xl:1.875rem; --ts-3xl:2.25rem;
-      --sh-md:0 4px 16px rgba(0,0,0,.07); --sh-lg:0 12px 40px rgba(0,0,0,.09),0 4px 12px rgba(0,0,0,.05);
-      --ease-out:cubic-bezier(.16,1,.3,1);
-    }
+    :root{--forest:#0D3D28;--forest-deep:#003020;--teal:#005A3C;--teal-mid:#1A7A5E;--teal-glow:#1EB496;--mint:#97EFC9;--teal-lite:#EAF5F1;--teal-pale:#F4FBF8;--cr:#8C0D0C;--cr-mid:#B41414;--cr-lite:#F5EDED;--cr-pale:#FDF6F6;--wine:#6B0F1A;--cream:#FDFAF4;--light:#E8E4DC;--white:#FFFFFF;--gold:#C9A84C;--grad-rule:linear-gradient(to right,#8C0D0C,#1EB496);--bg:#FDFAF4;--bg-alt:#F7F3EC;--bg-dark:#003020;--bg-card:#FFFFFF;--border:#E8E4DC;--txt:#2E2E2C;--txt-2:#6A6A64;--txt-3:#9A9A94;--font:"Lato",Arial,sans-serif;--r:12px;color-scheme:light;--sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-5:24px;--sp-6:32px;--sp-7:48px;--sp-8:64px;--sp-9:96px;--sp-10:128px;--ts-xs:.75rem;--ts-sm:.875rem;--ts-base:1rem;--ts-md:1.125rem;--ts-lg:1.25rem;--ts-xl:1.5rem;--ts-2xl:1.875rem;--ts-3xl:2.25rem;--ts-4xl:3rem;--ts-5xl:3.75rem;--sh-sm:0 1px 3px rgba(0,0,0,.06),0 1px 2px rgba(0,0,0,.04);--sh-md:0 4px 16px rgba(0,0,0,.07),0 2px 6px rgba(0,0,0,.04);--sh-lg:0 12px 40px rgba(0,0,0,.09),0 4px 12px rgba(0,0,0,.05);--ease-out:cubic-bezier(.16,1,.3,1);--dur-fast:220ms;--dur-med:380ms;--dur-slow:600ms;}
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
     html{scroll-behavior:smooth;font-size:16px;}
     body{font-family:var(--font);background:var(--bg);color:var(--txt);line-height:1.6;-webkit-font-smoothing:antialiased;}
-    img{max-width:100%;height:auto;display:block;}
-    a{color:inherit;text-decoration:none;}
-    ul{list-style:none;}
-    ::selection{background:var(--cr-mid);color:var(--white);}
-    :focus-visible{outline:2px solid var(--teal-glow);outline-offset:3px;}
-    .skip-link{position:absolute;top:-40px;left:16px;padding:8px 16px;background:var(--cr);color:var(--white);border-radius:0 0 8px 8px;font-size:var(--ts-sm);font-weight:700;z-index:9999;transition:top 200ms;}
-    .skip-link:focus{top:0;}
+    img{max-width:100%;height:auto;display:block;}a{color:inherit;text-decoration:none;}ul{list-style:none;}::selection{background:var(--cr-mid);color:var(--white);}:focus-visible{outline:2px solid var(--teal-glow);outline-offset:3px;}
+    .skip-link{position:absolute;top:-40px;left:16px;padding:8px 16px;background:var(--cr);color:var(--white);border-radius:0 0 8px 8px;font-size:var(--ts-sm);font-weight:700;z-index:9999;transition:top var(--dur-fast);}.skip-link:focus{top:0;}
     #scroll-progress{position:fixed;top:0;left:0;height:3px;width:0%;background:var(--grad-rule);z-index:9998;transition:width 80ms linear;}
-
-    #preloader{position:fixed;inset:0;background:var(--bg-dark);display:flex;align-items:center;justify-content:center;z-index:9999;transition:opacity .6s var(--ease-out),visibility .6s;}
-    #preloader.hidden{opacity:0;visibility:hidden;pointer-events:none;}
-    .preloader-mark{width:52px;height:52px;border-radius:10px;display:flex;align-items:center;justify-content:center;animation:preloaderPulse 1s ease-in-out infinite alternate;}
-    .preloader-mark img{width:38px;height:38px;object-fit:contain;}
-    @keyframes preloaderPulse{from{opacity:.5;transform:scale(.92);}to{opacity:1;transform:scale(1);}}
-    @media(prefers-reduced-motion:reduce){.preloader-mark{animation:none;}}
-
-    /* NAV */
-    #main-nav{position:sticky;top:0;z-index:900;background:rgba(253,250,244,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);transition:box-shadow 220ms;}
-    #main-nav.scrolled{box-shadow:var(--sh-md);}
-    .nav-inner{max-width:1400px;margin:0 auto;padding:0 var(--sp-6);height:72px;display:flex;align-items:center;gap:var(--sp-7);}
-    .logo{display:flex;align-items:center;flex-shrink:0;}
-    .logo-img{height:38px;width:auto;}
+    #preloader{position:fixed;inset:0;background:var(--bg-dark);display:flex;align-items:center;justify-content:center;z-index:9999;transition:opacity var(--dur-slow) var(--ease-out),visibility var(--dur-slow);}#preloader.hidden{opacity:0;visibility:hidden;pointer-events:none;}.preloader-mark{width:52px;height:52px;background:var(--bg-dark);border-radius:10px;display:flex;align-items:center;justify-content:center;animation:preloaderPulse 1s ease-in-out infinite alternate;}.preloader-mark img{width:38px;height:38px;object-fit:contain;}@keyframes preloaderPulse{from{opacity:.5;transform:scale(.92);}to{opacity:1;transform:scale(1);}}@media(prefers-reduced-motion:reduce){.preloader-mark{animation:none;}}
+    .site-header{position:sticky;top:0;z-index:900;background:rgba(253,250,244,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);transition:box-shadow var(--dur-fast);}.site-header.scrolled{box-shadow:var(--sh-md);}
+    .header-inner{max-width:1400px;margin:0 auto;padding:0 var(--sp-6);height:72px;display:flex;align-items:center;gap:var(--sp-7);}
+    .header-logo{display:flex;align-items:center;flex-shrink:0;}.logo-img{height:38px;width:auto;}
     .nav-links{display:flex;align-items:center;gap:0;margin-left:auto;list-style:none;}
-    .nav-links > li{position:relative;}
-    .nav-links > li > button,.nav-links > li > a{display:flex;align-items:center;gap:5px;padding:10px 14px;font-size:var(--ts-sm);font-weight:600;color:var(--txt);letter-spacing:.01em;border-radius:6px;transition:color 220ms,background 220ms;white-space:nowrap;cursor:pointer;background:none;border:none;font-family:var(--font);}
-    .nav-links > li > button:hover,.nav-links > li > a:hover,.nav-links > li > button[aria-expanded="true"]{color:var(--cr);background:var(--cr-pale);}
-    .nav-links > li > button svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;transition:transform 220ms;}
-    .nav-links > li > button[aria-expanded="true"] svg{transform:rotate(180deg);}
-    .mega-panel{position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%) translateY(-8px);background:var(--white);border:1px solid var(--border);border-radius:16px;box-shadow:var(--sh-lg);padding:var(--sp-6);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s var(--ease-out),transform .3s var(--ease-out),visibility .3s;min-width:280px;}
-    .mega-panel.xxwide{min-width:860px;}
-    .mega-panel.wide{min-width:640px;}
-    .mega-panel.open{opacity:1;visibility:visible;pointer-events:all;transform:translateX(-50%) translateY(0);}
-    .mega-panel-hd{margin-bottom:var(--sp-5);border-bottom:1px solid var(--border);padding-bottom:var(--sp-4);}
-    .mega-panel-eyebrow{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--cr);margin-bottom:4px;}
-    .mega-hdesc{font-size:var(--ts-sm);color:var(--txt-2);}
-    .mega-inner{display:grid;gap:var(--sp-5);}
-    .mega-cols.c4{grid-template-columns:repeat(4,1fr);}
-    .mega-cols.c3{grid-template-columns:repeat(3,1fr);}
-    .mega-col-head{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--txt-3);margin-bottom:var(--sp-3);padding-bottom:var(--sp-2);border-bottom:1px solid var(--border);}
-    .mega-col-subhead{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--txt-3);margin-top:var(--sp-4);margin-bottom:var(--sp-2);}
-    .mega-links{list-style:none;}
-    .mega-links li a{display:block;padding:5px 8px;border-radius:6px;font-size:var(--ts-sm);color:var(--txt-2);transition:color 220ms,background 220ms;}
-    .mega-links li a:hover{color:var(--cr);background:var(--cr-pale);}
-    .mega-panel-ft{margin-top:var(--sp-5);padding-top:var(--sp-4);border-top:1px solid var(--border);font-size:var(--ts-sm);color:var(--txt-2);}
-    .mega-cta-link{display:inline-flex;align-items:center;gap:6px;color:var(--cr);font-weight:700;font-size:var(--ts-sm);margin-top:var(--sp-2);}
-    .mega-cta-link:hover{text-decoration:underline;}
-    .nav-search-trigger button{padding:.4rem .55rem;background:none;border:none;cursor:pointer;color:var(--txt-2);border-radius:6px;transition:color 220ms,background 220ms;}
-    .nav-search-trigger button:hover{color:var(--cr);background:var(--cr-pale);}
-    .nav-cta .btn{display:inline-flex;align-items:center;padding:9px 20px;background:var(--cr);color:var(--white);border-radius:8px;font-weight:700;font-size:var(--ts-sm);transition:background 220ms;}
-    .nav-cta .btn:hover{background:var(--cr-mid);}
-    .ham-btn{display:none;background:none;border:none;cursor:pointer;padding:8px;color:var(--txt);}
-    .ham-btn svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;}
-    #mobile-nav{position:fixed;inset:0;z-index:950;pointer-events:none;}
-    #mobile-nav.open{pointer-events:all;}
-    .mobile-drawer{position:absolute;top:0;right:0;width:min(360px,100vw);height:100%;background:var(--white);box-shadow:-4px 0 32px rgba(0,0,0,.12);transform:translateX(100%);transition:transform .3s var(--ease-out);overflow-y:auto;}
-    #mobile-nav.open .mobile-drawer{transform:none;}
-    .drawer-head{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid var(--border);}
-    .drawer-close{background:none;border:none;cursor:pointer;padding:6px;color:var(--txt-2);}
-    .drawer-close svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;}
-    .drawer-links{padding:var(--sp-4) 0;}
-    .drawer-item{border-bottom:1px solid var(--border);}
-    .drawer-item > button,.drawer-item > a{display:flex;align-items:center;justify-content:space-between;width:100%;padding:14px 20px;font-size:var(--ts-sm);font-weight:600;color:var(--txt);background:none;border:none;cursor:pointer;font-family:var(--font);text-decoration:none;}
-    .drawer-sub{display:none;padding:0 20px 12px;background:var(--bg);}
-    .drawer-sub.open{display:block;}
-    .drawer-sub-head{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--txt-3);padding:10px 0 4px;}
-    .drawer-sub a{display:block;padding:6px 0;font-size:var(--ts-sm);color:var(--txt-2);}
-    .drawer-cta{padding:16px 20px;}
-
-    /* COOKIE */
-    #cookie-banner{position:fixed;bottom:0;left:0;right:0;z-index:800;background:var(--forest);color:rgba(255,255,255,.9);padding:1rem 2rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:var(--ts-sm);transform:translateY(100%);transition:transform .4s var(--ease-out);}
-    #cookie-banner.show{transform:none;}
-    .cookie-actions{display:flex;gap:.5rem;flex-shrink:0;}
-    .cookie-btn{padding:7px 16px;border-radius:6px;border:none;cursor:pointer;font-size:var(--ts-xs);font-weight:700;font-family:var(--font);}
-    .cookie-btn.accept{background:var(--teal-glow);color:var(--forest);}
-    .cookie-btn.necessary,.cookie-btn.settings{background:transparent;color:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.25);}
-
-    /* REVEAL */
-    .reveal{opacity:0;transform:translateY(28px);transition:opacity .6s var(--ease-out),transform .6s var(--ease-out);}
-    .reveal.visible{opacity:1;transform:none;}
-
-    /* BUTTONS */
-    .btn-primary{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;background:var(--cr);color:var(--white);border-radius:8px;font-weight:700;font-size:var(--ts-sm);letter-spacing:.01em;transition:background 220ms,transform 150ms;}
-    .btn-primary:hover{background:var(--cr-mid);transform:translateY(-1px);}
-    .btn-ghost{display:inline-flex;align-items:center;gap:6px;padding:12px 24px;border:2px solid rgba(255,255,255,.35);color:rgba(255,255,255,.9);border-radius:8px;font-weight:600;font-size:var(--ts-sm);transition:border-color 220ms,color 220ms;}
-    .btn-ghost:hover{border-color:rgba(255,255,255,.8);color:var(--white);}
-    .btn-teal{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;background:var(--teal);color:var(--white);border-radius:8px;font-weight:700;font-size:var(--ts-sm);transition:background 220ms;}
-    .btn-teal:hover{background:var(--teal-mid);}
-
-    .wrap{max-width:1400px;margin:0 auto;padding:0 var(--sp-6);}
-
-    /* HERO */
-    .page-hero{background:var(--bg-dark);padding:var(--sp-10) 0 var(--sp-9);position:relative;overflow:hidden;}
-    .page-hero.photo-hero{background-size:cover;background-position:center center;min-height:580px;}
-    .page-hero::before{content:'';position:absolute;inset:0;background:linear-gradient(105deg,rgba(0,48,32,.97) 0%,rgba(13,61,40,.90) 42%,rgba(13,61,40,.62) 65%,rgba(0,48,32,.22) 100%);pointer-events:none;z-index:0;}
-    .page-hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--grad-rule);z-index:1;}
-    .page-hero-inner{max-width:1400px;margin:0 auto;padding:0 var(--sp-6);display:grid;grid-template-columns:1fr 420px;gap:var(--sp-8);align-items:center;position:relative;z-index:1;}
-    .hero-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:var(--ts-xs);font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal-glow);margin-bottom:var(--sp-4);}
-    .hero-eyebrow::before{content:'';display:block;width:24px;height:2px;background:var(--teal-glow);}
-    .page-hero h1{font-size:clamp(2.4rem,5vw,3.5rem);font-weight:300;color:var(--white);line-height:1.15;letter-spacing:-.02em;margin-bottom:var(--sp-5);}
-    .page-hero h1 strong{font-weight:700;color:var(--mint);}
-    .page-hero-lead{font-size:var(--ts-md);color:rgba(255,255,255,.75);line-height:1.75;max-width:560px;margin-bottom:var(--sp-6);}
-    .hero-ctas{display:flex;gap:var(--sp-3);flex-wrap:wrap;}
-    .hero-visual{position:relative;}
-
-    /* PHASE TRACKER (hero right col) */
-    .phase-tracker{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:var(--sp-5);backdrop-filter:blur(8px);}
-    .phase-tracker-label{font-size:var(--ts-xs);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-glow);margin-bottom:var(--sp-4);}
-    .phase-steps{display:flex;flex-direction:column;gap:0;}
-    .phase-step-mini{display:flex;align-items:flex-start;gap:var(--sp-3);padding:var(--sp-3) 0;position:relative;}
-    .phase-step-mini:not(:last-child)::after{content:'';position:absolute;left:14px;top:40px;bottom:-4px;width:2px;background:rgba(30,180,150,.2);}
-    .phase-step-dot{width:28px;height:28px;border-radius:50%;background:rgba(30,180,150,.15);border:2px solid rgba(30,180,150,.4);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:var(--ts-xs);font-weight:700;color:var(--teal-glow);}
-    .phase-step-info{flex:1;}
-    .phase-step-name{font-size:var(--ts-sm);font-weight:700;color:rgba(255,255,255,.9);}
-    .phase-step-hint{font-size:var(--ts-xs);color:rgba(255,255,255,.45);margin-top:2px;}
-
-    /* BREADCRUMB */
-    .breadcrumb{background:var(--bg-alt);border-bottom:1px solid var(--border);padding:10px 0;}
-    .breadcrumb-inner{max-width:1400px;margin:0 auto;padding:0 var(--sp-6);display:flex;align-items:center;gap:6px;font-size:var(--ts-xs);color:var(--txt-3);}
-    .breadcrumb-inner a{color:var(--txt-2);}
-    .breadcrumb-inner a:hover{color:var(--cr);}
-    .breadcrumb-inner .current{color:var(--txt);}
-
-    /* SECTIONS */
-    .section{padding:var(--sp-9) 0;}
-    .section-alt{background:var(--bg-alt);}
-    .section-dark{background:var(--bg-dark);color:var(--white);}
-    .section-label{display:inline-flex;align-items:center;gap:8px;font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--cr);margin-bottom:var(--sp-3);}
-    .section-label-light{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--teal-glow);margin-bottom:var(--sp-3);}
-    .rule-line{width:48px;height:3px;background:var(--grad-rule);border-radius:2px;margin-bottom:var(--sp-4);}
-    .section-title{font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:700;color:var(--txt);line-height:1.2;margin-bottom:var(--sp-4);}
-    .section-title-white{font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:700;color:var(--white);line-height:1.2;margin-bottom:var(--sp-4);}
-    .section-lead{font-size:var(--ts-md);color:var(--txt-2);line-height:1.75;max-width:720px;margin-bottom:var(--sp-7);}
-    .section-lead-white{font-size:var(--ts-md);color:rgba(255,255,255,.65);line-height:1.75;max-width:720px;margin-bottom:var(--sp-7);}
-
-    /* THE COST OF STAYING — 2-col split */
-    .cost-split{display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-8);align-items:center;}
-    .cost-split-img{border-radius:var(--r);width:100%;height:400px;object-fit:cover;}
-    .cost-stats{display:flex;flex-direction:column;gap:var(--sp-5);margin-top:var(--sp-5);}
-    .cost-stat{padding:var(--sp-4) var(--sp-5);background:var(--cr-pale);border-left:3px solid var(--cr);border-radius:0 var(--r) var(--r) 0;}
-    .cost-stat-figure{font-size:var(--ts-2xl);font-weight:700;color:var(--cr);line-height:1;}
-    .cost-stat-desc{font-size:var(--ts-sm);color:var(--txt-2);margin-top:4px;}
-
-    /* MIGRATION STRATEGY — 3-col */
-    .strategy-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-5);margin-top:var(--sp-7);}
-    .strategy-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--r);padding:var(--sp-6);position:relative;overflow:hidden;transition:box-shadow .22s,transform .22s;}
-    .strategy-card:hover{box-shadow:var(--sh-lg);transform:translateY(-2px);}
-    .strategy-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;}
-    .strategy-card.rehost::before{background:var(--teal-glow);}
-    .strategy-card.replatform::before{background:var(--gold);}
-    .strategy-card.refactor::before{background:var(--cr);}
-    .strategy-tag{display:inline-block;font-size:var(--ts-xs);font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:100px;margin-bottom:var(--sp-4);}
-    .strategy-card.rehost .strategy-tag{background:rgba(30,180,150,.1);color:var(--teal);}
-    .strategy-card.replatform .strategy-tag{background:rgba(201,168,76,.12);color:#8A6B1C;}
-    .strategy-card.refactor .strategy-tag{background:var(--cr-pale);color:var(--cr);}
-    .strategy-card h3{font-size:var(--ts-lg);font-weight:700;color:var(--txt);margin-bottom:var(--sp-3);}
-    .strategy-card p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.65;margin-bottom:var(--sp-4);}
-    .strategy-when{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--txt-3);margin-bottom:var(--sp-2);}
-    .strategy-when-text{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.6;}
-
-    /* 5-PHASE JOURNEY (centrepiece) — vertical cards, numbered */
-    .journey-section{padding:var(--sp-9) 0;}
-    .journey-phases{display:flex;flex-direction:column;gap:var(--sp-5);margin-top:var(--sp-7);}
-    .journey-phase{display:grid;grid-template-columns:120px 1fr 240px;gap:var(--sp-6);background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:var(--r);padding:var(--sp-6);align-items:start;transition:background .22s;}
-    .journey-phase:hover{background:rgba(255,255,255,.07);}
-    .journey-phase-left{display:flex;flex-direction:column;align-items:center;gap:var(--sp-3);}
-    .journey-phase-num{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--teal-glow));display:flex;align-items:center;justify-content:center;font-size:var(--ts-xl);font-weight:700;color:var(--white);}
-    .journey-phase-name{font-size:var(--ts-sm);font-weight:700;color:rgba(255,255,255,.9);text-align:center;}
-    .journey-phase-duration{font-size:var(--ts-xs);color:rgba(255,255,255,.4);text-align:center;margin-top:2px;}
-    .journey-phase-body h3{font-size:var(--ts-md);font-weight:700;color:var(--white);margin-bottom:var(--sp-3);}
-    .journey-phase-body p{font-size:var(--ts-sm);color:rgba(255,255,255,.65);line-height:1.7;}
-    .journey-phase-body ul{margin-top:var(--sp-3);display:flex;flex-direction:column;gap:var(--sp-2);}
-    .journey-phase-body li{font-size:var(--ts-sm);color:rgba(255,255,255,.55);display:flex;align-items:flex-start;gap:var(--sp-2);}
-    .journey-phase-body li::before{content:'';display:block;width:6px;height:6px;border-radius:50%;background:var(--teal-glow);flex-shrink:0;margin-top:7px;}
-    .journey-deliverable{background:rgba(30,180,150,.08);border:1px solid rgba(30,180,150,.2);border-radius:10px;padding:var(--sp-4);}
-    .journey-deliverable-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--teal-glow);margin-bottom:var(--sp-3);}
-    .journey-deliverable ul{display:flex;flex-direction:column;gap:var(--sp-2);}
-    .journey-deliverable li{font-size:var(--ts-xs);color:rgba(255,255,255,.6);display:flex;align-items:flex-start;gap:var(--sp-2);}
-    .journey-deliverable li::before{content:'';display:block;width:4px;height:4px;border-radius:50%;background:rgba(30,180,150,.6);flex-shrink:0;margin-top:6px;}
-
-    /* RISK CONTROLS — 2x2 */
-    .risk-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-5);margin-top:var(--sp-7);}
-    .risk-item{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--r);padding:var(--sp-5);}
-    .risk-icon{width:44px;height:44px;background:var(--teal-lite);border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:var(--sp-4);}
-    .risk-icon svg{width:22px;height:22px;stroke:var(--teal);fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;}
-    .risk-item h3{font-size:var(--ts-md);font-weight:700;color:var(--txt);margin-bottom:var(--sp-3);}
-    .risk-item p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.65;}
-
-    /* PLATFORM GRID */
-    .platforms-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-5);margin-top:var(--sp-7);}
-    .platform-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:var(--r);padding:var(--sp-6);}
-    .platform-name{font-size:var(--ts-xl);font-weight:700;color:var(--white);margin-bottom:var(--sp-3);}
-    .platform-card p{font-size:var(--ts-sm);color:rgba(255,255,255,.65);line-height:1.65;}
-    .platform-tags{display:flex;flex-wrap:wrap;gap:var(--sp-2);margin-top:var(--sp-4);}
-    .platform-tag{padding:3px 10px;background:rgba(255,255,255,.08);border-radius:100px;font-size:var(--ts-xs);color:rgba(255,255,255,.55);}
-
-    /* OUTCOMES */
-    .outcomes-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-5);margin-top:var(--sp-7);}
-    .outcome-card{background:var(--teal-pale);border:1px solid rgba(0,90,60,.12);border-radius:var(--r);padding:var(--sp-6);}
-    .outcome-num{font-size:2.5rem;font-weight:700;color:var(--teal);line-height:1;margin-bottom:var(--sp-3);}
-    .outcome-card h3{font-size:var(--ts-md);font-weight:700;color:var(--txt);margin-bottom:var(--sp-3);}
-    .outcome-card p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.65;}
-
-    /* PHOTO SPLIT */
-    .photo-split{display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-8);align-items:center;}
-    .photo-split img{border-radius:var(--r);width:100%;height:420px;object-fit:cover;}
-    .who-for-title{font-size:var(--ts-2xl);font-weight:700;color:var(--txt);margin-bottom:var(--sp-5);}
-    .who-list{list-style:none;display:flex;flex-direction:column;gap:var(--sp-4);}
-    .who-list li{display:flex;align-items:flex-start;gap:var(--sp-3);font-size:var(--ts-sm);color:var(--txt-2);line-height:1.65;}
-    .who-list li::before{content:'';display:block;width:8px;height:8px;border-radius:50%;background:var(--teal-glow);flex-shrink:0;margin-top:7px;}
-
-    /* CTA BAND */
-    .cta-band{background:linear-gradient(135deg,var(--forest-deep) 0%,var(--teal) 100%);padding:var(--sp-9) 0;}
-    .cta-band-inner{max-width:1400px;margin:0 auto;padding:0 var(--sp-6);display:flex;align-items:center;justify-content:space-between;gap:var(--sp-7);flex-wrap:wrap;}
-    .cta-band h2{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:700;color:var(--white);line-height:1.25;}
-    .cta-band p{color:rgba(255,255,255,.75);font-size:var(--ts-md);margin-top:var(--sp-2);max-width:560px;}
-    .cta-pair{display:flex;gap:var(--sp-3);flex-wrap:wrap;}
-
-    /* FOOTER */
-    footer{background:var(--wine);color:rgba(255,255,255,.88);}
-    .footer-main{padding:3.5rem 0 2.5rem;}
-    .footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1.2fr 1.2fr 1fr 1fr;gap:2.5rem;}
-    .footer-brand-logo{display:flex;align-items:center;gap:.6rem;text-decoration:none;margin-bottom:1.1rem;}
-    .footer-brand-tagline{font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:.8rem;}
-    .footer-brand-p{font-size:.78rem;line-height:1.65;color:rgba(255,255,255,.55);margin-bottom:1.1rem;}
-    .footer-brand-addr{font-style:normal;font-size:.75rem;line-height:1.75;color:rgba(255,255,255,.5);}
-    .footer-brand-addr a{color:rgba(255,255,255,.65);}
-    .footer-brand-addr a:hover{color:var(--mint);}
-    .footer-col-head{font-size:.65rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:.9rem;}
-    .footer-col-subhead{font-size:.65rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-top:1.2rem;margin-bottom:.6rem;}
-    .footer-col-list{display:flex;flex-direction:column;gap:.35rem;}
-    .footer-col-list a{font-size:.78rem;color:rgba(255,255,255,.6);transition:color .18s;}
-    .footer-col-list a:hover{color:var(--mint);}
-    .footer-lower{border-top:1px solid rgba(255,255,255,.1);padding:1.4rem 0;}
-    .footer-lower-inner{display:flex;align-items:flex-start;justify-content:space-between;gap:2rem;flex-wrap:wrap;}
-    .footer-follow-label,.footer-resources-label{font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:.7rem;}
-    .footer-social-row{display:flex;gap:.6rem;}
-    .footer-social-row a{width:34px;height:34px;border-radius:8px;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;transition:background .18s;}
-    .footer-social-row a:hover{background:var(--teal);}
-    .footer-social-row svg{width:16px;height:16px;stroke:rgba(255,255,255,.65);fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;}
-    .footer-resources-links{font-size:.75rem;color:rgba(255,255,255,.5);line-height:2;}
-    .footer-resources-links a{color:rgba(255,255,255,.6);transition:color .18s;}
-    .footer-resources-links a:hover{color:var(--mint);}
-    .footer-resources-links .sep{margin:0 .3rem;color:rgba(255,255,255,.25);}
-    .footer-copyright{background:rgba(0,0,0,.35);padding:.85rem 0;}
-    .footer-copyright-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.55rem;font-size:.71rem;color:rgba(255,255,255,.45);}
-    .footer-copyright-inner a{color:rgba(255,255,255,.6);}
-    .footer-copyright-inner a:hover{color:var(--mint);}
-    .footer-copyright-policy{display:flex;flex-wrap:wrap;gap:0;}
-    .footer-copyright-policy a{padding:0 .35rem;}
-    .footer-copyright-policy a+a::before{content:"·";color:rgba(255,255,255,.18);}
-
-    /* SEARCH */
-    #search-overlay{position:fixed;inset:0;z-index:8000;background:rgba(10,20,40,.88);backdrop-filter:blur(6px);display:flex;align-items:flex-start;justify-content:center;padding-top:8vh;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s;}
-    #search-overlay.open{opacity:1;visibility:visible;}
-    .search-modal{background:#fff;border-radius:14px;width:min(840px,94vw);box-shadow:0 24px 80px rgba(0,0,0,.3);overflow:hidden;max-height:80vh;display:flex;flex-direction:column;}
-    .search-input-row{display:flex;align-items:center;gap:.75rem;padding:1rem 1.25rem;border-bottom:1px solid var(--border);}
-    .search-input-row svg{flex-shrink:0;color:var(--txt-3);}
-    .search-input-row input{flex:1;border:none;outline:none;font-family:var(--font);font-size:1rem;color:var(--txt);background:transparent;}
-    .search-input-row input::placeholder{color:var(--txt-3);}
-    .search-esc-badge{font-family:var(--font);font-size:.72rem;border:1px solid var(--border);border-radius:5px;padding:.2rem .55rem;color:var(--txt-3);cursor:pointer;flex-shrink:0;background:none;}
-    .search-results{overflow-y:auto;flex:1;}
-    .search-results:empty::before{content:"Start typing to search\2026";display:block;padding:2rem 1.25rem;color:var(--txt-3);font-size:.9rem;}
-    .search-result-group-head{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);padding:.7rem 1.25rem .3rem;background:var(--bg);}
-    .search-result-item{display:flex;align-items:center;gap:.9rem;padding:.65rem 1.25rem;cursor:pointer;transition:background .12s;text-decoration:none;color:inherit;}
-    .search-result-item:hover,.search-result-item.active{background:#F0F4FF;}
-    .search-result-icon{width:34px;height:34px;border-radius:8px;background:#EEF2FF;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
-    .search-result-icon svg{width:16px;height:16px;stroke:#4F6EF7;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
-    .search-result-text{flex:1;min-width:0;}
-    .search-result-title{font-size:.9rem;font-weight:600;color:var(--txt);}
-    .search-result-path{font-size:.75rem;color:var(--txt-3);margin-top:.1rem;}
-    .search-result-enter{font-size:.72rem;color:var(--txt-3);flex-shrink:0;opacity:0;white-space:nowrap;}
-    .search-result-item.active .search-result-enter{opacity:1;}
-    .search-kbd-bar{padding:.55rem 1.25rem;border-top:1px solid var(--border);display:flex;gap:1.2rem;font-size:.72rem;color:var(--txt-3);}
-    .search-kbd-bar kbd{font-family:var(--font);border:1px solid var(--border);border-radius:4px;padding:.1rem .35rem;font-size:.68rem;}
-
-    /* RESPONSIVE */
-    @media(max-width:1024px){
-      .page-hero-inner{grid-template-columns:1fr;}
-      .hero-visual{display:none;}
-      .cost-split{grid-template-columns:1fr;}
-      .strategy-grid{grid-template-columns:1fr;}
-      .journey-phase{grid-template-columns:80px 1fr;grid-template-rows:auto auto;}
-      .journey-deliverable{grid-column:2;}
-      .risk-grid{grid-template-columns:1fr;}
-      .platforms-grid{grid-template-columns:1fr;}
-      .outcomes-grid{grid-template-columns:repeat(2,1fr);}
-      .mega-cols.c4{grid-template-columns:repeat(2,1fr);}
-      .footer-grid{grid-template-columns:repeat(3,1fr);}
-    }
-    @media(max-width:768px){
-      .nav-links{display:none;}
-      .ham-btn{display:flex;}
-      .journey-phase{grid-template-columns:1fr;}
-      .photo-split{grid-template-columns:1fr;}
-      .outcomes-grid{grid-template-columns:1fr;}
-      .footer-grid{grid-template-columns:repeat(2,1fr);}
-      .footer-lower-inner{flex-direction:column;}
-      .footer-copyright-inner{flex-direction:column;text-align:center;}
-    }
-    @media(max-width:480px){
-      .footer-grid{grid-template-columns:1fr;}
-      .nav-inner{padding:0 var(--sp-4);}
-    }
+    .nav-item{position:relative;}.nav-item>button,.nav-item>a{display:flex;align-items:center;gap:5px;padding:10px 14px;font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--txt);border-radius:6px;transition:color var(--dur-fast),background var(--dur-fast);white-space:nowrap;cursor:pointer;background:none;border:none;font-family:var(--font);}.nav-item>button:hover,.nav-item>a:hover,.nav-item>button[aria-expanded="true"]{color:var(--cr);background:var(--cr-lite);}.nav-item>button svg{width:14px;height:14px;transition:transform var(--dur-fast);stroke:currentColor;fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;}.nav-item>button[aria-expanded="true"] svg{transform:rotate(180deg);}
+    .mega-panel{position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%) translateY(-8px);background:var(--white);border:1px solid var(--border);border-radius:16px;box-shadow:var(--sh-lg);padding:var(--sp-6);opacity:0;visibility:hidden;pointer-events:none;transition:opacity var(--dur-med) var(--ease-out),transform var(--dur-med) var(--ease-out),visibility var(--dur-med);min-width:520px;}.mega-panel.wide{min-width:640px;}.mega-panel.xxwide{min-width:1060px;}.nav-item[aria-expanded="true"] .mega-panel{opacity:1;visibility:visible;pointer-events:all;transform:translateX(-50%) translateY(0);}
+    .mega-cols{display:grid;gap:var(--sp-4);}.mega-cols.c4{grid-template-columns:repeat(4,1fr);}.mega-cols.c3{grid-template-columns:repeat(3,1fr);}.mega-col-head{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--txt-3);margin-bottom:var(--sp-3);padding-bottom:var(--sp-2);border-bottom:1px solid var(--border);}.mega-col-subhead{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--txt-3);margin-top:var(--sp-5);margin-bottom:var(--sp-2);}.mega-links li a{display:block;padding:6px 10px;border-radius:8px;font-size:var(--ts-sm);color:var(--txt-2);transition:color var(--dur-fast),background var(--dur-fast);}.mega-links li a:hover{background:var(--teal-lite);color:var(--forest);}.mega-links li a[aria-current="page"]{color:var(--cr);font-weight:700;}
+    .mega-panel-hd{margin-bottom:var(--sp-5);}.mega-panel-eyebrow{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--cr);margin-bottom:4px;}.mega-hdesc{font-size:var(--ts-sm);color:var(--txt-2);}
+    .mega-panel-ft{margin-top:var(--sp-5);padding-top:var(--sp-4);border-top:1px solid var(--border);display:flex;align-items:center;gap:var(--sp-6);font-size:var(--ts-sm);color:var(--txt-2);}.mega-cta-link{font-weight:700;color:var(--cr);white-space:nowrap;}.mega-cta-link:hover{text-decoration:underline;}
+    .nav-cta .btn-primary{display:inline-flex;align-items:center;gap:6px;padding:10px 22px;background:var(--cr);color:var(--white);border-radius:8px;font-size:var(--ts-sm);font-weight:700;transition:background var(--dur-fast),transform var(--dur-fast),box-shadow var(--dur-fast);border:none;cursor:pointer;font-family:var(--font);white-space:nowrap;}.nav-cta .btn-primary:hover{background:var(--cr-mid);transform:translateY(-1px);box-shadow:0 4px 14px rgba(140,13,12,.3);}
+    .nav-search-trigger button{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border:none;background:none;cursor:pointer;border-radius:6px;color:var(--txt-2);transition:color var(--dur-fast),background var(--dur-fast);}.nav-search-trigger button:hover{color:var(--cr);background:var(--cr-pale);}
+    .ham-btn{display:none;background:none;border:none;cursor:pointer;padding:6px;}.ham-btn svg{stroke:var(--txt);fill:none;stroke-width:2;stroke-linecap:round;}
+    #mobile-nav{display:none;position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.5);}#mobile-nav.open{display:block;}.mobile-drawer{position:absolute;right:0;top:0;bottom:0;width:min(360px,90vw);background:var(--white);overflow-y:auto;display:flex;flex-direction:column;}.drawer-head{display:flex;align-items:center;justify-content:space-between;padding:var(--sp-5) var(--sp-6);border-bottom:1px solid var(--border);}.drawer-close{background:none;border:none;cursor:pointer;padding:4px;}.drawer-close svg{stroke:var(--txt);fill:none;stroke-width:2;stroke-linecap:round;width:20px;height:20px;}.drawer-links{padding:var(--sp-4) var(--sp-6);}.drawer-item{border-bottom:1px solid var(--border);}.drawer-item>button,.drawer-item>a{display:flex;justify-content:space-between;align-items:center;width:100%;padding:14px 0;font-size:var(--ts-sm);font-weight:600;color:var(--txt);background:none;border:none;cursor:pointer;font-family:var(--font);}.drawer-sub{display:none;padding-bottom:var(--sp-4);}.drawer-sub.open{display:block;}.drawer-sub-head{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--txt-3);margin:var(--sp-3) 0 var(--sp-2);}.drawer-sub a{display:block;padding:6px 0;font-size:var(--ts-sm);color:var(--txt-2);}.drawer-cta{padding:var(--sp-5) 0;}
+    .btn-primary{display:inline-block;padding:.9rem 2.2rem;background:var(--cr);color:var(--white);border-radius:999px;font-weight:700;font-size:var(--ts-sm);text-decoration:none;transition:background var(--dur-fast);}.btn-primary:hover{background:var(--cr-mid);}
+    .btn-outline-white{display:inline-block;padding:.9rem 2.2rem;border:2px solid rgba(255,255,255,.4);color:var(--white);border-radius:999px;font-weight:600;font-size:var(--ts-sm);text-decoration:none;transition:border-color var(--dur-fast);}.btn-outline-white:hover{border-color:rgba(255,255,255,.8);}
+    .container{max-width:1200px;margin:0 auto;padding:0 var(--sp-6);}
+    .reveal{opacity:0;transform:translateY(28px);transition:opacity var(--dur-slow) var(--ease-out),transform var(--dur-slow) var(--ease-out);}.reveal.visible{opacity:1;transform:none;}@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;}}
+    .breadcrumb{padding:var(--sp-5) 0;border-bottom:1px solid var(--border);}.breadcrumb nav{font-size:var(--ts-sm);color:var(--txt-3);}.breadcrumb a{color:var(--txt-2);}.breadcrumb a:hover{color:var(--cr);}.breadcrumb .sep{margin:0 6px;}
+    .page-hero.photo-hero{position:relative;overflow:hidden;background-size:cover;background-position:center top;min-height:600px;}.page-hero.photo-hero::before{content:'';position:absolute;inset:0;background:linear-gradient(108deg,rgba(5,25,15,.95) 0%,rgba(13,61,40,.85) 45%,rgba(13,61,40,.5) 72%,transparent 100%);pointer-events:none;}.page-hero.photo-hero .container{position:relative;z-index:1;}
+    .page-hero-inner{max-width:1200px;margin:0 auto;padding:112px var(--sp-6) 96px;}.page-hero-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--teal-glow);margin-bottom:var(--sp-5);}.page-hero-inner h1{font-size:clamp(2.2rem,5vw,4rem);font-weight:700;color:var(--white);line-height:1.08;margin-bottom:var(--sp-5);max-width:720px;}.page-hero-inner h1 em{font-style:normal;color:var(--mint);}.page-hero-desc{font-size:var(--ts-md);color:rgba(255,255,255,.75);line-height:1.75;margin-bottom:var(--sp-7);max-width:620px;}.page-hero-btns{display:flex;gap:var(--sp-4);flex-wrap:wrap;}
+    .stats-band{background:var(--forest);padding:var(--sp-7) 0;}.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:0;}.stat-item{text-align:center;padding:var(--sp-5) var(--sp-4);border-right:1px solid rgba(255,255,255,.08);}.stat-item:last-child{border-right:none;}.stat-number{font-size:clamp(2rem,4vw,3rem);font-weight:700;color:var(--white);line-height:1;display:block;}.stat-unit{color:var(--teal-glow);}.stat-label{font-size:var(--ts-xs);color:rgba(255,255,255,.55);text-transform:uppercase;letter-spacing:.08em;margin-top:var(--sp-2);display:block;line-height:1.5;}
+    .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-9);align-items:center;}.story-image{position:relative;border-radius:20px;overflow:hidden;min-height:420px;background:linear-gradient(135deg,var(--teal) 0%,var(--forest) 100%);}.story-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}.story-image .img-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(5,25,15,.4) 0%,transparent 60%);}.story-badge{position:absolute;bottom:var(--sp-5);left:var(--sp-5);background:rgba(5,25,15,.88);backdrop-filter:blur(8px);border:1px solid rgba(30,180,150,.35);border-radius:14px;padding:var(--sp-3) var(--sp-4);text-align:center;}.badge-label{font-size:.68rem;color:var(--teal-glow);text-transform:uppercase;letter-spacing:.07em;margin-top:2px;}
+    .story-content .section-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--teal-glow);margin-bottom:var(--sp-3);}.story-content .section-title{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:700;color:var(--txt);line-height:1.25;margin-bottom:var(--sp-5);}.story-content p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.8;margin-bottom:var(--sp-4);}.story-content p:last-child{margin-bottom:0;}
+    .section{padding:96px 0;}.section-alt{background:var(--bg-alt);}.section-dark{background:var(--forest);color:var(--white);}
+    .section-label{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--teal-glow);margin-bottom:var(--sp-3);}.section-title{font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:700;color:var(--txt);line-height:1.2;margin-bottom:var(--sp-5);}.section-lead{font-size:var(--ts-base);color:var(--txt-2);line-height:1.75;max-width:700px;margin-bottom:0;}
+    .capability-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-5);margin-top:var(--sp-7);}.capability-card{background:var(--bg-card);border:1px solid var(--border);border-radius:20px;padding:var(--sp-6);display:flex;gap:var(--sp-5);align-items:flex-start;}.capability-num{font-size:2.5rem;font-weight:700;color:var(--teal-lite);line-height:1;min-width:3rem;flex-shrink:0;}.capability-body h3{font-size:var(--ts-base);font-weight:700;color:var(--txt);margin-bottom:var(--sp-2);}.capability-body p{font-size:var(--ts-sm);color:var(--txt-2);line-height:1.65;}
+    .principles-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-4);margin-top:var(--sp-6);}.principle-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:var(--sp-5);}.principle-card h4{font-size:var(--ts-sm);font-weight:700;color:var(--mint);margin-bottom:var(--sp-2);}.principle-card p{font-size:var(--ts-xs);color:rgba(255,255,255,.7);line-height:1.6;}
+    .pull-quote{border-left:4px solid var(--cr);padding:var(--sp-6) var(--sp-7);background:var(--cr-lite);border-radius:0 var(--r) var(--r) 0;}.pull-quote blockquote{font-size:clamp(1.2rem,2.5vw,1.5rem);font-weight:300;color:var(--txt);line-height:1.6;letter-spacing:-.01em;}.pull-quote blockquote strong{font-weight:700;color:var(--cr);}.pull-quote-attr{margin-top:var(--sp-3);font-size:var(--ts-sm);color:var(--txt-3);font-style:italic;}
+    .cta-band{background:var(--forest)!important;padding:96px 0!important;position:relative;overflow:hidden;}.cta-band-inner{max-width:900px;margin:0 auto;text-align:center;padding:0 var(--sp-6);position:relative;z-index:1;}.cta-band-inner h2{font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:700;color:var(--white);margin-bottom:var(--sp-5);}.cta-band-inner p{font-size:var(--ts-base);color:rgba(255,255,255,.75);line-height:1.75;margin-bottom:var(--sp-7);}.cta-pair{display:flex;gap:var(--sp-4);justify-content:center;flex-wrap:wrap;}
+    footer{background:var(--wine);color:rgba(255,255,255,.88);}.footer-main{padding:3.5rem 0 2.5rem;}.footer-grid{display:grid;grid-template-columns:190px 1fr 1.3fr 1.3fr 1fr 1fr;gap:1.5rem;}.footer-brand-logo{display:flex;align-items:center;gap:.6rem;text-decoration:none;margin-bottom:1.1rem;}.footer-brand-tagline{font-style:italic;font-size:.7rem;color:var(--mint);margin-top:.15rem;letter-spacing:.02em;}.footer-brand-p{font-size:.8rem;color:rgba(255,255,255,.68);line-height:1.8;margin-bottom:1rem;}.footer-brand-addr{font-style:normal;font-size:.76rem;color:rgba(255,255,255,.58);line-height:2;}.footer-brand-addr a{color:rgba(255,255,255,.65);text-decoration:none;transition:color .2s;}.footer-brand-addr a:hover{color:var(--mint);}.footer-col-head{font-size:.58rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:#fff;margin-bottom:.85rem;padding-bottom:.45rem;border-bottom:1px solid rgba(255,255,255,.14);}.footer-col-list{list-style:none;padding:0;margin:0 0 .3rem;display:flex;flex-direction:column;gap:.32rem;}.footer-col-list li{display:flex;align-items:baseline;gap:.32rem;font-size:.77rem;color:rgba(255,255,255,.75);}.footer-col-list li::before{content:"✓";font-size:.6rem;color:var(--mint);flex-shrink:0;}.footer-col-list a{color:inherit;text-decoration:none;transition:color .2s;}.footer-col-list a:hover{color:var(--mint);}.footer-col-subhead{font-size:.58rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:#fff;margin:1rem 0 .65rem;padding-bottom:.38rem;border-bottom:1px solid rgba(255,255,255,.1);}.footer-lower{background:rgba(0,0,0,.28);padding:1.3rem 0;}.footer-lower-inner{display:grid;grid-template-columns:auto 1fr;gap:3rem;align-items:start;}.footer-follow-label,.footer-resources-label{font-size:.58rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:rgba(255,255,255,.65);margin-bottom:.6rem;}.footer-social-row{display:flex;gap:.4rem;}.footer-social-row a{width:33px;height:33px;border-radius:50%;border:1px solid rgba(255,255,255,.28);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.65);transition:background .2s,border-color .2s,color .2s;text-decoration:none;}.footer-social-row a:hover{background:var(--teal);border-color:var(--teal);color:#fff;}.footer-social-row svg{width:13px;height:13px;fill:currentColor;}.footer-resources-links{display:flex;flex-wrap:wrap;align-items:center;gap:.08rem;font-size:.75rem;line-height:2;}.footer-resources-links a{color:rgba(255,255,255,.68);text-decoration:none;transition:color .2s;}.footer-resources-links a:hover{color:var(--mint);}.footer-resources-links .sep{color:rgba(255,255,255,.17);padding:0 .22rem;user-select:none;}.footer-copyright{background:rgba(0,0,0,.4);padding:.85rem 0;}.footer-copyright-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.55rem;font-size:.71rem;color:rgba(255,255,255,.52);}.footer-copyright-inner a{color:rgba(255,255,255,.65);text-decoration:none;transition:color .2s;}.footer-copyright-inner a:hover{color:var(--mint);}.footer-copyright-policy{display:flex;flex-wrap:wrap;gap:0;}.footer-copyright-policy a{padding:0 .35rem;}.footer-copyright-policy a+a::before{content:"·";color:rgba(255,255,255,.18);}
+    .wa-float{position:fixed;bottom:84px;right:24px;z-index:800;width:48px;height:48px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(37,211,102,.4);transition:transform var(--dur-fast),box-shadow var(--dur-fast);}.wa-float:hover{transform:scale(1.08);box-shadow:0 6px 24px rgba(37,211,102,.5);}.wa-float svg{fill:var(--white);width:26px;height:26px;}
+    #back-top{position:fixed;bottom:24px;right:24px;z-index:800;width:44px;height:44px;background:var(--cr);color:var(--white);border-radius:50%;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity var(--dur-fast),visibility var(--dur-fast),transform var(--dur-fast),background var(--dur-fast);}#back-top.visible{opacity:1;visibility:visible;transform:none;}#back-top:hover{background:var(--cr-mid);}#back-top svg{stroke:var(--white);fill:none;stroke-width:2.5;stroke-linecap:round;width:18px;height:18px;}
+    #search-overlay{position:fixed;inset:0;z-index:8000;background:rgba(10,20,40,.88);backdrop-filter:blur(6px);display:flex;align-items:flex-start;justify-content:center;padding-top:8vh;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s;}#search-overlay.open{opacity:1;visibility:visible;}.search-modal{background:#fff;border-radius:14px;width:min(840px,94vw);box-shadow:0 24px 80px rgba(0,0,0,.3);overflow:hidden;max-height:80vh;display:flex;flex-direction:column;}.search-input-row{display:flex;align-items:center;gap:.75rem;padding:1rem 1.25rem;border-bottom:1px solid var(--border);}.search-input-row svg{flex-shrink:0;color:var(--txt-3);}.search-input-row input{flex:1;border:none;outline:none;font-family:var(--font);font-size:1rem;color:var(--txt);background:transparent;}.search-input-row input::placeholder{color:var(--txt-3);}.search-esc-badge{font-family:var(--font);font-size:.72rem;border:1px solid var(--border);border-radius:5px;padding:.2rem .55rem;color:var(--txt-3);cursor:pointer;flex-shrink:0;background:none;}.search-results{overflow-y:auto;flex:1;}.search-result-group-head{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);padding:.7rem 1.25rem .3rem;background:var(--bg,#FDFAF4);}.search-result-item{display:flex;align-items:center;gap:.9rem;padding:.65rem 1.25rem;cursor:pointer;transition:background .12s;text-decoration:none;color:inherit;}.search-result-item:hover,.search-result-item.active{background:#F0F4FF;}.search-result-icon{width:34px;height:34px;border-radius:8px;background:#EEF2FF;display:flex;align-items:center;justify-content:center;flex-shrink:0;}.search-result-icon svg{width:16px;height:16px;stroke:#4F6EF7;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}.search-result-text{flex:1;min-width:0;}.search-result-title{font-size:.9rem;font-weight:600;color:var(--txt,#2E2E2C);}.search-result-path{font-size:.75rem;color:var(--txt-3,#9A9A94);margin-top:.1rem;}.search-result-enter{font-size:.72rem;color:var(--txt-3,#9A9A94);flex-shrink:0;opacity:0;white-space:nowrap;}.search-result-item.active .search-result-enter{opacity:1;}.search-kbd-bar{padding:.55rem 1.25rem;border-top:1px solid var(--border);display:flex;gap:1.2rem;font-size:.72rem;color:var(--txt-3);}.search-kbd-bar kbd{font-family:var(--font);border:1px solid var(--border);border-radius:4px;padding:.1rem .35rem;font-size:.68rem;}
+    @media(max-width:900px){.nav-links{display:none;}.ham-btn{display:flex;}}
+    @media(max-width:1200px){.footer-grid{grid-template-columns:1fr 1fr 1fr;}}
+    @media(max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;}.footer-lower-inner{grid-template-columns:1fr;}.stats-row{grid-template-columns:repeat(2,1fr);}.stat-item{border-right:none;border-bottom:1px solid rgba(255,255,255,.08);}.story-grid{grid-template-columns:1fr;}.capability-grid{grid-template-columns:1fr;}}
+    @media(max-width:1100px){.principles-grid{grid-template-columns:1fr 1fr;}}
+    @media(max-width:768px){.principles-grid{grid-template-columns:1fr;}}
+    @media(max-width:540px){.footer-grid{grid-template-columns:1fr;}.footer-copyright-inner{flex-direction:column;text-align:center;}}
   </style>
 </head>
 <body>
-
-<a class="skip-link" href="#main-content">Skip to main content</a>
+<a class="skip-link" href="#main">Skip to main content</a>
 <div id="scroll-progress" aria-hidden="true"></div>
+<div id="preloader" aria-hidden="true"><div class="preloader-mark"><img src="/assets/images/logo/favicon.png" alt=""></div></div>
 
-<div id="preloader" aria-hidden="true">
-  <div class="preloader-mark"><img src="/assets/images/logo/greaterheight-logo.png" alt=""></div>
-</div>
-
-<div id="cookie-banner" role="alertdialog" aria-label="Cookie consent">
-  <p>We use cookies to improve your experience and analyse site usage. <a href="/legal/cookies/" style="color:var(--mint);text-decoration:underline;">Learn more</a></p>
-  <div class="cookie-actions">
-    <button class="cookie-btn settings" id="cookie-settings">Cookie Settings</button>
-    <button class="cookie-btn necessary" id="cookie-necessary">Only Necessary</button>
-    <button class="cookie-btn accept" id="cookie-accept">Accept All</button>
+<header class="site-header" id="site-header">
+  <div class="header-inner">
+    <div class="header-logo"><a href="/" aria-label="GreaterHeight Technologies home"><img src="/assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="160" height="40" class="logo-img"></a></div>
+    <nav id="main-nav" role="navigation" aria-label="Main navigation">
+      <ul class="nav-links" role="list">
+        <li class="nav-item" id="nav-who-we-are"><button aria-haspopup="true" aria-expanded="false" aria-controls="panel-who-we-are">Who We Are<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button><div class="mega-panel xxwide" id="panel-who-we-are"><div class="mega-panel-hd"><div class="mega-panel-eyebrow">Who We Are</div><div class="mega-hdesc">Over two decades of IT Consulting and Software Development</div></div><div class="mega-cols c4"><div><div class="mega-col-head">About Us</div><ul class="mega-links"><li><a href="/who-we-are/company-overview/">Company Overview</a></li><li><a href="/who-we-are/core-purpose-mission/">Core Purpose &amp; Mission</a></li><li><a href="/who-we-are/our-values/">Our Values</a></li><li><a href="/who-we-are/why-greaterheight/">Why GreaterHeight</a></li><li><a href="/who-we-are/our-team/">Our Team</a></li></ul></div><div><div class="mega-col-head">Insights</div><ul class="mega-links"><li><a href="/insights/brochure/">Brochure</a></li><li><a href="/case-studies/">Case Studies</a></li><li><a href="/insights/faq/">FAQ</a></li><li><a href="/insights/blog/">Blog &amp; Articles</a></li></ul></div><div><div class="mega-col-head">Become a Partner</div><ul class="mega-links"><li><a href="/partners/strategic/">Strategic Partnership</a></li><li><a href="/partners/affiliate/">Affiliate Partnership</a></li><li><a href="/partners/referral/">Referral Partnership</a></li></ul></div><div><div class="mega-col-head">Our Culture</div><ul class="mega-links"><li><a href="/culture/career-overview/">Career Overview</a></li><li><a href="/culture/career-opportunities/">Career Opportunities</a></li><li><a href="/culture/csr/">Corporate Social Responsibility</a></li></ul></div></div><div class="mega-panel-ft"><a href="/contact/" class="mega-cta-link">Talk to Us &#8594;</a></div></div></li>
+        <li class="nav-item" id="nav-what-we-do"><button aria-haspopup="true" aria-expanded="false" aria-controls="panel-what-we-do">What We Do<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button><div class="mega-panel xxwide" id="panel-what-we-do"><div class="mega-panel-hd"><div class="mega-panel-eyebrow">What We Do</div><div class="mega-hdesc">Governed delivery in the AI era.</div></div><div class="mega-cols c4"><div><div class="mega-col-head">Products &amp; Solutions</div><ul class="mega-links"><li><a href="/products/digitalsiwes/">DigitalSIWES</a></li><li><a href="/products/searchartisans/">SearchArtisans</a></li><li><a href="/products/ecertman/">eCertMan</a></li><li><a href="/products/matrimonyroll/">MatrimonyRoll</a></li></ul><div class="mega-col-subhead">AI &amp; Automation</div><ul class="mega-links"><li><a href="/what-we-do/ai/consulting/">AI Consulting</a></li><li><a href="/what-we-do/ai/augmented-development/">AI-Augmented Development</a></li><li><a href="/what-we-do/ai/generative-ai-llms/">Generative AI &amp; LLMs</a></li><li><a href="/what-we-do/ai/agents-automation/">AI Agents &amp; Automation</a></li><li><a href="/what-we-do/ai/production-assurance/">Production Assurance</a></li></ul></div><div><div class="mega-col-head">Product Engineering</div><ul class="mega-links"><li><a href="/what-we-do/engineering/custom-software/">Custom Software Development</a></li><li><a href="/what-we-do/engineering/cross-platform/">Cross Platform App Development</a></li><li><a href="/what-we-do/engineering/web-application/">Web Application Development</a></li><li><a href="/what-we-do/engineering/mobile-app/">Mobile App Development</a></li><li><a href="/what-we-do/engineering/mvp/">MVP Development</a></li><li><a href="/what-we-do/engineering/saas/">SaaS Development</a></li></ul></div><div><div class="mega-col-head">Data &amp; Cloud</div><ul class="mega-links"><li><a href="/what-we-do/data/engineering/">Data Engineering</a></li><li><a href="/what-we-do/data/analytics-bi/">Analytics &amp; BI</a></li><li><a href="/what-we-do/data/warehouse/">Data Warehouse</a></li><li><a href="/what-we-do/data/cloud-migration/" aria-current="page">Cloud Migration</a></li><li><a href="/what-we-do/data/cloud-devops/">Cloud &amp; DevOps</a></li><li><a href="/what-we-do/data/devops-solutions/">DevOps Solutions</a></li><li><a href="/what-we-do/data/cloud-solutions/">Cloud Solutions</a></li></ul><div class="mega-col-subhead">Enterprise &amp; Advisory</div><ul class="mega-links"><li><a href="/what-we-do/enterprise/legacy-modernisation/">Legacy Modernisation</a></li><li><a href="/what-we-do/enterprise/digital-transformation/">Digital Transformation</a></li><li><a href="/what-we-do/enterprise/consulting/">Business / Technology Consulting</a></li></ul></div><div><div class="mega-col-head">Digital Marketing</div><ul class="mega-links"><li><a href="/what-we-do/marketing/content/">Content Development Services</a></li><li><a href="/what-we-do/marketing/social-media/">Social Media Marketing</a></li><li><a href="/what-we-do/marketing/seo/">Search Engine Optimisation</a></li><li><a href="/what-we-do/marketing/ppc/">Pay Per Click</a></li><li><a href="/what-we-do/marketing/personal-branding/">Personal Branding</a></li><li><a href="/what-we-do/digital-pr-communication/">Digital PR &amp; Communication</a></li></ul></div></div><div class="mega-panel-ft"><p>Not sure where to start? Project Scoping is a fixed-fee 2&#8211;4 week engagement that de-risks any build.</p><a href="/contact/" class="mega-cta-link">Scope Your Project &#8594;</a></div></div></li>
+        <li class="nav-item"><a href="/how-we-do-it/">How We Do It</a></li>
+        <li class="nav-item" id="nav-who-we-serve"><button aria-haspopup="true" aria-expanded="false" aria-controls="panel-who-we-serve">Who We Serve<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button><div class="mega-panel" id="panel-who-we-serve"><div class="mega-cols"><ul class="mega-links"><li><a href="/who-we-serve/individuals">Individuals</a></li><li><a href="/who-we-serve/businesses">Businesses</a></li><li><a href="/who-we-serve/organisations">Organisations</a></li><li><a href="/who-we-serve/nations">Nations</a></li></ul></div></div></li>
+        <li class="nav-item" id="nav-industries"><button aria-haspopup="true" aria-expanded="false" aria-controls="panel-industries">Industries<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button><div class="mega-panel wide" id="panel-industries"><div class="mega-cols c3"><div><ul class="mega-links"><li><a href="/industries/agriculture">Agriculture</a></li><li><a href="/industries/media-entertainment">Media &amp; Entertainment</a></li><li><a href="/industries/education-elearning">Education &amp; eLearning</a></li></ul></div><div><ul class="mega-links"><li><a href="/industries/logistics">Logistics</a></li><li><a href="/industries/financial-technology">Financial Technology</a></li><li><a href="/industries/retail-ecommerce">Retail &amp; eCommerce</a></li><li><a href="/industries/healthcare">HealthCare</a></li></ul></div><div><ul class="mega-links"><li><a href="/industries/automotive">Automotive</a></li><li><a href="/industries/real-estate">Real Estate</a></li><li><a href="/industries/oil-gas">Oil &amp; Gas</a></li></ul></div></div></div></li>
+        <li class="nav-item"><a href="/contact/">Where We Are</a></li>
+        <li class="nav-item nav-search-trigger"><button id="search-btn" aria-label="Search site" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg></button></li>
+        <li class="nav-item nav-cta"><a href="/contact" class="btn-primary">Start a Project</a></li>
+      </ul>
+    </nav>
+    <button class="ham-btn" id="ham-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav"><svg viewBox="0 0 24 24" width="24" height="24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
   </div>
-</div>
-
-<nav id="main-nav" role="navigation" aria-label="Main navigation">
-  <div class="wrap nav-inner">
-    <a href="/" class="logo" aria-label="GreaterHeight Technologies: home">
-      <img src="/assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="160" height="40" class="logo-img">
-    </a>
-    <ul class="nav-links" role="list">
-      <li class="nav-item" id="nav-who-we-are">
-        <button aria-haspopup="true" aria-expanded="false" aria-controls="panel-who-we-are">Who We Are<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
-        <div class="mega-panel xxwide" id="panel-who-we-are" role="region" aria-label="Who We Are submenu">
-          <div class="mega-panel-hd"><div class="mega-panel-eyebrow">Who We Are</div><div class="mega-hdesc">Over two decades of IT Consulting and Software Development</div></div>
-          <div class="mega-inner mega-cols c4">
-            <div><div class="mega-col-head">About Us</div><ul class="mega-links"><li><a href="/who-we-are/company-overview/">Company Overview</a></li><li><a href="/who-we-are/core-purpose-mission/">Core Purpose &amp; Mission</a></li><li><a href="/who-we-are/our-values/">Our Values</a></li><li><a href="/who-we-are/why-greaterheight/">Why GreaterHeight</a></li><li><a href="/who-we-are/our-team/">Our Team</a></li><li><a href="/who-we-are/our-approach/">Our Approach</a></li></ul></div>
-            <div><div class="mega-col-head">Insights</div><ul class="mega-links"><li><a href="/insights/brochure/">Brochure</a></li><li><a href="/insights/webinars/">Webinars</a></li><li><a href="/case-studies/">Case Studies</a></li><li><a href="/insights/faq/">FAQ</a></li><li><a href="/insights/white-papers/">White Papers</a></li><li><a href="/insights/testimonials/">Client Reviews &amp; Testimonials</a></li><li><a href="/insights/blog/">Blog &amp; Articles</a></li></ul></div>
-            <div><div class="mega-col-head">Become a Partner</div><ul class="mega-links"><li><a href="/partners/strategic/">Strategic Partnership</a></li><li><a href="/partners/affiliate/">Affiliate Partnership</a></li><li><a href="/partners/referral/">Referral Partnership</a></li></ul></div>
-            <div><div class="mega-col-head">Our Culture</div><ul class="mega-links"><li><a href="/culture/career-overview/">Career Overview</a></li><li><a href="/culture/career-opportunities/">Career Opportunities</a></li><li><a href="/culture/csr/">Corporate Social Responsibility</a></li></ul></div>
-          </div>
-          <div class="mega-panel-ft"><a href="/contact/" class="mega-cta-link">Talk to Us &#8594;</a></div>
-        </div>
-      </li>
-      <li class="nav-item" id="nav-what-we-do">
-        <button aria-haspopup="true" aria-expanded="false" aria-controls="panel-what-we-do">What We Do<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
-        <div class="mega-panel xxwide" id="panel-what-we-do" role="region" aria-label="What We Do submenu">
-          <div class="mega-panel-hd"><div class="mega-panel-eyebrow">What We Do</div><div class="mega-hdesc">Governed delivery in the AI era.</div></div>
-          <div class="mega-inner mega-cols c4">
-            <div>
-              <div class="mega-col-head">Products &amp; Solutions</div>
-              <ul class="mega-links"><li><a href="/products/digitalsiwes/">DigitalSIWES</a></li><li><a href="/products/searchartisans/">SearchArtisans</a></li><li><a href="/products/ecertman/">eCertMan</a></li><li><a href="/products/matrimonyroll/">MatrimonyRoll</a></li><li><a href="/products/greaterheight-academy/">GreaterHeight Academy</a></li></ul>
-              <div class="mega-col-subhead">AI &amp; Automation</div>
-              <ul class="mega-links"><li><a href="/what-we-do/ai/consulting/">AI Consulting</a></li><li><a href="/what-we-do/ai/augmented-development/">AI-Augmented Development</a></li><li><a href="/what-we-do/ai/generative-ai-llms/">Generative AI &amp; LLMs</a></li><li><a href="/what-we-do/ai/agents-automation/">AI Agents &amp; Automation</a></li></ul>
-            </div>
-            <div>
-              <div class="mega-col-head">Product Engineering</div>
-              <ul class="mega-links"><li><a href="/what-we-do/engineering/custom-software/">Custom Software Development</a></li><li><a href="/what-we-do/engineering/cross-platform/">Cross Platform App Development</a></li><li><a href="/what-we-do/engineering/web-application/">Web Application Development</a></li><li><a href="/what-we-do/engineering/mobile-app/">Mobile App Development</a></li><li><a href="/what-we-do/engineering/mvp/">MVP Development</a></li><li><a href="/what-we-do/engineering/saas/">SaaS Development</a></li></ul>
-            </div>
-            <div>
-              <div class="mega-col-head">Data &amp; Cloud</div>
-              <ul class="mega-links"><li><a href="/what-we-do/data/engineering/">Data Engineering</a></li><li><a href="/what-we-do/data/analytics-bi/">Analytics &amp; BI</a></li><li><a href="/what-we-do/data/warehouse/">Data Warehouse</a></li><li><a href="/what-we-do/data/cloud-migration/" aria-current="page">Cloud Migration</a></li><li><a href="/what-we-do/data/cloud-devops/">Cloud &amp; DevOps</a></li><li><a href="/what-we-do/data/devops-solutions/">DevOps Solutions</a></li><li><a href="/what-we-do/data/cloud-solutions/">Cloud Solutions</a></li></ul>
-              <div class="mega-col-subhead">Enterprise &amp; Advisory</div>
-              <ul class="mega-links"><li><a href="/what-we-do/enterprise/legacy-modernisation/">Legacy Modernisation</a></li><li><a href="/what-we-do/enterprise/digital-transformation/">Digital Transformation</a></li><li><a href="/what-we-do/enterprise/consulting/">Business / Technology Consulting</a></li></ul>
-            </div>
-            <div>
-              <div class="mega-col-head">Digital Marketing</div>
-              <ul class="mega-links"><li><a href="/what-we-do/marketing/content/">Content Development Services</a></li><li><a href="/what-we-do/marketing/social-media/">Social Media Marketing</a></li><li><a href="/what-we-do/marketing/reputation/">Online Reputation Management</a></li><li><a href="/what-we-do/marketing/seo/">Search Engine Optimisation</a></li><li><a href="/what-we-do/marketing/ppc/">Pay Per Click</a></li><li><a href="/what-we-do/marketing/personal-branding/">Personal Branding</a></li><li><a href="/what-we-do/digital-pr-communication/">Digital PR &amp; Communication</a></li></ul>
-            </div>
-          </div>
-          <div class="mega-panel-ft"><p>Not sure where to start? Project Scoping is a fixed-fee 2 to 4 week engagement that de-risks any build.</p><a href="/contact/" class="mega-cta-link">Scope Your Project &#8594;</a></div>
-        </div>
-      </li>
-      <li class="nav-item"><a href="/how-we-do-it/">How We Do It</a></li>
-      <li class="nav-item" id="nav-who-we-serve">
-        <button aria-haspopup="true" aria-expanded="false" aria-controls="panel-who-we-serve">Who We Serve<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
-        <div class="mega-panel" id="panel-who-we-serve" role="region" aria-label="Who We Serve submenu">
-          <div class="mega-inner"><ul class="mega-links"><li><a href="/who-we-serve/individuals">Individuals</a></li><li><a href="/who-we-serve/businesses">Businesses</a></li><li><a href="/who-we-serve/organisations">Organisations</a></li><li><a href="/who-we-serve/nations">Nations</a></li></ul></div>
-        </div>
-      </li>
-      <li class="nav-item" id="nav-industries">
-        <button aria-haspopup="true" aria-expanded="false" aria-controls="panel-industries">Industries<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
-        <div class="mega-panel wide" id="panel-industries" role="region" aria-label="Industries submenu">
-          <div class="mega-inner mega-cols c3">
-            <div><ul class="mega-links"><li><a href="/industries/agriculture">Agriculture</a></li><li><a href="/industries/media-entertainment">Media &amp; Entertainment</a></li><li><a href="/industries/education-elearning">Education &amp; eLearning</a></li><li><a href="/industries/travel-hospitality">Travel &amp; Hospitality</a></li></ul></div>
-            <div><ul class="mega-links"><li><a href="/industries/logistics">Logistics</a></li><li><a href="/industries/financial-technology">Financial Technology</a></li><li><a href="/industries/retail-ecommerce">Retail &amp; eCommerce</a></li><li><a href="/industries/healthcare">HealthCare</a></li></ul></div>
-            <div><ul class="mega-links"><li><a href="/industries/automotive">Automotive</a></li><li><a href="/industries/isvs-product-companies">ISVs &amp; Product Companies</a></li><li><a href="/industries/real-estate">Real Estate</a></li></ul></div>
-          </div>
-        </div>
-      </li>
-      <li class="nav-item"><a href="/contact/">Where We Are</a></li>
-      <li class="nav-item nav-search-trigger">
-        <button id="search-btn" aria-label="Search site" aria-haspopup="dialog" aria-controls="search-overlay">
-          <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
-        </button>
-      </li>
-      <li class="nav-item nav-cta"><a href="/contact" class="btn">Start a Project</a></li>
-    </ul>
-    <button class="ham-btn" id="ham-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
-    </button>
-  </div>
-</nav>
+</header>
 
 <div id="mobile-nav" role="dialog" aria-modal="true" aria-label="Navigation menu">
   <div class="mobile-drawer">
-    <div class="drawer-head">
-      <a href="/" class="logo" aria-label="GreaterHeight home"><img src="/assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="140" height="38" class="logo-img"></a>
-      <button class="drawer-close" id="drawer-close" aria-label="Close navigation"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
-    </div>
+    <div class="drawer-head"><a href="/" aria-label="GreaterHeight home"><img src="/assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="140" height="38" class="logo-img"></a><button class="drawer-close" id="drawer-close" aria-label="Close navigation"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div>
     <nav class="drawer-links" aria-label="Mobile navigation">
-      <div class="drawer-item">
-        <button onclick="toggleDrawer(this)">Who We Are <span>+</span></button>
-        <div class="drawer-sub">
-          <a href="/who-we-are/company-overview">Company Overview</a>
-          <a href="/who-we-are/our-team">Our Team</a>
-          <a href="/case-studies/">Case Studies</a>
-        </div>
-      </div>
-      <div class="drawer-item">
-        <button onclick="toggleDrawer(this)">What We Do <span>+</span></button>
-        <div class="drawer-sub">
-          <div class="drawer-sub-head">Data &amp; Cloud</div>
-          <a href="/what-we-do/data/engineering">Data Engineering</a>
-          <a href="/what-we-do/data/analytics-bi">Analytics &amp; BI</a>
-          <a href="/what-we-do/data/warehouse">Data Warehouse</a>
-          <a href="/what-we-do/data/cloud-migration">Cloud Migration</a>
-          <a href="/what-we-do/data/cloud-devops">Cloud &amp; DevOps</a>
-          <a href="/what-we-do/data/devops-solutions">DevOps Solutions</a>
-          <a href="/what-we-do/data/cloud-solutions">Cloud Solutions</a>
-          <div class="drawer-sub-head">Product Engineering</div>
-          <a href="/what-we-do/engineering/custom-software">Custom Software Development</a>
-          <a href="/what-we-do/engineering/mobile-app">Mobile App Development</a>
-        </div>
-      </div>
+      <div class="drawer-item"><button onclick="toggleDrawer(this)">Who We Are <span>+</span></button><div class="drawer-sub"><a href="/who-we-are/company-overview">Company Overview</a><a href="/who-we-are/our-team">Our Team</a></div></div>
+      <div class="drawer-item"><button onclick="toggleDrawer(this)">What We Do <span>+</span></button><div class="drawer-sub"><div class="drawer-sub-head">Data &amp; Cloud</div><a href="/what-we-do/data/engineering/">Data Engineering</a><a href="/what-we-do/data/warehouse/">Data Warehouse</a><a href="/what-we-do/data/cloud-migration/" aria-current="page">Cloud Migration</a><a href="/what-we-do/data/cloud-devops/">Cloud &amp; DevOps</a><div class="drawer-sub-head">AI &amp; Automation</div><a href="/what-we-do/ai/consulting/">AI Consulting</a><a href="/what-we-do/ai/production-assurance/">Production Assurance</a><div class="drawer-sub-head">Product Engineering</div><a href="/what-we-do/engineering/custom-software">Custom Software</a><a href="/what-we-do/engineering/saas">SaaS Development</a></div></div>
       <div class="drawer-item"><a href="/how-we-do-it/">How We Do It</a></div>
-      <div class="drawer-item">
-        <button onclick="toggleDrawer(this)">Who We Serve <span>+</span></button>
-        <div class="drawer-sub">
-          <a href="/who-we-serve/individuals">Individuals</a>
-          <a href="/who-we-serve/businesses">Businesses</a>
-          <a href="/who-we-serve/organisations">Organisations</a>
-          <a href="/who-we-serve/nations">Nations</a>
-        </div>
-      </div>
       <div class="drawer-item"><a href="/contact/">Where We Are</a></div>
-      <div class="drawer-cta"><a href="/contact" class="btn-primary" style="width:100%;justify-content:center;">Start a Project</a></div>
+      <div class="drawer-cta"><a href="/contact" class="btn-primary" style="width:100%;">Start a Project</a></div>
     </nav>
   </div>
 </div>
 
-<main id="main-content">
+<main id="main">
+  <div class="breadcrumb"><div class="container"><nav aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/what-we-do/">What We Do</a><span class="sep">/</span><a href="/what-we-do/data/">Data &amp; Cloud</a><span class="sep">/</span><span>Cloud Migration</span></nav></div></div>
 
-  <!-- HERO -->
-  <section class="page-hero photo-hero" style="background-image:url('/assets/images/cloud-migration/hero-bg.jpg')" aria-labelledby="hero-heading">
-    <div class="page-hero-inner">
-      <div class="hero-copy">
-        <p class="hero-eyebrow reveal">Data &amp; Cloud</p>
-        <h1 id="hero-heading" class="reveal">Move to cloud.<br><strong>Stay in control.</strong></h1>
-        <p class="page-hero-lead reveal">Most cloud migrations fail not because of the technology, but because of the planning. GreaterHeight runs structured, phased migrations that protect your operations, your data, and your budget at every stage of the journey.</p>
-        <div class="hero-ctas reveal">
-          <a href="/contact/" class="btn-primary">Plan Your Migration</a>
-          <a href="/what-we-do/data/cloud-solutions/" class="btn-ghost">Cloud Solutions &#8594;</a>
+  <section class="page-hero photo-hero reveal" style="background-image:url('/assets/images/what-we-do/data/cloud-migration/hero-bg.jpg');" aria-labelledby="hero-h1">
+    <div class="container">
+      <div class="page-hero-inner">
+        <p class="page-hero-label">Data &amp; Cloud</p>
+        <h1 id="hero-h1">Cloud migrations that land <em>without disruption</em></h1>
+        <p class="page-hero-desc">We plan and execute cloud migrations to AWS, Azure, and GCP with zero-downtime cutover strategies, risk governance at every stage, and full post-migration validation that confirms your workloads are performing correctly before we stand down.</p>
+        <div class="page-hero-btns">
+          <a href="/contact" class="btn-primary">Start a Migration Assessment</a>
+          <a href="/what-we-do/data/cloud-devops/" class="btn-outline-white">Cloud &amp; DevOps</a>
         </div>
       </div>
-      <div class="hero-visual" aria-hidden="true">
-        <div class="phase-tracker reveal">
-          <p class="phase-tracker-label">The 5-Phase Journey</p>
-          <div class="phase-steps">
-            <div class="phase-step-mini">
-              <div class="phase-step-dot">1</div>
-              <div class="phase-step-info">
-                <div class="phase-step-name">Assess</div>
-                <div class="phase-step-hint">Inventory, dependencies, TCO</div>
-              </div>
-            </div>
-            <div class="phase-step-mini">
-              <div class="phase-step-dot">2</div>
-              <div class="phase-step-info">
-                <div class="phase-step-name">Plan</div>
-                <div class="phase-step-hint">Architecture, sequence, risk register</div>
-              </div>
-            </div>
-            <div class="phase-step-mini">
-              <div class="phase-step-dot">3</div>
-              <div class="phase-step-info">
-                <div class="phase-step-name">Execute</div>
-                <div class="phase-step-hint">Phased migration, parallel testing</div>
-              </div>
-            </div>
-            <div class="phase-step-mini">
-              <div class="phase-step-dot">4</div>
-              <div class="phase-step-info">
-                <div class="phase-step-name">Cutover</div>
-                <div class="phase-step-hint">Zero-downtime switch, rollback ready</div>
-              </div>
-            </div>
-            <div class="phase-step-mini">
-              <div class="phase-step-dot">5</div>
-              <div class="phase-step-info">
-                <div class="phase-step-name">Stabilise</div>
-                <div class="phase-step-hint">Monitor, optimise, hand over</div>
-              </div>
-            </div>
+    </div>
+  </section>
+
+  <div class="stats-band">
+    <div class="container">
+      <div class="stats-row">
+        <div class="stat-item"><span class="stat-number">3<span class="stat-unit"> Clouds</span></span><span class="stat-label">AWS, Azure &amp; GCP Migration Expertise</span></div>
+        <div class="stat-item"><span class="stat-number">Zero<span class="stat-unit">-Downtime</span></span><span class="stat-label">Parallel-Running Cutover Strategies</span></div>
+        <div class="stat-item"><span class="stat-number">Risk<span class="stat-unit">-Governed</span></span><span class="stat-label">Staged Migration with Rollback at Every Phase</span></div>
+        <div class="stat-item"><span class="stat-number">Full<span class="stat-unit"> Validation</span></span><span class="stat-label">Post-Migration Performance Baselines</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="section reveal">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-image">
+          <img src="/assets/images/what-we-do/data/cloud-migration/story.jpg" alt="A cloud architect reviewing a migration dependency map showing workloads moving from on-premises to cloud environments" loading="lazy" onerror="this.style.opacity='0'">
+          <div class="img-overlay"></div>
+          <div class="story-badge"><div class="badge-label">AWS / Azure / GCP</div></div>
+        </div>
+        <div class="story-content">
+          <p class="section-label">Our Approach</p>
+          <h2 class="section-title">Migration risk is not a reason to stay on legacy infrastructure. It is a reason to plan better.</h2>
+          <p>Cloud migration failures are rarely failures of execution. They are failures of discovery: applications with undocumented dependencies, databases with more data than estimated, integrations with third-party systems that nobody mapped. The migration plan was sound; the inventory was wrong. We start every engagement with discovery precisely because the plan is only as reliable as the information it is built on.</p>
+          <p>Once we understand what you have, we design a migration strategy that matches each workload to the approach that balances speed, cost, and cloud benefit correctly: lift-and-shift for stable workloads where the priority is getting off legacy hardware quickly; re-platforming for applications where managed services eliminate significant operational overhead; re-architecting for systems where cloud-native patterns would deliver meaningful business value.</p>
+          <p>Cutover is the moment every migration team is most focused on, but it is not the hardest part of the engagement. The hard work is in the weeks of parallel running, data synchronisation, and validation that make a cutover routine rather than heroic. We engineer migrations so that by the time we cut traffic over, we have already seen the cloud environment perform under realistic load, and we have a tested rollback procedure that takes minutes, not hours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt reveal">
+    <div class="container">
+      <p class="section-label">What We Build</p>
+      <h2 class="section-title">Six capability areas in Cloud Migration</h2>
+      <p class="section-lead">From migration readiness assessment to post-migration optimisation, we govern every phase of the journey to the cloud.</p>
+      <div class="capability-grid">
+        <div class="capability-card">
+          <div class="capability-num">01</div>
+          <div class="capability-body">
+            <h3>Migration Readiness Assessment</h3>
+            <p>Structured discovery of your existing infrastructure, applications, and data: application dependency mapping, database and storage inventory, network architecture review, security and compliance requirements analysis, and total cost of ownership modelling for the target cloud environment. The output is a migration strategy document that specifies which workloads to move, in which order, using which migration approach, and with what risk mitigation at each stage.</p>
+          </div>
+        </div>
+        <div class="capability-card">
+          <div class="capability-num">02</div>
+          <div class="capability-body">
+            <h3>Lift-and-Shift (Rehost) Migration</h3>
+            <p>Migration of workloads to cloud infrastructure with minimal application changes, using cloud-native replication and migration tools: AWS Application Migration Service, Azure Migrate, and Google Cloud Migrate. We handle agent deployment, replication configuration, test migrations, cutover planning, and DNS and load balancer reconfiguration. For organisations needing to exit on-premises data centres quickly, lift-and-shift is the fastest path to cloud with the lowest execution risk.</p>
+          </div>
+        </div>
+        <div class="capability-card">
+          <div class="capability-num">03</div>
+          <div class="capability-body">
+            <h3>Re-platforming Migration</h3>
+            <p>Targeted optimisation of applications during migration to exploit managed services: moving from self-managed databases to RDS, Aurora, or Cloud SQL; from self-managed message queues to SQS, Service Bus, or Pub/Sub; from on-premises web servers to managed container services. Re-platforming reduces the operational overhead of running the application without requiring a full re-architecture, and it typically delivers 30 to 50 per cent cost savings over lift-and-shift for applications with significant infrastructure management costs.</p>
+          </div>
+        </div>
+        <div class="capability-card">
+          <div class="capability-num">04</div>
+          <div class="capability-body">
+            <h3>Database Migration</h3>
+            <p>Migration of relational and non-relational databases to cloud-managed equivalents, using change data capture to achieve near-zero-downtime cutovers. We handle homogeneous migrations (PostgreSQL to RDS PostgreSQL, MySQL to Cloud SQL MySQL) and heterogeneous migrations (Oracle to Aurora PostgreSQL, SQL Server to Azure SQL) using AWS DMS, Azure Database Migration Service, and Google Database Migration Service, with schema conversion where required and full validation of data integrity after migration.</p>
+          </div>
+        </div>
+        <div class="capability-card">
+          <div class="capability-num">05</div>
+          <div class="capability-body">
+            <h3>Cutover Planning &amp; Execution</h3>
+            <p>Design and execution of the cutover procedure that moves production traffic from the source environment to the cloud environment: parallel running configuration, data synchronisation monitoring, pre-cutover validation checklists, communication plans for stakeholders and downstream systems, the cutover procedure itself, and rollback criteria and procedure. We rehearse the cutover in a staging environment before the production event, so the team is executing a practised procedure rather than navigating a novel one under pressure.</p>
+          </div>
+        </div>
+        <div class="capability-card">
+          <div class="capability-num">06</div>
+          <div class="capability-body">
+            <h3>Post-Migration Optimisation</h3>
+            <p>Hyper-care monitoring in the period immediately after cutover, followed by systematic optimisation of the cloud environment against the performance and cost baselines established during migration planning. We identify right-sizing opportunities for compute and storage, implement Reserved Instance or Committed Use Discount strategies for predictable workloads, decommission source environment resources on a defined schedule, and transfer operational knowledge to your internal team.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- BREADCRUMB -->
-  <nav class="breadcrumb" aria-label="Breadcrumb">
-    <div class="breadcrumb-inner">
-      <a href="/">Home</a>
-      <span aria-hidden="true">&#8250;</span>
-      <a href="/what-we-do/">What We Do</a>
-      <span aria-hidden="true">&#8250;</span>
-      <span class="current" aria-current="page">Cloud Migration</span>
-    </div>
-  </nav>
-
-  <!-- THE COST OF STAYING -->
-  <section class="section" aria-labelledby="cost-heading">
-    <div class="wrap">
-      <div class="cost-split">
-        <div class="reveal">
-          <img src="/assets/images/cloud-migration/legacy-review.jpg" alt="IT team reviewing legacy infrastructure constraints" loading="lazy" class="cost-split-img">
+  <section class="section section-dark reveal">
+    <div class="container">
+      <p class="section-label">How We Work</p>
+      <h2 class="section-title" style="color:var(--white);">Six principles that govern every cloud migration engagement</h2>
+      <div class="principles-grid">
+        <div class="principle-card">
+          <h4>Discovery Before Design</h4>
+          <p>Migration plans built on assumed inventory are migration plans waiting to fail. Every dependency we discover after migration has started is a risk that could have been a design decision before it started. We invest heavily in discovery because the quality of the inventory determines the reliability of everything that follows.</p>
         </div>
-        <div class="reveal">
-          <p class="section-label">Why Move Now</p>
-          <div class="rule-line"></div>
-          <h2 class="section-title" id="cost-heading">Legacy infrastructure has a cost you are paying every month</h2>
-          <p style="font-size:var(--ts-sm);color:var(--txt-2);line-height:1.75;margin-bottom:var(--sp-5);">On-premise servers age faster than budgets allow. Scaling means procurement cycles measured in weeks. Disaster recovery sits in the same building as production. And the talent pool for proprietary stack maintenance shrinks every year. These are not hypothetical risks. They are operational constraints that affect what your business can ship, and how fast.</p>
-          <div class="cost-stats">
-            <div class="cost-stat">
-              <div class="cost-stat-figure">3.5x</div>
-              <div class="cost-stat-desc">Higher total cost of ownership for unmanaged on-premise versus equivalent cloud workloads over five years, including staff, hardware refresh, and downtime costs</div>
-            </div>
-            <div class="cost-stat">
-              <div class="cost-stat-figure">72%</div>
-              <div class="cost-stat-desc">Of failed migrations trace back to insufficient discovery and planning, not technology failure, which is exactly why we spend Phase 1 and 2 getting this right before moving anything</div>
-            </div>
-            <div class="cost-stat">
-              <div class="cost-stat-figure">40%</div>
-              <div class="cost-stat-desc">Average infrastructure cost reduction within 12 months of a well-executed migration, through right-sizing, reserved instances, and elimination of idle capacity</div>
-            </div>
-          </div>
+        <div class="principle-card">
+          <h4>Rollback Is Not Failure</h4>
+          <p>A rollback procedure that works is a sign of a well-planned migration. We design rollback into every phase of the engagement, so that if any stage of the migration reveals an unexpected problem, we can return to the previous state quickly, without data loss, and investigate before proceeding. Rollback is a risk management tool, not an admission of defeat.</p>
+        </div>
+        <div class="principle-card">
+          <h4>Test Like Production</h4>
+          <p>Staging environments that do not resemble production in scale, traffic patterns, and data volume cannot validate that the cloud environment will perform correctly under real load. We test with representative data volumes and realistic synthetic traffic, and we treat discrepancies between test results and production expectations as signals to investigate before cutover.</p>
+        </div>
+        <div class="principle-card">
+          <h4>Security Is Not an Afterthought</h4>
+          <p>Migration is an active security risk. Data in transit during migration must be encrypted, migration credentials must be tightly scoped and time-limited, and the cloud environment's security posture must be validated before it receives production traffic. We design security into the migration architecture from the first day of the engagement.</p>
+        </div>
+        <div class="principle-card">
+          <h4>Cost Modelling Before Commitment</h4>
+          <p>Cloud cost surprises after migration are common and avoidable. We build a cost model for the target environment before migration begins, based on actual workload profiles rather than vendor calculators, and we monitor cost against the model after migration to identify and correct any divergence before it becomes significant.</p>
+        </div>
+        <div class="principle-card">
+          <h4>Knowledge Transfer Is Part of the Engagement</h4>
+          <p>A migration that lands cleanly but leaves your team dependent on the migration partner for ongoing operations has not fully succeeded. We document the target architecture, the operational procedures, and the monitoring and alerting setup, and we ensure your team is able to operate the cloud environment independently before we close the engagement.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- MIGRATION STRATEGIES -->
-  <section class="section section-alt" aria-labelledby="strategy-heading">
-    <div class="wrap">
-      <div class="reveal">
-        <p class="section-label">Migration Approaches</p>
-        <div class="rule-line"></div>
-        <h2 class="section-title" id="strategy-heading">We choose the right strategy for each workload</h2>
-        <p class="section-lead">Not every system deserves the same treatment. Some workloads need to move fast. Others need to evolve as they move. We assess each application and select the approach that balances speed, cost, and long-term value.</p>
-      </div>
-      <div class="strategy-grid">
-        <div class="strategy-card rehost reveal">
-          <span class="strategy-tag">Rehost</span>
-          <h3>Lift and Shift</h3>
-          <p>Move workloads to cloud infrastructure with minimal changes to the application. The fastest path to cloud, capturing immediate operational benefits without refactoring cost.</p>
-          <div class="strategy-when">Best for</div>
-          <div class="strategy-when-text">Applications with stable architectures that need to escape hardware refresh cycles quickly. Databases, file servers, and legacy line-of-business apps that work but cannot justify redesign investment.</div>
-        </div>
-        <div class="strategy-card replatform reveal">
-          <span class="strategy-tag">Replatform</span>
-          <h3>Lift, Tinker, and Shift</h3>
-          <p>Migrate with targeted optimisations that unlock cloud-native efficiencies, without redesigning the application core. A middle path that delivers meaningful gains without full refactoring risk.</p>
-          <div class="strategy-when">Best for</div>
-          <div class="strategy-when-text">Systems where managed services can replace self-managed components. Moving from self-hosted databases to RDS, from on-premise object storage to S3, or switching to managed container orchestration.</div>
-        </div>
-        <div class="strategy-card refactor reveal">
-          <span class="strategy-tag">Refactor</span>
-          <h3>Re-architect for Cloud</h3>
-          <p>Redesign and rebuild applications to fully exploit cloud-native patterns: serverless compute, event-driven architectures, horizontal auto-scaling, and managed data services.</p>
-          <div class="strategy-when">Best for</div>
-          <div class="strategy-when-text">High-growth applications where scalability, global reach, or cost efficiency at scale justify the investment. Teams that need to remove architectural ceilings from their core product.</div>
-        </div>
+  <section class="section reveal">
+    <div class="container">
+      <div class="pull-quote">
+        <blockquote>A migration that surprises you at cutover was not a migration problem. It was a discovery problem. <strong>The investment in knowing what you have is what makes the cutover boring.</strong></blockquote>
+        <p class="pull-quote-attr">GreaterHeight Technologies, Cloud Migration Practice</p>
       </div>
     </div>
   </section>
 
-  <!-- 5-PHASE JOURNEY (centrepiece) -->
-  <section class="section-dark journey-section" aria-labelledby="journey-heading">
-    <div class="wrap">
-      <div class="reveal">
-        <p class="section-label-light">Our Engagement</p>
-        <div class="rule-line"></div>
-        <h2 class="section-title-white" id="journey-heading">The 5-phase migration journey</h2>
-        <p class="section-lead-white">Every migration engagement follows this structure. Each phase has a defined scope, a set of deliverables your team approves before the next phase begins, and a clear exit criterion. Nothing proceeds without sign-off.</p>
-      </div>
-      <div class="journey-phases">
-
-        <div class="journey-phase reveal">
-          <div class="journey-phase-left">
-            <div class="journey-phase-num">1</div>
-            <div class="journey-phase-name">Assess</div>
-            <div class="journey-phase-duration">Weeks 1 to 3</div>
-          </div>
-          <div class="journey-phase-body">
-            <h3>Understand before you move anything</h3>
-            <p>We conduct a full discovery of your current estate: every server, service, database, and integration point. We map dependencies between systems so nothing gets stranded during migration. We calculate the true total cost of your current state and model what equivalent workloads cost in each target cloud.</p>
-            <ul>
-              <li>Application inventory and workload classification</li>
-              <li>Dependency mapping across services and databases</li>
-              <li>Total cost of ownership analysis, current versus cloud</li>
-              <li>Risk and compliance assessment by workload</li>
-            </ul>
-          </div>
-          <div class="journey-deliverable">
-            <div class="journey-deliverable-label">Phase Deliverables</div>
-            <ul>
-              <li>Migration readiness report</li>
-              <li>Workload portfolio with complexity ratings</li>
-              <li>TCO comparison document</li>
-              <li>Recommended target cloud(s)</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="journey-phase reveal">
-          <div class="journey-phase-left">
-            <div class="journey-phase-num">2</div>
-            <div class="journey-phase-name">Plan</div>
-            <div class="journey-phase-duration">Weeks 3 to 6</div>
-          </div>
-          <div class="journey-phase-body">
-            <h3>Design the target state before writing a single script</h3>
-            <p>We design the target cloud architecture, select migration strategies per workload, sequence the migration in waves that protect critical systems, and build the risk register with specific mitigation controls for each wave. Your team reviews and approves every decision before execution begins.</p>
-            <ul>
-              <li>Target cloud architecture design and review</li>
-              <li>Migration wave sequencing (low-risk first)</li>
-              <li>Network, security, and identity design in target cloud</li>
-              <li>Cutover strategy and rollback criteria</li>
-            </ul>
-          </div>
-          <div class="journey-deliverable">
-            <div class="journey-deliverable-label">Phase Deliverables</div>
-            <ul>
-              <li>Target architecture diagrams</li>
-              <li>Wave-by-wave migration plan</li>
-              <li>Risk register with controls</li>
-              <li>Cutover runbook (draft)</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="journey-phase reveal">
-          <div class="journey-phase-left">
-            <div class="journey-phase-num">3</div>
-            <div class="journey-phase-name">Execute</div>
-            <div class="journey-phase-duration">Weeks 6 to 18</div>
-          </div>
-          <div class="journey-phase-body">
-            <h3>Migrate wave by wave, test before you proceed</h3>
-            <p>Execution follows the approved wave plan. Each wave migrates a cohort of workloads, runs a parallel validation period where new and old environments operate simultaneously, and achieves sign-off from application owners before the next wave begins. No surprises are acceptable mid-flight.</p>
-            <ul>
-              <li>Automated or scripted workload migration per wave</li>
-              <li>Parallel running and functional equivalence testing</li>
-              <li>Performance baseline comparison against on-premise</li>
-              <li>Application owner sign-off before each wave proceeds</li>
-            </ul>
-          </div>
-          <div class="journey-deliverable">
-            <div class="journey-deliverable-label">Phase Deliverables</div>
-            <ul>
-              <li>Wave-by-wave migration reports</li>
-              <li>Test results and sign-off records</li>
-              <li>Updated cutover runbook</li>
-              <li>Go-live readiness checklist</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="journey-phase reveal">
-          <div class="journey-phase-left">
-            <div class="journey-phase-num">4</div>
-            <div class="journey-phase-name">Cutover</div>
-            <div class="journey-phase-duration">Planned window</div>
-          </div>
-          <div class="journey-phase-body">
-            <h3>Switch with a plan, a timer, and a rollback trigger</h3>
-            <p>Cutover is planned to the minute. We use the previously validated runbook, execute with dedicated engineers on call throughout, monitor live metrics in real time, and maintain a clear rollback trigger that your team can invoke at any point during the window. The word "surprise" does not appear in this phase.</p>
-            <ul>
-              <li>Scheduled cutover window agreed with stakeholders</li>
-              <li>DNS, load balancer, and traffic routing switchover</li>
-              <li>Real-time monitoring of error rates, latency, and throughput</li>
-              <li>Rollback trigger defined, tested, and ready throughout the window</li>
-            </ul>
-          </div>
-          <div class="journey-deliverable">
-            <div class="journey-deliverable-label">Phase Deliverables</div>
-            <ul>
-              <li>Signed cutover record</li>
-              <li>Go-live confirmation report</li>
-              <li>Hypercare support commitment</li>
-              <li>Legacy decommission schedule</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="journey-phase reveal">
-          <div class="journey-phase-left">
-            <div class="journey-phase-num">5</div>
-            <div class="journey-phase-name">Stabilise</div>
-            <div class="journey-phase-duration">Weeks 1 to 6 post-cutover</div>
-          </div>
-          <div class="journey-phase-body">
-            <h3>Optimise, document, and hand over cleanly</h3>
-            <p>The first weeks post-cutover are for hardening, not celebrating. We monitor for performance drift, right-size resources against actual load, resolve any issues that emerged under production traffic, and produce the documentation and runbooks your team needs to operate the environment independently.</p>
-            <ul>
-              <li>Hypercare monitoring and rapid-response support</li>
-              <li>Resource right-sizing against real production load</li>
-              <li>Cost optimisation review and reserved instance planning</li>
-              <li>Runbook and operations documentation handover</li>
-            </ul>
-          </div>
-          <div class="journey-deliverable">
-            <div class="journey-deliverable-label">Phase Deliverables</div>
-            <ul>
-              <li>Operations runbook and playbooks</li>
-              <li>Cost optimisation report</li>
-              <li>Monitoring and alerting setup</li>
-              <li>Post-migration review and recommendations</li>
-            </ul>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- RISK CONTROLS -->
-  <section class="section" aria-labelledby="risk-heading">
-    <div class="wrap">
-      <div class="reveal">
-        <p class="section-label">De-Risk By Design</p>
-        <div class="rule-line"></div>
-        <h2 class="section-title" id="risk-heading">How we protect your business during migration</h2>
-        <p class="section-lead">The risk in a cloud migration is not that the technology fails. It is that the wrong decision gets made at the wrong moment. Our engagement model is designed to prevent that.</p>
-      </div>
-      <div class="risk-grid">
-        <div class="risk-item reveal">
-          <div class="risk-icon">
-            <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-          </div>
-          <h3>Rollback at every stage</h3>
-          <p>We design and test rollback procedures for every wave before migration begins. If anything deviates from plan, reverting to the previous state is a documented, rehearsed action rather than a scramble. Your on-premise environment remains available until you formally decommission it.</p>
-        </div>
-        <div class="risk-item reveal">
-          <div class="risk-icon">
-            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-          </div>
-          <h3>Parallel running before cutover</h3>
-          <p>We do not cut over until we have run new and old environments in parallel for a defined validation period. Application owners compare outputs, approve equivalence, and confirm go-live readiness. No business-critical system moves without that sign-off.</p>
-        </div>
-        <div class="risk-item reveal">
-          <div class="risk-icon">
-            <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-          </div>
-          <h3>Security and compliance from day one</h3>
-          <p>Target cloud environments are built with identity and access management, encryption at rest and in transit, network segmentation, and audit logging configured before the first workload arrives. We do not migrate into an environment that has not been security-reviewed.</p>
-        </div>
-        <div class="risk-item reveal">
-          <div class="risk-icon">
-            <svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-          </div>
-          <h3>No billing surprises</h3>
-          <p>We model cloud costs before the first resource is provisioned. Budget alerts and spending controls are configured from the start. Right-sizing happens after stabilisation, not during migration. You will not receive a first cloud bill that bears no relationship to what was projected.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PLATFORM COVERAGE -->
-  <section class="section section-dark" aria-labelledby="platforms-heading">
-    <div class="wrap">
-      <div class="reveal">
-        <p class="section-label-light">Platform Coverage</p>
-        <div class="rule-line"></div>
-        <h2 class="section-title-white" id="platforms-heading">Where we migrate you to</h2>
-        <p class="section-lead-white">We are platform-agnostic and cloud-agnostic. We select the right target environment for your workloads, your team's skills, and your organisation's commercial relationships. Where you have existing cloud contracts, we work within them.</p>
-      </div>
-      <div class="platforms-grid">
-        <div class="platform-card reveal">
-          <div class="platform-name">Amazon Web Services</div>
-          <p>The broadest managed-service catalogue in cloud. We use AWS for organisations that need depth of service choice, global reach, and mature tooling for every workload type, from databases to machine learning to media processing.</p>
-          <div class="platform-tags">
-            <span class="platform-tag">EC2 / ECS / EKS</span>
-            <span class="platform-tag">RDS / Aurora</span>
-            <span class="platform-tag">S3 / Glacier</span>
-            <span class="platform-tag">CloudFront / WAF</span>
-            <span class="platform-tag">AWS Migration Hub</span>
-          </div>
-        </div>
-        <div class="platform-card reveal">
-          <div class="platform-name">Microsoft Azure</div>
-          <p>The natural destination for organisations running Windows Server, Active Directory, SQL Server, or Microsoft 365. Azure's hybrid connectivity options also make it the strongest choice for phased migrations that maintain on-premise presence.</p>
-          <div class="platform-tags">
-            <span class="platform-tag">Azure Migrate</span>
-            <span class="platform-tag">Azure SQL / Cosmos DB</span>
-            <span class="platform-tag">AKS</span>
-            <span class="platform-tag">Azure AD</span>
-            <span class="platform-tag">ExpressRoute</span>
-          </div>
-        </div>
-        <div class="platform-card reveal">
-          <div class="platform-name">Google Cloud Platform</div>
-          <p>The preferred platform for data-intensive workloads, organisations already using Google Workspace, and teams that want best-in-class managed Kubernetes with GKE. BigQuery migrations bring analytics capabilities that are difficult to match elsewhere.</p>
-          <div class="platform-tags">
-            <span class="platform-tag">GKE / Cloud Run</span>
-            <span class="platform-tag">BigQuery</span>
-            <span class="platform-tag">Cloud SQL</span>
-            <span class="platform-tag">Migrate for Compute Engine</span>
-          </div>
-        </div>
-        <div class="platform-card reveal">
-          <div class="platform-name">Multi-Cloud &amp; Hybrid</div>
-          <p>Some organisations have good reasons to distribute workloads across two clouds, or to maintain a managed on-premise presence alongside cloud. We design and operate these environments, including governance, cost visibility, and unified observability across providers.</p>
-          <div class="platform-tags">
-            <span class="platform-tag">Terraform IaC</span>
-            <span class="platform-tag">Unified networking</span>
-            <span class="platform-tag">Cross-cloud IAM</span>
-            <span class="platform-tag">Centralised observability</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- OUTCOMES -->
-  <section class="section section-alt" aria-labelledby="outcomes-heading">
-    <div class="wrap">
-      <div class="reveal">
-        <p class="section-label">What You Gain</p>
-        <div class="rule-line"></div>
-        <h2 class="section-title" id="outcomes-heading">What a successful migration delivers</h2>
-      </div>
-      <div class="outcomes-grid">
-        <div class="outcome-card reveal">
-          <div class="outcome-num">01</div>
-          <h3>Infrastructure that scales in minutes, not months</h3>
-          <p>Cloud-native infrastructure scales horizontally on demand. A traffic spike that would have brought down on-premise systems becomes a billing line item. Procurement cycles for new capacity disappear entirely.</p>
-        </div>
-        <div class="outcome-card reveal">
-          <div class="outcome-num">02</div>
-          <h3>Disaster recovery that actually works</h3>
-          <p>Cloud-native backup and failover replaces the box in the corner of the server room. Recovery time objectives that once measured in hours now measure in minutes. And the DR environment costs a fraction of what a secondary data centre did.</p>
-        </div>
-        <div class="outcome-card reveal">
-          <div class="outcome-num">03</div>
-          <h3>Engineering teams freed from infrastructure toil</h3>
-          <p>When managed services handle patching, upgrading, and failover, your engineers stop maintaining infrastructure and start building product. That shift in capacity is typically worth more than the direct cost saving from moving to cloud.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- WHO THIS IS FOR -->
-  <section class="section" aria-labelledby="who-heading">
-    <div class="wrap">
-      <div class="photo-split">
-        <div class="reveal">
-          <img src="/assets/images/cloud-migration/team-cutover.jpg" alt="Engineering team monitoring a successful cloud cutover at their workstations" loading="lazy">
-        </div>
-        <div class="reveal">
-          <h2 class="who-for-title" id="who-heading">Who this is for</h2>
-          <ul class="who-list">
-            <li>Businesses running production workloads on ageing on-premise hardware where hardware refresh costs are becoming difficult to justify against equivalent cloud spend</li>
-            <li>Organisations with active software development teams who are blocked by slow infrastructure provisioning, waiting days or weeks for environments that should take minutes</li>
-            <li>Companies facing licence renewal decisions for proprietary on-premise software, using that moment to evaluate whether cloud migration makes commercial sense</li>
-            <li>Businesses that have already started cloud adoption piecemeal, and need a structured programme to consolidate and govern what they have</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA BAND -->
-  <section class="cta-band" aria-labelledby="cta-heading">
+  <section class="cta-band reveal">
     <div class="cta-band-inner">
-      <div class="reveal">
-        <h2 id="cta-heading">Ready to plan your cloud migration?</h2>
-        <p>We start with a no-obligation assessment of your current estate. You will leave knowing what a migration involves, what it costs, and what it saves, before committing to anything.</p>
-      </div>
-      <div class="cta-pair reveal">
-        <a href="/contact/" class="btn-primary">Book a Migration Assessment</a>
-        <a href="/what-we-do/data/cloud-solutions/" class="btn-ghost">See Cloud Solutions &#8594;</a>
+      <h2>Ready to move your workloads to the cloud without the drama?</h2>
+      <p>We start migration engagements with a readiness assessment: a structured discovery of your existing environment that produces a migration strategy, a risk register, a cost model, and a cutover plan. The assessment takes two to four weeks depending on the complexity of your infrastructure, and it gives you everything you need to make an informed decision before any workload moves.</p>
+      <div class="cta-pair">
+        <a href="/contact" class="btn-primary">Start a Migration Assessment</a>
+        <a href="/what-we-do/data/cloud-devops/" class="btn-outline-white">Cloud &amp; DevOps</a>
       </div>
     </div>
   </section>
-
 </main>
 
 <footer>
-  <div class="footer-main">
-    <div class="wrap footer-grid">
-      <div>
-        <a href="/" class="footer-brand-logo" aria-label="GreaterHeight home"><img src="/assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="160" height="44" class="logo-img"></a>
-        <div class="footer-brand-tagline">...helping you succeed</div>
-        <p class="footer-brand-p">AI-augmented engineering teams that ship production software. Lagos, Nigeria, serving the world.</p>
-        <address class="footer-brand-addr">17B Debo Aina Street, Omole Phase 1<br>Ikeja, Lagos, Nigeria<br><a href="tel:+2349139999700">+234 913 999 9700</a><br><a href="mailto:info@mail.greaterheight.tech">info@mail.greaterheight.tech</a></address>
-      </div>
-      <div>
-        <div class="footer-col-head">Company</div>
-        <ul class="footer-col-list"><li><a href="/who-we-are/company-overview/">Who We Are</a></li><li><a href="/who-we-are/core-purpose-mission/">Purpose &amp; Mission</a></li><li><a href="/who-we-are/our-team/">Leadership Team</a></li><li><a href="/case-studies/">Case Studies</a></li><li><a href="/insights/">Insights</a></li><li><a href="/culture/career-opportunities/">Careers</a></li><li><a href="/insights/testimonials/">Clients &amp; Testimonials</a></li></ul>
-      </div>
-      <div>
-        <div class="footer-col-head">Our Expertise</div>
-        <ul class="footer-col-list"><li><a href="/what-we-do/engineering/custom-software/">Software Product Engineering</a></li><li><a href="/what-we-do/engineering/mobile-app/">Application Development</a></li><li><a href="/what-we-do/enterprise/digital-transformation/">Digital Transformation</a></li><li><a href="/what-we-do/data/engineering/">Data Science &amp; Engineering</a></li><li><a href="/what-we-do/data/cloud-migration/">Cloud Services</a></li><li><a href="/what-we-do/ai/agents-automation/">Artificial Intelligence &amp; ML</a></li><li><a href="/what-we-do/enterprise/iot/">Internet of Things (IoT)</a></li></ul>
-      </div>
-      <div>
-        <div class="footer-col-head">Digital Marketing</div>
-        <ul class="footer-col-list"><li><a href="/what-we-do/marketing/content/">Content Development Services</a></li><li><a href="/what-we-do/marketing/social-media/">Social Media Marketing</a></li><li><a href="/what-we-do/marketing/seo/">Search Engine Optimisation</a></li><li><a href="/what-we-do/marketing/ppc/">Pay-Per-Click (PPC)</a></li><li><a href="/what-we-do/marketing/lead-gen/">Lead Gen Campaign</a></li><li><a href="/what-we-do/marketing/pr/">Digital PR &amp; Communication</a></li><li><a href="/what-we-do/marketing/personal-branding/">Personal Branding</a></li></ul>
-      </div>
-      <div>
-        <div class="footer-col-head">e-PR &amp; Communication</div>
-        <ul class="footer-col-list"><li><a href="/what-we-do/digital-pr-communication/">About e-PR</a></li><li><a href="/what-we-do/digital-pr-communication/thought-leadership/">Thought Leadership</a></li><li><a href="/what-we-do/digital-pr-communication/media-placement/">Media Placement</a></li><li><a href="/what-we-do/digital-pr-communication/quarterly-retainer/">Quarterly Retainer</a></li><li><a href="/what-we-do/digital-pr-communication/bundles/">Package Bundles</a></li><li><a href="/what-we-do/digital-pr-communication/blog/">Blog and Articles</a></li></ul>
-      </div>
-      <div>
-        <div class="footer-col-head">Clients We Serve</div>
-        <ul class="footer-col-list"><li><a href="/who-we-serve/businesses/">For Startups</a></li><li><a href="/who-we-serve/businesses/">For Enterprises</a></li></ul>
-        <div class="footer-col-subhead">Industries</div>
-        <ul class="footer-col-list"><li><a href="/industries/financial-technology/">Fintech</a></li><li><a href="/industries/healthcare/">Healthcare</a></li><li><a href="/industries/education-elearning/">Education</a></li><li><a href="/industries/retail-ecommerce/">E-Commerce</a></li><li><a href="/industries/public-sector/">Public Sector</a></li></ul>
+  <div class="footer-main"><div class="container"><div class="footer-grid">
+    <div>
+      <a class="footer-brand-logo" href="/"><img src="/assets/images/logo/greaterheight-logo-white.png" alt="GreaterHeight Technologies" width="130" height="34"></a>
+      <p class="footer-brand-tagline">Governed Delivery in the AI Era</p>
+      <p class="footer-brand-p">GreaterHeight Technologies Limited is a Lagos-based IT consulting and software development firm serving businesses, organisations, and institutions since 2010.</p>
+      <address class="footer-brand-addr"><span>Lagos, Nigeria</span><br><a href="mailto:hello@greaterheight.tech">hello@greaterheight.tech</a><br><a href="tel:+2348037254xxxx">+234 803 725 4xxx</a></address>
+    </div>
+    <div>
+      <div class="footer-col-head">Company</div>
+      <ul class="footer-col-list">
+        <li><a href="/who-we-are/company-overview/">Company Overview</a></li>
+        <li><a href="/who-we-are/our-values/">Our Values</a></li>
+        <li><a href="/who-we-are/our-team/">Our Team</a></li>
+        <li><a href="/case-studies/">Case Studies</a></li>
+        <li><a href="/insights/blog/">Blog &amp; Articles</a></li>
+        <li><a href="/contact/">Contact Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-head">Our Expertise</div>
+      <ul class="footer-col-list">
+        <li><a href="/what-we-do/ai/consulting/">AI Consulting</a></li>
+        <li><a href="/what-we-do/ai/production-assurance/">Production Assurance</a></li>
+        <li><a href="/what-we-do/data/engineering/">Data Engineering</a></li>
+        <li><a href="/what-we-do/data/warehouse/">Data Warehouse</a></li>
+        <li><a href="/what-we-do/data/cloud-migration/">Cloud Migration</a></li>
+        <li><a href="/what-we-do/data/cloud-devops/">Cloud &amp; DevOps</a></li>
+        <li><a href="/what-we-do/engineering/custom-software/">Custom Software</a></li>
+        <li><a href="/what-we-do/engineering/saas/">SaaS Development</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-head">Digital Marketing</div>
+      <ul class="footer-col-list">
+        <li><a href="/what-we-do/marketing/content/">Content Development</a></li>
+        <li><a href="/what-we-do/marketing/seo/">Search Engine Optimisation</a></li>
+        <li><a href="/what-we-do/marketing/ppc/">Pay Per Click</a></li>
+        <li><a href="/what-we-do/marketing/personal-branding/">Personal Branding</a></li>
+      </ul>
+      <div class="footer-col-subhead">Enterprise &amp; Advisory</div>
+      <ul class="footer-col-list">
+        <li><a href="/what-we-do/enterprise/legacy-modernisation/">Legacy Modernisation</a></li>
+        <li><a href="/what-we-do/enterprise/digital-transformation/">Digital Transformation</a></li>
+        <li><a href="/what-we-do/enterprise/consulting/">Technology Consulting</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-head">e-PR &amp; Communication</div>
+      <ul class="footer-col-list">
+        <li><a href="/what-we-do/digital-pr-communication/">Digital PR &amp; Communication</a></li>
+        <li><a href="/insights/white-papers/">White Papers</a></li>
+        <li><a href="/insights/testimonials/">Client Testimonials</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-head">Clients &amp; Industries</div>
+      <ul class="footer-col-list">
+        <li><a href="/who-we-serve/businesses">Businesses</a></li>
+        <li><a href="/who-we-serve/organisations">Organisations</a></li>
+        <li><a href="/industries/financial-technology">FinTech</a></li>
+        <li><a href="/industries/healthcare">HealthCare</a></li>
+        <li><a href="/industries/retail-ecommerce">Retail &amp; eCommerce</a></li>
+        <li><a href="/industries/oil-gas">Oil &amp; Gas</a></li>
+      </ul>
+    </div>
+  </div></div></div>
+  <div class="footer-lower"><div class="container"><div class="footer-lower-inner">
+    <div>
+      <div class="footer-follow-label">Follow Us</div>
+      <div class="footer-social-row">
+        <a href="https://linkedin.com/company/greaterheight-technologies" aria-label="LinkedIn" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+        <a href="https://twitter.com/greaterheightng" aria-label="Twitter / X" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.747l7.73-8.835L1.254 2.25H8.08l4.253 5.622L18.244 2.25z"/></svg></a>
+        <a href="https://facebook.com/greaterheighttech" aria-label="Facebook" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
       </div>
     </div>
-  </div>
-  <div class="footer-lower">
-    <div class="wrap footer-lower-inner">
-      <div>
-        <div class="footer-follow-label">Follow Us</div>
-        <div class="footer-social-row">
-          <a href="https://www.facebook.com/greaterheighttech" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
-          <a href="https://twitter.com/greaterheightng" target="_blank" rel="noopener" aria-label="X / Twitter"><svg viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg></a>
-          <a href="https://www.linkedin.com/company/greaterheight-tech" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
-          <a href="https://www.instagram.com/greaterheighttech" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
-          <a href="https://www.youtube.com/@greaterheighttech" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg></a>
-        </div>
-      </div>
-      <div>
-        <div class="footer-resources-label">Resources &amp; Other Useful Links</div>
-        <div class="footer-resources-links">
-          <a href="/insights/blog/">Blog and Articles</a><span class="sep">|</span>
-          <a href="/insights/white-papers/">White Papers</a><span class="sep">|</span>
-          <a href="/insights/webinars/">Webinar for Learning</a><span class="sep">|</span>
-          <a href="/insights/brochure/">Brochure</a><span class="sep">|</span>
-          <a href="/partners/">Become a Partner</a><span class="sep">|</span>
-          <a href="/why-nigeria/">Why Nigeria?</a><span class="sep">|</span>
-          <a href="/insights/faq/">FAQs</a><span class="sep">|</span>
-          <a href="/legal/gdpr/">GDPR Compliance</a>
-        </div>
+    <div>
+      <div class="footer-resources-label">Resources &amp; Links</div>
+      <div class="footer-resources-links">
+        <a href="/insights/brochure/">Brochure</a><span class="sep">|</span>
+        <a href="/insights/faq/">FAQ</a><span class="sep">|</span>
+        <a href="/partners/referral/">Referral Programme</a><span class="sep">|</span>
+        <a href="/culture/career-opportunities/">Careers</a><span class="sep">|</span>
+        <a href="/how-we-do-it/">How We Do It</a><span class="sep">|</span>
+        <a href="/contact/">Contact</a>
       </div>
     </div>
-  </div>
-  <div class="footer-copyright">
-    <div class="wrap footer-copyright-inner">
-      <span>&copy; 2026 GreaterHeight Technologies. All Rights Reserved.</span>
-      <div class="footer-copyright-policy"><a href="/legal/privacy-policy/">Privacy Policy</a><a href="/legal/terms/">Terms of Use</a><a href="/legal/disclaimer/">Disclaimer</a><a href="/legal/cookies/">Cookie Policy</a></div>
-      <span>Developed by <a href="/">GreaterHeight Technologies</a></span>
-    </div>
-  </div>
+  </div></div></div>
+  <div class="footer-copyright"><div class="container"><div class="footer-copyright-inner">
+    <span>&copy; 2010&#8211;2026 GreaterHeight Technologies Limited. All rights reserved.</span>
+    <div class="footer-copyright-policy"><a href="/legal/privacy-policy/">Privacy Policy</a><a href="/legal/terms-of-service/">Terms of Service</a><a href="/legal/cookie-policy/">Cookie Policy</a></div>
+  </div></div></div>
 </footer>
+
+<a class="wa-float" href="https://wa.me/2348037254000" aria-label="Chat on WhatsApp" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.998 2C6.477 2 2 6.484 2 12.017c0 1.99.531 3.853 1.456 5.455L2 22l4.644-1.42A9.98 9.98 0 0 0 11.998 22C17.52 22 22 17.516 22 11.983 22 6.456 17.52 2 11.998 2zm0 18.188a8.153 8.153 0 0 1-4.17-1.146l-.301-.178-3.1.948.986-3.016-.196-.309A8.14 8.14 0 0 1 3.845 12c0-4.502 3.654-8.163 8.153-8.163 4.5 0 8.153 3.661 8.153 8.163 0 4.502-3.653 8.188-8.153 8.188z"/></svg></a>
+<button id="back-top" aria-label="Back to top"><svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg></button>
 
 <div id="search-overlay" role="dialog" aria-modal="true" aria-label="Site search" aria-hidden="true">
   <div class="search-modal">
-    <div class="search-input-row">
-      <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
-      <input type="search" placeholder="Search services, solutions, roles, pages..." autocomplete="off" spellcheck="false" aria-label="Search">
-      <button class="search-esc-badge" aria-label="Close search">esc</button>
-    </div>
-    <div class="search-results" role="listbox" aria-live="polite"></div>
-    <div class="search-kbd-bar" aria-hidden="true">
-      <span><kbd>&#8593;</kbd><kbd>&#8595;</kbd> navigate</span><span><kbd>&#8629;</kbd> open</span><span><kbd>esc</kbd> close</span><span><kbd>/</kbd> or <kbd>Ctrl K</kbd> to open</span>
-    </div>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg><input type="search" placeholder="Search pages and services&hellip;" autocomplete="off" aria-label="Search site"><button class="search-esc-badge">ESC</button></div>
+    <div class="search-results" role="listbox" aria-label="Search results"></div>
+    <div class="search-kbd-bar"><span><kbd>&#8593;</kbd><kbd>&#8595;</kbd> navigate</span><span><kbd>Enter</kbd> open</span><span><kbd>ESC</kbd> close</span></div>
   </div>
 </div>
 
 <script>
-window.addEventListener('load',function(){document.getElementById('preloader').classList.add('hidden');});
-window.addEventListener('scroll',function(){document.getElementById('scroll-progress').style.width=(window.scrollY/(document.documentElement.scrollHeight-window.innerHeight)*100)+'%';},{passive:true});
-var nav=document.getElementById('main-nav');
-window.addEventListener('scroll',function(){nav.classList.toggle('scrolled',window.scrollY>40);},{passive:true});
-document.querySelectorAll('#main-nav .nav-item > button[aria-haspopup]').forEach(function(btn){
-  var panel=document.getElementById(btn.getAttribute('aria-controls'));
-  if(!panel)return;
-  btn.addEventListener('click',function(e){e.stopPropagation();var open=panel.classList.toggle('open');btn.setAttribute('aria-expanded',open);document.querySelectorAll('.mega-panel').forEach(function(p){if(p!==panel)p.classList.remove('open');});document.querySelectorAll('#main-nav .nav-item > button[aria-haspopup]').forEach(function(b){if(b!==btn)b.setAttribute('aria-expanded','false');});});
-});
-document.addEventListener('click',function(){document.querySelectorAll('.mega-panel.open').forEach(function(p){p.classList.remove('open');});document.querySelectorAll('#main-nav .nav-item > button[aria-haspopup]').forEach(function(b){b.setAttribute('aria-expanded','false');});});
-var hamBtn=document.getElementById('ham-btn'),mobileNav=document.getElementById('mobile-nav'),drawerClose=document.getElementById('drawer-close');
-function openMobileNav(){mobileNav.classList.add('open');hamBtn.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';}
-function closeMobileNav(){mobileNav.classList.remove('open');hamBtn.setAttribute('aria-expanded','false');document.body.style.overflow='';}
-if(hamBtn)hamBtn.addEventListener('click',openMobileNav);
-if(drawerClose)drawerClose.addEventListener('click',closeMobileNav);
-mobileNav.addEventListener('click',function(e){if(e.target===mobileNav)closeMobileNav();});
-function toggleDrawer(btn){var sub=btn.nextElementSibling;sub.classList.toggle('open');btn.querySelector('span').textContent=sub.classList.contains('open')?'-':'+';}
-(function(){if(localStorage.getItem('gh-cookie-consent'))return;var banner=document.getElementById('cookie-banner');setTimeout(function(){banner.classList.add('show');},1200);function dismiss(){banner.classList.remove('show');localStorage.setItem('gh-cookie-consent','1');}document.getElementById('cookie-accept').addEventListener('click',dismiss);document.getElementById('cookie-necessary').addEventListener('click',dismiss);document.getElementById('cookie-settings').addEventListener('click',dismiss);})();
-var revealObs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');revealObs.unobserve(e.target);}});},{threshold:.1,rootMargin:'0px 0px -40px 0px'});
-document.querySelectorAll('.reveal').forEach(function(el){revealObs.observe(el);});
-var SEARCH_INDEX=[
-  {title:'Who We Are',path:'/who-we-are/',group:'Company',category:'company'},
-  {title:'Company Overview',path:'/who-we-are/company-overview/',group:'Company',category:'company'},
-  {title:'Core Purpose & Mission',path:'/who-we-are/core-purpose-mission/',group:'Company',category:'company'},
-  {title:'Our Values',path:'/who-we-are/our-values/',group:'Company',category:'company'},
-  {title:'Our Approach',path:'/who-we-are/our-approach/',group:'Company',category:'company'},
-  {title:'Our Team',path:'/who-we-are/our-team/',group:'Company',category:'company'},
-  {title:'Why GreaterHeight',path:'/who-we-are/why-greaterheight/',group:'Company',category:'company'},
-  {title:'Careers',path:'/culture/career-opportunities/',group:'Company',category:'company'},
-  {title:'Case Studies',path:'/case-studies/',group:'Company',category:'company'},
-  {title:'Insights',path:'/insights/',group:'Company',category:'company'},
-  {title:'Client Testimonials',path:'/insights/testimonials/',group:'Company',category:'company'},
-  {title:'What We Do',path:'/what-we-do/',group:'Services',category:'service'},
-  {title:'Custom Software Development',path:'/what-we-do/engineering/custom-software/',group:'Services',category:'service'},
-  {title:'Mobile App Development',path:'/what-we-do/engineering/mobile-app/',group:'Services',category:'service'},
-  {title:'Web Application Development',path:'/what-we-do/engineering/web-application/',group:'Services',category:'service'},
-  {title:'Cross Platform App Development',path:'/what-we-do/engineering/cross-platform/',group:'Services',category:'service'},
-  {title:'MVP Development',path:'/what-we-do/engineering/mvp/',group:'Services',category:'service'},
-  {title:'SaaS Development',path:'/what-we-do/engineering/saas/',group:'Services',category:'service'},
-  {title:'AI Consulting',path:'/what-we-do/ai/consulting/',group:'Services',category:'service'},
-  {title:'AI-Augmented Development',path:'/what-we-do/ai/augmented-development/',group:'Services',category:'service'},
-  {title:'Generative AI & LLMs',path:'/what-we-do/ai/generative-ai-llms/',group:'Services',category:'service'},
-  {title:'AI Agents & Automation',path:'/what-we-do/ai/agents-automation/',group:'Services',category:'service'},
-  {title:'Data Engineering',path:'/what-we-do/data/engineering/',group:'Services',category:'service'},
-  {title:'Analytics & Business Intelligence',path:'/what-we-do/data/analytics-bi/',group:'Services',category:'service'},
-  {title:'Cloud Migration',path:'/what-we-do/data/cloud-migration/',group:'Services',category:'service'},
-  {title:'Cloud & DevOps',path:'/what-we-do/data/cloud-devops/',group:'Services',category:'service'},
-  {title:'Data Warehouse',path:'/what-we-do/data/warehouse/',group:'Services',category:'service'},
-  {title:'DevOps Solutions',path:'/what-we-do/data/devops-solutions/',group:'Services',category:'service'},
-  {title:'Cloud Solutions',path:'/what-we-do/data/cloud-solutions/',group:'Services',category:'service'},
-  {title:'Digital Transformation',path:'/what-we-do/enterprise/digital-transformation/',group:'Services',category:'service'},
-  {title:'Legacy Modernisation',path:'/what-we-do/enterprise/legacy-modernisation/',group:'Services',category:'service'},
-  {title:'IT Strategy Consulting',path:'/what-we-do/enterprise/consulting/',group:'Services',category:'service'},
-  {title:'Blockchain',path:'/what-we-do/enterprise/blockchain/',group:'Services',category:'service'},
-  {title:'Internet of Things (IoT)',path:'/what-we-do/enterprise/iot/',group:'Services',category:'service'},
-  {title:'SEO — Search Engine Optimisation',path:'/what-we-do/marketing/seo/',group:'Digital Marketing',category:'service'},
-  {title:'Personal Branding',path:'/what-we-do/marketing/personal-branding/',group:'Digital Marketing',category:'service'},
-  {title:'Social Media Marketing',path:'/what-we-do/marketing/social-media/',group:'Digital Marketing',category:'service'},
-  {title:'Content Development',path:'/what-we-do/marketing/content/',group:'Digital Marketing',category:'service'},
-  {title:'PPC Advertising',path:'/what-we-do/marketing/ppc/',group:'Digital Marketing',category:'service'},
-  {title:'Online Reputation Management',path:'/what-we-do/marketing/online-reputation/',group:'Digital Marketing',category:'service'},
-  {title:'Display Advertising',path:'/what-we-do/marketing/display/',group:'Digital Marketing',category:'service'},
-  {title:'Lead Generation',path:'/what-we-do/marketing/lead-gen/',group:'Digital Marketing',category:'service'},
-  {title:'CRO — Conversion Rate Optimisation',path:'/what-we-do/marketing/cro/',group:'Digital Marketing',category:'service'},
-  {title:'Digital PR & Communication',path:'/what-we-do/digital-pr-communication/',group:'Digital Marketing',category:'service'},
-  {title:'Thought Leadership',path:'/what-we-do/digital-pr-communication/thought-leadership/',group:'Digital Marketing',category:'service'},
-  {title:'Media Placement & Pricing',path:'/what-we-do/digital-pr-communication/media-placement/',group:'Digital Marketing',category:'service'},
-  {title:'DigitalSIWES',path:'/products-solutions/digitalsiwes/',group:'Products',category:'service'},
-  {title:'SearchArtisans',path:'/products-solutions/searchartisans/',group:'Products',category:'service'},
-  {title:'eCertMan',path:'/products-solutions/ecertman/',group:'Products',category:'service'},
-  {title:'MatrimonyRoll',path:'/products-solutions/matrimonyroll/',group:'Products',category:'service'},
-  {title:'GreaterHeight Academy',path:'/products-solutions/greaterheight-academy/',group:'Products',category:'service'},
-  {title:'Personal Brand Authority — Dr. Julius Olugbade',path:'/case-studies/julius-olugbade/',group:'Case Studies',category:'client'},
-  {title:'Fintech Platform Case Study',path:'/case-studies/fintech-platform/',group:'Case Studies',category:'client'},
-  {title:'AI Telehealth Case Study',path:'/case-studies/ai-telehealth/',group:'Case Studies',category:'client'},
-  {title:'Salon Booking App Case Study',path:'/case-studies/salon-booking/',group:'Case Studies',category:'client'},
-  {title:'For Individuals',path:'/who-we-serve/individuals/',group:'Clients',category:'client'},
-  {title:'For Businesses & Startups',path:'/who-we-serve/businesses/',group:'Clients',category:'client'},
-  {title:'For Organisations',path:'/who-we-serve/organisations/',group:'Clients',category:'client'},
-  {title:'For Nations',path:'/who-we-serve/nations/',group:'Clients',category:'client'},
-  {title:'Industries',path:'/industries/',group:'Industries',category:'industry'},
-  {title:'Fintech & Banking',path:'/industries/financial-technology/',group:'Industries',category:'industry'},
-  {title:'Healthcare',path:'/industries/healthcare/',group:'Industries',category:'industry'},
-  {title:'Telecoms',path:'/industries/telecoms/',group:'Industries',category:'industry'},
-  {title:'Oil & Gas',path:'/industries/oil-gas/',group:'Industries',category:'industry'},
-  {title:'Public Sector',path:'/industries/public-sector/',group:'Industries',category:'industry'},
-  {title:'Retail & E-Commerce',path:'/industries/retail-ecommerce/',group:'Industries',category:'industry'},
-  {title:'Education & eLearning',path:'/industries/education-elearning/',group:'Industries',category:'industry'},
-  {title:'Real Estate',path:'/industries/real-estate/',group:'Industries',category:'industry'},
-  {title:'How We Do It',path:'/how-we-do-it/',group:'Approach',category:'approach'},
-  {title:'Contact Us',path:'/contact/',group:'Contact',category:'contact'},
-  {title:'Start a Project',path:'/contact/',group:'Contact',category:'contact'},
-  {title:'Blog & Articles',path:'/insights/blog/',group:'Insights',category:'company'},
-  {title:'White Papers',path:'/insights/white-papers/',group:'Insights',category:'company'},
-  {title:'Webinars',path:'/insights/webinars/',group:'Insights',category:'company'},
-  {title:'FAQs',path:'/insights/faq/',group:'Insights',category:'company'},
-];
-var CATEGORY_ICONS={
-  company:'<circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>',
-  service:'<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>',
-  approach:'<path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>',
-  client:'<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
-  industry:'<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>',
-  contact:'<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>',
-};
-(function(){var overlay=document.getElementById('search-overlay'),btn=document.getElementById('search-btn'),input,results,activeIdx=-1;if(!overlay)return;function openSearch(){overlay.classList.add('open');overlay.setAttribute('aria-hidden','false');if(input)input.focus();document.body.style.overflow='hidden';}function closeSearch(){overlay.classList.remove('open');overlay.setAttribute('aria-hidden','true');document.body.style.overflow='';if(input)input.value='';if(results)results.innerHTML='';activeIdx=-1;}if(btn)btn.addEventListener('click',openSearch);document.addEventListener('keydown',function(e){if((e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA')||(e.ctrlKey&&e.key==='k')){e.preventDefault();openSearch();}if(e.key==='Escape'&&overlay.classList.contains('open'))closeSearch();});overlay.addEventListener('click',function(e){if(e.target===overlay)closeSearch();});overlay.querySelector('.search-esc-badge').addEventListener('click',closeSearch);input=overlay.querySelector('input');results=overlay.querySelector('.search-results');function escHtml(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}function filter(q){q=q.toLowerCase().trim();results.innerHTML='';activeIdx=-1;if(!q)return;var matched=SEARCH_INDEX.filter(function(i){return i.title.toLowerCase().includes(q)||i.group.toLowerCase().includes(q)||i.path.toLowerCase().includes(q);});if(!matched.length){results.innerHTML='<p style="padding:1.5rem 1.25rem;color:#9A9A94;font-size:.9rem;">No results for <strong>'+escHtml(q)+'</strong></p>';return;}var groups={};matched.forEach(function(i){if(!groups[i.group])groups[i.group]=[];groups[i.group].push(i);});Object.keys(groups).forEach(function(grp){var head=document.createElement('div');head.className='search-result-group-head';head.textContent=grp;results.appendChild(head);groups[grp].forEach(function(item){var icon=CATEGORY_ICONS[item.category]||CATEGORY_ICONS.service;var el=document.createElement('a');el.className='search-result-item';el.href=item.path;el.setAttribute('role','option');el.innerHTML='<div class="search-result-icon"><svg viewBox="0 0 24 24" aria-hidden="true">'+icon+'</svg></div><div class="search-result-text"><div class="search-result-title">'+escHtml(item.title)+'</div><div class="search-result-path">greaterheight.tech'+escHtml(item.path)+'</div></div><span class="search-result-enter">&#8629; open</span>';el.addEventListener('click',function(e){e.preventDefault();closeSearch();window.location.href=item.path;});results.appendChild(el);});});}function getItems(){return Array.from(results.querySelectorAll('.search-result-item'));}function setActive(idx){var items=getItems();items.forEach(function(el,i){el.classList.toggle('active',i===idx);});if(items[idx])items[idx].scrollIntoView({block:'nearest'});activeIdx=idx;}input.addEventListener('input',function(){filter(input.value);});overlay.addEventListener('keydown',function(e){var items=getItems();if(e.key==='ArrowDown'){e.preventDefault();setActive(Math.min(activeIdx+1,items.length-1));}else if(e.key==='ArrowUp'){e.preventDefault();setActive(Math.max(activeIdx-1,0));}else if(e.key==='Enter'&&activeIdx>=0&&items[activeIdx]){var href=items[activeIdx].href;closeSearch();window.location.href=href;}});})();
-</script>
-<script>
-if ('serviceWorker' in navigator) {
-  window.addEventListener('load', function () {
-    navigator.serviceWorker.register('/sw.js');
+(function(){
+  var header=document.getElementById('site-header');
+  var progress=document.getElementById('scroll-progress');
+  var backTop=document.getElementById('back-top');
+  var preloader=document.getElementById('preloader');
+  window.addEventListener('load',function(){if(preloader)preloader.classList.add('hidden');});
+  window.addEventListener('scroll',function(){
+    var st=window.scrollY;
+    var dh=document.documentElement.scrollHeight-window.innerHeight;
+    if(progress)progress.style.width=(dh>0?(st/dh*100):0)+'%';
+    if(header)header.classList.toggle('scrolled',st>50);
+    if(backTop)backTop.classList.toggle('visible',st>400);
+  },{passive:true});
+  if(backTop)backTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  var hamBtn=document.getElementById('ham-btn');
+  var mobileNav=document.getElementById('mobile-nav');
+  var drawerClose=document.getElementById('drawer-close');
+  function openMobileNav(){mobileNav.classList.add('open');hamBtn.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';}
+  function closeMobileNav(){mobileNav.classList.remove('open');hamBtn.setAttribute('aria-expanded','false');document.body.style.overflow='';}
+  if(hamBtn)hamBtn.addEventListener('click',openMobileNav);
+  if(drawerClose)drawerClose.addEventListener('click',closeMobileNav);
+  if(mobileNav)mobileNav.addEventListener('click',function(e){if(e.target===mobileNav)closeMobileNav();});
+  window.toggleDrawer=function(btn){var sub=btn.nextElementSibling;var isOpen=sub.classList.toggle('open');btn.querySelector('span').textContent=isOpen?'−':'+';};
+  var navItems=document.querySelectorAll('.nav-item[id]');
+  navItems.forEach(function(item){
+    var btn=item.querySelector('button[aria-haspopup]');
+    var panel=item.querySelector('.mega-panel');
+    if(!btn||!panel)return;
+    var closeTimer;
+    function openPanel(){clearTimeout(closeTimer);panel.parentElement.setAttribute('aria-expanded','true');btn.setAttribute('aria-expanded','true');}
+    function closePanel(){closeTimer=setTimeout(function(){panel.parentElement.setAttribute('aria-expanded','false');btn.setAttribute('aria-expanded','false');},120);}
+    item.addEventListener('mouseenter',openPanel);
+    item.addEventListener('mouseleave',closePanel);
+    btn.addEventListener('click',function(){var expanded=btn.getAttribute('aria-expanded')==='true';if(expanded)closePanel();else openPanel();});
+    document.addEventListener('click',function(e){if(!item.contains(e.target))closePanel();});
   });
-}
+  var revealEls=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}});},{threshold:.08});revealEls.forEach(function(el){io.observe(el);});}else{revealEls.forEach(function(el){el.classList.add('visible');});}
+})();
 </script>
 </body>
 </html>
