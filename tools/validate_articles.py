@@ -2,6 +2,7 @@
 """Publish gate for blog articles. Run from the repo root: python3 tools/validate_articles.py
 Exit code 1 if any article fails a BLOCKING check. Warnings never block.
 
+Not blocking: a missing hero file when the fallback card is in use (listed as pending).
 Blocking: title, meta description, canonical, one H1, og:title/description/image/url,
 og:type=article, twitter:card + twitter:image, og:image equals the on-page hero image,
 og:image file exists on disk, FAQ section + FAQPage JSON-LD, Article JSON-LD.
@@ -18,7 +19,7 @@ def meta(h, attr, name):
          re.search(r'<meta[^>]*\bcontent="([^"]*)"[^>]*\b%s="%s"' % (attr, re.escape(name)), h))
     return html.unescape(m.group(1)) if m else None
 
-errors, warnings = {}, {}
+errors, warnings, pend = {}, {}, []
 for f in FILES:
     h = open(f, encoding='utf-8').read()
     slug = f.split('/')[-2]
@@ -40,10 +41,15 @@ for f in FILES:
     elif og and tw != og: e.append('twitter:image differs from og:image')
     hero = re.search(r'<img[^>]*class="article-hero-img"[^>]*>', h, re.S)
     hero_src = re.search(r'src="([^"]+)"', hero.group(0)).group(1) if hero else None
+    FALLBACK = SITE + '/assets/images/og/default-og.jpg'
     if not hero_src: e.append('no on-page hero image (article-hero-img)')
-    elif og and og != SITE + hero_src: e.append(f'og:image is not the hero image ({hero_src})')
+    elif os.path.exists('.' + hero_src):
+        if og != SITE + hero_src: e.append(f'og:image is not the hero image ({hero_src}); run tools/sync_og_images.py')
+    else:
+        if og != FALLBACK: e.append(f'hero {hero_src} missing and og:image is not the fallback card; run tools/sync_og_images.py')
+        else: pend.append((slug, hero_src))
     if og and og.startswith(SITE) and not os.path.exists('.' + og[len(SITE):]):
-        e.append(f'IMAGE PENDING: {og[len(SITE):]} not generated yet')
+        e.append(f'og:image file missing on disk: {og[len(SITE):]}')
     if '"@type": "FAQPage"' not in h and '"@type":"FAQPage"' not in h: e.append('FAQPage JSON-LD missing')
     if not re.search(r'"@type"\s*:\s*"Article"', h): e.append('Article JSON-LD missing')
     if not (re.search(r'<h2[^>]*>[^<]*(FAQ|Frequently|Common Questions)', h, re.I) or re.search(r'<h2[^>]*id="faq"', h)):
@@ -51,16 +57,12 @@ for f in FILES:
     if e: errors[slug] = e
     if w: warnings[slug] = w
 
-pending = {s: [x for x in v if x.startswith('IMAGE PENDING')] for s, v in errors.items()}
-real = {s: [x for x in v if not x.startswith('IMAGE PENDING')] for s, v in errors.items()}
-real = {s: v for s, v in real.items() if v}
 print(f'{len(FILES)} articles checked')
-for s, v in real.items():
-    print(f'\nFAIL {s}'); [print('  -', x) for x in v]
-pend = [(s, v[0]) for s, v in pending.items() if v]
+for s_, v in errors.items():
+    print(f'\nFAIL {s_}'); [print('  -', x) for x in v]
 if pend:
-    print(f'\n{len(pend)} articles waiting on generated images:')
-    for s, v in pend: print('  -', s, '->', v.replace('IMAGE PENDING: ', '').replace(' not generated yet', ''))
+    print(f'\n{len(pend)} articles using the fallback OG card until their hero is generated (not blocking):')
+    for s_, v in pend: print('  -', s_, '->', v)
 if warnings:
     print(f'\n{len(warnings)} warnings (non-blocking):')
     for s, v in warnings.items(): print(f'  - {s}: {v[0]}')
