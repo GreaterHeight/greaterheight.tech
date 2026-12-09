@@ -4,7 +4,7 @@ Exit code 1 if any article fails a BLOCKING check. Warnings never block.
 
 Not blocking: a missing hero file when the fallback card is in use (listed as pending).
 Blocking: title, meta description, canonical, one H1, og:title/description/image/url,
-og:type=article, twitter:card + twitter:image, og:image equals the on-page hero image,
+og:type=article, twitter:card + twitter:image, og:image is the article's branded card (built from its hero), else its hero, else the default card,
 og:image file exists on disk, FAQ section + FAQPage JSON-LD, Article JSON-LD.
 Warning: meta description outside 150-160 characters.
 """
@@ -42,12 +42,13 @@ for f in FILES:
     hero = re.search(r'<img[^>]*class="article-hero-img"[^>]*>', h, re.S)
     hero_src = re.search(r'src="([^"]+)"', hero.group(0)).group(1) if hero else None
     FALLBACK = SITE + '/assets/images/og/default-og.jpg'
+    card = f'/assets/images/og/{slug}.jpg'
     if not hero_src: e.append('no on-page hero image (article-hero-img)')
-    elif os.path.exists('.' + hero_src):
-        if og != SITE + hero_src: e.append(f'og:image is not the hero image ({hero_src}); run tools/sync_og_images.py')
     else:
-        if og != FALLBACK: e.append(f'hero {hero_src} missing and og:image is not the fallback card; run tools/sync_og_images.py')
-        else: pend.append((slug, hero_src))
+        hero_ok = os.path.exists('.' + hero_src)
+        expected = SITE + card if os.path.exists('.' + card) else (SITE + hero_src if hero_ok else FALLBACK)
+        if og != expected: e.append(f'og:image should be {expected[len(SITE):]}; run tools/sync_og_images.py')
+        if not hero_ok: pend.append((slug, hero_src))
     if og and og.startswith(SITE) and not os.path.exists('.' + og[len(SITE):]):
         e.append(f'og:image file missing on disk: {og[len(SITE):]}')
     if '"@type": "FAQPage"' not in h and '"@type":"FAQPage"' not in h: e.append('FAQPage JSON-LD missing')
