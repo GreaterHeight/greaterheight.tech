@@ -138,7 +138,7 @@ Write the prompt entry before generating, and check there is not already an entr
    python3 tools/sync_og_images.py
    python3 tools/validate_articles.py
    ```
-7. Add the article to the listing page (section 11) and to the sitemap and `llms.txt` (section 12).
+7. Add the article to the listing page (section 11) and to `sitemap.xml`, `llms.txt` and `llms-full.txt` (section 12).
 8. Add links from 2 to 3 older articles to the new one, and fill the new article's Continue Reading.
 9. Run the human review (section 10), then commit and push.
 10. After the deploy: refresh the social preview (LinkedIn Post Inspector, Facebook Sharing Debugger) and request indexing in Google Search Console.
@@ -152,7 +152,7 @@ Write the prompt entry before generating, and check there is not already an entr
 
 ## 10. Quality gate
 
-**Automated (`tools/validate_articles.py`, exit code 1 blocks publishing):** title format, meta description present (length 150 to 160 is a warning), canonical, exactly one H1, all OG and Twitter tags, `og:type` = `article`, the share card or hero exists on disk, hero image present on the page, Article and FAQPage JSON-LD, a visible FAQ section.
+**Automated (`tools/validate_articles.py`, exit code 1 blocks publishing):** title format, meta description present (length 150 to 160 is a warning), canonical, exactly one H1, all OG and Twitter tags, `og:type` = `article`, the share card or hero exists on disk, hero image present on the page, Article and FAQPage JSON-LD, a visible FAQ section. Warnings that do not block: meta description length and em dashes in page text. It does not check sources, table of contents, byline, related reads, spelling, dates or the listing card; those are on the human checklist.
 
 **Human checklist before every push:**
 - [ ] Every statistic is sourced or labelled as our own experience or an estimate.
