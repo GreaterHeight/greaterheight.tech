@@ -1131,16 +1131,6 @@ Placement: Story grid — right column image beside "What Pricing Transparency A
 
 ## Culture Pages
 
-## [culture/career-overview/hero-bg.jpg]
-Page Name: /culture/career-overview/
-Prompt: Wide-angle shot of a bright, open-plan technology office in Lagos. Five or six professionals — a mix of Nigerian men and women, late twenties to early forties — working at standing desks and collaborative tables. Floor-to-ceiling windows behind them show a city skyline in soft morning light. Clean contemporary design with green and neutral tones. Desks have dual monitors, notebooks, coffee cups. Mood is focused and purposeful, not posed. Shot on a 35 mm lens at f/2.8, natural light from the windows, shallow depth of field on the foreground figure.
-
-Path: /assets/images/culture/career-overview/hero-bg.jpg
-Dimensions: 1920 × 1080 px minimum, 16:9 landscape
-Placement: Full-bleed hero background image
-
----
-
 ## [culture/career-overview/team-at-work.jpg]
 Page Name: /culture/career-overview/
 Prompt: Three Nigerian professionals — two men and one woman, early thirties — gathered around a 27-inch monitor in a modern Lagos office, reviewing a project dashboard together. One seated at the desk pointing at the screen; the other two standing slightly behind, leaning in. Smart-casual business clothes. Natural window light from the left. Shot at eye level on a 50 mm lens, candid moment, not posed. Office background has plants, whiteboards, and bookshelves softly out of focus.
@@ -1161,16 +1151,6 @@ Placement: Story grid — left column image beside "What We Look For" criteria l
 
 ---
 
-## [culture/career-opportunities/hero-bg.jpg]
-Page Name: /culture/career-opportunities/
-Prompt: Wide editorial shot of a modern Nigerian technology office during an active workday. Foreground: a young Black woman, late twenties, working intently at a large monitor displaying code. Background: a diverse group of four colleagues — men and women of varying ages — collaborating at a standing meeting table with a whiteboard covered in diagrams. Bright natural light, contemporary professional feel. Shot on a 24 mm lens at f/3.5, slightly elevated angle. No props, no posed expressions.
-
-Path: /assets/images/culture/career-opportunities/hero-bg.jpg
-Dimensions: 1920 × 1080 px minimum, 16:9 landscape
-Placement: Full-bleed hero background image
-
----
-
 ## [culture/career-opportunities/graduate-track.jpg]
 Page Name: /culture/career-opportunities/
 Prompt: A young Nigerian male graduate (early twenties) seated at a workstation, looking attentively at a code review on-screen, while a senior female engineer (mid-thirties) stands beside him pointing at the monitor. Both in smart business-casual attire. Well-lit with overhead fluorescent and natural light. Notebooks, laptop, coffee mug on the desk. Shot at eye level on a 50 mm lens, candid interaction, no staged smiles. Modern open-plan office background softly out of focus.
@@ -1178,16 +1158,6 @@ Prompt: A young Nigerian male graduate (early twenties) seated at a workstation,
 Path: /assets/images/culture/career-opportunities/graduate-track.jpg
 Dimensions: 1200 × 800 px minimum, 3:2 landscape
 Placement: Split layout — left column image beside "Internships & Early Careers" copy
-
----
-
-## [culture/csr/hero-bg.jpg]
-Page Name: /culture/csr/
-Prompt: An outdoor event in Lagos — a technology skills fair or community workshop. Foreground: a Nigerian woman in her thirties, wearing a branded polo shirt, demonstrating something on a laptop to a small group of young adults seated around a table. Setting is a covered outdoor pavilion with natural daylight. Background shows more participants and banners. Shot on a 35 mm lens, f/4, candid atmosphere. Mood is engaged and community-driven, not corporate or staged.
-
-Path: /assets/images/culture/csr/hero-bg.jpg
-Dimensions: 1920 × 1080 px minimum, 16:9 landscape
-Placement: Full-bleed hero background image
 
 ---
 
@@ -1243,16 +1213,6 @@ Placement: Story grid — right column image beside "Structural commitment, not 
 
 ## Partner Pages
 
-## [partners/strategic/hero-bg.jpg]
-Page Name: /partners/strategic/
-Prompt: Wide boardroom shot in a modern corporate office — glass walls, long table, twelve upholstered chairs. Two executives visible in the foreground from the waist up: a Nigerian man (forties, dark suit) and a British South Asian woman (thirties, blazer), mid-conversation with documents and a laptop between them. Through the glass wall, Lagos office towers are visible in soft afternoon light. Shot on a 24 mm lens at f/3.2. The scene reads as a partnership meeting, not a stock-photo handshake.
-
-Path: /assets/images/partners/strategic/hero-bg.jpg
-Dimensions: 1920 × 1080 px minimum, 16:9 landscape
-Placement: Full-bleed hero background image
-
----
-
 ## [partners/strategic/alliance-meeting.jpg]
 Page Name: /partners/strategic/
 Prompt: Two senior business professionals across a meeting table: a Nigerian man (late forties, dark suit) and a British woman (early forties, tailored blazer). Both reviewing a printed proposal and a laptop together — both leaning slightly toward the document. Bright, modern boardroom with a city view out the window. Shot at eye level on a 50 mm lens, controlled room light plus natural window light. No handshake — a genuine working moment, not a posed stock photo.
@@ -1263,16 +1223,6 @@ Placement: Alliance story grid — left column image beside "What a strategic al
 
 ---
 
-## [partners/affiliate/hero-bg.jpg]
-Page Name: /partners/affiliate/
-Prompt: A Nigerian professional content creator (man, early thirties) in a well-lit modern home office. Seated at a desk with a large monitor, ring light, and professional camera on a tripod. Mid-sentence looking at camera, explaining something enthusiastically. Background: bookshelves, plant, clean neutral walls. Shot from a slight angle on a 35 mm lens, controlled studio-style lighting. Authentic and professional, not overly produced.
-
-Path: /assets/images/partners/affiliate/hero-bg.jpg
-Dimensions: 1920 × 1080 px minimum, 16:9 landscape
-Placement: Full-bleed hero background image
-
----
-
 ## [partners/affiliate/affiliate-creator.jpg]
 Page Name: /partners/affiliate/
 Prompt: A Nigerian professional (man, early thirties) films a business-focused tutorial video at a home office desk. Seated in front of a large monitor and a camera on a tripod, mid-take, speaking directly to the lens. Desk has lapel mic, notebook, coffee cup. Tidy home office with shelves and neutral-toned walls. Shot from a 3/4 angle at 50 mm lens, balanced warm room lighting and a softbox. Genuine, candid mid-take feel.
@@ -1280,16 +1230,6 @@ Prompt: A Nigerian professional (man, early thirties) films a business-focused t
 Path: /assets/images/partners/affiliate/affiliate-creator.jpg
 Dimensions: 1200 × 800 px minimum, 3:2 landscape
 Placement: Affiliate story split — right column image beside "Who Thrives in This Programme" copy
-
----
-
-## [partners/referral/hero-bg.jpg]
-Page Name: /partners/referral/
-Prompt: Two Nigerian business professionals — a man and a woman, both mid-thirties — having an informal business conversation at an outdoor café terrace in Lagos. Seated across a small table with coffees between them. One making a point while the other listens with an engaged expression. Shot on a 50 mm lens at f/2.8, natural outdoor afternoon light. Background: out-of-focus outdoor café seating and greenery. Candid moment, not posed.
-
-Path: /assets/images/partners/referral/hero-bg.jpg
-Dimensions: 1920 × 1080 px minimum, 16:9 landscape
-Placement: Full-bleed hero background image
 
 ---
 
