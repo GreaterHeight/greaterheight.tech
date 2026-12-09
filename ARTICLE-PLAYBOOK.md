@@ -2,7 +2,7 @@
 
 How we plan, write, illustrate, publish and quality-check every article, so that a new article is indistinguishable in standard from the 32 existing ones.
 
-Status: based on the live site audit of 9 December 2026. Spelling is British/Nigerian English throughout. No em dashes anywhere in copy (use commas, colons or parentheses).
+Status: based on the live site audit of 9 December 2026. Prose spelling is British/Nigerian English (one slip found: "license" used as a noun twice in the fintech article; the noun is "licence"). House rule for new articles: no em dashes in copy (use commas, colons or parentheses). The existing articles do not fully follow this yet: 18 em dashes remain in 7 articles, and the validator now lists them as warnings (gap 7 in section 12).
 
 ---
 
@@ -19,7 +19,7 @@ An article ships only when it is useful to a named reader, grounded in the Niger
 | Listing page | `/insights/blog/` | `/what-we-do/digital-pr-communication/blog/` |
 | Hero image | `/assets/images/insights/<short-name>-thumb.jpg` | `/assets/images/digital-pr-blog/dpr-article-<n>.jpg` (next number: 24) |
 | Body images | `/assets/images/insights/` or the relevant service folder | `/assets/images/digital-pr-blog/dpr-article-<n>-body-<k>.jpg` |
-| Current size | 9 articles, 4,100 to 4,700 words | 23 articles, 3,700 to 5,000 words |
+| Current size (measured, approximate) | 9 articles, about 4,000 to 4,500 words | 23 articles, about 3,500 to 4,750 words |
 | Reference template | `insights/blog/rag-pipelines-production/` | `what-we-do/digital-pr-communication/blog/geo-ai-search-recommendations/` |
 
 Rule: always start a new article by copying the nearest reference template, never an older-template page (see section 12). Slugs are lowercase, hyphenated, 3 to 8 words, contain the main keyword, and never change after publishing.
@@ -170,20 +170,22 @@ Each new article gets a card on its section's listing page, newest first, with: 
 
 ## 12. Site files to update on publish, and the known gaps
 
-On every publish: add the article to `sitemap.xml` (with `lastmod`) and to `llms.txt`.
+On every publish: add the article to `sitemap.xml` (with `lastmod`), `llms.txt` and `llms-full.txt`.
 
 **Known gaps today (fix these so the older articles match this standard):**
 
-1. **Sitemap and llms.txt:** `sitemap.xml` lists only the blog index pages, none of the 32 articles, and `llms.txt` lists only the index. This directly limits discovery by search engines and AI tools.
+1. **Sitemap and llms files:** none of the 32 article URLs appears in `sitemap.xml`, `llms.txt` or `llms-full.txt` (only the blog index pages are listed). This directly limits discovery by search engines and AI tools.
 2. **Five older-template articles** (`does-pr-help-google-ranking`, `how-long-does-it-take-to-get-published`, `how-much-does-press-release-distribution-cost-in-nigeria`, `how-to-get-featured-in-nigerian-news-outlets`, `press-release-vs-sponsored-post-vs-oped`) have no table of contents, author byline, Continue Reading, sources block or methodology note, use "GreaterHeight Editorial Team" as the visible author, and use the older "In short" paragraph instead of the short version box.
 3. **Two crisis articles** (`crisis-reputation-72-hour`, `crisis-reputation-first-24-hours`) have no Sources block.
 4. **Insights listing thumbnails** still use the old 420 x 210 placeholder images in `/assets/images/blog/` instead of the new hero images.
-5. **Summary box variants:** 27 articles use the short version box, 5 use the older "In short" paragraph.
-6. **Dates disagree:** for 19 of the 32 articles the listing card date (`data-date`) differs from the article's own `datePublished`. All 8 Insights articles show 2025 dates on the page but 2026 dates on the listing; 11 Digital PR articles differ by 1 to 9 days. Search engines and readers see two dates for one article.
+5. **Summary box variants:** 26 articles use the short version box, 6 use the older "In short" paragraph: the five older-template articles above plus `ai-transforming-african-tech` (Insights), which otherwise has the full anatomy.
+6. **Dates disagree:** for 19 of the 32 articles the listing card date (`data-date`) differs from the article's own `datePublished`. 8 of the 9 Insights articles (all except `ai-transforming-african-tech`) show first-of-the-month 2025 dates on the page (March to October) but Oct to Nov 2026 dates on the listing; 11 Digital PR articles differ by 1 to 9 days, the page always later than the listing. Search engines and readers see two dates for one article. Git cannot settle which is right, because every article file was first committed in late November or December 2026.
+7. **Em dashes and one spelling slip:** 18 em dashes in the prose of 7 articles (`15-years-it-consulting-lagos`, `ai-transforming-african-tech`, `data-engineering-african-enterprises`, `why-cloud-migrations-fail`, `geo-ai-search-recommendations`, `how-much-does-press-release-distribution-cost-in-nigeria`, `tech-startup-pr-nigeria`), and "license" as a noun in `fintech-nigeria-software-teams`. The validator warns about the dashes.
+8. **Internal files may be public:** this playbook, `Image-prompts.md` and `tools/` sit in the site folder, which GitHub Pages publishes. The playbook is excluded through `_config.yml`; `Image-prompts.md` and `tools/` are not, pending your decision.
 
 ## 13. Decisions needed
 
-1. **Summary box:** keep the short version box (bullets) as the house standard and require a direct-answer opening sentence, or add the 2 to 3 sentence "In short..." paragraph above it as well. The original brief asked for the paragraph; 27 of 32 articles use the bullets.
+1. **Summary box:** keep the short version box (bullets) as the house standard and require a direct-answer opening sentence, or add the 2 to 3 sentence "In short..." paragraph above it as well. The original brief asked for the paragraph; 26 of 32 articles use the bullets.
 2. **URLs:** `/articles/<slug>` was not adopted, to avoid breaking existing links. Revisit only with a redirect plan.
 3. **Real publication dates:** which date is true for the 19 mismatched articles (the dates on the pages or the dates on the listings). Only you know when each was actually published. From now on `data-date` must equal `datePublished`, and the validator can enforce it.
 4. **Cadence:** a sustainable rhythm (suggested: 2 articles a month per section, alternating service clusters) is a recommendation, not a commitment yet.

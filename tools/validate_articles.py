@@ -55,6 +55,9 @@ for f in FILES:
     if not re.search(r'"@type"\s*:\s*"Article"', h): e.append('Article JSON-LD missing')
     if not (re.search(r'<h2[^>]*>[^<]*(FAQ|Frequently|Common Questions)', h, re.I) or re.search(r'<h2[^>]*id="faq"', h)):
         e.append('visible FAQ section missing')
+    prose = re.sub(r'<[^>]+>', ' ', re.sub(r'<(script|style)\b.*?</\1>', '', h, flags=re.S | re.I))
+    dashes = prose.count('—')
+    if dashes: w.append(f'{dashes} em dash(es) in page text (house rule: use commas, colons or parentheses)')
     if e: errors[slug] = e
     if w: warnings[slug] = w
 
@@ -66,5 +69,6 @@ if pend:
     for s_, v in pend: print('  -', s_, '->', v)
 if warnings:
     print(f'\n{len(warnings)} warnings (non-blocking):')
-    for s, v in warnings.items(): print(f'  - {s}: {v[0]}')
+    for s, v in warnings.items():
+        for x in v: print(f'  - {s}: {x}')
 sys.exit(1 if errors else 0)

@@ -1,0 +1,9 @@
+# GitHub Pages (Jekyll) build settings.
+# Keeps internal working documents out of the published site.
+# Jekyll's own defaults are repeated here because setting `exclude` replaces them.
+exclude:
+  - ARTICLE-PLAYBOOK.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
