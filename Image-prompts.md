@@ -3639,3 +3639,57 @@ Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (hero image and og:image)
 Placement: Article hero image, og:image and twitter:image for "Press Release vs Sponsored Post vs Op-Ed: Which One Do You Need?". Subject sits in the middle two-thirds of the frame so it survives the 1.91:1 social crop and the 2:1 article hero crop. Used by the page automatically once saved at the Path above.
 
 ---
+
+## [enterprise/iot/iot-deployment.jpg]
+Page Name: /insights/blog/african-infrastructure/
+Prompt: Editorial documentary photograph, 35mm lens, daylight. Two Nigerian field engineers (a man and a woman, 30s, hi-vis vests, hard hats) check a small ruggedised network cabinet bolted to a pole beside a roadside, with a solar panel and a battery enclosure visible and a Lagos street behind them. One holds a tablet showing an illegible dashboard. Dust on the equipment, cable ties, a laminated asset tag. Colour accents: a forest-green (#0D3D28) cabinet or vest trim. No dramatic lighting, no neon, no staged posing.
+Path: /assets/images/enterprise/iot/iot-deployment.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape (inline figure)
+Placement: Inline figure in "Africa's Digital Infrastructure in 2026", captioned "Illustrative image". Currently an interim reuse of the existing site image at this path; replace with a real photograph.
+
+---
+
+## [cloud-solutions/architect-review.jpg]
+Page Name: /insights/blog/african-infrastructure/
+Prompt: Editorial documentary photograph, 35mm lens. Three Nigerian engineers around a table reviewing a printed network and hosting diagram with a laptop open beside it, pencil marks on the diagram, a power-backup spec sheet beside it. Window light plus office overhead light. Colour accents: forest-green folder, one teal (#005A3C) item. Real work, not posed.
+Path: /assets/images/cloud-solutions/architect-review.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape (inline figure)
+Placement: Inline figure in "Africa's Digital Infrastructure in 2026", captioned "Illustrative image". Interim reuse of the existing image; replace with a real photograph.
+
+---
+
+## [ai/consulting/assessment.jpg]
+Page Name: /insights/blog/ai-prototypes-production/
+Prompt: Editorial documentary photograph, 35mm lens. A Nigerian data lead (woman, late 30s) and a product manager (man, 40s) review a printed evaluation checklist and a laptop showing an illegible test-results table, in a meeting room with a whiteboard of crossed-out boxes behind them. Natural window light. Colour accents: forest-green notebook, one teal (#005A3C) pen. No glowing screens, no robots, no futuristic imagery.
+Path: /assets/images/ai/consulting/assessment.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape (inline figure)
+Placement: Inline figure in "From AI Prototype to Production", captioned "Illustrative image". Interim reuse of the existing image; replace with a real photograph.
+
+---
+
+## [ai/production-assurance/monitoring.jpg]
+Page Name: /insights/blog/ai-prototypes-production/
+Prompt: Editorial documentary photograph, 35mm lens. Two Nigerian engineers at a shared desk with two monitors showing illegible monitoring dashboards (line charts, alert list), one pointing at an alert, a handwritten on-call rota taped to the desk. Office lighting with window light from the left. Colour accents: forest-green mug, one teal (#005A3C) item. Real work, no neon, no colour grade.
+Path: /assets/images/ai/production-assurance/monitoring.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape (inline figure)
+Placement: Inline figure in "From AI Prototype to Production", captioned "Illustrative image". Interim reuse of the existing image; replace with a real photograph.
+
+---
+
+## [culture/career-overview/team-at-work.jpg]
+Page Name: /insights/blog/slow-hiring-cost/
+Prompt: Editorial documentary photograph, 35mm lens. A small Nigerian software team (four people, mixed ages) around a shared desk in a Lagos office, one empty chair pulled up with a laptop closed on it, a sprint board with sticky notes visible behind. Natural window light. Colour accents: forest-green notebook, one teal (#005A3C) lanyard. Real people working, not posed.
+Path: /assets/images/culture/career-overview/team-at-work.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape (inline figure)
+Placement: Inline figure in "The Hidden Cost of Slow Hiring", captioned "Illustrative image". Interim reuse of the existing image; replace with a real photograph.
+
+---
+
+## [culture/career-overview/mentorship-session.jpg]
+Page Name: /insights/blog/slow-hiring-cost/
+Prompt: Editorial documentary photograph, 35mm lens. A senior Nigerian engineer (man, 40s) pairing with a newly joined engineer (woman, mid 20s) at one laptop, a printed onboarding checklist with ticks beside it. Window light plus office overhead light. Colour accents: forest-green folder, one teal (#005A3C) mug. No posed smiles at the camera.
+Path: /assets/images/culture/career-overview/mentorship-session.jpg
+Dimensions: 1200 × 800 px minimum, 3:2 landscape (inline figure)
+Placement: Inline figure in "The Hidden Cost of Slow Hiring", captioned "Illustrative image". Interim reuse of the existing image; replace with a real photograph.
+
+---

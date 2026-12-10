@@ -1,0 +1,47 @@
+{
+ "title": "From AI Prototype to Production in Nigeria | GreaterHeight",
+ "h1": "From AI Prototype to Production: Why Most Stall and How to Ship",
+ "description": "Why AI prototypes stall before production, what Gartner, MIT, S&P Global and RAND actually found, and a practical route to ship AI in Nigerian organisations.",
+ "subtitle": "Four widely quoted studies, read critically: what the failure statistics measure, the root causes behind stalled pilots, and a production-readiness path shaped by Nigerian conditions.",
+ "published": "2026-12-10",
+ "hero": "/assets/images/insights/ai-prototypes-thumb.jpg",
+ "hero_alt": "Whiteboard diagram of data, model and API with the step to production crossed out, showing why AI prototypes stall",
+ "cat_slug": "ai-machine-learning",
+ "cat_label": "AI & Machine Learning",
+ "tags": [
+  "AI Strategy",
+  "Production AI",
+  "MLOps",
+  "Data Readiness",
+  "Nigeria"
+ ],
+ "cta_h": "Prototype Stalled?",
+ "cta_p": "GreaterHeight Technologies helps Nigerian organisations assess AI readiness, build evaluation sets and put the operating foundations in place to reach production.",
+ "related": [
+  {
+   "url": "/insights/blog/rag-pipelines-production/",
+   "img": "/assets/images/insights/rag-pipelines-thumb.jpg",
+   "title": "RAG Pipelines in Production",
+   "cat": "AI & Machine Learning",
+   "blurb": "What works, what breaks and what Nigerian teams get wrong.",
+   "date": "1 Jun 2025"
+  },
+  {
+   "url": "/insights/blog/data-engineering-african-enterprises/",
+   "img": "/assets/images/insights/data-engineering-thumb.jpg",
+   "title": "Data Engineering for African Enterprises",
+   "cat": "Data Engineering",
+   "blurb": "Building data infrastructure that lasts, including for AI and analytics workloads.",
+   "date": "1 Jul 2025"
+  },
+  {
+   "url": "/insights/blog/african-infrastructure/",
+   "img": "/assets/images/insights/african-infrastructure-thumb.jpg",
+   "title": "Africa's Digital Infrastructure in 2026",
+   "cat": "Cloud & Infrastructure",
+   "blurb": "Connectivity, data centres, power and data rules, and what they mean for architecture.",
+   "date": "10 Dec 2026"
+  }
+ ],
+ "methodology": "This article draws on published research and reporting from Gartner, MIT's NANDA initiative, S&P Global Market Intelligence and RAND, together with Nigerian policy and legal commentary, all linked in the sources list. We have noted where studies measure different things and where methods are limited. Statements labelled as our view reflect GreaterHeight Technologies' delivery experience and are not findings of those sources. Policy and legal positions reflect publications available at the date shown above and may have changed. This article is not legal, financial or professional advice, and it does not replace advice from a qualified Nigerian data-protection lawyer."
+}

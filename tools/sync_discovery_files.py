@@ -15,8 +15,8 @@ def read(p): return open(p, encoding='utf-8', errors='ignore').read()
 def clean(s): return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', s))).strip()
 
 # Pages deliberately kept out of the sitemap and llms files until their content is settled
-# (older Insights articles with unsourced statistics: rebuild or retire is pending a decision).
-HOLD = {'/insights/african-infrastructure/', '/insights/ai-prototypes-production/', '/insights/slow-hiring-cost/'}
+# (empty: the three legacy Insights articles were rebuilt under /insights/blog/ on 10 Dec 2026).
+HOLD = set()
 
 pages = {}
 for f in sorted(glob.glob('**/index.html', recursive=True) + ['index.html']):
@@ -31,8 +31,7 @@ for f in sorted(glob.glob('**/index.html', recursive=True) + ['index.html']):
     dm = re.search(r'"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})', s) or re.search(r'"datePublished"\s*:\s*"(\d{4}-\d{2}-\d{2})', s)
     pages[url] = dict(h1=clean(h1.group(1)) if h1 else '', desc=clean(d.group(1)) if d else '',
                       title=clean(t.group(1)).split(' | ')[0] if t else '', date=dm.group(1) if dm else TODAY,
-                      article='/blog/' in url and url.count('/') > 4 or url.startswith('/insights/blog/') and url.count('/') == 4
-                              or url in ('/insights/african-infrastructure/', '/insights/ai-prototypes-production/', '/insights/slow-hiring-cost/'))
+                      article='/blog/' in url and url.count('/') > 4 or url.startswith('/insights/blog/') and url.count('/') == 4)
 
 # ---------- sitemap ----------
 sm = read('sitemap.xml')

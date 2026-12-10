@@ -1,0 +1,47 @@
+{
+ "title": "Africa Digital Infrastructure in 2026 | GreaterHeight",
+ "h1": "Africa's Digital Infrastructure in 2026: What Technology Leaders Should Plan Around",
+ "description": "Africa's digital infrastructure in 2026: connectivity, subsea cables, data centres, power and Nigeria's data rules, and what each means for your architecture.",
+ "subtitle": "Investment gaps, the shift from coverage to usage, data-centre capacity, power and data-protection rules: what the published evidence says, where the estimates disagree, and how to design around it.",
+ "published": "2026-12-10",
+ "hero": "/assets/images/insights/african-infrastructure-thumb.jpg",
+ "hero_alt": "A bridge in Lagos at dusk with city lights and traffic, illustrating the infrastructure behind Nigeria's digital economy",
+ "cat_slug": "cloud-infrastructure",
+ "cat_label": "Cloud & Infrastructure",
+ "tags": [
+  "Digital Infrastructure",
+  "Nigeria",
+  "Data Centres",
+  "Connectivity",
+  "Data Protection"
+ ],
+ "cta_h": "Planning Around Infrastructure Risk?",
+ "cta_p": "GreaterHeight Technologies helps Nigerian organisations turn connectivity, hosting and data-residency constraints into architecture decisions they can defend.",
+ "related": [
+  {
+   "url": "/insights/blog/why-cloud-migrations-fail/",
+   "img": "/assets/images/insights/cloud-migration-thumb.jpg",
+   "title": "Why Cloud Migrations Fail",
+   "cat": "Cloud & Infrastructure",
+   "blurb": "The delivery traps behind cloud programmes that overrun or stall.",
+   "date": "1 Mar 2025"
+  },
+  {
+   "url": "/insights/blog/mobile-first-low-bandwidth/",
+   "img": "/assets/images/insights/mobile-first-thumb.jpg",
+   "title": "Mobile-First Design for Low-Bandwidth Users",
+   "cat": "Mobile & Frontend",
+   "blurb": "Designing products that work on the networks your users actually have.",
+   "date": "1 Apr 2025"
+  },
+  {
+   "url": "/insights/blog/data-engineering-african-enterprises/",
+   "img": "/assets/images/insights/data-engineering-thumb.jpg",
+   "title": "Data Engineering for African Enterprises",
+   "cat": "Data Engineering",
+   "blurb": "Building data infrastructure that lasts, including for AI and analytics workloads.",
+   "date": "1 Jul 2025"
+  }
+ ],
+ "methodology": "This article draws on published figures from the OECD and African Union Commission, the GSMA, the Nigerian Communications Commission, the World Bank, the Nigeria Data Protection Commission and independent analysts, all linked in the sources list. Where estimates differ, we show the range and explain why. Statements labelled as our view reflect GreaterHeight Technologies' delivery experience and are not findings of those sources. Figures reflect publications available at the date shown above and may have changed. This article is not legal, financial or professional advice, and it does not replace advice from a qualified Nigerian data-protection lawyer."
+}

@@ -9,7 +9,7 @@ import glob, html, json, os, re, sys
 CHECK = '--check' in sys.argv
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = 'assets/js/search-index.js'
-HOLD = {'insights/african-infrastructure', 'insights/ai-prototypes-production', 'insights/slow-hiring-cost'}  # rebuilt-pending
+HOLD = set()  # the three legacy Insights articles were rebuilt under insights/blog/
 
 SECTIONS = [  # first match wins
     ('what-we-do/digital-pr-communication/blog', 'Articles'), ('insights/blog', 'Articles'),

@@ -1,0 +1,47 @@
+{
+ "title": "The Cost of Slow Hiring in Technology Teams | GreaterHeight",
+ "h1": "The Hidden Cost of Slow Hiring in Nigerian Technology Teams",
+ "description": "What a vacant engineering role really costs: hiring benchmarks, Nigeria's talent market, a cost model with stated assumptions, and faster ways to add capacity.",
+ "subtitle": "A vacancy costs more than the recruiter's fee. This article sets out the evidence on hiring speed, builds a transparent cost model you can adjust, and compares ways to add engineering capacity.",
+ "published": "2026-12-10",
+ "hero": "/assets/images/insights/slow-hiring-thumb.jpg",
+ "hero_alt": "An empty desk and chair in a busy office where colleagues work around it, showing an unfilled engineering role",
+ "cat_slug": "engineering-teams",
+ "cat_label": "Engineering Teams",
+ "tags": [
+  "Hiring",
+  "Engineering Teams",
+  "Talent",
+  "Staff Augmentation",
+  "Nigeria"
+ ],
+ "cta_h": "Need Engineers Sooner?",
+ "cta_p": "GreaterHeight Technologies provides dedicated teams and augmented capacity for Nigerian organisations, with clear handover and code ownership terms.",
+ "related": [
+  {
+   "url": "/insights/blog/fintech-nigeria-software-teams/",
+   "img": "/assets/images/insights/fintech-nigeria-thumb.jpg",
+   "title": "Engineering Teams for Nigerian Fintech",
+   "cat": "Engineering Teams",
+   "blurb": "The engineering team structures that can support AI-integrated fintech systems.",
+   "date": "1 May 2025"
+  },
+  {
+   "url": "/insights/blog/15-years-it-consulting-lagos/",
+   "img": "/assets/images/insights/15-years-lagos-thumb.jpg",
+   "title": "15 Years of IT Consulting in Lagos",
+   "cat": "Technology Leadership",
+   "blurb": "Lessons from delivering technology projects for Nigerian organisations.",
+   "date": "1 Oct 2025"
+  },
+  {
+   "url": "/insights/blog/ai-prototypes-production/",
+   "img": "/assets/images/insights/ai-prototypes-thumb.jpg",
+   "title": "From AI Prototype to Production",
+   "cat": "AI & Machine Learning",
+   "blurb": "Why promising AI pilots stall, and a practical route to dependable production use.",
+   "date": "10 Dec 2026"
+  }
+ ],
+ "methodology": "This article combines published benchmarks and reporting, linked in the sources list, with an illustrative cost model whose assumptions are ours and are stated in the table. The model is not a market statistic, and the salary and fee assumptions should be replaced with your own figures. We did not find a reliable published benchmark for time-to-hire in Nigerian technology roles, so we have not quoted one. GreaterHeight Technologies provides dedicated teams and staff augmentation, and the comparison of capacity models reflects our assessment, which readers should test. This article is not legal, financial or professional advice."
+}
