@@ -1,6 +1,6 @@
 # GreaterHeight Technologies: Article Playbook
 
-How we plan, write, illustrate, publish and quality-check every article, so that a new article is indistinguishable in standard from the 32 existing ones.
+How we plan, write, illustrate, publish and quality-check every article, so that a new article is indistinguishable in standard from the 35 existing ones.
 
 Status: updated 10 December 2026 after the audit of 9 December and the fixes made since (sections 12, 13 and 16 to 19). Prose spelling is British/Nigerian English (one slip found: "license" used as a noun twice in the fintech article; the noun is "licence"). House rule for new articles: no em dashes in copy (use commas, colons or parentheses). The existing articles do not fully follow this yet: 18 em dashes remain in 7 articles, and the validator now lists them as warnings (gap 7 in section 12).
 
