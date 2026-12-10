@@ -252,7 +252,13 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
     .faq-a{display:none;padding:0 var(--sp-5) var(--sp-4);font-size:var(--ts-md);color:var(--txt-2);line-height:1.7;}
     .faq-item.open .faq-a{display:block;}
   .article-hero-figure{max-width:1000px;margin:var(--sp-6) auto 0;padding:0 var(--sp-6);}.article-hero-img{display:block;width:100%;aspect-ratio:1200/630;object-fit:cover;border-radius:var(--r-lg,12px);}@media(max-width:480px){.article-hero-figure{padding:0 var(--sp-4);}}
-  </style>
+  @media(max-width:600px){.rel-card{min-width:0;overflow-wrap:anywhere;}}
+
+/* Header fit between the hamburger breakpoint (900px) and wide desktop */
+@media(min-width:901px) and (max-width:1240px){.header-inner{gap:var(--sp-3,.75rem);padding:0 var(--sp-4,1rem);}.nav-item>button,.nav-item>a{padding:10px 9px;gap:4px;letter-spacing:.04em;}.nav-item>button svg{width:12px;height:12px;}.nav-cta .btn-primary{padding:9px 14px;}.nav-search-trigger button{width:32px;height:32px;}}
+@media(min-width:901px) and (max-width:1060px){.logo-img{height:32px;}.nav-item>button,.nav-item>a{padding:10px 6px;font-size:.7rem;letter-spacing:.02em;}.nav-cta .btn-primary{padding:8px 10px;font-size:.75rem;}.nav-search-trigger button{width:28px;height:28px;}}
+@media(min-width:901px) and (max-width:960px){.header-inner{gap:.5rem;padding:0 .75rem;}.logo-img{height:28px;}.nav-item>button,.nav-item>a{padding:10px 4px;font-size:.66rem;letter-spacing:.01em;gap:3px;}.nav-cta .btn-primary{padding:7px 8px;font-size:.7rem;}.nav-search-trigger button{width:26px;height:26px;}}
+</style>
 
 <script type="application/ld+json">
 {

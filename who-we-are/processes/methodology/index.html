@@ -1163,7 +1163,12 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
 @media(max-width:768px){.phase-item{grid-template-columns:52px 1fr;}.phase-num{width:52px;height:52px;font-size:1rem;}.principle-grid{grid-template-columns:1fr;}.trust-row{grid-template-columns:1fr 1fr;}}
 @media(max-width:540px){.trust-row{grid-template-columns:1fr;}}
 
-    </style>
+    @media(max-width:900px){.story-grid{grid-template-columns:minmax(0,1fr);}.story-grid>*{min-width:0;}.story-image{aspect-ratio:auto;width:100%;}}
+@media(max-width:900px){div[style*="1fr 480px"]{grid-template-columns:minmax(0,1fr)!important;}div[style*="1fr 480px"]>*{min-width:0;}div[style*="1fr 480px"]>div[style*="sticky"]{position:static!important;}}
+@media(max-width:600px){.principle-card{min-width:0;overflow-wrap:anywhere;}}
+@media(max-width:600px){.stat-item,.stats-row{min-width:0;overflow-wrap:anywhere;}}
+.story-image{aspect-ratio:auto;max-width:100%;}
+</style>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>

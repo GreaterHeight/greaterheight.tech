@@ -749,7 +749,8 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 #back-top{position:fixed;bottom:5.5rem;right:2rem;z-index:500;width:40px;height:40px;border-radius:50%;background:var(--forest);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s;cursor:pointer;border:none;}
 #back-top.visible{opacity:1;pointer-events:auto;}
 #back-top svg{width:16px;height:16px;stroke:#fff;fill:none;stroke-width:2.5;}
-  </style>
+  @media(max-width:600px){.stat-row,.stat-tile,.stat-tile-label,.stat-tile-value{min-width:0;overflow-wrap:anywhere;}}
+</style>
 <style>
 /* ── Article subtitle (lives in HERO — dark background) ─── */
 .article-subtitle{font-size:1.1rem;line-height:1.65;color:rgba(255,255,255,.75);margin:.75rem auto 0;max-width:680px;font-weight:400;text-align:center}
