@@ -38,11 +38,13 @@
 
 ## About
 
+- [About GreaterHeight](https://greaterheight.tech/about/): Learn about GreaterHeight Technologies, a Lagos-based AI-augmented engineering firm serving clients across Africa, Europe and North America since 2010.
 - [Company Overview](https://greaterheight.tech/who-we-are/company-overview/): History, founding, and mission.
 - [Core Purpose & Mission](https://greaterheight.tech/who-we-are/core-purpose-mission/): Why GreaterHeight Technologies exists.
 - [Our Values](https://greaterheight.tech/who-we-are/our-values/)
 - [Our Team](https://greaterheight.tech/who-we-are/our-team/)
 - [Our Approach](https://greaterheight.tech/who-we-are/our-approach/)
+- [Engagement Models](https://greaterheight.tech/services/): How clients work with GreaterHeight: AI engineering, delivery pods, development centres, IT consulting and team extension.
 - [Why GreaterHeight](https://greaterheight.tech/who-we-are/why-greaterheight/)
 
 ## Products

@@ -84,6 +84,18 @@ if os.path.isfile('sitemap.xml'):
         if kind in ('real', 'article') and norm(url_of(p)) not in listed and p != 'index.html' and p != '404.html':
             warns.append(f'not in sitemap.xml: {url_of(p)}')
 
+# real pages nothing links to (home and the 404 page excepted)
+linked = set()
+for p, kind in info.items():
+    if kind == 'stub':
+        continue
+    for m in re.finditer(r'''href=["'](/[^"'#?\s]*)["'#?]''', read(p)):
+        if norm(m.group(1)) != norm(url_of(p)):
+            linked.add(norm(m.group(1)))
+for p, kind in info.items():
+    if kind == 'real' and p not in ('index.html', '404.html', 'offline.html') and norm(url_of(p)) not in linked:
+        warns.append(f'orphan page, no internal links: {url_of(p)}')
+
 count = collections.Counter(info.values())
 print(f"{len(pages)} HTML files: {count['real']} real, {count['article']} articles, {count['stub']} redirect stubs")
 if '--list' in sys.argv:
