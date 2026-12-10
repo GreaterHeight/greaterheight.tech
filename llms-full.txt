@@ -108,6 +108,6 @@
 
 ## Contact & Legal
 - [Contact Us](https://greaterheight.tech/contact/)
-- [Privacy Policy](https://greaterheight.tech/privacy/)
+- [Privacy Policy](https://greaterheight.tech/legal/privacy-policy/)
 - [Terms of Use](https://greaterheight.tech/terms/)
-- [Disclaimer](https://greaterheight.tech/disclaimer/)
+- [Disclaimer](https://greaterheight.tech/legal/disclaimer/)

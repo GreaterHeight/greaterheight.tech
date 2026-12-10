@@ -37,7 +37,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://greaterheight.tech/disclaimer/</loc>
+    <loc>https://greaterheight.tech/legal/disclaimer/</loc>
     <lastmod>2026-10-28</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
@@ -187,7 +187,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://greaterheight.tech/privacy/</loc>
+    <loc>https://greaterheight.tech/legal/privacy-policy/</loc>
     <lastmod>2026-10-28</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
@@ -235,7 +235,7 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://greaterheight.tech/what-we-do/ai-automation/</loc>
+    <loc>https://greaterheight.tech/what-we-do/ai/</loc>
     <lastmod>2026-10-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -271,7 +271,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://greaterheight.tech/what-we-do/data-cloud/</loc>
+    <loc>https://greaterheight.tech/what-we-do/data/</loc>
     <lastmod>2026-10-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -319,7 +319,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://greaterheight.tech/what-we-do/digital-marketing/</loc>
+    <loc>https://greaterheight.tech/what-we-do/marketing/</loc>
     <lastmod>2026-10-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -385,7 +385,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://greaterheight.tech/what-we-do/enterprise-advisory/</loc>
+    <loc>https://greaterheight.tech/what-we-do/enterprise/</loc>
     <lastmod>2026-10-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -487,7 +487,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://greaterheight.tech/what-we-do/product-engineering/</loc>
+    <loc>https://greaterheight.tech/what-we-do/engineering/</loc>
     <lastmod>2026-10-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -497,12 +497,6 @@
     <lastmod>2026-10-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://greaterheight.tech/who-we-are/career-overview/</loc>
-    <lastmod>2026-10-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://greaterheight.tech/who-we-are/company-overview/</loc>

@@ -78,6 +78,8 @@ for t, us in titles.items():
 if os.path.isfile('sitemap.xml'):
     sm = read('sitemap.xml')
     listed = {norm(re.sub(r'^https?://[^/]+', '', u)) for u in re.findall(r'<loc>([^<]+)</loc>', sm)}
+    for u in sorted(stub_set & listed):
+        errors.append(f'sitemap.xml lists the redirect {u}/ (list its destination instead)')
     for p, kind in info.items():
         if kind in ('real', 'article') and norm(url_of(p)) not in listed and p != 'index.html' and p != '404.html':
             warns.append(f'not in sitemap.xml: {url_of(p)}')

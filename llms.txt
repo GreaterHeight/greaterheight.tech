@@ -5,11 +5,11 @@
 ## Services
 
 - [What We Do — Overview](https://greaterheight.tech/what-we-do/): Full catalogue of services.
-- [AI & Automation](https://greaterheight.tech/what-we-do/ai-automation/): AI consulting, generative AI, LLMs, agents, AI-augmented development, production assurance.
-- [Product Engineering](https://greaterheight.tech/what-we-do/product-engineering/): Custom software, web and mobile applications, SaaS products, MVP development, QA, maintenance.
-- [Data & Cloud](https://greaterheight.tech/what-we-do/data-cloud/): Data engineering, analytics and BI, data warehouse, cloud migration, DevOps.
-- [Digital Marketing](https://greaterheight.tech/what-we-do/digital-marketing/): SEO, social media marketing, content development, PPC, reputation management, link building, personal branding.
-- [Enterprise & Advisory](https://greaterheight.tech/what-we-do/enterprise-advisory/): Digital transformation, IT strategy consulting, legacy modernisation, IoT.
+- [AI & Automation](https://greaterheight.tech/what-we-do/ai/): AI consulting, generative AI, LLMs, agents, AI-augmented development, production assurance.
+- [Product Engineering](https://greaterheight.tech/what-we-do/engineering/): Custom software, web and mobile applications, SaaS products, MVP development, QA, maintenance.
+- [Data & Cloud](https://greaterheight.tech/what-we-do/data/): Data engineering, analytics and BI, data warehouse, cloud migration, DevOps.
+- [Digital Marketing](https://greaterheight.tech/what-we-do/marketing/): SEO, social media marketing, content development, PPC, reputation management, link building, personal branding.
+- [Enterprise & Advisory](https://greaterheight.tech/what-we-do/enterprise/): Digital transformation, IT strategy consulting, legacy modernisation, IoT.
 - [How We Work](https://greaterheight.tech/what-we-do/processes/): Development methodology, delivery models, pricing models.
 
 ## Who We Serve
@@ -68,6 +68,6 @@
 
 ## Optional
 
-- [Privacy Policy](https://greaterheight.tech/privacy/)
+- [Privacy Policy](https://greaterheight.tech/legal/privacy-policy/)
 - [Terms of Use](https://greaterheight.tech/terms/)
-- [Disclaimer](https://greaterheight.tech/disclaimer/)
+- [Disclaimer](https://greaterheight.tech/legal/disclaimer/)
