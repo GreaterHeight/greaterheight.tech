@@ -1,0 +1,701 @@
+[
+ {
+  "n": 1,
+  "page": "culture/career-opportunities/index.html",
+  "q": "How do I apply for a role at GreaterHeight Technologies?",
+  "decision": "kept"
+ },
+ {
+  "n": 2,
+  "page": "culture/career-opportunities/index.html",
+  "q": "What is the recruitment process at GreaterHeight Technologies?",
+  "decision": "kept"
+ },
+ {
+  "n": 3,
+  "page": "culture/career-opportunities/index.html",
+  "q": "Does GreaterHeight Technologies offer remote or hybrid work?",
+  "decision": "eliminated",
+  "reason": "Remote/hybrid policy is unpublished; reinstate once the firm confirms its position"
+ },
+ {
+  "n": 4,
+  "page": "culture/career-opportunities/index.html",
+  "q": "What disciplines does GreaterHeight Technologies hire across?",
+  "decision": "kept"
+ },
+ {
+  "n": 5,
+  "page": "culture/career-opportunities/index.html",
+  "q": "How does GreaterHeight Technologies approach compensation and benefits?",
+  "decision": "kept"
+ },
+ {
+  "n": 6,
+  "page": "culture/career-overview/index.html",
+  "q": "What is it like to work at GreaterHeight Technologies?",
+  "decision": "kept"
+ },
+ {
+  "n": 7,
+  "page": "culture/career-overview/index.html",
+  "q": "Does GreaterHeight Technologies support professional development?",
+  "decision": "kept"
+ },
+ {
+  "n": 8,
+  "page": "culture/career-overview/index.html",
+  "q": "What types of roles are available at GreaterHeight Technologies?",
+  "decision": "kept"
+ },
+ {
+  "n": 9,
+  "page": "culture/career-overview/index.html",
+  "q": "Does GreaterHeight Technologies hire junior or early-career professionals?",
+  "decision": "kept"
+ },
+ {
+  "n": 10,
+  "page": "culture/career-overview/index.html",
+  "q": "How does GreaterHeight Technologies manage work-life balance for its team?",
+  "decision": "kept"
+ },
+ {
+  "n": 11,
+  "page": "culture/csr/index.html",
+  "q": "What is GreaterHeight Technologies' approach to corporate social responsibility?",
+  "decision": "kept"
+ },
+ {
+  "n": 12,
+  "page": "culture/csr/index.html",
+  "q": "How does GreaterHeight Technologies contribute to youth technology education in Nigeria?",
+  "decision": "kept"
+ },
+ {
+  "n": 13,
+  "page": "culture/csr/index.html",
+  "q": "Does GreaterHeight Technologies partner with academic institutions?",
+  "decision": "edited (unsourced figure, superlative or name removed)"
+ },
+ {
+  "n": 14,
+  "page": "culture/csr/index.html",
+  "q": "What does responsible technology practice mean at GreaterHeight Technologies?",
+  "decision": "kept"
+ },
+ {
+  "n": 15,
+  "page": "culture/csr/index.html",
+  "q": "How can organisations or individuals get involved with GreaterHeight's CSR activities?",
+  "decision": "kept"
+ },
+ {
+  "n": 16,
+  "page": "partners/affiliate/index.html",
+  "q": "What is the GreaterHeight affiliate programme?",
+  "decision": "kept"
+ },
+ {
+  "n": 17,
+  "page": "partners/affiliate/index.html",
+  "q": "How much commission do affiliates earn?",
+  "decision": "kept"
+ },
+ {
+  "n": 18,
+  "page": "partners/affiliate/index.html",
+  "q": "Who qualifies for the affiliate programme?",
+  "decision": "kept"
+ },
+ {
+  "n": 19,
+  "page": "partners/affiliate/index.html",
+  "q": "What is the difference between an affiliate and a referral partner?",
+  "decision": "kept"
+ },
+ {
+  "n": 20,
+  "page": "partners/affiliate/index.html",
+  "q": "How does the tracking and attribution work?",
+  "decision": "kept"
+ },
+ {
+  "n": 21,
+  "page": "partners/referral/index.html",
+  "q": "How does the GreaterHeight referral programme work?",
+  "decision": "kept"
+ },
+ {
+  "n": 22,
+  "page": "partners/referral/index.html",
+  "q": "How much is the referral fee?",
+  "decision": "kept"
+ },
+ {
+  "n": 23,
+  "page": "partners/referral/index.html",
+  "q": "Who can make a referral?",
+  "decision": "kept"
+ },
+ {
+  "n": 24,
+  "page": "partners/referral/index.html",
+  "q": "What is the difference between a referral and an affiliate partner?",
+  "decision": "kept"
+ },
+ {
+  "n": 25,
+  "page": "partners/referral/index.html",
+  "q": "How long does it take to receive the referral fee?",
+  "decision": "kept"
+ },
+ {
+  "n": 26,
+  "page": "partners/strategic/index.html",
+  "q": "What is a strategic partnership with GreaterHeight Technologies?",
+  "decision": "kept"
+ },
+ {
+  "n": 27,
+  "page": "partners/strategic/index.html",
+  "q": "What kinds of organisations qualify for a strategic partnership?",
+  "decision": "kept"
+ },
+ {
+  "n": 28,
+  "page": "partners/strategic/index.html",
+  "q": "How does the revenue-sharing model work in a strategic alliance?",
+  "decision": "kept"
+ },
+ {
+  "n": 29,
+  "page": "partners/strategic/index.html",
+  "q": "What is the difference between a strategic partnership and a referral partnership?",
+  "decision": "kept"
+ },
+ {
+  "n": 30,
+  "page": "partners/strategic/index.html",
+  "q": "How long does the strategic partnership onboarding process take?",
+  "decision": "kept"
+ },
+ {
+  "n": 31,
+  "page": "what-we-do/ai/agents-automation/index.html",
+  "q": "What is an AI agent and how is it different from a standard automation?",
+  "decision": "kept"
+ },
+ {
+  "n": 32,
+  "page": "what-we-do/ai/agents-automation/index.html",
+  "q": "What does human-in-the-loop mean for AI agents in production?",
+  "decision": "kept"
+ },
+ {
+  "n": 33,
+  "page": "what-we-do/ai/agents-automation/index.html",
+  "q": "How do you ensure AI agents don't take harmful or unintended actions?",
+  "decision": "kept"
+ },
+ {
+  "n": 34,
+  "page": "what-we-do/ai/agents-automation/index.html",
+  "q": "Can AI agents integrate with our existing business systems?",
+  "decision": "kept"
+ },
+ {
+  "n": 35,
+  "page": "what-we-do/ai/agents-automation/index.html",
+  "q": "What is multi-agent architecture and when is it appropriate?",
+  "decision": "kept"
+ },
+ {
+  "n": 36,
+  "page": "what-we-do/ai/augmented-development/index.html",
+  "q": "What does AI-augmented development actually mean in practice?",
+  "decision": "kept"
+ },
+ {
+  "n": 37,
+  "page": "what-we-do/ai/augmented-development/index.html",
+  "q": "Does using AI tools reduce the quality of the code?",
+  "decision": "kept"
+ },
+ {
+  "n": 38,
+  "page": "what-we-do/ai/augmented-development/index.html",
+  "q": "How much faster does AI augmentation make software delivery?",
+  "decision": "eliminated",
+  "reason": "Unsourced speed claim (\"twice the speed\")"
+ },
+ {
+  "n": 39,
+  "page": "what-we-do/ai/augmented-development/index.html",
+  "q": "Does GreaterHeight use AI tools on client projects or only on internal work?",
+  "decision": "eliminated",
+  "reason": "Unpublished commitment about client-data handling"
+ },
+ {
+  "n": 40,
+  "page": "what-we-do/ai/augmented-development/index.html",
+  "q": "What is CI/CD pipeline intelligence and how does it work?",
+  "decision": "kept"
+ },
+ {
+  "n": 41,
+  "page": "what-we-do/ai/consulting/index.html",
+  "q": "What does an AI consulting engagement with GreaterHeight typically cover?",
+  "decision": "edited (unsourced figure, superlative or name removed)"
+ },
+ {
+  "n": 42,
+  "page": "what-we-do/ai/consulting/index.html",
+  "q": "How do you evaluate which AI tools or vendors to recommend?",
+  "decision": "kept"
+ },
+ {
+  "n": 43,
+  "page": "what-we-do/ai/consulting/index.html",
+  "q": "What is data readiness and why does it matter before investing in AI?",
+  "decision": "kept"
+ },
+ {
+  "n": 44,
+  "page": "what-we-do/ai/consulting/index.html",
+  "q": "Does GreaterHeight help with AI governance and responsible use?",
+  "decision": "kept"
+ },
+ {
+  "n": 45,
+  "page": "what-we-do/ai/consulting/index.html",
+  "q": "How is AI consulting different from a standard technology strategy engagement?",
+  "decision": "kept"
+ },
+ {
+  "n": 46,
+  "page": "what-we-do/ai/generative-ai-llms/index.html",
+  "q": "What is Retrieval-Augmented Generation (RAG) and why does it matter?",
+  "decision": "kept"
+ },
+ {
+  "n": 47,
+  "page": "what-we-do/ai/generative-ai-llms/index.html",
+  "q": "When should a business fine-tune a language model rather than use RAG?",
+  "decision": "kept"
+ },
+ {
+  "n": 48,
+  "page": "what-we-do/ai/generative-ai-llms/index.html",
+  "q": "How do you ensure LLM outputs are accurate and reliable?",
+  "decision": "kept"
+ },
+ {
+  "n": 49,
+  "page": "what-we-do/ai/generative-ai-llms/index.html",
+  "q": "Can you build LLM applications that keep our data private?",
+  "decision": "kept"
+ },
+ {
+  "n": 50,
+  "page": "what-we-do/ai/generative-ai-llms/index.html",
+  "q": "What models do you work with?",
+  "decision": "edited (unsourced figure, superlative or name removed)"
+ },
+ {
+  "n": 51,
+  "page": "what-we-do/ai/production-assurance/index.html",
+  "q": "What is model drift and why does it matter?",
+  "decision": "kept"
+ },
+ {
+  "n": 52,
+  "page": "what-we-do/ai/production-assurance/index.html",
+  "q": "How do you detect when an AI model is degrading in production?",
+  "decision": "kept"
+ },
+ {
+  "n": 53,
+  "page": "what-we-do/ai/production-assurance/index.html",
+  "q": "What is a retraining pipeline and when should it be triggered?",
+  "decision": "kept"
+ },
+ {
+  "n": 54,
+  "page": "what-we-do/ai/production-assurance/index.html",
+  "q": "What does AI audit and compliance logging cover?",
+  "decision": "kept"
+ },
+ {
+  "n": 55,
+  "page": "what-we-do/ai/production-assurance/index.html",
+  "q": "How is AI production assurance different from standard software monitoring?",
+  "decision": "kept"
+ },
+ {
+  "n": 56,
+  "page": "what-we-do/data/cloud-devops/index.html",
+  "q": "What is infrastructure as code and why does it matter?",
+  "decision": "kept"
+ },
+ {
+  "n": 57,
+  "page": "what-we-do/data/cloud-devops/index.html",
+  "q": "What is Kubernetes and when should we use it?",
+  "decision": "kept"
+ },
+ {
+  "n": 58,
+  "page": "what-we-do/data/cloud-devops/index.html",
+  "q": "What is a CI/CD pipeline and what should ours include?",
+  "decision": "kept"
+ },
+ {
+  "n": 59,
+  "page": "what-we-do/data/cloud-devops/index.html",
+  "q": "What is DevSecOps and how does it differ from traditional security approaches?",
+  "decision": "kept"
+ },
+ {
+  "n": 60,
+  "page": "what-we-do/data/cloud-devops/index.html",
+  "q": "How do you manage cloud costs in a DevOps environment?",
+  "decision": "edited (unsourced figure, superlative or name removed)"
+ },
+ {
+  "n": 61,
+  "page": "what-we-do/data/cloud-migration/index.html",
+  "q": "What is the difference between lift-and-shift, re-platforming, and re-architecting?",
+  "decision": "kept"
+ },
+ {
+  "n": 62,
+  "page": "what-we-do/data/cloud-migration/index.html",
+  "q": "How do you achieve zero-downtime migration for critical production systems?",
+  "decision": "kept"
+ },
+ {
+  "n": 63,
+  "page": "what-we-do/data/cloud-migration/index.html",
+  "q": "How do you manage security and compliance during cloud migration?",
+  "decision": "kept"
+ },
+ {
+  "n": 64,
+  "page": "what-we-do/data/cloud-migration/index.html",
+  "q": "What is a migration readiness assessment and do we need one?",
+  "decision": "kept"
+ },
+ {
+  "n": 65,
+  "page": "what-we-do/data/cloud-migration/index.html",
+  "q": "What happens after the migration is complete?",
+  "decision": "kept"
+ },
+ {
+  "n": 66,
+  "page": "what-we-do/data/cloud-solutions/index.html",
+  "q": "What is the difference between cloud adoption and cloud maturity?",
+  "decision": "kept"
+ },
+ {
+  "n": 67,
+  "page": "what-we-do/data/cloud-solutions/index.html",
+  "q": "What is a Landing Zone and why does it matter for cloud governance?",
+  "decision": "kept"
+ },
+ {
+  "n": 68,
+  "page": "what-we-do/data/cloud-solutions/index.html",
+  "q": "How do you approach cloud cost optimisation?",
+  "decision": "edited (unsourced figure, superlative or name removed)"
+ },
+ {
+  "n": 69,
+  "page": "what-we-do/data/cloud-solutions/index.html",
+  "q": "What is a multi-cloud strategy and when does it make sense?",
+  "decision": "kept"
+ },
+ {
+  "n": 70,
+  "page": "what-we-do/data/cloud-solutions/index.html",
+  "q": "What does managed cloud operations involve?",
+  "decision": "kept"
+ },
+ {
+  "n": 71,
+  "page": "what-we-do/data/devops-solutions/index.html",
+  "q": "What are DORA metrics and why do they matter for DevOps?",
+  "decision": "kept"
+ },
+ {
+  "n": 72,
+  "page": "what-we-do/data/devops-solutions/index.html",
+  "q": "What is GitOps and how is it different from traditional CI/CD?",
+  "decision": "kept"
+ },
+ {
+  "n": 73,
+  "page": "what-we-do/data/devops-solutions/index.html",
+  "q": "What is Site Reliability Engineering and how does it relate to DevOps?",
+  "decision": "kept"
+ },
+ {
+  "n": 74,
+  "page": "what-we-do/data/devops-solutions/index.html",
+  "q": "How do you assess an organisation's current DevOps maturity?",
+  "decision": "kept"
+ },
+ {
+  "n": 75,
+  "page": "what-we-do/data/devops-solutions/index.html",
+  "q": "How long does a DevOps transformation typically take?",
+  "decision": "eliminated",
+  "reason": "Invented phase timelines"
+ },
+ {
+  "n": 76,
+  "page": "what-we-do/data/engineering/index.html",
+  "q": "What is data engineering and why do organisations need it?",
+  "decision": "edited (unsourced figure, superlative or name removed)"
+ },
+ {
+  "n": 77,
+  "page": "what-we-do/data/engineering/index.html",
+  "q": "What is the difference between ETL and ELT, and which should we use?",
+  "decision": "kept"
+ },
+ {
+  "n": 78,
+  "page": "what-we-do/data/engineering/index.html",
+  "q": "What is a data lake and when does it make sense over a data warehouse?",
+  "decision": "kept"
+ },
+ {
+  "n": 79,
+  "page": "what-we-do/data/engineering/index.html",
+  "q": "How do you ensure data quality in a data pipeline?",
+  "decision": "kept"
+ },
+ {
+  "n": 80,
+  "page": "what-we-do/data/engineering/index.html",
+  "q": "What does pipeline observability mean and why does it matter?",
+  "decision": "kept"
+ },
+ {
+  "n": 81,
+  "page": "what-we-do/data/warehouse/index.html",
+  "q": "What is the difference between a data warehouse and a data lake?",
+  "decision": "kept"
+ },
+ {
+  "n": 82,
+  "page": "what-we-do/data/warehouse/index.html",
+  "q": "How do we choose between BigQuery, Snowflake, and Redshift?",
+  "decision": "kept"
+ },
+ {
+  "n": 83,
+  "page": "what-we-do/data/warehouse/index.html",
+  "q": "What is dimensional modelling and why does it matter for a data warehouse?",
+  "decision": "edited (unsourced figure, superlative or name removed)"
+ },
+ {
+  "n": 84,
+  "page": "what-we-do/data/warehouse/index.html",
+  "q": "How do you manage data warehouse costs at scale?",
+  "decision": "kept"
+ },
+ {
+  "n": 85,
+  "page": "what-we-do/data/warehouse/index.html",
+  "q": "What is a data mart and when should we use one?",
+  "decision": "kept"
+ },
+ {
+  "n": 86,
+  "page": "what-we-do/engineering/maintenance/index.html",
+  "q": "What is included in a software maintenance retainer?",
+  "decision": "kept"
+ },
+ {
+  "n": 87,
+  "page": "what-we-do/engineering/maintenance/index.html",
+  "q": "How does GreaterHeight handle emergency incidents?",
+  "decision": "rewritten (invented figures or commitments removed)"
+ },
+ {
+  "n": 88,
+  "page": "what-we-do/engineering/maintenance/index.html",
+  "q": "Can you take over maintenance of software built by another team?",
+  "decision": "eliminated",
+  "reason": "Invented audit duration"
+ },
+ {
+  "n": 89,
+  "page": "what-we-do/engineering/maintenance/index.html",
+  "q": "What is the difference between maintenance and support?",
+  "decision": "kept"
+ },
+ {
+  "n": 90,
+  "page": "what-we-do/engineering/maintenance/index.html",
+  "q": "How is a maintenance retainer priced?",
+  "decision": "rewritten (invented figures or commitments removed)"
+ },
+ {
+  "n": 91,
+  "page": "what-we-do/engineering/mvp/index.html",
+  "q": "How is an MVP different from a prototype or a proof of concept?",
+  "decision": "kept"
+ },
+ {
+  "n": 92,
+  "page": "what-we-do/engineering/mvp/index.html",
+  "q": "How long does it take to build an MVP?",
+  "decision": "kept"
+ },
+ {
+  "n": 93,
+  "page": "what-we-do/engineering/mvp/index.html",
+  "q": "What does GreaterHeight include in an MVP engagement?",
+  "decision": "kept"
+ },
+ {
+  "n": 94,
+  "page": "what-we-do/engineering/mvp/index.html",
+  "q": "Can an MVP codebase be used for the full product?",
+  "decision": "kept"
+ },
+ {
+  "n": 95,
+  "page": "what-we-do/engineering/mvp/index.html",
+  "q": "What if we already have designs or a partial codebase?",
+  "decision": "eliminated",
+  "reason": "Commercial commitment (no billing for rework) that was never published"
+ },
+ {
+  "n": 96,
+  "page": "what-we-do/engineering/prototyping/index.html",
+  "q": "What is the difference between a prototype and an MVP?",
+  "decision": "kept"
+ },
+ {
+  "n": 97,
+  "page": "what-we-do/engineering/prototyping/index.html",
+  "q": "How long does a prototyping engagement take?",
+  "decision": "eliminated",
+  "reason": "Invented prototyping durations"
+ },
+ {
+  "n": 98,
+  "page": "what-we-do/engineering/prototyping/index.html",
+  "q": "Who should be in the room during the prototyping process?",
+  "decision": "kept"
+ },
+ {
+  "n": 99,
+  "page": "what-we-do/engineering/prototyping/index.html",
+  "q": "Can a prototype be handed off to another development team to build from?",
+  "decision": "kept"
+ },
+ {
+  "n": 100,
+  "page": "what-we-do/engineering/prototyping/index.html",
+  "q": "Does GreaterHeight continue working on the product after the prototype?",
+  "decision": "kept"
+ },
+ {
+  "n": 101,
+  "page": "what-we-do/engineering/qa/index.html",
+  "q": "What types of testing does GreaterHeight provide?",
+  "decision": "kept"
+ },
+ {
+  "n": 102,
+  "page": "what-we-do/engineering/qa/index.html",
+  "q": "How does GreaterHeight approach test automation?",
+  "decision": "kept"
+ },
+ {
+  "n": 103,
+  "page": "what-we-do/engineering/qa/index.html",
+  "q": "Can GreaterHeight improve QA on an existing project?",
+  "decision": "kept"
+ },
+ {
+  "n": 104,
+  "page": "what-we-do/engineering/qa/index.html",
+  "q": "What is the difference between QA and QC?",
+  "decision": "kept"
+ },
+ {
+  "n": 105,
+  "page": "what-we-do/engineering/qa/index.html",
+  "q": "How is a QA engagement structured and priced?",
+  "decision": "kept"
+ },
+ {
+  "n": 106,
+  "page": "what-we-do/engineering/saas/index.html",
+  "q": "What makes a SaaS product different to build than a standard web application?",
+  "decision": "kept"
+ },
+ {
+  "n": 107,
+  "page": "what-we-do/engineering/saas/index.html",
+  "q": "Should SaaS applications use shared or separate databases per tenant?",
+  "decision": "edited (unsourced figure, superlative or name removed)"
+ },
+ {
+  "n": 108,
+  "page": "what-we-do/engineering/saas/index.html",
+  "q": "How is billing typically handled in a SaaS product you build?",
+  "decision": "kept"
+ },
+ {
+  "n": 109,
+  "page": "what-we-do/engineering/saas/index.html",
+  "q": "What does GreaterHeight include in an onboarding flow for a SaaS product?",
+  "decision": "kept"
+ },
+ {
+  "n": 110,
+  "page": "what-we-do/engineering/saas/index.html",
+  "q": "Can you migrate an existing product to a SaaS business model?",
+  "decision": "kept"
+ },
+ {
+  "n": 111,
+  "page": "what-we-do/engineering/support/index.html",
+  "q": "What is the difference between Product Maintenance and Product Support?",
+  "decision": "kept"
+ },
+ {
+  "n": 112,
+  "page": "what-we-do/engineering/support/index.html",
+  "q": "How quickly does GreaterHeight respond to critical issues?",
+  "decision": "rewritten (invented figures or commitments removed)"
+ },
+ {
+  "n": 113,
+  "page": "what-we-do/engineering/support/index.html",
+  "q": "Can GreaterHeight take over support for a product another team built?",
+  "decision": "eliminated",
+  "reason": "Invented mandatory transition period"
+ },
+ {
+  "n": 114,
+  "page": "what-we-do/engineering/support/index.html",
+  "q": "What does a support retainer include each month?",
+  "decision": "eliminated",
+  "reason": "Invented support tiers"
+ },
+ {
+  "n": 115,
+  "page": "what-we-do/engineering/support/index.html",
+  "q": "How is a support retainer priced?",
+  "decision": "rewritten (invented figures or commitments removed)"
+ }
+]

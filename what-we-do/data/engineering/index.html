@@ -137,7 +137,69 @@
 @media(min-width:901px) and (max-width:1240px){.header-inner{gap:var(--sp-3,.75rem);padding:0 var(--sp-4,1rem);}.nav-item>button,.nav-item>a{padding:10px 9px;gap:4px;letter-spacing:.04em;}.nav-item>button svg{width:12px;height:12px;}.nav-cta .btn-primary{padding:9px 14px;}.nav-search-trigger button{width:32px;height:32px;}}
 @media(min-width:901px) and (max-width:1060px){.logo-img{height:32px;}.nav-item>button,.nav-item>a{padding:10px 6px;font-size:.7rem;letter-spacing:.02em;}.nav-cta .btn-primary{padding:8px 10px;font-size:.75rem;}.nav-search-trigger button{width:28px;height:28px;}}
 @media(min-width:901px) and (max-width:960px){.header-inner{gap:.5rem;padding:0 .75rem;}.logo-img{height:28px;}.nav-item>button,.nav-item>a{padding:10px 4px;font-size:.66rem;letter-spacing:.01em;gap:3px;}.nav-cta .btn-primary{padding:7px 8px;font-size:.7rem;}.nav-search-trigger button{width:26px;height:26px;}}
-</style>
+
+    .ghfaq-wrap{max-width:820px;margin:0 auto;}
+    .ghfaq-list{margin-top:var(--sp-5);border-top:1px solid var(--border);}
+    .ghfaq-item{border-bottom:1px solid var(--border);}
+    .ghfaq-q{display:flex;align-items:flex-start;justify-content:space-between;gap:var(--sp-4);width:100%;padding:var(--sp-5) 0;background:none;border:none;cursor:pointer;text-align:left;font-family:var(--font);font-size:var(--ts-md);font-weight:700;color:var(--txt);line-height:1.4;}
+    .ghfaq-q:hover{color:var(--cr);}
+    .ghfaq-icon{flex-shrink:0;width:22px;height:22px;position:relative;margin-top:2px;}
+    .ghfaq-icon::before,.ghfaq-icon::after{content:'';position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:var(--cr);transition:transform var(--dur-fast);}
+    .ghfaq-icon::after{transform:rotate(90deg);}
+    .ghfaq-q[aria-expanded="true"] .ghfaq-icon::after{transform:rotate(0deg);}
+    .ghfaq-a{padding:0 var(--sp-7) var(--sp-5) 0;}
+    .ghfaq-a[hidden]{display:none;}
+    .ghfaq-a p{font-size:var(--ts-base);color:var(--txt-2);line-height:1.75;margin-bottom:var(--sp-3);max-width:70ch;}
+    @media(max-width:640px){.ghfaq-a{padding-right:0;}.ghfaq-q{font-size:var(--ts-base);}}
+  </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is data engineering and why do organisations need it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Data engineering is the discipline of designing, building, and maintaining the infrastructure that moves, transforms, and stores data so that it can be used by analysts, data scientists, and applications. Without data engineering, raw data from operational systems, third-party APIs, and event streams cannot reliably reach the BI tools, machine learning models, or dashboards that business teams depend on. Poor data engineering, characterised by ad-hoc scripts, manual ETL processes, and undocumented transformations, is a common reason organisations cannot trust their data or scale their analytics capabilities."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between ETL and ELT, and which should we use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ETL (Extract, Transform, Load) transforms data before loading it into the destination system, which was the dominant pattern when storage was expensive and destination systems had limited processing power. ELT (Extract, Load, Transform) loads raw data first and transforms it inside the destination system (typically a cloud data warehouse), which became practical when cloud warehouses such as BigQuery, Snowflake, and Redshift became powerful enough to run transformations efficiently. Modern data stacks typically use ELT with a transformation layer managed by tools such as dbt (data build tool), because it preserves raw data history and enables faster iteration on transformation logic. The right choice depends on your data volumes, latency requirements, the destination system, and what tooling your team can operate confidently."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a data lake and when does it make sense over a data warehouse?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A data lake is a centralised storage repository that holds raw, unprocessed data at any scale before it is structured for a specific use case. Unlike a data warehouse, which requires data to be transformed into a known schema before loading, a data lake accepts data in any format: structured tables, JSON, logs, images, documents. Data lakes make sense when you have high-volume, high-variety data that you want to explore before you know exactly how you will use it, or when you need to store large volumes of raw historical data that cannot be cost-effectively kept in a warehouse. Modern data lake architectures often use an open table format (Delta Lake, Iceberg, or Hudi) to bring transactional guarantees and query performance closer to what a data warehouse offers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you ensure data quality in a data pipeline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Data quality in a pipeline is enforced through several complementary mechanisms. At ingestion, schema validation and type checking catch malformed records before they enter the pipeline. During transformation, data quality tests assert expectations on column completeness, uniqueness, referential integrity, and value ranges; we typically implement these using the dbt test framework or Great Expectations. After loading, freshness checks ensure that data is arriving on schedule and anomaly detection flags unexpected drops in row counts or metric values. All quality checks write results to a monitoring store that feeds dashboards and alerting, so pipeline failures or degrading data quality surface to the team before they reach business users. Quality is a first-class concern in the pipeline design, not an afterthought."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does pipeline observability mean and why does it matter?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pipeline observability means having sufficient visibility into how a data pipeline is behaving in production that you can understand its current state, diagnose failures quickly, and anticipate problems before they affect downstream users. It includes logging of run metadata (start time, end time, rows processed, errors), alerting on failures and SLA breaches, lineage tracking that shows how each dataset was derived from its sources, and cost monitoring for cloud-based processing. Without observability, data pipelines become black boxes: you discover failures only when a dashboard breaks or a business user raises an alarm, by which point hours of downstream analytical work may already be invalidated. We treat observability as a core pipeline deliverable, not an optional extra."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -319,6 +381,37 @@
         <p class="pull-quote-attr">GreaterHeight Technologies, Data Engineering Practice</p>
       </div>
     </div>
+  </section>
+
+  <section class="section section-alt" id="faq" aria-labelledby="faq-heading">
+    <div class="container">
+      <div class="ghfaq-wrap">
+        <h2 class="section-title" id="faq-heading">Frequently asked questions</h2>
+        <div class="ghfaq-list">
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-1" aria-expanded="false" aria-controls="faq-a-1"><span>What is data engineering and why do organisations need it?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1" hidden><p>Data engineering is the discipline of designing, building, and maintaining the infrastructure that moves, transforms, and stores data so that it can be used by analysts, data scientists, and applications. Without data engineering, raw data from operational systems, third-party APIs, and event streams cannot reliably reach the BI tools, machine learning models, or dashboards that business teams depend on. Poor data engineering, characterised by ad-hoc scripts, manual ETL processes, and undocumented transformations, is a common reason organisations cannot trust their data or scale their analytics capabilities.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2"><span>What is the difference between ETL and ELT, and which should we use?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2" hidden><p>ETL (Extract, Transform, Load) transforms data before loading it into the destination system, which was the dominant pattern when storage was expensive and destination systems had limited processing power. ELT (Extract, Load, Transform) loads raw data first and transforms it inside the destination system (typically a cloud data warehouse), which became practical when cloud warehouses such as BigQuery, Snowflake, and Redshift became powerful enough to run transformations efficiently.</p><p>Modern data stacks typically use ELT with a transformation layer managed by tools such as dbt (data build tool), because it preserves raw data history and enables faster iteration on transformation logic. The right choice depends on your data volumes, latency requirements, the destination system, and what tooling your team can operate confidently.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3"><span>What is a data lake and when does it make sense over a data warehouse?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3" hidden><p>A data lake is a centralised storage repository that holds raw, unprocessed data at any scale before it is structured for a specific use case. Unlike a data warehouse, which requires data to be transformed into a known schema before loading, a data lake accepts data in any format: structured tables, JSON, logs, images, documents. Data lakes make sense when you have high-volume, high-variety data that you want to explore before you know exactly how you will use it, or when you need to store large volumes of raw historical data that cannot be cost-effectively kept in a warehouse.</p><p>Modern data lake architectures often use an open table format (Delta Lake, Iceberg, or Hudi) to bring transactional guarantees and query performance closer to what a data warehouse offers.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4"><span>How do you ensure data quality in a data pipeline?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4" hidden><p>Data quality in a pipeline is enforced through several complementary mechanisms. At ingestion, schema validation and type checking catch malformed records before they enter the pipeline. During transformation, data quality tests assert expectations on column completeness, uniqueness, referential integrity, and value ranges; we typically implement these using the dbt test framework or Great Expectations. After loading, freshness checks ensure that data is arriving on schedule and anomaly detection flags unexpected drops in row counts or metric values.</p><p>All quality checks write results to a monitoring store that feeds dashboards and alerting, so pipeline failures or degrading data quality surface to the team before they reach business users. Quality is a first-class concern in the pipeline design, not an afterthought.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-5" aria-expanded="false" aria-controls="faq-a-5"><span>What does pipeline observability mean and why does it matter?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-5" role="region" aria-labelledby="faq-q-5" hidden><p>Pipeline observability means having sufficient visibility into how a data pipeline is behaving in production that you can understand its current state, diagnose failures quickly, and anticipate problems before they affect downstream users. It includes logging of run metadata (start time, end time, rows processed, errors), alerting on failures and SLA breaches, lineage tracking that shows how each dataset was derived from its sources, and cost monitoring for cloud-based processing.</p><p>Without observability, data pipelines become black boxes: you discover failures only when a dashboard breaks or a business user raises an alarm, by which point hours of downstream analytical work may already be invalidated. We treat observability as a core pipeline deliverable, not an optional extra.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>document.querySelectorAll('.ghfaq-q').forEach(function(b){b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));document.getElementById(b.getAttribute('aria-controls')).hidden=o;});});</script>
   </section>
 
   <section class="cta-band reveal">

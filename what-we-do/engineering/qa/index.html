@@ -435,7 +435,69 @@
 @media(min-width:901px) and (max-width:1240px){.header-inner{gap:var(--sp-3,.75rem);padding:0 var(--sp-4,1rem);}.nav-item>button,.nav-item>a{padding:10px 9px;gap:4px;letter-spacing:.04em;}.nav-item>button svg{width:12px;height:12px;}.nav-cta .btn-primary{padding:9px 14px;}.nav-search-trigger button{width:32px;height:32px;}}
 @media(min-width:901px) and (max-width:1060px){.logo-img{height:32px;}.nav-item>button,.nav-item>a{padding:10px 6px;font-size:.7rem;letter-spacing:.02em;}.nav-cta .btn-primary{padding:8px 10px;font-size:.75rem;}.nav-search-trigger button{width:28px;height:28px;}}
 @media(min-width:901px) and (max-width:960px){.header-inner{gap:.5rem;padding:0 .75rem;}.logo-img{height:28px;}.nav-item>button,.nav-item>a{padding:10px 4px;font-size:.66rem;letter-spacing:.01em;gap:3px;}.nav-cta .btn-primary{padding:7px 8px;font-size:.7rem;}.nav-search-trigger button{width:26px;height:26px;}}
-</style>
+
+    .ghfaq-wrap{max-width:820px;margin:0 auto;}
+    .ghfaq-list{margin-top:var(--sp-5);border-top:1px solid var(--border);}
+    .ghfaq-item{border-bottom:1px solid var(--border);}
+    .ghfaq-q{display:flex;align-items:flex-start;justify-content:space-between;gap:var(--sp-4);width:100%;padding:var(--sp-5) 0;background:none;border:none;cursor:pointer;text-align:left;font-family:var(--font);font-size:var(--ts-md);font-weight:700;color:var(--txt);line-height:1.4;}
+    .ghfaq-q:hover{color:var(--cr);}
+    .ghfaq-icon{flex-shrink:0;width:22px;height:22px;position:relative;margin-top:2px;}
+    .ghfaq-icon::before,.ghfaq-icon::after{content:'';position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:var(--cr);transition:transform var(--dur-fast);}
+    .ghfaq-icon::after{transform:rotate(90deg);}
+    .ghfaq-q[aria-expanded="true"] .ghfaq-icon::after{transform:rotate(0deg);}
+    .ghfaq-a{padding:0 var(--sp-7) var(--sp-5) 0;}
+    .ghfaq-a[hidden]{display:none;}
+    .ghfaq-a p{font-size:var(--ts-base);color:var(--txt-2);line-height:1.75;margin-bottom:var(--sp-3);max-width:70ch;}
+    @media(max-width:640px){.ghfaq-a{padding-right:0;}.ghfaq-q{font-size:var(--ts-base);}}
+  </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What types of testing does GreaterHeight provide?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We provide functional testing, regression testing, automated end-to-end testing, performance and load testing, security and penetration testing, accessibility testing, API testing, and mobile app testing. The mix varies by project: a startup preparing for launch typically needs functional and regression coverage first; a high-traffic platform under scaling pressure needs load and performance profiling; a consumer application seeking WCAG compliance needs an accessibility audit. We assess what a project needs and build a test strategy accordingly rather than applying a fixed suite to every engagement."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does GreaterHeight approach test automation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We build automated test suites that run on every commit or pull request as part of a CI/CD pipeline. The automation covers the most stable, highest-value paths first, user journeys that must work on every release, and grows incrementally rather than trying to automate everything at once. We use Playwright, Cypress, Selenium, Appium, Jest, Pytest, and k6 depending on the technology stack. The test suite becomes a permanent asset of the codebase, not a one-time deliverable that becomes unmaintained after the engagement ends."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can GreaterHeight improve QA on an existing project?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Many of our QA engagements start with a coverage audit: we assess what testing already exists, what is missing, and what the highest-risk areas of the application are. From the audit we produce a prioritised testing plan. We then build out the missing coverage incrementally. For projects with no testing at all, we start with smoke and regression tests for the most critical flows, then expand coverage into edge cases and negative scenarios over subsequent sprints."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between QA and QC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Quality Assurance is process-oriented: it sets up the conditions, workflows, and standards that prevent defects from being introduced in the first place, test planning, review processes, standards, checklists. Quality Control is product-oriented: it checks whether the product meets the required standards, running tests, finding defects, reporting them. In practice the two work together. Our QA service covers both: we design the testing process and standards (QA), and we execute the testing that finds and reports defects (QC)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is a QA engagement structured and priced?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "QA engagements are structured in two ways. A project-based engagement covers a defined scope of work, a release, a migration, an audit, with a fixed deliverable and timeframe. A retainer-based engagement provides ongoing QA support across a team's development cycle, reviewing releases and maintaining the test suite. Pricing depends on the scope and the mix of manual versus automated testing required. We quote after a brief discovery call where we assess the application, the stack, the team's existing process, and the coverage gaps to be addressed."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -645,6 +707,37 @@
   </section>
 
   <!-- CTA BAND -->
+  <section class="section section-alt" id="faq" aria-labelledby="faq-heading">
+    <div class="container">
+      <div class="ghfaq-wrap">
+        <h2 class="section-title" id="faq-heading">Frequently asked questions</h2>
+        <div class="ghfaq-list">
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-1" aria-expanded="false" aria-controls="faq-a-1"><span>What types of testing does GreaterHeight provide?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1" hidden><p>We provide functional testing, regression testing, automated end-to-end testing, performance and load testing, security and penetration testing, accessibility testing, API testing, and mobile app testing. The mix varies by project: a startup preparing for launch typically needs functional and regression coverage first; a high-traffic platform under scaling pressure needs load and performance profiling; a consumer application seeking WCAG compliance needs an accessibility audit.</p><p>We assess what a project needs and build a test strategy accordingly rather than applying a fixed suite to every engagement.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2"><span>How does GreaterHeight approach test automation?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2" hidden><p>We build automated test suites that run on every commit or pull request as part of a CI/CD pipeline. The automation covers the most stable, highest-value paths first, user journeys that must work on every release, and grows incrementally rather than trying to automate everything at once. We use Playwright, Cypress, Selenium, Appium, Jest, Pytest, and k6 depending on the technology stack.</p><p>The test suite becomes a permanent asset of the codebase, not a one-time deliverable that becomes unmaintained after the engagement ends.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3"><span>Can GreaterHeight improve QA on an existing project?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3" hidden><p>Yes. Many of our QA engagements start with a coverage audit: we assess what testing already exists, what is missing, and what the highest-risk areas of the application are. From the audit we produce a prioritised testing plan. We then build out the missing coverage incrementally. For projects with no testing at all, we start with smoke and regression tests for the most critical flows, then expand coverage into edge cases and negative scenarios over subsequent sprints.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4"><span>What is the difference between QA and QC?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4" hidden><p>Quality Assurance is process-oriented: it sets up the conditions, workflows, and standards that prevent defects from being introduced in the first place, test planning, review processes, standards, checklists. Quality Control is product-oriented: it checks whether the product meets the required standards, running tests, finding defects, reporting them. In practice the two work together. Our QA service covers both: we design the testing process and standards (QA), and we execute the testing that finds and reports defects (QC).</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-5" aria-expanded="false" aria-controls="faq-a-5"><span>How is a QA engagement structured and priced?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-5" role="region" aria-labelledby="faq-q-5" hidden><p>QA engagements are structured in two ways. A project-based engagement covers a defined scope of work, a release, a migration, an audit, with a fixed deliverable and timeframe. A retainer-based engagement provides ongoing QA support across a team's development cycle, reviewing releases and maintaining the test suite. Pricing depends on the scope and the mix of manual versus automated testing required.</p><p>We quote after a brief discovery call where we assess the application, the stack, the team's existing process, and the coverage gaps to be addressed.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>document.querySelectorAll('.ghfaq-q').forEach(function(b){b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));document.getElementById(b.getAttribute('aria-controls')).hidden=o;});});</script>
+  </section>
+
   <section class="cta-band">
     <div class="cta-band-inner">
       <h2>Get a free QA audit of your current test coverage</h2>

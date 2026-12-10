@@ -141,7 +141,61 @@
 @media(min-width:901px) and (max-width:1240px){.header-inner{gap:var(--sp-3,.75rem);padding:0 var(--sp-4,1rem);}.nav-item>button,.nav-item>a{padding:10px 9px;gap:4px;letter-spacing:.04em;}.nav-item>button svg{width:12px;height:12px;}.nav-cta .btn-primary{padding:9px 14px;}.nav-search-trigger button{width:32px;height:32px;}}
 @media(min-width:901px) and (max-width:1060px){.logo-img{height:32px;}.nav-item>button,.nav-item>a{padding:10px 6px;font-size:.7rem;letter-spacing:.02em;}.nav-cta .btn-primary{padding:8px 10px;font-size:.75rem;}.nav-search-trigger button{width:28px;height:28px;}}
 @media(min-width:901px) and (max-width:960px){.header-inner{gap:.5rem;padding:0 .75rem;}.logo-img{height:28px;}.nav-item>button,.nav-item>a{padding:10px 4px;font-size:.66rem;letter-spacing:.01em;gap:3px;}.nav-cta .btn-primary{padding:7px 8px;font-size:.7rem;}.nav-search-trigger button{width:26px;height:26px;}}
-</style>
+
+    .ghfaq-wrap{max-width:820px;margin:0 auto;}
+    .ghfaq-list{margin-top:var(--sp-5);border-top:1px solid var(--border);}
+    .ghfaq-item{border-bottom:1px solid var(--border);}
+    .ghfaq-q{display:flex;align-items:flex-start;justify-content:space-between;gap:var(--sp-4);width:100%;padding:var(--sp-5) 0;background:none;border:none;cursor:pointer;text-align:left;font-family:var(--font);font-size:var(--ts-md);font-weight:700;color:var(--txt);line-height:1.4;}
+    .ghfaq-q:hover{color:var(--cr);}
+    .ghfaq-icon{flex-shrink:0;width:22px;height:22px;position:relative;margin-top:2px;}
+    .ghfaq-icon::before,.ghfaq-icon::after{content:'';position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:var(--cr);transition:transform var(--dur-fast);}
+    .ghfaq-icon::after{transform:rotate(90deg);}
+    .ghfaq-q[aria-expanded="true"] .ghfaq-icon::after{transform:rotate(0deg);}
+    .ghfaq-a{padding:0 var(--sp-7) var(--sp-5) 0;}
+    .ghfaq-a[hidden]{display:none;}
+    .ghfaq-a p{font-size:var(--ts-base);color:var(--txt-2);line-height:1.75;margin-bottom:var(--sp-3);max-width:70ch;}
+    @media(max-width:640px){.ghfaq-a{padding-right:0;}.ghfaq-q{font-size:var(--ts-base);}}
+  </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I apply for a role at GreaterHeight Technologies?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "To apply for a role at GreaterHeight Technologies, send your CV and a covering note to info@mail.greaterheight.tech, or use the contact form on the website and select 'Career Enquiry' as your message type. The covering note does not need to be long, but it should answer three things clearly: which role or area you are applying for, what you have done that is relevant, and why you are interested in GreaterHeight specifically. Generic applications without a covering note are deprioritised. If there is no current opening that matches your specialism, speculative applications from candidates with strong aptitude are welcome and may be held on file for future opportunities."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the recruitment process at GreaterHeight Technologies?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The recruitment process at GreaterHeight Technologies has four stages. First, we review every application and respond within seven working days to let you know whether we are progressing your candidacy. Second, for shortlisted candidates, we conduct an initial screening conversation, typically 20 to 30 minutes, to understand your background and career goals. Third, depending on the role, we may ask you to complete a technical assessment or submit a portfolio piece relevant to the work. Finally, shortlisted candidates attend a structured two-stage interview: a skills assessment and a culture-fit conversation. Offers are made in writing and include transparent terms and timelines. The whole process from initial application to offer typically takes two to four weeks."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What disciplines does GreaterHeight Technologies hire across?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "GreaterHeight Technologies hires across a broad range of technology and business disciplines. On the technical side, this includes software engineers at various levels (frontend, backend, full-stack), data engineers, cloud architects, DevOps engineers, AI and automation engineers, and mobile app developers. On the consulting and strategic side, this includes business analysts, project managers, and digital transformation consultants. In the digital marketing and communications function, we hire content developers, social media strategists, SEO specialists, and digital PR practitioners. Some roles are purely technical; others require the ability to translate between technical capability and client requirements. Both are valued here."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does GreaterHeight Technologies approach compensation and benefits?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "GreaterHeight Technologies is committed to fair and transparent compensation. Salary levels are discussed openly during the recruitment process and are set with reference to the role, the candidate's experience, and market rates in the Nigerian technology sector. Beyond base salary, the firm invests in team members through access to GreaterHeight Academy's training curriculum, support for professional certifications relevant to their role, and the mentorship and project exposure that build long-term career value. Specific benefits and terms are outlined in the written offer, and candidates are encouraged to ask questions before accepting."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -313,6 +367,33 @@
         <p class="pull-quote-attr">GreaterHeight Technologies, Recruitment &amp; Talent</p>
       </div>
     </div>
+  </section>
+
+  <section class="section section-alt" id="faq" aria-labelledby="faq-heading">
+    <div class="container">
+      <div class="ghfaq-wrap">
+        <h2 class="section-title" id="faq-heading">Frequently asked questions</h2>
+        <div class="ghfaq-list">
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-1" aria-expanded="false" aria-controls="faq-a-1"><span>How do I apply for a role at GreaterHeight Technologies?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1" hidden><p>To apply for a role at GreaterHeight Technologies, send your CV and a covering note to info@mail.greaterheight.tech, or use the contact form on the website and select 'Career Enquiry' as your message type. The covering note does not need to be long, but it should answer three things clearly: which role or area you are applying for, what you have done that is relevant, and why you are interested in GreaterHeight specifically.</p><p>Generic applications without a covering note are deprioritised. If there is no current opening that matches your specialism, speculative applications from candidates with strong aptitude are welcome and may be held on file for future opportunities.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2"><span>What is the recruitment process at GreaterHeight Technologies?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2" hidden><p>The recruitment process at GreaterHeight Technologies has four stages. First, we review every application and respond within seven working days to let you know whether we are progressing your candidacy. Second, for shortlisted candidates, we conduct an initial screening conversation, typically 20 to 30 minutes, to understand your background and career goals. Third, depending on the role, we may ask you to complete a technical assessment or submit a portfolio piece relevant to the work.</p><p>Finally, shortlisted candidates attend a structured two-stage interview: a skills assessment and a culture-fit conversation. Offers are made in writing and include transparent terms and timelines. The whole process from initial application to offer typically takes two to four weeks.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3"><span>What disciplines does GreaterHeight Technologies hire across?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3" hidden><p>GreaterHeight Technologies hires across a broad range of technology and business disciplines. On the technical side, this includes software engineers at various levels (frontend, backend, full-stack), data engineers, cloud architects, DevOps engineers, AI and automation engineers, and mobile app developers. On the consulting and strategic side, this includes business analysts, project managers, and digital transformation consultants. In the digital marketing and communications function, we hire content developers, social media strategists, SEO specialists, and digital PR practitioners.</p><p>Some roles are purely technical; others require the ability to translate between technical capability and client requirements. Both are valued here.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4"><span>How does GreaterHeight Technologies approach compensation and benefits?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4" hidden><p>GreaterHeight Technologies is committed to fair and transparent compensation. Salary levels are discussed openly during the recruitment process and are set with reference to the role, the candidate's experience, and market rates in the Nigerian technology sector. Beyond base salary, the firm invests in team members through access to GreaterHeight Academy's training curriculum, support for professional certifications relevant to their role, and the mentorship and project exposure that build long-term career value. Specific benefits and terms are outlined in the written offer, and candidates are encouraged to ask questions before accepting.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>document.querySelectorAll('.ghfaq-q').forEach(function(b){b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));document.getElementById(b.getAttribute('aria-controls')).hidden=o;});});</script>
   </section>
 
   <section class="cta-band reveal">

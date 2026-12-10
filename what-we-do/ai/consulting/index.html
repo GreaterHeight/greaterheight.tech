@@ -312,7 +312,69 @@
 @media(min-width:901px) and (max-width:1240px){.header-inner{gap:var(--sp-3,.75rem);padding:0 var(--sp-4,1rem);}.nav-item>button,.nav-item>a{padding:10px 9px;gap:4px;letter-spacing:.04em;}.nav-item>button svg{width:12px;height:12px;}.nav-cta .btn-primary{padding:9px 14px;}.nav-search-trigger button{width:32px;height:32px;}}
 @media(min-width:901px) and (max-width:1060px){.logo-img{height:32px;}.nav-item>button,.nav-item>a{padding:10px 6px;font-size:.7rem;letter-spacing:.02em;}.nav-cta .btn-primary{padding:8px 10px;font-size:.75rem;}.nav-search-trigger button{width:28px;height:28px;}}
 @media(min-width:901px) and (max-width:960px){.header-inner{gap:.5rem;padding:0 .75rem;}.logo-img{height:28px;}.nav-item>button,.nav-item>a{padding:10px 4px;font-size:.66rem;letter-spacing:.01em;gap:3px;}.nav-cta .btn-primary{padding:7px 8px;font-size:.7rem;}.nav-search-trigger button{width:26px;height:26px;}}
-</style>
+
+    .ghfaq-wrap{max-width:820px;margin:0 auto;}
+    .ghfaq-list{margin-top:var(--sp-5);border-top:1px solid var(--border);}
+    .ghfaq-item{border-bottom:1px solid var(--border);}
+    .ghfaq-q{display:flex;align-items:flex-start;justify-content:space-between;gap:var(--sp-4);width:100%;padding:var(--sp-5) 0;background:none;border:none;cursor:pointer;text-align:left;font-family:var(--font);font-size:var(--ts-md);font-weight:700;color:var(--txt);line-height:1.4;}
+    .ghfaq-q:hover{color:var(--cr);}
+    .ghfaq-icon{flex-shrink:0;width:22px;height:22px;position:relative;margin-top:2px;}
+    .ghfaq-icon::before,.ghfaq-icon::after{content:'';position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:var(--cr);transition:transform var(--dur-fast);}
+    .ghfaq-icon::after{transform:rotate(90deg);}
+    .ghfaq-q[aria-expanded="true"] .ghfaq-icon::after{transform:rotate(0deg);}
+    .ghfaq-a{padding:0 var(--sp-7) var(--sp-5) 0;}
+    .ghfaq-a[hidden]{display:none;}
+    .ghfaq-a p{font-size:var(--ts-base);color:var(--txt-2);line-height:1.75;margin-bottom:var(--sp-3);max-width:70ch;}
+    @media(max-width:640px){.ghfaq-a{padding-right:0;}.ghfaq-q{font-size:var(--ts-base);}}
+  </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does an AI consulting engagement with GreaterHeight typically cover?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We begin with a business problem diagnosis rather than a technology conversation. This covers the specific processes or decisions you want AI to improve, the data you currently hold and its quality, the regulatory and governance constraints relevant to your industry, and the realistic business value at stake. From this we produce a prioritised AI roadmap: use cases ranked by impact and feasibility, a data readiness plan, a vendor and tool recommendation with rationale, and a governance framework."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you evaluate which AI tools or vendors to recommend?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We are vendor agnostic by principle. We evaluate tools against the specific requirements of your use case: the data types involved, the latency requirements, the integration complexity, the total cost of ownership including inference costs at scale, and the contractual terms around your data. We will recommend an open-source model where it genuinely serves you better than a proprietary API, and we will tell you when the most sophisticated solution is not the right one for your problem."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is data readiness and why does it matter before investing in AI?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Data readiness refers to whether the data you hold is sufficient in volume, quality, recency, and structure to train, fine-tune, or ground an AI system effectively. Many AI projects stall or produce poor results not because the technology is wrong but because the underlying data is incomplete, inconsistent, or inaccessible. We assess your data estate early: what you have, what you are missing, what needs to be cleaned or labelled, and what pipelines need to be built before an AI model can be reliably trained or run on it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does GreaterHeight help with AI governance and responsible use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. AI governance is not a compliance checkbox we add at the end of a project. We build governance requirements into the roadmap from the first session. This includes defining acceptable use boundaries for the AI systems you build, establishing accountability and human oversight structures, designing audit logging so decisions made by AI can be reviewed, addressing bias and fairness in the data and model, and aligning with applicable regulations such as Nigeria's data protection framework and, where relevant, the EU AI Act."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is AI consulting different from a standard technology strategy engagement?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A standard technology strategy engagement typically assesses systems, infrastructure, and processes. AI consulting specifically focuses on where machine learning, large language models, computer vision, or automation can change the economics of a process, and equally, where they cannot or should not. The domain knowledge required is different: understanding model behaviour, training data requirements, inference costs, hallucination risks, and the operational overhead of maintaining a live AI system in production. These are considerations that do not appear in a standard IT strategy engagement."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -518,6 +580,37 @@
   </section>
 
   <!-- CTA BAND -->
+  <section class="section section-alt" id="faq" aria-labelledby="faq-heading">
+    <div class="container">
+      <div class="ghfaq-wrap">
+        <h2 class="section-title" id="faq-heading">Frequently asked questions</h2>
+        <div class="ghfaq-list">
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-1" aria-expanded="false" aria-controls="faq-a-1"><span>What does an AI consulting engagement with GreaterHeight typically cover?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1" hidden><p>We begin with a business problem diagnosis rather than a technology conversation. This covers the specific processes or decisions you want AI to improve, the data you currently hold and its quality, the regulatory and governance constraints relevant to your industry, and the realistic business value at stake. From this we produce a prioritised AI roadmap: use cases ranked by impact and feasibility, a data readiness plan, a vendor and tool recommendation with rationale, and a governance framework.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2"><span>How do you evaluate which AI tools or vendors to recommend?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2" hidden><p>We are vendor agnostic by principle. We evaluate tools against the specific requirements of your use case: the data types involved, the latency requirements, the integration complexity, the total cost of ownership including inference costs at scale, and the contractual terms around your data. We will recommend an open-source model where it genuinely serves you better than a proprietary API, and we will tell you when the most sophisticated solution is not the right one for your problem.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3"><span>What is data readiness and why does it matter before investing in AI?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3" hidden><p>Data readiness refers to whether the data you hold is sufficient in volume, quality, recency, and structure to train, fine-tune, or ground an AI system effectively. Many AI projects stall or produce poor results not because the technology is wrong but because the underlying data is incomplete, inconsistent, or inaccessible. We assess your data estate early: what you have, what you are missing, what needs to be cleaned or labelled, and what pipelines need to be built before an AI model can be reliably trained or run on it.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4"><span>Does GreaterHeight help with AI governance and responsible use?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4" hidden><p>Yes. AI governance is not a compliance checkbox we add at the end of a project. We build governance requirements into the roadmap from the first session. This includes defining acceptable use boundaries for the AI systems you build, establishing accountability and human oversight structures, designing audit logging so decisions made by AI can be reviewed, addressing bias and fairness in the data and model, and aligning with applicable regulations such as Nigeria's data protection framework and, where relevant, the EU AI Act.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-5" aria-expanded="false" aria-controls="faq-a-5"><span>How is AI consulting different from a standard technology strategy engagement?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-5" role="region" aria-labelledby="faq-q-5" hidden><p>A standard technology strategy engagement typically assesses systems, infrastructure, and processes. AI consulting specifically focuses on where machine learning, large language models, computer vision, or automation can change the economics of a process, and equally, where they cannot or should not. The domain knowledge required is different: understanding model behaviour, training data requirements, inference costs, hallucination risks, and the operational overhead of maintaining a live AI system in production. These are considerations that do not appear in a standard IT strategy engagement.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>document.querySelectorAll('.ghfaq-q').forEach(function(b){b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));document.getElementById(b.getAttribute('aria-controls')).hidden=o;});});</script>
+  </section>
+
   <section class="cta-band">
     <div class="cta-band-inner">
       <h2>Start with an AI Strategy Review</h2>

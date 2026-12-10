@@ -137,7 +137,69 @@
 @media(min-width:901px) and (max-width:1240px){.header-inner{gap:var(--sp-3,.75rem);padding:0 var(--sp-4,1rem);}.nav-item>button,.nav-item>a{padding:10px 9px;gap:4px;letter-spacing:.04em;}.nav-item>button svg{width:12px;height:12px;}.nav-cta .btn-primary{padding:9px 14px;}.nav-search-trigger button{width:32px;height:32px;}}
 @media(min-width:901px) and (max-width:1060px){.logo-img{height:32px;}.nav-item>button,.nav-item>a{padding:10px 6px;font-size:.7rem;letter-spacing:.02em;}.nav-cta .btn-primary{padding:8px 10px;font-size:.75rem;}.nav-search-trigger button{width:28px;height:28px;}}
 @media(min-width:901px) and (max-width:960px){.header-inner{gap:.5rem;padding:0 .75rem;}.logo-img{height:28px;}.nav-item>button,.nav-item>a{padding:10px 4px;font-size:.66rem;letter-spacing:.01em;gap:3px;}.nav-cta .btn-primary{padding:7px 8px;font-size:.7rem;}.nav-search-trigger button{width:26px;height:26px;}}
-</style>
+
+    .ghfaq-wrap{max-width:820px;margin:0 auto;}
+    .ghfaq-list{margin-top:var(--sp-5);border-top:1px solid var(--border);}
+    .ghfaq-item{border-bottom:1px solid var(--border);}
+    .ghfaq-q{display:flex;align-items:flex-start;justify-content:space-between;gap:var(--sp-4);width:100%;padding:var(--sp-5) 0;background:none;border:none;cursor:pointer;text-align:left;font-family:var(--font);font-size:var(--ts-md);font-weight:700;color:var(--txt);line-height:1.4;}
+    .ghfaq-q:hover{color:var(--cr);}
+    .ghfaq-icon{flex-shrink:0;width:22px;height:22px;position:relative;margin-top:2px;}
+    .ghfaq-icon::before,.ghfaq-icon::after{content:'';position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:var(--cr);transition:transform var(--dur-fast);}
+    .ghfaq-icon::after{transform:rotate(90deg);}
+    .ghfaq-q[aria-expanded="true"] .ghfaq-icon::after{transform:rotate(0deg);}
+    .ghfaq-a{padding:0 var(--sp-7) var(--sp-5) 0;}
+    .ghfaq-a[hidden]{display:none;}
+    .ghfaq-a p{font-size:var(--ts-base);color:var(--txt-2);line-height:1.75;margin-bottom:var(--sp-3);max-width:70ch;}
+    @media(max-width:640px){.ghfaq-a{padding-right:0;}.ghfaq-q{font-size:var(--ts-base);}}
+  </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the difference between cloud adoption and cloud maturity?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cloud adoption is the initial act of moving workloads to a cloud provider. Cloud maturity is what comes after: a systematic set of practices that ensure the organisation is extracting value from cloud infrastructure rather than just running the same workloads in a different location. Mature cloud organisations have clear governance frameworks that define who can provision what; cost management practices that attribute spending to teams and services and prevent uncontrolled growth; security postures that apply consistent policies across all accounts and regions; reliability practices that have defined recovery targets and test against them; and automation that reduces the operational overhead of managing cloud resources. The gap between adoption and maturity is where most organisations lose the value that the cloud promised when they moved."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a Landing Zone and why does it matter for cloud governance?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Landing Zone is a pre-configured, well-architected cloud environment that serves as the foundation for all subsequent cloud workloads. It defines the account structure, network topology, identity and access management architecture, logging and monitoring configuration, and baseline security policies that apply to everything built on top of it. Without a Landing Zone, cloud environments tend to grow organically, with different teams making different choices about networking, IAM, and logging, which creates inconsistency that is difficult to govern and expensive to fix retroactively. With a Landing Zone, every new workload inherits the governance baseline automatically. AWS provides AWS Control Tower as a managed Landing Zone service; Azure offers Azure Landing Zones; GCP offers the Google Cloud Foundation toolkit. We design and implement Landing Zones on all three platforms, tailored to the organisation's industry, compliance requirements, and team structure."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you approach cloud cost optimisation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cloud cost optimisation is a continuous practice, not a one-time exercise. We approach it in three phases. First, visibility: implementing a tagging strategy that attributes every resource to a team, service, and environment, and setting up cost dashboards that make spending patterns visible at the level of individual services and teams. Second, right-sizing: analysing utilisation patterns for compute, database, and storage resources and adjusting capacity to match actual demand, which often identifies savings without any change to architecture. Third, commitment-based savings: for predictable workloads, purchasing Reserved Instances or Savings Plans on AWS, Reserved Capacity on Azure, or Committed Use Discounts on GCP, which reduce on-demand pricing in return for a usage commitment. Beyond these, we implement automated policies that shut down non-production resources outside business hours, identify and remove orphaned resources, and alert when spending trends indicate the monthly budget will be exceeded. Cost governance becomes a practice the team can sustain through regular review cadences and clear accountability for cloud spending."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a multi-cloud strategy and when does it make sense?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A multi-cloud strategy is the deliberate use of more than one cloud provider for different parts of an organisation's infrastructure. It makes sense in several situations: when different workloads have genuinely different requirements that are better served by different platforms (for example, using AWS for the main application platform, GCP for data analytics, and Azure for Microsoft-dependent workloads); when vendor lock-in reduction is a genuine business requirement; or when regulatory requirements mandate geographic distribution across providers. It does not make sense as a default strategy, because operating across multiple cloud providers increases operational complexity, training costs, and tooling overhead significantly. For most organisations at an early stage of cloud maturity, a primary-cloud strategy with selective use of best-of-breed services from other providers is more practical. We help organisations assess whether a multi-cloud approach is genuinely warranted by their situation, and if so, design the governance and operational model that makes it manageable."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does managed cloud operations involve?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Managed cloud operations covers the ongoing management of cloud infrastructure after it has been designed and deployed: monitoring and alerting to detect and respond to infrastructure events before they affect users; patch management for operating systems and cloud-managed services; backup verification to ensure that recovery procedures work before they are needed; capacity planning to ensure that compute and storage resources scale appropriately as the system grows; security review to identify and remediate misconfigurations and policy violations; cost review to identify and act on savings opportunities; and incident response for infrastructure-level events such as availability zone outages, network disruptions, or security alerts. The goal of managed operations is to give the organisation the operational stability of an experienced cloud team without the overhead of building and retaining that team in-house."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -318,6 +380,37 @@
         <p class="pull-quote-attr">GreaterHeight Technologies, Cloud Solutions Practice</p>
       </div>
     </div>
+  </section>
+
+  <section class="section section-alt" id="faq" aria-labelledby="faq-heading">
+    <div class="container">
+      <div class="ghfaq-wrap">
+        <h2 class="section-title" id="faq-heading">Frequently asked questions</h2>
+        <div class="ghfaq-list">
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-1" aria-expanded="false" aria-controls="faq-a-1"><span>What is the difference between cloud adoption and cloud maturity?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1" hidden><p>Cloud adoption is the initial act of moving workloads to a cloud provider. Cloud maturity is what comes after: a systematic set of practices that ensure the organisation is extracting value from cloud infrastructure rather than just running the same workloads in a different location. Mature cloud organisations have clear governance frameworks that define who can provision what; cost management practices that attribute spending to teams and services and prevent uncontrolled growth; security postures that apply consistent policies across all accounts and regions; reliability practices that have defined recovery targets and test against them; and automation that reduces the operational overhead of managing cloud resources.</p><p>The gap between adoption and maturity is where most organisations lose the value that the cloud promised when they moved.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2"><span>What is a Landing Zone and why does it matter for cloud governance?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2" hidden><p>A Landing Zone is a pre-configured, well-architected cloud environment that serves as the foundation for all subsequent cloud workloads. It defines the account structure, network topology, identity and access management architecture, logging and monitoring configuration, and baseline security policies that apply to everything built on top of it. Without a Landing Zone, cloud environments tend to grow organically, with different teams making different choices about networking, IAM, and logging, which creates inconsistency that is difficult to govern and expensive to fix retroactively.</p><p>With a Landing Zone, every new workload inherits the governance baseline automatically. AWS provides AWS Control Tower as a managed Landing Zone service; Azure offers Azure Landing Zones; GCP offers the Google Cloud Foundation toolkit. We design and implement Landing Zones on all three platforms, tailored to the organisation's industry, compliance requirements, and team structure.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3"><span>How do you approach cloud cost optimisation?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3" hidden><p>Cloud cost optimisation is a continuous practice, not a one-time exercise. We approach it in three phases. First, visibility: implementing a tagging strategy that attributes every resource to a team, service, and environment, and setting up cost dashboards that make spending patterns visible at the level of individual services and teams. Second, right-sizing: analysing utilisation patterns for compute, database, and storage resources and adjusting capacity to match actual demand, which often identifies savings without any change to architecture.</p><p>Third, commitment-based savings: for predictable workloads, purchasing Reserved Instances or Savings Plans on AWS, Reserved Capacity on Azure, or Committed Use Discounts on GCP, which reduce on-demand pricing in return for a usage commitment. Beyond these, we implement automated policies that shut down non-production resources outside business hours, identify and remove orphaned resources, and alert when spending trends indicate the monthly budget will be exceeded. Cost governance becomes a practice the team can sustain through regular review cadences and clear accountability for cloud spending.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4"><span>What is a multi-cloud strategy and when does it make sense?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4" hidden><p>A multi-cloud strategy is the deliberate use of more than one cloud provider for different parts of an organisation's infrastructure. It makes sense in several situations: when different workloads have genuinely different requirements that are better served by different platforms (for example, using AWS for the main application platform, GCP for data analytics, and Azure for Microsoft-dependent workloads); when vendor lock-in reduction is a genuine business requirement; or when regulatory requirements mandate geographic distribution across providers.</p><p>It does not make sense as a default strategy, because operating across multiple cloud providers increases operational complexity, training costs, and tooling overhead significantly. For most organisations at an early stage of cloud maturity, a primary-cloud strategy with selective use of best-of-breed services from other providers is more practical. We help organisations assess whether a multi-cloud approach is genuinely warranted by their situation, and if so, design the governance and operational model that makes it manageable.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-5" aria-expanded="false" aria-controls="faq-a-5"><span>What does managed cloud operations involve?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-5" role="region" aria-labelledby="faq-q-5" hidden><p>Managed cloud operations covers the ongoing management of cloud infrastructure after it has been designed and deployed: monitoring and alerting to detect and respond to infrastructure events before they affect users; patch management for operating systems and cloud-managed services; backup verification to ensure that recovery procedures work before they are needed; capacity planning to ensure that compute and storage resources scale appropriately as the system grows; security review to identify and remediate misconfigurations and policy violations; cost review to identify and act on savings opportunities; and incident response for infrastructure-level events such as availability zone outages, network disruptions, or security alerts.</p><p>The goal of managed operations is to give the organisation the operational stability of an experienced cloud team without the overhead of building and retaining that team in-house.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>document.querySelectorAll('.ghfaq-q').forEach(function(b){b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));document.getElementById(b.getAttribute('aria-controls')).hidden=o;});});</script>
   </section>
 
   <section class="cta-band reveal">

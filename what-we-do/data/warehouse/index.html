@@ -137,7 +137,69 @@
 @media(min-width:901px) and (max-width:1240px){.header-inner{gap:var(--sp-3,.75rem);padding:0 var(--sp-4,1rem);}.nav-item>button,.nav-item>a{padding:10px 9px;gap:4px;letter-spacing:.04em;}.nav-item>button svg{width:12px;height:12px;}.nav-cta .btn-primary{padding:9px 14px;}.nav-search-trigger button{width:32px;height:32px;}}
 @media(min-width:901px) and (max-width:1060px){.logo-img{height:32px;}.nav-item>button,.nav-item>a{padding:10px 6px;font-size:.7rem;letter-spacing:.02em;}.nav-cta .btn-primary{padding:8px 10px;font-size:.75rem;}.nav-search-trigger button{width:28px;height:28px;}}
 @media(min-width:901px) and (max-width:960px){.header-inner{gap:.5rem;padding:0 .75rem;}.logo-img{height:28px;}.nav-item>button,.nav-item>a{padding:10px 4px;font-size:.66rem;letter-spacing:.01em;gap:3px;}.nav-cta .btn-primary{padding:7px 8px;font-size:.7rem;}.nav-search-trigger button{width:26px;height:26px;}}
-</style>
+
+    .ghfaq-wrap{max-width:820px;margin:0 auto;}
+    .ghfaq-list{margin-top:var(--sp-5);border-top:1px solid var(--border);}
+    .ghfaq-item{border-bottom:1px solid var(--border);}
+    .ghfaq-q{display:flex;align-items:flex-start;justify-content:space-between;gap:var(--sp-4);width:100%;padding:var(--sp-5) 0;background:none;border:none;cursor:pointer;text-align:left;font-family:var(--font);font-size:var(--ts-md);font-weight:700;color:var(--txt);line-height:1.4;}
+    .ghfaq-q:hover{color:var(--cr);}
+    .ghfaq-icon{flex-shrink:0;width:22px;height:22px;position:relative;margin-top:2px;}
+    .ghfaq-icon::before,.ghfaq-icon::after{content:'';position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:var(--cr);transition:transform var(--dur-fast);}
+    .ghfaq-icon::after{transform:rotate(90deg);}
+    .ghfaq-q[aria-expanded="true"] .ghfaq-icon::after{transform:rotate(0deg);}
+    .ghfaq-a{padding:0 var(--sp-7) var(--sp-5) 0;}
+    .ghfaq-a[hidden]{display:none;}
+    .ghfaq-a p{font-size:var(--ts-base);color:var(--txt-2);line-height:1.75;margin-bottom:var(--sp-3);max-width:70ch;}
+    @media(max-width:640px){.ghfaq-a{padding-right:0;}.ghfaq-q{font-size:var(--ts-base);}}
+  </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the difference between a data warehouse and a data lake?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A data warehouse stores structured, processed data in a schema designed for analytical queries. It is optimised for the specific business questions your organisation asks: fast aggregations, filtered summaries, and joins across well-defined dimensions and facts. A data lake stores raw, unprocessed data at any scale before it is structured for a specific use case, it is cheaper per byte but requires more preparation work before data can be queried effectively. Modern data architectures often use both: a data lake for raw historical storage and cost-effective ingestion, and a data warehouse for the clean, governed data that feeds BI tools, dashboards, and analyst queries."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do we choose between BigQuery, Snowflake, and Redshift?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The right choice depends on your existing cloud infrastructure, your query patterns, your team's familiarity with each platform, and your cost model. BigQuery is the natural choice if your organisation is already on Google Cloud; it uses a serverless model where you pay per query rather than per hour of cluster time, which makes it cost-effective for intermittent or unpredictable query patterns. Snowflake is cloud-agnostic and runs on AWS, Azure, or GCP; its virtual warehouse model gives fine-grained control over compute costs and makes it well-suited for multi-cloud environments or organisations with demanding concurrency requirements. Redshift is the strongest choice for organisations deeply invested in the AWS ecosystem; its tight integration with S3, Glue, and other AWS services simplifies the data engineering stack. We assess your specific situation and recommend the platform that fits, without vendor preference."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is dimensional modelling and why does it matter for a data warehouse?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dimensional modelling is a data modelling technique that organises data into fact tables (which contain measurable events like sales transactions or user sessions) and dimension tables (which describe the context of those events: who, what, where, when). A well-designed dimensional model makes analytical queries intuitive for business users (they can navigate dimensions to filter and slice the data) and efficient for the warehouse engine (the star or snowflake schema structure minimises the joins required for most analytical queries). Poor dimensional modelling is one of the most common reasons data warehouses become slow, expensive to query, and difficult for analysts to use correctly."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you manage data warehouse costs at scale?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cloud data warehouses can generate very large and very unpredictable bills if not carefully governed. We implement cost management practices at every layer: at the ingestion layer, we partition tables and design incremental load patterns so that queries scan only the data they need. At the query layer, we implement materialised views and aggregation tables for the most frequently run expensive queries, and enforce query cost controls that prevent runaway scans. At the warehouse configuration layer, we right-size compute clusters, implement auto-suspension for idle clusters, and set budget alerts. We also implement query tagging and cost attribution so that departments understand what their analytical activity is costing, which creates the accountability that sustains cost discipline over time."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a data mart and when should we use one?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A data mart is a subset of a data warehouse designed for a specific business unit, function, or use case, for example a finance data mart containing cost centre hierarchies, budget actuals, and variance reporting, or a marketing data mart containing campaign performance, attribution, and customer acquisition metrics. Data marts improve query performance for department-specific use cases by pre-joining and pre-aggregating the data most relevant to that audience, and they make it easier to implement row-level and column-level access controls that limit what each team can see. We use a hub-and-spoke model where a central enterprise data warehouse holds the governed, integrated data, and department-specific data marts are derived from it for performance and access control purposes."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -318,6 +380,37 @@
         <p class="pull-quote-attr">GreaterHeight Technologies, Data Warehouse Practice</p>
       </div>
     </div>
+  </section>
+
+  <section class="section section-alt" id="faq" aria-labelledby="faq-heading">
+    <div class="container">
+      <div class="ghfaq-wrap">
+        <h2 class="section-title" id="faq-heading">Frequently asked questions</h2>
+        <div class="ghfaq-list">
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-1" aria-expanded="false" aria-controls="faq-a-1"><span>What is the difference between a data warehouse and a data lake?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1" hidden><p>A data warehouse stores structured, processed data in a schema designed for analytical queries. It is optimised for the specific business questions your organisation asks: fast aggregations, filtered summaries, and joins across well-defined dimensions and facts. A data lake stores raw, unprocessed data at any scale before it is structured for a specific use case, it is cheaper per byte but requires more preparation work before data can be queried effectively.</p><p>Modern data architectures often use both: a data lake for raw historical storage and cost-effective ingestion, and a data warehouse for the clean, governed data that feeds BI tools, dashboards, and analyst queries.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2"><span>How do we choose between BigQuery, Snowflake, and Redshift?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2" hidden><p>The right choice depends on your existing cloud infrastructure, your query patterns, your team's familiarity with each platform, and your cost model. BigQuery is the natural choice if your organisation is already on Google Cloud; it uses a serverless model where you pay per query rather than per hour of cluster time, which makes it cost-effective for intermittent or unpredictable query patterns.</p><p>Snowflake is cloud-agnostic and runs on AWS, Azure, or GCP; its virtual warehouse model gives fine-grained control over compute costs and makes it well-suited for multi-cloud environments or organisations with demanding concurrency requirements. Redshift is the strongest choice for organisations deeply invested in the AWS ecosystem; its tight integration with S3, Glue, and other AWS services simplifies the data engineering stack. We assess your specific situation and recommend the platform that fits, without vendor preference.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3"><span>What is dimensional modelling and why does it matter for a data warehouse?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3" hidden><p>Dimensional modelling is a data modelling technique that organises data into fact tables (which contain measurable events like sales transactions or user sessions) and dimension tables (which describe the context of those events: who, what, where, when). A well-designed dimensional model makes analytical queries intuitive for business users (they can navigate dimensions to filter and slice the data) and efficient for the warehouse engine (the star or snowflake schema structure minimises the joins required for most analytical queries).</p><p>Poor dimensional modelling is one of the most common reasons data warehouses become slow, expensive to query, and difficult for analysts to use correctly.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4"><span>How do you manage data warehouse costs at scale?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4" hidden><p>Cloud data warehouses can generate very large and very unpredictable bills if not carefully governed. We implement cost management practices at every layer: at the ingestion layer, we partition tables and design incremental load patterns so that queries scan only the data they need. At the query layer, we implement materialised views and aggregation tables for the most frequently run expensive queries, and enforce query cost controls that prevent runaway scans.</p><p>At the warehouse configuration layer, we right-size compute clusters, implement auto-suspension for idle clusters, and set budget alerts. We also implement query tagging and cost attribution so that departments understand what their analytical activity is costing, which creates the accountability that sustains cost discipline over time.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-5" aria-expanded="false" aria-controls="faq-a-5"><span>What is a data mart and when should we use one?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-5" role="region" aria-labelledby="faq-q-5" hidden><p>A data mart is a subset of a data warehouse designed for a specific business unit, function, or use case, for example a finance data mart containing cost centre hierarchies, budget actuals, and variance reporting, or a marketing data mart containing campaign performance, attribution, and customer acquisition metrics. Data marts improve query performance for department-specific use cases by pre-joining and pre-aggregating the data most relevant to that audience, and they make it easier to implement row-level and column-level access controls that limit what each team can see.</p><p>We use a hub-and-spoke model where a central enterprise data warehouse holds the governed, integrated data, and department-specific data marts are derived from it for performance and access control purposes.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>document.querySelectorAll('.ghfaq-q').forEach(function(b){b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));document.getElementById(b.getAttribute('aria-controls')).hidden=o;});});</script>
   </section>
 
   <section class="cta-band reveal">

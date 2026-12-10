@@ -138,7 +138,69 @@
 @media(min-width:901px) and (max-width:1240px){.header-inner{gap:var(--sp-3,.75rem);padding:0 var(--sp-4,1rem);}.nav-item>button,.nav-item>a{padding:10px 9px;gap:4px;letter-spacing:.04em;}.nav-item>button svg{width:12px;height:12px;}.nav-cta .btn-primary{padding:9px 14px;}.nav-search-trigger button{width:32px;height:32px;}}
 @media(min-width:901px) and (max-width:1060px){.logo-img{height:32px;}.nav-item>button,.nav-item>a{padding:10px 6px;font-size:.7rem;letter-spacing:.02em;}.nav-cta .btn-primary{padding:8px 10px;font-size:.75rem;}.nav-search-trigger button{width:28px;height:28px;}}
 @media(min-width:901px) and (max-width:960px){.header-inner{gap:.5rem;padding:0 .75rem;}.logo-img{height:28px;}.nav-item>button,.nav-item>a{padding:10px 4px;font-size:.66rem;letter-spacing:.01em;gap:3px;}.nav-cta .btn-primary{padding:7px 8px;font-size:.7rem;}.nav-search-trigger button{width:26px;height:26px;}}
-</style>
+
+    .ghfaq-wrap{max-width:820px;margin:0 auto;}
+    .ghfaq-list{margin-top:var(--sp-5);border-top:1px solid var(--border);}
+    .ghfaq-item{border-bottom:1px solid var(--border);}
+    .ghfaq-q{display:flex;align-items:flex-start;justify-content:space-between;gap:var(--sp-4);width:100%;padding:var(--sp-5) 0;background:none;border:none;cursor:pointer;text-align:left;font-family:var(--font);font-size:var(--ts-md);font-weight:700;color:var(--txt);line-height:1.4;}
+    .ghfaq-q:hover{color:var(--cr);}
+    .ghfaq-icon{flex-shrink:0;width:22px;height:22px;position:relative;margin-top:2px;}
+    .ghfaq-icon::before,.ghfaq-icon::after{content:'';position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:var(--cr);transition:transform var(--dur-fast);}
+    .ghfaq-icon::after{transform:rotate(90deg);}
+    .ghfaq-q[aria-expanded="true"] .ghfaq-icon::after{transform:rotate(0deg);}
+    .ghfaq-a{padding:0 var(--sp-7) var(--sp-5) 0;}
+    .ghfaq-a[hidden]{display:none;}
+    .ghfaq-a p{font-size:var(--ts-base);color:var(--txt-2);line-height:1.75;margin-bottom:var(--sp-3);max-width:70ch;}
+    @media(max-width:640px){.ghfaq-a{padding-right:0;}.ghfaq-q{font-size:var(--ts-base);}}
+  </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is an AI agent and how is it different from a standard automation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A traditional automation follows a fixed script: if A then B, always in that order. An AI agent can reason about a task, decompose it into steps, choose which tools to use, adapt when intermediate results are unexpected, and complete the task through a variable sequence of actions. The defining characteristic is that the agent decides what to do next at each step, within defined boundaries, rather than executing a pre-determined path. This makes agents valuable for tasks that are too variable or complex to script but too time-consuming or error-prone for humans to handle at scale."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does human-in-the-loop mean for AI agents in production?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Human-in-the-loop (HITL) refers to design patterns that keep humans involved in agent decisions at defined points, rather than allowing the agent to execute autonomously without any oversight. HITL can take several forms: requiring human approval before the agent takes an irreversible action such as sending an email or modifying a record; routing the agent to a human when its confidence falls below a threshold; providing a review interface where humans can audit agent actions after they complete; and setting escalation triggers that alert supervisors when anomalies are detected. The appropriate level of human oversight depends on the stakes of each action type and the agent's demonstrated reliability in controlled testing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you ensure AI agents don't take harmful or unintended actions?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We apply a defence-in-depth approach. First, we define explicit action boundaries in the agent's system prompt and tool definitions, so the agent cannot call tools or APIs it was not given access to. Second, we implement sandboxed testing environments where agents run against test data and simulated APIs before touching production systems. Third, we build human approval gates for high-stakes actions. Fourth, we maintain comprehensive audit logs of every agent action, including the reasoning trace that led to it. Fifth, we implement rate limits and circuit breakers so that an agent that enters an unexpected loop cannot cause cascading damage. Finally, we conduct structured red-teaming to surface failure modes before deployment."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can AI agents integrate with our existing business systems?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Tool use and API integration is a core capability of the agents we build. We design agents to interact with systems through their existing APIs, webhooks, and database interfaces rather than requiring you to change your underlying systems. Common integrations include CRM platforms, ERP systems, communication tools, document management systems, data warehouses, and custom internal APIs. We build typed tool definitions with input validation and error handling so the agent degrades gracefully when an external system returns an unexpected response."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is multi-agent architecture and when is it appropriate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A multi-agent system uses several specialised AI agents working in coordination rather than a single general-purpose agent. This architecture is appropriate when a task can be decomposed into distinct sub-tasks that each require different capabilities or access levels; when parallel execution would significantly reduce task completion time; when you want to isolate the potential impact of an agent failure to one part of a workflow; or when you need to implement a supervisor-worker pattern where one agent decomposes tasks and routes them to specialist agents. Multi-agent systems are more complex to build, test, and monitor than single-agent systems, so we recommend starting with the simplest architecture that meets the requirements."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -323,6 +385,37 @@
         <p class="pull-quote-attr">GreaterHeight Technologies, AI Agents Practice</p>
       </div>
     </div>
+  </section>
+
+  <section class="section section-alt" id="faq" aria-labelledby="faq-heading">
+    <div class="container">
+      <div class="ghfaq-wrap">
+        <h2 class="section-title" id="faq-heading">Frequently asked questions</h2>
+        <div class="ghfaq-list">
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-1" aria-expanded="false" aria-controls="faq-a-1"><span>What is an AI agent and how is it different from a standard automation?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1" hidden><p>A traditional automation follows a fixed script: if A then B, always in that order. An AI agent can reason about a task, decompose it into steps, choose which tools to use, adapt when intermediate results are unexpected, and complete the task through a variable sequence of actions. The defining characteristic is that the agent decides what to do next at each step, within defined boundaries, rather than executing a pre-determined path.</p><p>This makes agents valuable for tasks that are too variable or complex to script but too time-consuming or error-prone for humans to handle at scale.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2"><span>What does human-in-the-loop mean for AI agents in production?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2" hidden><p>Human-in-the-loop (HITL) refers to design patterns that keep humans involved in agent decisions at defined points, rather than allowing the agent to execute autonomously without any oversight. HITL can take several forms: requiring human approval before the agent takes an irreversible action such as sending an email or modifying a record; routing the agent to a human when its confidence falls below a threshold; providing a review interface where humans can audit agent actions after they complete; and setting escalation triggers that alert supervisors when anomalies are detected.</p><p>The appropriate level of human oversight depends on the stakes of each action type and the agent's demonstrated reliability in controlled testing.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3"><span>How do you ensure AI agents don't take harmful or unintended actions?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3" hidden><p>We apply a defence-in-depth approach. First, we define explicit action boundaries in the agent's system prompt and tool definitions, so the agent cannot call tools or APIs it was not given access to. Second, we implement sandboxed testing environments where agents run against test data and simulated APIs before touching production systems. Third, we build human approval gates for high-stakes actions.</p><p>Fourth, we maintain comprehensive audit logs of every agent action, including the reasoning trace that led to it. Fifth, we implement rate limits and circuit breakers so that an agent that enters an unexpected loop cannot cause cascading damage. Finally, we conduct structured red-teaming to surface failure modes before deployment.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4"><span>Can AI agents integrate with our existing business systems?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4" hidden><p>Yes. Tool use and API integration is a core capability of the agents we build. We design agents to interact with systems through their existing APIs, webhooks, and database interfaces rather than requiring you to change your underlying systems. Common integrations include CRM platforms, ERP systems, communication tools, document management systems, data warehouses, and custom internal APIs. We build typed tool definitions with input validation and error handling so the agent degrades gracefully when an external system returns an unexpected response.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-5" aria-expanded="false" aria-controls="faq-a-5"><span>What is multi-agent architecture and when is it appropriate?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-5" role="region" aria-labelledby="faq-q-5" hidden><p>A multi-agent system uses several specialised AI agents working in coordination rather than a single general-purpose agent. This architecture is appropriate when a task can be decomposed into distinct sub-tasks that each require different capabilities or access levels; when parallel execution would significantly reduce task completion time; when you want to isolate the potential impact of an agent failure to one part of a workflow; or when you need to implement a supervisor-worker pattern where one agent decomposes tasks and routes them to specialist agents.</p><p>Multi-agent systems are more complex to build, test, and monitor than single-agent systems, so we recommend starting with the simplest architecture that meets the requirements.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>document.querySelectorAll('.ghfaq-q').forEach(function(b){b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));document.getElementById(b.getAttribute('aria-controls')).hidden=o;});});</script>
   </section>
 
   <section class="cta-band reveal">

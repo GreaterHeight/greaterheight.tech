@@ -139,6 +139,8 @@ Choose hosting by data class :: Place regulated and sensitive data where you can
 Review quarterly :: Capacity, cable and regulatory facts here move faster than annual planning cycles. Put a short review in the calendar and assign an owner.
 ::end
 
+GreaterHeight provides cloud, data and software engineering services, so we have an interest in the work this article describes. We have tried to separate what the published evidence shows from what we recommend, and you should test our suggestions against your own requirements and a second opinion.
+
 ::img /assets/images/cloud-solutions/architect-review.jpg | A technology architect sketching a cloud assessment diagram on paper at a desk | Illustrative image: an architecture review, where residency, latency and resilience choices are made.
 
 ## what-to-watch-over-the-next-24-months | What to Watch Over the Next 24 Months

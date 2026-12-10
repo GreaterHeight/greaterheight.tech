@@ -433,7 +433,61 @@
 @media(min-width:901px) and (max-width:1240px){.header-inner{gap:var(--sp-3,.75rem);padding:0 var(--sp-4,1rem);}.nav-item>button,.nav-item>a{padding:10px 9px;gap:4px;letter-spacing:.04em;}.nav-item>button svg{width:12px;height:12px;}.nav-cta .btn-primary{padding:9px 14px;}.nav-search-trigger button{width:32px;height:32px;}}
 @media(min-width:901px) and (max-width:1060px){.logo-img{height:32px;}.nav-item>button,.nav-item>a{padding:10px 6px;font-size:.7rem;letter-spacing:.02em;}.nav-cta .btn-primary{padding:8px 10px;font-size:.75rem;}.nav-search-trigger button{width:28px;height:28px;}}
 @media(min-width:901px) and (max-width:960px){.header-inner{gap:.5rem;padding:0 .75rem;}.logo-img{height:28px;}.nav-item>button,.nav-item>a{padding:10px 4px;font-size:.66rem;letter-spacing:.01em;gap:3px;}.nav-cta .btn-primary{padding:7px 8px;font-size:.7rem;}.nav-search-trigger button{width:26px;height:26px;}}
-</style>
+
+    .ghfaq-wrap{max-width:820px;margin:0 auto;}
+    .ghfaq-list{margin-top:var(--sp-5);border-top:1px solid var(--border);}
+    .ghfaq-item{border-bottom:1px solid var(--border);}
+    .ghfaq-q{display:flex;align-items:flex-start;justify-content:space-between;gap:var(--sp-4);width:100%;padding:var(--sp-5) 0;background:none;border:none;cursor:pointer;text-align:left;font-family:var(--font);font-size:var(--ts-md);font-weight:700;color:var(--txt);line-height:1.4;}
+    .ghfaq-q:hover{color:var(--cr);}
+    .ghfaq-icon{flex-shrink:0;width:22px;height:22px;position:relative;margin-top:2px;}
+    .ghfaq-icon::before,.ghfaq-icon::after{content:'';position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:var(--cr);transition:transform var(--dur-fast);}
+    .ghfaq-icon::after{transform:rotate(90deg);}
+    .ghfaq-q[aria-expanded="true"] .ghfaq-icon::after{transform:rotate(0deg);}
+    .ghfaq-a{padding:0 var(--sp-7) var(--sp-5) 0;}
+    .ghfaq-a[hidden]{display:none;}
+    .ghfaq-a p{font-size:var(--ts-base);color:var(--txt-2);line-height:1.75;margin-bottom:var(--sp-3);max-width:70ch;}
+    @media(max-width:640px){.ghfaq-a{padding-right:0;}.ghfaq-q{font-size:var(--ts-base);}}
+  </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How is an MVP different from a prototype or a proof of concept?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A prototype is a demonstration, it shows what a product could look like but is not built to run in production. A proof of concept tests whether something is technically possible. An MVP is different: it is a working product, with real users, that tests a specific hypothesis about whether the product solves a real problem people will pay for or return to. It is production-quality where the user experience requires it, and deliberately limited in scope everywhere else."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does it take to build an MVP?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For most products, an MVP takes between 6 and 14 weeks from a clear brief to launch. The range depends on the complexity of the core feature set, the platforms involved (web only, or native mobile as well), whether integrations with third-party systems are required, and how quickly decisions can be made on each side. Projects with a very clear scope and fast decision cycles are at the lower end. Projects that discover mid-build that the scope was larger than assumed are at the higher end."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does GreaterHeight include in an MVP engagement?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every MVP engagement includes a scoping session to agree what the MVP is testing, a defined feature list (and an explicit list of what is out of scope), UI design for the core flows, development of the agreed features, deployment to a live environment, and a post-launch review session at four weeks. We do not scope an MVP without first agreeing the success criteria, the specific user behaviour or metric that will tell you whether the hypothesis passed or failed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can an MVP codebase be used for the full product?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, with the right engineering decisions at the start. We write MVP codebases in production frameworks with clean architecture, so that building on them is straightforward. We deliberately avoid shortcuts that would require a full rewrite to scale. The decisions that are worth revisiting after MVP validation are the infrastructure choices, hosting, database tier, CDN, which are easy to upgrade. The application architecture itself is built to last."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -643,6 +697,33 @@
   </section>
 
   <!-- CTA BAND -->
+  <section class="section section-alt" id="faq" aria-labelledby="faq-heading">
+    <div class="container">
+      <div class="ghfaq-wrap">
+        <h2 class="section-title" id="faq-heading">Frequently asked questions</h2>
+        <div class="ghfaq-list">
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-1" aria-expanded="false" aria-controls="faq-a-1"><span>How is an MVP different from a prototype or a proof of concept?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1" hidden><p>A prototype is a demonstration, it shows what a product could look like but is not built to run in production. A proof of concept tests whether something is technically possible. An MVP is different: it is a working product, with real users, that tests a specific hypothesis about whether the product solves a real problem people will pay for or return to. It is production-quality where the user experience requires it, and deliberately limited in scope everywhere else.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2"><span>How long does it take to build an MVP?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2" hidden><p>For most products, an MVP takes between 6 and 14 weeks from a clear brief to launch. The range depends on the complexity of the core feature set, the platforms involved (web only, or native mobile as well), whether integrations with third-party systems are required, and how quickly decisions can be made on each side. Projects with a very clear scope and fast decision cycles are at the lower end. Projects that discover mid-build that the scope was larger than assumed are at the higher end.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3"><span>What does GreaterHeight include in an MVP engagement?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3" hidden><p>Every MVP engagement includes a scoping session to agree what the MVP is testing, a defined feature list (and an explicit list of what is out of scope), UI design for the core flows, development of the agreed features, deployment to a live environment, and a post-launch review session at four weeks. We do not scope an MVP without first agreeing the success criteria, the specific user behaviour or metric that will tell you whether the hypothesis passed or failed.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4"><span>Can an MVP codebase be used for the full product?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4" hidden><p>Yes, with the right engineering decisions at the start. We write MVP codebases in production frameworks with clean architecture, so that building on them is straightforward. We deliberately avoid shortcuts that would require a full rewrite to scale. The decisions that are worth revisiting after MVP validation are the infrastructure choices, hosting, database tier, CDN, which are easy to upgrade. The application architecture itself is built to last.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>document.querySelectorAll('.ghfaq-q').forEach(function(b){b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));document.getElementById(b.getAttribute('aria-controls')).hidden=o;});});</script>
+  </section>
+
   <section class="cta-band">
     <div class="cta-band-inner">
       <h2>The first conversation is a free 45-minute scoping call</h2>
