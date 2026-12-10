@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#003020">
+  <title>Press Release vs Sponsored Post vs Op-Ed | GreaterHeight</title>
+  <meta name="description" content="Press release vs sponsored post vs op-ed: which one do you need? Compare the three formats for Nigerian media coverage and choose the right one for your goal.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://greaterheight.tech/what-we-do/digital-pr-communication/blog/press-release-vs-sponsored-post-vs-oped/">
+<link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="GreaterHeight Technologies">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:image" content="https://greaterheight.tech/assets/images/og/press-release-vs-sponsored-post-vs-oped.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Press Release vs Sponsored Post vs Op-Ed: Which One Do You Need?">
+  <meta property="og:url" content="https://greaterheight.tech/what-we-do/digital-pr-communication/blog/press-release-vs-sponsored-post-vs-oped/">
+  <meta property="og:title" content="Press Release vs Sponsored Post vs Op-Ed | GreaterHeight">
+  <meta property="og:description" content="Press release vs sponsored post vs op-ed: which one do you need? Compare the three formats for Nigerian media coverage and choose the right one for your goal.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Press Release vs Sponsored Post vs Op-Ed | GreaterHeight">
+  <meta name="twitter:description" content="Press release vs sponsored post vs op-ed: which one do you need? Compare the three formats for Nigerian media coverage and choose the right one for your goal.">
+  <meta name="twitter:image" content="https://greaterheight.tech/assets/images/og/press-release-vs-sponsored-post-vs-oped.jpg">
+  <meta name="twitter:image:alt" content="Press Release vs Sponsored Post vs Op-Ed: Which One Do You Need?">
+  <link rel="icon" type="image/png" href="/assets/images/logo/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/images/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
+  <style>
+:root{--forest:#0D3D28;--forest-deep:#003020;--teal:#005A3C;--teal-mid:#1A7A5E;--teal-glow:#1EB496;--mint:#97EFC9;--teal-lite:#EAF5F1;--teal-pale:#F4FBF8;--cr:#8C0D0C;--cr-mid:#B41414;--cr-lite:#F5EDED;--cr-pale:#FDF6F6;--wine:#6B0F1A;--cream:#FDFAF4;--light:#E8E4DC;--white:#FFFFFF;--gold:#C9A84C;--amber:#D4850A;--grad-rule:linear-gradient(to right,#8C0D0C,#1EB496);--bg:#FDFAF4;--bg-alt:#F7F3EC;--bg-dark:#003020;--border:#E8E4DC;--txt:#2E2E2C;--txt-2:#6A6A64;--txt-3:#9A9A94;--font:"Lato",Arial,sans-serif;--r:12px;color-scheme:light;--sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-5:24px;--sp-6:32px;--sp-7:48px;--sp-8:64px;--sp-9:96px;--sp-10:128px;--ts-xs:.75rem;--ts-sm:.875rem;--ts-base:1rem;--ts-md:1.125rem;--ts-lg:1.25rem;--ts-xl:1.5rem;--ts-2xl:1.875rem;--ts-3xl:2.25rem;--ts-4xl:3rem;--sh-sm:0 1px 3px rgba(0,0,0,.06),0 1px 2px rgba(0,0,0,.04);--sh-md:0 4px 16px rgba(0,0,0,.07),0 2px 6px rgba(0,0,0,.04);--sh-lg:0 12px 40px rgba(0,0,0,.09),0 4px 12px rgba(0,0,0,.05);--ease-out:cubic-bezier(.16,1,.3,1);--dur-fast:220ms;--dur-med:380ms;--dur-slow:600ms;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{font-family:var(--font);background:var(--bg);color:var(--txt);line-height:1.6;-webkit-font-smoothing:antialiased;}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
+::selection{background:var(--cr-mid);color:var(--white);}
+:focus-visible{outline:2px solid var(--teal-glow);outline-offset:3px;}
+.skip-link{position:absolute;top:-40px;left:16px;padding:8px 16px;background:var(--cr);color:var(--white);border-radius:0 0 8px 8px;font-size:var(--ts-sm);font-weight:700;z-index:9999;transition:top var(--dur-fast);}
+.skip-link:focus{top:0;}
+#scroll-progress{position:fixed;top:0;left:0;height:3px;width:0%;background:var(--grad-rule);z-index:9998;transition:width 80ms linear;}
+#preloader{position:fixed;inset:0;background:var(--bg-dark);display:flex;align-items:center;justify-content:center;z-index:9999;transition:opacity var(--dur-slow) var(--ease-out),visibility var(--dur-slow);}
+#preloader.hidden{opacity:0;visibility:hidden;pointer-events:none;}
+.preloader-mark{width:52px;height:52px;background:var(--bg-dark);border-radius:10px;display:flex;align-items:center;justify-content:center;animation:preloaderPulse 1s ease-in-out infinite alternate;}
+.preloader-mark img{width:38px;height:38px;object-fit:contain;}
+@keyframes preloaderPulse{from{opacity:.5;transform:scale(.92);}to{opacity:1;transform:scale(1);}}
+@media(prefers-reduced-motion:reduce){.preloader-mark{animation:none;}}
+.site-header{position:sticky;top:0;z-index:900;background:rgba(253,250,244,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);transition:box-shadow var(--dur-fast);}
+.site-header.scrolled{box-shadow:var(--sh-md);}
+.header-inner{max-width:1400px;margin:0 auto;padding:0 var(--sp-6);height:72px;display:flex;align-items:center;gap:var(--sp-7);}
+.header-logo{display:flex;align-items:center;flex-shrink:0;}
+.logo-img{height:38px;width:auto;}
+.nav-links{display:flex;align-items:center;gap:0;margin-left:auto;list-style:none;}
+.nav-item{position:relative;}
+.nav-item>button,.nav-item>a{display:flex;align-items:center;gap:5px;padding:10px 14px;font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--txt);border-radius:6px;transition:color var(--dur-fast),background var(--dur-fast);white-space:nowrap;cursor:pointer;background:none;border:none;font-family:var(--font);}
+.nav-item>button:hover,.nav-item>a:hover,.nav-item>button[aria-expanded="true"]{color:var(--cr);background:var(--cr-lite);}
+.nav-item>button svg{width:14px;height:14px;transition:transform var(--dur-fast);stroke:currentColor;fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;}
+.nav-item>button[aria-expanded="true"] svg{transform:rotate(180deg);}
+.mega-panel{position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%) translateY(-8px);background:var(--white);border:1px solid var(--border);border-radius:16px;box-shadow:var(--sh-lg);padding:var(--sp-6);opacity:0;visibility:hidden;pointer-events:none;transition:opacity var(--dur-med) var(--ease-out),transform var(--dur-med) var(--ease-out),visibility var(--dur-med);min-width:520px;}
+.mega-panel.wide{min-width:640px;}
+.mega-panel.xxwide{min-width:1060px;}
+.nav-item[aria-expanded="true"] .mega-panel{opacity:1;visibility:visible;pointer-events:all;transform:translateX(-50%) translateY(0);}
+.mega-cols{display:grid;gap:var(--sp-4);}
+.mega-cols.c4{grid-template-columns:repeat(4,1fr);}
+.mega-cols.c3{grid-template-columns:repeat(3,1fr);}
+.mega-col-head{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--txt-3);margin-bottom:var(--sp-3);padding-bottom:var(--sp-2);border-bottom:1px solid var(--border);}
+.mega-col-subhead{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--txt-3);margin-top:var(--sp-5);margin-bottom:var(--sp-2);}
+.mega-links li a{display:block;padding:6px 10px;border-radius:8px;font-size:var(--ts-sm);color:var(--txt-2);transition:color var(--dur-fast),background var(--dur-fast);}
+.mega-links li a:hover{background:var(--teal-lite);color:var(--forest);}
+.mega-links li a[aria-current="page"]{color:var(--cr);font-weight:700;}
+.mega-panel-hd{margin-bottom:var(--sp-5);}
+.mega-panel-eyebrow{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--cr);margin-bottom:4px;}
+.mega-hdesc{font-size:var(--ts-sm);color:var(--txt-2);}
+.mega-panel-ft{margin-top:var(--sp-5);padding-top:var(--sp-4);border-top:1px solid var(--border);display:flex;align-items:center;gap:var(--sp-6);font-size:var(--ts-sm);color:var(--txt-2);}
+.mega-cta-link{font-weight:700;color:var(--cr);white-space:nowrap;}
+.mega-cta-link:hover{text-decoration:underline;}
+.nav-cta .btn-primary{display:inline-flex;align-items:center;gap:6px;padding:10px 22px;background:var(--cr);color:var(--white);border-radius:8px;font-size:var(--ts-sm);font-weight:700;transition:background var(--dur-fast),transform var(--dur-fast),box-shadow var(--dur-fast);border:none;cursor:pointer;font-family:var(--font);white-space:nowrap;}
+.nav-cta .btn-primary:hover{background:var(--cr-mid);transform:translateY(-1px);box-shadow:0 4px 14px rgba(140,13,12,.3);}
+.nav-search-trigger button{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border:none;background:none;cursor:pointer;border-radius:6px;color:var(--txt-2);transition:color var(--dur-fast),background var(--dur-fast);}
+.nav-search-trigger button:hover{color:var(--cr);background:var(--cr-pale);}
+.ham-btn{display:none;background:none;border:none;cursor:pointer;padding:6px;}
+.ham-btn svg{stroke:var(--txt);fill:none;stroke-width:2;stroke-linecap:round;}
+#mobile-nav{display:none;position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.5);}
+#mobile-nav.open{display:block;}
+.mobile-drawer{position:absolute;right:0;top:0;bottom:0;width:min(360px,90vw);background:var(--white);overflow-y:auto;display:flex;flex-direction:column;}
+.drawer-head{display:flex;align-items:center;justify-content:space-between;padding:var(--sp-5) var(--sp-6);border-bottom:1px solid var(--border);}
+.drawer-close{background:none;border:none;cursor:pointer;padding:4px;}
+.drawer-close svg{stroke:var(--txt);fill:none;stroke-width:2;stroke-linecap:round;width:20px;height:20px;}
+.drawer-links{padding:var(--sp-4) var(--sp-6);}
+.drawer-item{border-bottom:1px solid var(--border);}
+.drawer-item>button,.drawer-item>a{display:flex;justify-content:space-between;align-items:center;width:100%;padding:14px 0;font-size:var(--ts-sm);font-weight:600;color:var(--txt);background:none;border:none;cursor:pointer;font-family:var(--font);}
+.drawer-sub{display:none;padding-bottom:var(--sp-4);}
+.drawer-sub.open{display:block;}
+.drawer-sub-head{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--txt-3);margin:var(--sp-3) 0 var(--sp-2);}
+.drawer-sub a{display:block;padding:6px 0;font-size:var(--ts-sm);color:var(--txt-2);}
+.drawer-cta{padding:var(--sp-5) 0;}
+.btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:12px 28px;background:var(--cr);color:var(--white);border-radius:8px;font-size:var(--ts-sm);font-weight:700;transition:background var(--dur-fast),transform var(--dur-fast),box-shadow var(--dur-fast);cursor:pointer;font-family:var(--font);}
+.btn-primary:hover{background:var(--cr-mid);transform:translateY(-1px);box-shadow:0 4px 14px rgba(140,13,12,.3);}
+.btn-outline-dark{display:inline-flex;align-items:center;gap:6px;padding:12px 28px;border:2px solid var(--teal);color:var(--teal);border-radius:8px;font-size:var(--ts-sm);font-weight:700;transition:border-color var(--dur-fast),background var(--dur-fast),color var(--dur-fast);}
+.btn-outline-dark:hover{background:var(--teal);color:var(--white);}
+.wrap{max-width:1200px;margin:0 auto;padding:0 var(--sp-6);}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity var(--dur-slow) var(--ease-out),transform var(--dur-slow) var(--ease-out);}
+.reveal.visible{opacity:1;transform:none;}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;}}
+.eyebrow{display:inline-block;font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--cr);margin-bottom:var(--sp-3);}
+.breadcrumb{padding:var(--sp-5) 0;border-bottom:1px solid var(--border);}
+.breadcrumb nav{font-size:var(--ts-sm);color:var(--txt-3);}
+.breadcrumb a{color:var(--txt-2);}
+.breadcrumb a:hover{color:var(--cr);}
+.breadcrumb .sep{margin:0 6px;}
+footer{background:var(--wine);color:rgba(255,255,255,.88);}
+.footer-main{padding:3.5rem 0 2.5rem;}
+.footer-grid{display:grid;grid-template-columns:190px 1fr 1.3fr 1.3fr 1fr 1fr;gap:1.5rem;}
+.footer-brand-logo{display:flex;align-items:center;gap:.6rem;text-decoration:none;margin-bottom:1.1rem;}
+.footer-brand-tagline{font-style:italic;font-size:.7rem;color:var(--mint);margin-top:.15rem;letter-spacing:.02em;}
+.footer-brand-p{font-size:.8rem;color:rgba(255,255,255,.68);line-height:1.8;margin-bottom:1rem;}
+.footer-brand-addr{font-style:normal;font-size:.76rem;color:rgba(255,255,255,.58);line-height:2;}
+.footer-brand-addr a{color:rgba(255,255,255,.65);}
+.footer-brand-addr a:hover{color:var(--mint);}
+.footer-col-head{font-size:.58rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:#fff;margin-bottom:.85rem;padding-bottom:.45rem;border-bottom:1px solid rgba(255,255,255,.14);}
+.footer-col-list{list-style:none;padding:0;margin:0 0 .3rem;display:flex;flex-direction:column;gap:.32rem;}
+.footer-col-list li{display:flex;align-items:baseline;gap:.32rem;font-size:.77rem;color:rgba(255,255,255,.75);}
+.footer-col-list li::before{content:"✓";font-size:.6rem;color:var(--mint);flex-shrink:0;}
+.footer-col-list a{color:inherit;}
+.footer-col-list a:hover{color:var(--mint);}
+.footer-col-subhead{font-size:.58rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:#fff;margin:1rem 0 .65rem;padding-bottom:.38rem;border-bottom:1px solid rgba(255,255,255,.1);}
+.footer-lower{background:rgba(0,0,0,.28);padding:1.3rem 0;}
+.footer-lower-inner{display:grid;grid-template-columns:auto 1fr;gap:3rem;align-items:start;}
+.footer-follow-label,.footer-resources-label{font-size:.58rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:rgba(255,255,255,.65);margin-bottom:.6rem;}
+.footer-social-row{display:flex;gap:.4rem;}
+.footer-social-row a{width:33px;height:33px;border-radius:50%;border:1px solid rgba(255,255,255,.28);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.65);transition:background .2s,border-color .2s,color .2s;}
+.footer-social-row a:hover{background:var(--teal);border-color:var(--teal);color:#fff;}
+.footer-social-row svg{width:13px;height:13px;fill:currentColor;}
+.footer-resources-links{display:flex;flex-wrap:wrap;align-items:center;gap:.08rem;font-size:.75rem;line-height:2;}
+.footer-resources-links a{color:rgba(255,255,255,.68);}
+.footer-resources-links a:hover{color:var(--mint);}
+.footer-resources-links .sep{color:rgba(255,255,255,.17);padding:0 .22rem;user-select:none;}
+.footer-copyright{background:rgba(0,0,0,.4);padding:.85rem 0;}
+.footer-copyright-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.55rem;font-size:.71rem;color:rgba(255,255,255,.52);}
+.footer-copyright-inner a{color:rgba(255,255,255,.65);}
+.footer-copyright-inner a:hover{color:var(--mint);}
+.footer-copyright-policy{display:flex;flex-wrap:wrap;gap:0;}
+.footer-copyright-policy a{padding:0 .35rem;}
+.footer-copyright-policy a+a::before{content:"·";color:rgba(255,255,255,.18);}
+.wa-float{position:fixed;bottom:84px;right:24px;z-index:800;width:48px;height:48px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(37,211,102,.4);transition:transform var(--dur-fast),box-shadow var(--dur-fast);}
+.wa-float:hover{transform:scale(1.08);}
+.wa-float svg{fill:var(--white);width:26px;height:26px;}
+#back-top{position:fixed;bottom:24px;right:24px;z-index:800;width:44px;height:44px;background:var(--cr);color:var(--white);border-radius:50%;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity var(--dur-fast),visibility var(--dur-fast),transform var(--dur-fast),background var(--dur-fast);}
+#back-top.visible{opacity:1;visibility:visible;transform:none;}
+#back-top:hover{background:var(--cr-mid);}
+#back-top svg{stroke:var(--white);fill:none;stroke-width:2.5;stroke-linecap:round;width:18px;height:18px;}
+/* article */
+.article-hero{background:var(--forest-deep);padding:var(--sp-10) 0 var(--sp-9);}
+.article-hero-inner{max-width:800px;margin:0 auto;padding:0 var(--sp-6);text-align:center;}
+.article-category{display:inline-block;font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--teal-glow);margin-bottom:var(--sp-4);}
+.article-hero h1{font-size:clamp(1.75rem,3.5vw,2.8rem);font-weight:700;color:var(--white);line-height:1.4;margin-bottom:var(--sp-5);}
+.article-meta{display:flex;align-items:center;gap:var(--sp-5);flex-wrap:wrap;justify-content:center;font-size:var(--ts-sm);color:rgba(255,255,255,.6);}
+.article-meta-item{display:flex;align-items:center;gap:6px;}
+.article-body{max-width:800px;margin:0 auto;padding:var(--sp-10) var(--sp-6);}
+.article-body h2{font-size:var(--ts-2xl);font-weight:700;color:var(--txt);margin:var(--sp-8) 0 var(--sp-4);line-height:1.25;}
+.article-body h3{font-size:var(--ts-xl);font-weight:700;color:var(--txt);margin:var(--sp-6) 0 var(--sp-3);}
+.article-body p{font-size:var(--ts-md);color:var(--txt-2);line-height:1.8;margin-bottom:var(--sp-5);}
+.article-body ul,.article-body ol{margin:var(--sp-4) 0 var(--sp-5) var(--sp-6);display:flex;flex-direction:column;gap:var(--sp-3);}
+.article-body ul li{list-style:disc;font-size:var(--ts-md);color:var(--txt-2);line-height:1.7;}
+.article-body ol li{list-style:decimal;font-size:var(--ts-md);color:var(--txt-2);line-height:1.7;}
+.article-body strong{color:var(--txt);font-weight:700;}
+.article-body a{color:var(--cr);text-decoration:underline;}
+.callout{background:var(--teal-pale);border-left:4px solid var(--teal-glow);border-radius:0 var(--r) var(--r) 0;padding:var(--sp-5) var(--sp-6);margin:var(--sp-6) 0;}
+.callout p{margin-bottom:0;color:var(--txt);}
+.article-cta{background:var(--forest-deep);padding:var(--sp-9) var(--sp-6);text-align:center;margin-top:var(--sp-9);}
+.article-cta h2{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:700;color:var(--white);margin-bottom:var(--sp-4);}
+.article-cta p{font-size:var(--ts-md);color:rgba(255,255,255,.7);max-width:520px;margin:0 auto var(--sp-6);}
+.cta-btns{display:flex;gap:var(--sp-4);justify-content:center;flex-wrap:wrap;}
+.btn-outline{display:inline-flex;align-items:center;gap:6px;padding:12px 28px;border:2px solid rgba(255,255,255,.5);color:var(--white);border-radius:8px;font-size:var(--ts-sm);font-weight:700;transition:border-color var(--dur-fast),background var(--dur-fast);}
+.btn-outline:hover{border-color:var(--white);background:rgba(255,255,255,.12);}
+@media(max-width:480px){.article-hero{padding:var(--sp-8) 0 var(--sp-7);}.article-hero-inner{padding:0 var(--sp-4);}.article-hero h1{font-size:1.5rem;}}
+@media(max-width:1200px){.footer-grid{grid-template-columns:1fr 1fr 1fr;}}
+@media(max-width:900px){.nav-links{display:none;}.ham-btn{display:flex;}.footer-grid{grid-template-columns:1fr 1fr;}.footer-lower-inner{grid-template-columns:1fr;}}
+@media(max-width:540px){.footer-grid{grid-template-columns:1fr;}.footer-copyright-inner{flex-direction:column;text-align:center;}}
+.rel-card{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:var(--sp-6);transition:box-shadow var(--dur-fast),transform var(--dur-fast);display:block;color:inherit;}
+.rel-card:hover{box-shadow:var(--sh-md);transform:translateY(-2px);}
+.rel-icon{font-size:1.6rem;margin-bottom:var(--sp-3);}
+.rel-title{font-size:var(--ts-md);font-weight:700;color:var(--txt);margin-bottom:var(--sp-3);line-height:1.4;}
+.rel-link{font-size:var(--ts-sm);font-weight:700;color:var(--cr);}
+.stat-row{display:flex;flex-wrap:wrap;gap:var(--sp-4);margin:var(--sp-6) 0;}
+.stat-tile{flex:1;min-width:140px;background:var(--teal-pale);border:1px solid var(--teal-lite);border-radius:var(--r);padding:var(--sp-5);text-align:center;}
+.stat-tile-value{display:block;font-size:var(--ts-2xl);font-weight:700;color:var(--forest);line-height:1.2;margin-bottom:var(--sp-2);}
+.stat-tile-label{display:block;font-size:var(--ts-sm);color:var(--txt-2);line-height:1.4;}
+.table-wrap{overflow-x:auto;margin:var(--sp-6) 0;border-radius:var(--r);border:1px solid var(--border);}
+.table-wrap table{width:100%;border-collapse:collapse;}
+.table-wrap th{background:var(--forest);color:var(--white);text-align:left;padding:var(--sp-3) var(--sp-4);font-size:var(--ts-sm);font-weight:700;}
+.table-wrap td{padding:var(--sp-3) var(--sp-4);font-size:var(--ts-sm);color:var(--txt-2);border-bottom:1px solid var(--border);}
+.table-wrap tr:nth-child(even) td{background:var(--bg-alt);}
+.box{border-radius:var(--r);padding:var(--sp-5) var(--sp-6);margin:var(--sp-6) 0;}
+.box-label{display:block;font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-bottom:var(--sp-3);}
+.box.note{background:var(--teal-pale);border-left:4px solid var(--teal-glow);}
+.box.note .box-label{color:var(--teal);}
+.box.ok{background:#F0FBF4;border-left:4px solid #27AE60;}
+.box.ok .box-label{color:#1E8449;}
+.box.warn{background:#FEF9E7;border-left:4px solid var(--amber);}
+.box.warn .box-label{color:var(--amber);}
+.box p{margin-bottom:0;color:var(--txt);}
+.steps-list{margin:var(--sp-6) 0;display:flex;flex-direction:column;gap:var(--sp-4);}
+.step-item{display:flex;gap:var(--sp-4);align-items:flex-start;}
+.step-num{flex-shrink:0;width:36px;height:36px;background:var(--forest);color:var(--white);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:var(--ts-sm);}
+.step-body h3{font-size:var(--ts-md);font-weight:700;color:var(--txt);margin-bottom:var(--sp-2);}
+.step-body p{font-size:var(--ts-md);color:var(--txt-2);line-height:1.8;margin-bottom:0;}
+
+/* Search overlay */
+#search-overlay{position:fixed;inset:0;z-index:8000;background:rgba(10,20,40,.88);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:flex;align-items:flex-start;justify-content:center;padding-top:8vh;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s;}
+#search-overlay.open{opacity:1;visibility:visible;}
+.search-modal{background:#fff;border-radius:14px;width:min(840px,94vw);box-shadow:0 24px 80px rgba(0,0,0,.3);overflow:hidden;max-height:80vh;display:flex;flex-direction:column;}
+.search-input-row{display:flex;align-items:center;gap:.75rem;padding:1rem 1.25rem;border-bottom:1px solid var(--border);}
+.search-input-row svg{flex-shrink:0;color:var(--txt-3);}
+.search-input-row input{flex:1;border:none;outline:none;font-family:var(--font);font-size:1rem;color:var(--txt);background:transparent;}
+.search-input-row input::placeholder{color:var(--txt-3);}
+.search-esc-badge{font-family:var(--font);font-size:.72rem;border:1px solid var(--border);border-radius:5px;padding:.2rem .55rem;color:var(--txt-3);cursor:pointer;flex-shrink:0;background:none;}
+.search-results{overflow-y:auto;flex:1;}
+.search-results:empty::before{content:"Start typing to search6";display:block;padding:2rem 1.25rem;color:var(--txt-3);font-size:.9rem;}
+.search-result-group-head{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);padding:.7rem 1.25rem .3rem;background:var(--bg,#FDFAF4);}
+.search-result-item{display:flex;align-items:center;gap:.9rem;padding:.65rem 1.25rem;cursor:pointer;transition:background .12s;text-decoration:none;color:inherit;}
+.search-result-item:hover,.search-result-item.active{background:#F0F4FF;}
+.search-result-icon{width:34px;height:34px;border-radius:8px;background:#EEF2FF;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.search-result-icon svg{width:16px;height:16px;stroke:#4F6EF7;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+.search-result-text{flex:1;min-width:0;}
+.search-result-title{font-size:.9rem;font-weight:600;color:var(--txt,#2E2E2C);}
+.search-result-path{font-size:.75rem;color:var(--txt-3,#9A9A94);margin-top:.1rem;}
+.search-result-enter{font-size:.72rem;color:var(--txt-3,#9A9A94);flex-shrink:0;opacity:0;white-space:nowrap;}
+.search-result-item.active .search-result-enter{opacity:1;}
+.search-kbd-bar{padding:.55rem 1.25rem;border-top:1px solid var(--border,#E8E4DC);display:flex;gap:1.2rem;font-size:.72rem;color:var(--txt-3,#9A9A94);}
+.search-kbd-bar kbd{font-family:var(--font);border:1px solid var(--border,#E8E4DC);border-radius:4px;padding:.1rem .35rem;font-size:.68rem;}
+
+
+.inline-img{margin:2.25rem 0;border-radius:8px;overflow:hidden;border:1px solid rgba(0,0,0,.08)}
+.inline-img img{width:100%;height:auto;display:block;min-height:220px;object-fit:cover;background:#F7F3EC}
+.inline-img figcaption{font-size:.8rem;color:#6B6B67;padding:.5rem .85rem;font-style:italic;border-top:1px solid rgba(0,0,0,.08);background:#F7F3EC;line-height:1.5}
+    /* AEO: In-short summary box */
+    .in-short{background:var(--teal-pale,#F4FBF8);border-left:4px solid var(--teal-glow,#1EB496);border-radius:0 8px 8px 0;padding:var(--sp-5) var(--sp-6);margin:0 0 var(--sp-8);}
+    .in-short-label{font-size:var(--ts-xs);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-mid,#1A7A5E);margin-bottom:var(--sp-2);}
+    .in-short p{font-size:var(--ts-md);color:var(--txt-2);line-height:1.7;margin:0;}
+      /* FAQ accordion */
+    .faq-list{margin:var(--sp-5) 0;}
+    .faq-item{border:1px solid var(--border);border-radius:8px;margin-bottom:var(--sp-3);overflow:hidden;}
+    .faq-q{width:100%;background:none;border:none;padding:var(--sp-4) var(--sp-5);display:flex;justify-content:space-between;align-items:center;gap:var(--sp-4);font-size:var(--ts-md);font-weight:600;color:var(--txt);text-align:left;cursor:pointer;}
+    .faq-q:hover{background:var(--teal-pale);}
+    .faq-q svg{flex-shrink:0;width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;transition:transform .2s;}
+    .faq-item.open .faq-q{background:var(--teal-pale);}
+    .faq-item.open .faq-q svg{transform:rotate(180deg);}
+    .faq-a{display:none;padding:0 var(--sp-5) var(--sp-4);font-size:var(--ts-md);color:var(--txt-2);line-height:1.7;}
+    .faq-item.open .faq-a{display:block;}
+  .article-hero-figure{max-width:1000px;margin:var(--sp-6) auto 0;padding:0 var(--sp-6);}.article-hero-img{display:block;width:100%;aspect-ratio:1200/630;object-fit:cover;border-radius:var(--r-lg,12px);}@media(max-width:480px){.article-hero-figure{padding:0 var(--sp-4);}}
+  @media(max-width:600px){.rel-card{min-width:0;overflow-wrap:anywhere;}}
+
+/* Header fit between the hamburger breakpoint (900px) and wide desktop */
+@media(min-width:901px) and (max-width:1240px){.header-inner{gap:var(--sp-3,.75rem);padding:0 var(--sp-4,1rem);}.nav-item>button,.nav-item>a{padding:10px 9px;gap:4px;letter-spacing:.04em;}.nav-item>button svg{width:12px;height:12px;}.nav-cta .btn-primary{padding:9px 14px;}.nav-search-trigger button{width:32px;height:32px;}}
+@media(min-width:901px) and (max-width:1060px){.logo-img{height:32px;}.nav-item>button,.nav-item>a{padding:10px 6px;font-size:.7rem;letter-spacing:.02em;}.nav-cta .btn-primary{padding:8px 10px;font-size:.75rem;}.nav-search-trigger button{width:28px;height:28px;}}
+@media(min-width:901px) and (max-width:960px){.header-inner{gap:.5rem;padding:0 .75rem;}.logo-img{height:28px;}.nav-item>button,.nav-item>a{padding:10px 4px;font-size:.66rem;letter-spacing:.01em;gap:3px;}.nav-cta .btn-primary{padding:7px 8px;font-size:.7rem;}.nav-search-trigger button{width:26px;height:26px;}}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Which format gets the most editorial credibility?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An op-ed carries the highest editorial credibility because it represents the publication's decision to give you a platform, subject to their editorial standards. It signals that an editor has validated your perspective. Sponsored posts and press releases are explicitly commercial and are read as such."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can we use all three formats in the same communications strategy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, and effective PR strategies often do. Press releases announce news. Sponsored posts guarantee placement for campaign messaging. Op-eds build thought leadership and credibility. Using all three in a coordinated campaign serves different communication objectives simultaneously."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do press releases still work in the age of social media?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Press releases work when they reach journalists who are actively covering your sector and when the news is genuinely newsworthy. As a broad distribution mechanism, their effectiveness has declined. As a formatted document that makes a journalist's job easier, they remain useful."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do sponsored posts affect SEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sponsored posts on reputable publications can contribute to SEO if the links in them are do-follow and the publication has strong domain authority. Many publications use no-follow or sponsored link attributes on paid placements, which limits SEO value. Confirm the link policy before purchasing any sponsored placement."
+      }
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Press Release vs Sponsored Post vs Op-Ed: Which One Do You Need?",
+  "url": "https://greaterheight.tech/what-we-do/digital-pr-communication/blog/press-release-vs-sponsored-post-vs-oped/",
+  "image": "https://greaterheight.tech/assets/images/digital-pr-blog/dpr-article-23.jpg",
+  "datePublished": "2026-10-25",
+  "dateModified": "2026-10-25",
+  "author": {
+    "@type": "Person",
+    "name": "Segun Samuel",
+    "url": "https://greaterheight.tech/who-we-are/segun-samuel/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "GreaterHeight Technologies",
+    "url": "https://greaterheight.tech",
+    "logo": "https://greaterheight.tech/assets/images/logo/greaterheight-logo.png"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://greaterheight.tech/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "What We Do",
+      "item": "https://greaterheight.tech/what-we-do/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Digital PR & Communication",
+      "item": "https://greaterheight.tech/what-we-do/digital-pr-communication/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Blog & Articles",
+      "item": "https://greaterheight.tech/what-we-do/digital-pr-communication/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Press Release vs Sponsored Post vs Op-Ed",
+      "item": "https://greaterheight.tech/what-we-do/digital-pr-communication/blog/press-release-vs-sponsored-post-vs-oped/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div id="scroll-progress" aria-hidden="true"></div>
+<div id="preloader" aria-hidden="true"><div class="preloader-mark"><img src="/assets/images/logo/favicon.png" alt=""></div></div>
+<header class="site-header" id="site-header">
+  <div class="header-inner">
+    <div class="header-logo"><a href="/" aria-label="GreaterHeight Technologies home"><img src="/assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="160" height="40" class="logo-img"></a></div>
+    <nav id="main-nav" role="navigation" aria-label="Main navigation">
+      <ul class="nav-links" role="list">
+        <li class="nav-item" id="nav-who-we-are"><button aria-haspopup="true" aria-expanded="false" aria-controls="panel-who-we-are">Who We Are<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button><div class="mega-panel xxwide" id="panel-who-we-are"><div class="mega-panel-hd"><div class="mega-panel-eyebrow">Who We Are</div><div class="mega-hdesc">Over two decades of IT Consulting and Software Development</div></div><div class="mega-cols c4"><div><div class="mega-col-head">About Us</div><ul class="mega-links"><li><a href="/about/">About GreaterHeight</a></li>
+<li><a href="/who-we-are/company-overview/">Company Overview</a></li><li><a href="/who-we-are/core-purpose-mission/">Core Purpose &amp; Mission</a></li><li><a href="/who-we-are/our-values/">Our Values</a></li><li><a href="/who-we-are/why-greaterheight/">Why GreaterHeight</a></li><li><a href="/who-we-are/our-team/">Our Team</a></li><li><a href="/who-we-are/our-approach/">Our Approach</a></li>
+<li><a href="/services/">Engagement Models</a></li></ul></div><div><div class="mega-col-head">Insights</div><ul class="mega-links"><li><a href="/insights/brochure/">Brochure</a></li><li><a href="/insights/webinars/">Webinars</a></li><li><a href="/case-studies/">Case Studies</a></li><li><a href="/insights/faq/">FAQ</a></li><li><a href="/insights/white-papers/">White Papers</a></li><li><a href="/insights/testimonials/">Client Reviews &amp; Testimonials</a></li><li><a href="/insights/blog/">Blog &amp; Articles</a></li></ul></div><div><div class="mega-col-head">Become a Partner</div><ul class="mega-links"><li><a href="/partners/strategic/">Strategic Partnership</a></li><li><a href="/partners/affiliate/">Affiliate Partnership</a></li><li><a href="/partners/referral/">Referral Partnership</a></li></ul></div><div><div class="mega-col-head">Our Culture</div><ul class="mega-links"><li><a href="/culture/career-overview/">Career Overview</a></li><li><a href="/culture/career-opportunities/">Career Opportunities</a></li><li><a href="/culture/csr/">Corporate Social Responsibility</a></li></ul></div></div><div class="mega-panel-ft"><a href="/contact/" class="mega-cta-link">Talk to Us &#8594;</a></div></div></li>
+        <li class="nav-item" id="nav-what-we-do"><button aria-haspopup="true" aria-expanded="false" aria-controls="panel-what-we-do">What We Do<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button><div class="mega-panel xxwide" id="panel-what-we-do"><div class="mega-panel-hd"><div class="mega-panel-eyebrow">What We Do</div><div class="mega-hdesc">Governed delivery in the AI era.</div></div><div class="mega-cols c4"><div><div class="mega-col-head">Products &amp; Solutions</div><ul class="mega-links"><li><a href="/products/digitalsiwes/">DigitalSIWES</a></li><li><a href="/products/searchartisans/">SearchArtisans</a></li><li><a href="/products/ecertman/">eCertMan</a></li><li><a href="/products/matrimonyroll/">MatrimonyRoll</a></li><li><a href="/products/greaterheight-academy/">GreaterHeight Academy</a></li></ul><div class="mega-col-subhead">AI &amp; Automation</div><ul class="mega-links"><li><a href="/what-we-do/ai/consulting/">AI Consulting</a></li><li><a href="/what-we-do/ai/augmented-development/">AI-Augmented Development</a></li><li><a href="/what-we-do/ai/generative-ai-llms/">Generative AI &amp; LLMs</a></li><li><a href="/what-we-do/ai/agents-automation/">AI Agents &amp; Automation</a></li><li><a href="/what-we-do/ai/production-assurance/">Production Assurance</a></li></ul></div><div><div class="mega-col-head">Product Engineering</div><ul class="mega-links"><li><a href="/what-we-do/engineering/custom-software/">Custom Software Development</a></li><li><a href="/what-we-do/engineering/cross-platform/">Cross Platform App Development</a></li><li><a href="/what-we-do/engineering/web-application/">Web Application Development</a></li><li><a href="/what-we-do/engineering/mobile-app/">Mobile App Development</a></li><li><a href="/what-we-do/engineering/mvp/">MVP Development</a></li><li><a href="/what-we-do/engineering/saas/">SaaS Development</a></li><li><a href="/what-we-do/engineering/maintenance/">Software App Maintenance</a></li><li><a href="/what-we-do/engineering/qa/">Quality Assurance &amp; Testing</a></li><li><a href="/what-we-do/engineering/support/">Product Maintenance &amp; Support</a></li><li><a href="/what-we-do/engineering/prototyping/">Product Prototyping</a></li></ul></div><div><div class="mega-col-head">Data &amp; Cloud</div><ul class="mega-links"><li><a href="/what-we-do/data/engineering/">Data Engineering</a></li><li><a href="/what-we-do/data/analytics-bi/">Analytics &amp; BI</a></li><li><a href="/what-we-do/data/warehouse/">Data Warehouse</a></li><li><a href="/what-we-do/data/cloud-migration/">Cloud Migration</a></li><li><a href="/what-we-do/data/cloud-devops/">Cloud &amp; DevOps</a></li><li><a href="/what-we-do/data/devops-solutions/">DevOps Solutions</a></li><li><a href="/what-we-do/data/cloud-solutions/">Cloud Solutions</a></li></ul><div class="mega-col-subhead">Enterprise &amp; Advisory</div><ul class="mega-links"><li><a href="/what-we-do/enterprise/legacy-modernisation/">Legacy Modernisation</a></li><li><a href="/what-we-do/enterprise/digital-transformation/">Digital Transformation</a></li><li><a href="/what-we-do/enterprise/consulting/">Business / Technology Consulting</a></li><li><a href="/what-we-do/enterprise/it-strategy/">IT Strategy &amp; Consulting</a></li><li><a href="/what-we-do/enterprise/iot/">Internet of Things (IoT)</a></li></ul></div><div><div class="mega-col-head">Digital Marketing</div><ul class="mega-links"><li><a href="/what-we-do/marketing/content/">Content Development Services</a></li><li><a href="/what-we-do/marketing/social-media/">Social Media Marketing</a></li><li><a href="/what-we-do/marketing/reputation/">Online Reputation Management</a></li><li><a href="/what-we-do/marketing/seo/">Search Engine Optimisation</a></li><li><a href="/what-we-do/marketing/ppc/">Pay Per Click</a></li><li><a href="/what-we-do/marketing/link-building/">Link Building Service</a></li><li><a href="/what-we-do/marketing/personal-branding/">Personal Branding</a></li><li><a href="/what-we-do/digital-pr-communication/">Digital PR &amp; Communication</a></li></ul><div class="mega-col-subhead">Processes</div><ul class="mega-links"><li><a href="/who-we-are/processes/methodology/">Development Methodology</a></li><li><a href="/who-we-are/processes/delivery-models/">Delivery Models</a></li><li><a href="/who-we-are/processes/pricing-models/">Pricing Models</a></li></ul></div></div><div class="mega-panel-ft"><p>Not sure where to start? Project Scoping is a fixed-fee 2&#8211;4 week engagement that de-risks any build &#8212; proof before estimate.</p><a href="/contact/" class="mega-cta-link">Scope Your Project &#8594;</a></div></div></li>
+        <li class="nav-item"><a href="/how-we-do-it/">How We Do It</a></li>
+        <li class="nav-item" id="nav-who-we-serve"><button aria-haspopup="true" aria-expanded="false" aria-controls="panel-who-we-serve">Who We Serve<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button><div class="mega-panel" id="panel-who-we-serve"><div class="mega-cols"><ul class="mega-links"><li><a href="/who-we-serve/individuals">Individuals</a></li><li><a href="/who-we-serve/businesses">Businesses</a></li><li><a href="/who-we-serve/organisations">Organisations</a></li><li><a href="/who-we-serve/nations">Nations</a></li></ul></div></div></li>
+        <li class="nav-item" id="nav-industries"><button aria-haspopup="true" aria-expanded="false" aria-controls="panel-industries">Industries<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button><div class="mega-panel wide" id="panel-industries"><div class="mega-cols c3"><div><ul class="mega-links"><li><a href="/industries/agriculture">Agriculture</a></li><li><a href="/industries/media-entertainment">Media &amp; Entertainment</a></li><li><a href="/industries/education-elearning">Education &amp; eLearning</a></li><li><a href="/industries/travel-hospitality">Travel &amp; Hospitality</a></li></ul></div><div><ul class="mega-links"><li><a href="/industries/logistics">Logistics</a></li><li><a href="/industries/financial-technology">Financial Technology</a></li><li><a href="/industries/retail-ecommerce">Retail &amp; eCommerce</a></li><li><a href="/industries/healthcare">HealthCare</a></li></ul></div><div><ul class="mega-links"><li><a href="/industries/automotive">Automotive</a></li><li><a href="/industries/isvs-product-companies">ISVs &amp; Product Companies</a></li><li><a href="/industries/digital-marketing-agencies">Digital &amp; Marketing Agencies</a></li><li><a href="/industries/real-estate">Real Estate</a></li></ul></div></div></div></li>
+        <li class="nav-item"><a href="/contact/">Where We Are</a></li>
+        <li class="nav-item nav-search-trigger">
+        <button id="search-btn" aria-label="Search site" aria-haspopup="dialog" aria-controls="search-overlay">
+          <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        </button>
+      </li>
+        <li class="nav-item nav-cta"><a href="/contact" class="btn-primary">Start a Project</a></li>
+      </ul>
+    </nav>
+    <button class="ham-btn" id="ham-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav"><svg viewBox="0 0 24 24" width="24" height="24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+  </div>
+</header>
+<div id="mobile-nav" role="dialog" aria-modal="true" aria-label="Navigation menu">
+  <div class="mobile-drawer">
+    <div class="drawer-head"><a href="/" aria-label="GreaterHeight home"><img src="/assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="140" height="38" class="logo-img"></a><button class="drawer-close" id="drawer-close" aria-label="Close navigation"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div>
+    <nav class="drawer-links" aria-label="Mobile navigation">
+      <div class="drawer-item"><button onclick="toggleDrawer(this)">Who We Are <span>+</span></button><div class="drawer-sub"><div class="drawer-sub-head">About Us</div><a href="/about/">About GreaterHeight</a>
+<a href="/who-we-are/company-overview">Company Overview</a><a href="/who-we-are/our-team">Our Team</a>
+<a href="/services/">Engagement Models</a></div></div>
+      <div class="drawer-item"><button onclick="toggleDrawer(this)">What We Do <span>+</span></button><div class="drawer-sub"><div class="drawer-sub-head">AI &amp; Automation</div><a href="/what-we-do/ai/consulting/">AI Consulting</a><a href="/what-we-do/ai/augmented-development/">AI-Augmented Dev</a><div class="drawer-sub-head">Product Engineering</div><a href="/what-we-do/engineering/custom-software">Custom Software</a><a href="/what-we-do/engineering/mobile-app">Mobile App Dev</a><div class="drawer-sub-head">Digital Marketing</div><a href="/what-we-do/marketing/seo">SEO</a><a href="/what-we-do/marketing/social-media">Social Media</a><div class="drawer-sub-head">Digital PR &amp; Comms</div><a href="/what-we-do/digital-pr-communication/">About e-PR</a><a href="/what-we-do/digital-pr-communication/thought-leadership/">Thought Leadership</a><a href="/what-we-do/digital-pr-communication/media-placement/">Media Placement</a><a href="/what-we-do/digital-pr-communication/bundles/">PR Bundles</a><a href="/what-we-do/digital-pr-communication/blog-network/">Blog Network</a></div></div>
+      <div class="drawer-item"><a href="/how-we-do-it/">How We Do It</a></div>
+      <div class="drawer-item"><a href="/contact/">Where We Are</a></div>
+      <div class="drawer-cta"><a href="/contact" class="btn-primary" style="width:100%;">Start a Project</a></div>
+    </nav>
+  </div>
+</div>
+<main id="main">
+  <div class="breadcrumb"><div class="wrap"><nav aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span> <a href="/what-we-do/">What We Do</a><span class="sep">/</span> <a href="/what-we-do/digital-pr-communication/">Digital PR &amp; Communication</a><span class="sep">/</span> <a href="/what-we-do/digital-pr-communication/blog/">Blog</a><span class="sep">/</span> <span aria-current="page">Press Release vs Sponsored Post vs Op-Ed: Which One Do You Need?</span></nav></div></div>
+
+  <div class="article-hero">
+    <div class="article-hero-inner">
+      <span class="article-category">Strategy</span>
+      <h1>Press Release vs Sponsored Post vs Op-Ed: Which One Do You Need?</h1>
+      <div class="article-meta">
+        <span class="article-meta-item">📅 25 October 2026</span>
+        <span class="article-meta-item">⏱ 5 min read</span>
+        <span class="article-meta-item">✍️ GreaterHeight Editorial Team</span>
+      </div>
+    </div>
+    <div class="article-hero-figure">
+        <img src="/assets/images/digital-pr-blog/dpr-article-23.jpg" alt="Press Release vs Sponsored Post vs Op-Ed: Which One Do You Need?" width="1200" height="630" loading="eager" class="article-hero-img">
+    </div>
+  </div>
+
+  <div class="article-body">
+
+<div class="in-short" role="note" aria-label="Summary">
+  <div class="in-short-label">In short</div>
+  <p>Press releases, sponsored posts, and op-eds serve different purposes in a communications strategy, and choosing the wrong format wastes money and misses opportunity. Each format signals something different to the reader, the journalist, and the search engine. This article explains what each is for and when to use it.</p>
+</div>
+    <p>When people say they want to "get into the media," they usually have one of three things in mind: a press release, a sponsored post, or an op-ed. These are different formats that serve different purposes ,  and choosing the wrong one is one of the most common and costly mistakes brands make with their PR budget.</p>
+
+<h2>The Press Release</h2>
+<p>A press release announces a specific event or development: a product launch, a funding round, a partnership, an award, an appointment, a data release. It is written in news style ,  objective, factual, third person ,  and distributed to editorial teams who may publish it as-is or use it as the basis for a story.</p>
+<p><strong>When to use it:</strong> You have something that actually happened and is newsworthy to the outlet's audience. The more concrete and time-bound the event, the stronger the press release.</p>
+<p><strong>What it costs:</strong> At GreaterHeight, press release distribution starts at ₦20,000 for a single outlet placement, up to ₦1,100,000 for the Executive bundle covering 10 premium outlets and 50 micro-blog platforms. <a href="/what-we-do/digital-pr-communication/media-placement/">See all outlet pricing.</a></p>
+<p><strong>What it produces:</strong> An article on the outlet's site, usually matching or closely following the press release. Dofollow backlinks are included on most placements. The article is indexed by Google.</p>
+<p><strong>What it does not produce:</strong> Brand commentary, opinion, or <a href="/what-we-do/digital-pr-communication/thought-leadership/">thought leadership</a>. A press release is news, not perspective.</p>
+
+<h2>The Sponsored Post</h2>
+<p>A sponsored post is paid editorial content ,  clearly labelled as "Sponsored" or "Advertisement" on most reputable outlets. It gives you full creative control over the message. You can write what you want, include calls to action, and position your brand exactly as you choose.</p>
+<p><strong>When to use it:</strong> You want brand visibility without a news hook. You want to promote a product or service directly. You are running a campaign with specific messaging that you need to control precisely.</p>
+<p><strong>What it costs:</strong> This varies by outlet and is negotiated directly with the publication. National outlets typically charge between ₦200,000 and ₦2,000,000 per sponsored post depending on audience size and placement.</p>
+<p><strong>What it produces:</strong> Guaranteed publication of your approved content, often with more prominent placement (homepage features, newsletter inclusion). Readers know it is paid content.</p>
+<p><strong>What it does not produce:</strong> The editorial credibility of an earned placement. A sponsored post carries a commercial label; a press release does not.</p>
+
+<h2>The Op-Ed (Opinion Article / Thought Leadership)</h2>
+<p>An op-ed ,  short for "opposite the editorial page" ,  is a bylined opinion piece written under your name or a named executive at your organisation. It presents a point of view on a topic relevant to the outlet's audience. Done well, it establishes you or your leadership as a subject-matter authority.</p>
+<p><strong>When to use it:</strong> You have a distinctive, defensible perspective on an industry issue, policy question, or market trend. You want to build personal authority ,  for a founder, CEO, or sector expert ,  rather than brand awareness alone.</p>
+<p><strong>What it costs:</strong> GreaterHeight's Thought Leadership service handles ghostwriting, editorial adaptation, and placement. <a href="/what-we-do/digital-pr-communication/thought-leadership/">See Thought Leadership packages.</a></p>
+<p><strong>What it produces:</strong> A bylined article under your name on a credible outlet. No "Sponsored" label. Editorial standing as a voice in your sector.</p>
+<p><strong>What it does not produce:</strong> Immediate commercial promotion. An op-ed cannot be a sales pitch; it must provide genuine perspective or insight to get published.</p>
+
+<div class="callout"><p><strong>Quick decision guide:</strong> Something happened → Press release. You want to say something → Op-ed. You need to sell something → Sponsored post.</p></div>
+
+<h2>Can You Use All Three?</h2>
+<figure class="inline-img">
+  <img src="/assets/images/digital-pr-blog/dpr-article-13-body-1.jpg" alt="Multi-format PR campaign planning: combining press releases, sponsored posts, and opinion pieces" loading="lazy" width="800" height="450">
+  <figcaption>Multi-format campaign planning: combining press releases, sponsored posts, and opinion pieces in a single campaign requires careful sequencing and messaging alignment. Each format reaches a different audience segment and serves a different role in the awareness-to-authority journey.</figcaption>
+</figure>
+
+<p>Yes ,  and sophisticated brands do. A product launch might start with a press release (the news), followed by a founder op-ed in a business outlet (the why behind the product), and a sponsored post on a consumer platform (driving trial). These are not competing approaches; they are complementary layers of a media strategy.</p>
+<p>If you are unsure which format fits your current situation, our team can advise as part of the brief review process.</p>
+
+<h2>Defining Each Format Precisely</h2>
+<figure class="inline-img">
+  <img src="/assets/images/digital-pr-blog/dpr-article-7-body-1.jpg" alt="Content format selection: matching the right content vehicle to your media campaign objective" loading="lazy" width="800" height="450">
+  <figcaption>Format selection: matching the right content vehicle to your objective is the first decision in any media campaign. Choosing the wrong format, even with an excellent story, is one of the most common reasons PR investments underperform.</figcaption>
+</figure>
+
+<p>The three formats are frequently confused because they all involve placing content on media outlets. The confusion is understandable: they can appear in the same publication, sometimes on the same page. But they are structurally different products with different purposes, different costs, and different editorial implications.</p>
+
+<div class="stat-row">
+  <div class="stat-tile">
+    <span class="stat-tile-value">3</span>
+    <span class="stat-tile-label">Distinct content formats in Nigerian media</span>
+  </div>
+  <div class="stat-tile">
+    <span class="stat-tile-value">Editorial</span>
+    <span class="stat-tile-label">Press releases and op-eds require editorial approval</span>
+  </div>
+  <div class="stat-tile">
+    <span class="stat-tile-value">Paid</span>
+    <span class="stat-tile-label">Sponsored posts are guaranteed placement for a fee</span>
+  </div>
+  <div class="stat-tile">
+    <span class="stat-tile-value">1 Brand</span>
+    <span class="stat-tile-label">Op-eds build individual authority, not product visibility</span>
+  </div>
+</div>
+
+<p>Here is a precise definition of each format:</p>
+
+<ul>
+  <li><strong>A press release</strong> is an official written statement from an organisation, issued to media outlets as a factual announcement. It is written in the third person, follows a standard inverted pyramid structure (most newsworthy information first), and is submitted with the expectation that the outlet may publish it as written, adapt it, use it as the basis for a reporter-written story, or decline it. It is news-driven and cannot be promotional in tone.</li>
+  <li><strong>A sponsored post</strong> is paid editorial content. The brand pays the outlet to publish content that it has produced. The outlet usually labels it "Sponsored," "Promoted," or "Advertisement" to distinguish it from editorial content. The brand has full control over the message and there is no editorial gatekeeping of the content (though the outlet may have style guidelines). It is commercially motivated and can be promotional.</li>
+  <li><strong>An op-ed</strong> (short for "opposite the editorial page") is a bylined opinion article written from the first-person perspective of a named individual, typically an executive, founder, or sector expert. It expresses a point of view on an issue, trend, or policy question. It is submitted to the outlet's opinion or commentary section and is subject to editorial review. The writer's name and credibility are central to the piece.</li>
+</ul>
+
+<h2>When to Use a Press Release</h2>
+<p>A press release is the right format when you have something that qualifies as news. The editorial test is simple: if a journalist were covering your sector and independently discovered this development, would they write a story about it? If yes, it is news. If not, it is marketing content, and a different format is more appropriate.</p>
+
+<p>Situations that typically justify a press release in the Nigerian context:</p>
+
+<div class="steps-list">
+  <div class="step-item">
+    <div class="step-num">1</div>
+    <div class="step-body">
+      <h3>Product or service launches</h3>
+      <p>A new product entering the market, a new service category, or a significant update to an existing offering. The news hook is the newness itself. The press release should focus on what problem the product solves, who it serves, and what distinguishes it from alternatives already in the market.</p>
+    </div>
+  </div>
+  <div class="step-item">
+    <div class="step-num">2</div>
+    <div class="step-body">
+      <h3>Funding announcements</h3>
+      <p>Investment rounds, grants, credit facility approvals, and similar financial developments. The news hook is the capital and what it will be used for. Business and financial outlets in particular actively cover funding in the Nigerian startup ecosystem and are receptive to well-structured funding announcements.</p>
+    </div>
+  </div>
+  <div class="step-item">
+    <div class="step-num">3</div>
+    <div class="step-body">
+      <h3>Partnerships and strategic alliances</h3>
+      <p>When two credible organisations announce a partnership with material implications for their customers or the sector. Both parties' names, the nature of the partnership, and the tangible outcomes it will produce are the core content of this type of release.</p>
+    </div>
+  </div>
+  <div class="step-item">
+    <div class="step-num">4</div>
+    <div class="step-body">
+      <h3>Leadership and governance changes</h3>
+      <p>Appointment of a new CEO, Managing Director, Board Chair, or other senior leadership position. These are standard news items for business sections, particularly at Tier 1 and Tier 2 outlets. The incoming leader's credentials and the context for the change are the key content elements.</p>
+    </div>
+  </div>
+  <div class="step-item">
+    <div class="step-num">5</div>
+    <div class="step-body">
+      <h3>Awards, recognitions, and certifications</h3>
+      <p>Industry awards, international certifications, government recognitions, and similar distinctions. The news hook is the external validation of your organisation's standing. This format works well for building credibility and can be placed across multiple outlet tiers.</p>
+    </div>
+  </div>
+</div>
+
+<div class="box note">
+  <span class="box-label">Editorial Test</span>
+  <p>Read your press release headline and ask: "Would a journalist who does not work for my company find this genuinely interesting?" If the honest answer is no, the content needs either a stronger news hook or a different format entirely.</p>
+</div>
+
+<h2>When to Use a Sponsored Post</h2>
+<p>A sponsored post is the right format when your objective is explicitly commercial and you need full control over the message. It is not a lesser format than a press release; it is a different tool for a different purpose. The willingness to label content as sponsored is a marker of transparency that reputable outlets require.</p>
+
+<p>Situations where a sponsored post is the appropriate format:</p>
+
+<ul>
+  <li><strong>Promotional campaigns:</strong> When you want to highlight specific product features, pricing, an offer, or a call to action that is too commercial for editorial placement. A press release cannot contain a promotional offer; a sponsored post can.</li>
+  <li><strong>Content that does not meet the editorial news threshold:</strong> If your announcement is not novel enough to qualify as news but still needs to reach a specific audience, a sponsored post bypasses the editorial filter and guarantees placement.</li>
+  <li><strong>Targeted audience reach:</strong> When a specific outlet's audience is exactly your target market and you want to reach them with a message you control fully. A sponsored post on BellaNaija reaches a specific urban female demographic that may be precisely your customer profile.</li>
+  <li><strong>Event promotion:</strong> Upcoming events, launches, or activities that need advance visibility with a specific call to action (register, attend, buy tickets). Editorial outlets rarely publish promotional event listings as news; sponsored placement gives you guaranteed, timely visibility.</li>
+  <li><strong>Brand awareness in a new market:</strong> When you are entering a market or audience segment that does not yet know your brand, a sponsored post introduces you on your own terms without requiring a newsworthy development to trigger coverage.</li>
+</ul>
+
+<div class="box warn">
+  <span class="box-label">Transparency Requirement</span>
+  <p>The Advertising Standards Council of Nigeria (ARCON) and international standards bodies require that sponsored content be clearly labelled. Reputable Nigerian outlets will not publish undisclosed sponsored content. If a provider offers to place promotional content without a "Sponsored" or "Advertorial" label, that outlet's editorial standards should be questioned.</p>
+</div>
+
+<h2>When to Use an Op-Ed</h2>
+<p>An op-ed is the right format when you have a genuine perspective to express and when personal authority matters as much as or more than company visibility. The key word is "genuine." Op-eds that read as disguised advertising are rejected by editors; op-eds that offer a credible, well-argued point of view on a subject of interest to the outlet's readers are actively sought.</p>
+
+<p>Situations where an op-ed is the right choice:</p>
+
+<ul>
+  <li><strong>Sector commentary and policy positions:</strong> When your organisation or its leadership has a defensible view on a regulatory change, industry trend, or policy question. BusinessDay, The Guardian, and Nairametrics actively publish op-eds from credible sector voices on economic and business issues.</li>
+  <li><strong>Thought leadership on emerging issues:</strong> When your organisation has relevant expertise on a topic that is gaining public attention. An op-ed positioning your CEO as a knowledgeable voice on that topic builds long-term authority that multiple press releases cannot replicate.</li>
+  <li><strong>Response to market conditions:</strong> When a significant market event, economic development, or sector disruption creates an opportunity for a credible response from an industry voice. These are time-sensitive and require fast turnaround, but they produce high-impact placements because they ride an existing news wave.</li>
+  <li><strong>Building a personal brand for a founder or executive:</strong> Over time, a consistent programme of op-ed placements establishes an individual as a credible, cited voice in their sector. This benefits both the individual and the organisation they represent, creating speaking opportunities, interview requests, and investor interest that generic brand coverage does not.</li>
+</ul>
+
+<h2>Cost Comparison: What Each Format Actually Costs</h2>
+<p>Pricing across the three formats reflects the different production requirements, editorial involvement, and placement mechanisms involved. Here is a realistic cost comparison for the Nigerian market:</p>
+
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th>Format</th>
+        <th>Writing</th>
+        <th>Editorial Filter</th>
+        <th>Guaranteed Placement</th>
+        <th>Approximate Cost Range</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Press Release</strong></td>
+        <td>Required (can be client-supplied or produced by distribution service)</td>
+        <td>Yes (editorial acceptance not guaranteed)</td>
+        <td>No (depends on editorial acceptance)</td>
+        <td>₦100,000 to ₦1,100,000+ depending on outlet tier and package</td>
+      </tr>
+      <tr>
+        <td><strong>Sponsored Post</strong></td>
+        <td>Required (produced by brand or service provider)</td>
+        <td>Minimal (style guidelines only)</td>
+        <td>Yes (confirmed on payment)</td>
+        <td>Variable by outlet; typically ₦150,000 to ₦500,000+ per outlet</td>
+      </tr>
+      <tr>
+        <td><strong>Op-Ed / Thought Leadership</strong></td>
+        <td>Required (ghostwriting typically needed)</td>
+        <td>Yes (editorial review and acceptance required)</td>
+        <td>No (subject to editorial acceptance)</td>
+        <td>GreaterHeight Thought Leadership packages; varies by scope and outlet</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<p>The absence of a guaranteed placement for press releases and op-eds does not mean they are riskier investments. It means the placement carries editorial credibility that guaranteed placement cannot replicate. When a Tier 1 outlet publishes your press release as a news story, it carries a level of implied endorsement that a sponsored post on the same outlet, however clearly labelled, cannot.</p>
+
+<h2>Choosing the Right Format: A Decision Framework</h2>
+<p>When you are deciding which format to use for a specific communication objective, work through the following questions in order:</p>
+
+<div class="steps-list">
+  <div class="step-item">
+    <div class="step-num">1</div>
+    <div class="step-body">
+      <h3>Is there something genuinely new to announce?</h3>
+      <p>If yes, a press release is the starting format. If no, skip to step 2. "Genuinely new" means something has happened or will happen in the near future that did not exist before: a product, a partnership, a funding event, an appointment, an award. Reaffirming your brand positioning or announcing that you are "committed to excellence" is not news.</p>
+    </div>
+  </div>
+  <div class="step-item">
+    <div class="step-num">2</div>
+    <div class="step-body">
+      <h3>Is the objective to persuade or sell rather than to inform?</h3>
+      <p>If yes, a sponsored post is the appropriate format. Editorial media will not publish promotional content as news. Trying to pass promotional content as a press release frustrates editors and damages your relationship with the outlet. A sponsored post achieves the promotional objective honestly and effectively.</p>
+    </div>
+  </div>
+  <div class="step-item">
+    <div class="step-num">3</div>
+    <div class="step-body">
+      <h3>Is there a named individual with genuine expertise and a distinctive viewpoint?</h3>
+      <p>If yes, an op-ed may be the most powerful format available. The individual must be willing to be named as the author, the perspective must be substantive and defensible, and the topic must be one the target outlet's editorial section covers. If those conditions are met, an op-ed can deliver more sustained authority-building value than multiple press releases.</p>
+    </div>
+  </div>
+  <div class="step-item">
+    <div class="step-num">4</div>
+    <div class="step-body">
+      <h3>What is the primary audience for this communication?</h3>
+      <p>Different audiences respond differently to format signals. Business and investor audiences give weight to editorial coverage in credible publications. Consumer audiences respond well to engaging sponsored content in outlets they already read and trust. Sector peers and policy audiences respond to well-argued op-ed commentary. Let the target audience guide the format choice as much as the content type.</p>
+    </div>
+  </div>
+  <div class="step-item">
+    <div class="step-num">5</div>
+    <div class="step-body">
+      <h3>Can you use more than one format?</h3>
+      <p>For significant announcements, using all three formats in sequence produces compounding value. The press release generates news coverage and builds credibility. A subsequent op-ed from the founding team adds depth and positions the leadership as sector voices. A sponsored post on a consumer platform drives direct engagement with the target market. The three formats are not alternatives; they are layers of a coherent media strategy.</p>
+    </div>
+  </div>
+</div>
+
+<div class="box ok">
+  <span class="box-label">Recommended Approach</span>
+  <p>If you are building a media strategy from scratch, begin with press release distribution to establish a baseline of editorial coverage, then add op-ed placements to build individual authority, and use sponsored posts for time-sensitive promotional objectives. That sequence builds credibility before spending on paid amplification.</p>
+</div>
+
+<h2>Format-Specific Writing Principles for the Nigerian Media Context</h2>
+<p>Each of the three formats has distinct writing conventions that apply specifically in the Nigerian media context. Understanding these conventions prevents the most common submission errors and significantly improves acceptance rates and publication quality.</p>
+
+<p><strong>Writing a press release for Nigerian media.</strong> Nigerian press releases follow the same inverted pyramid structure as international press releases: the most newsworthy information first, followed by supporting detail, with background and boilerplate at the end. The specific requirements that differ in the Nigerian context include:</p>
+
+<ul>
+  <li><strong>Naira figures should be stated in both Naira and USD equivalent</strong> for stories aimed at business publications or international-facing outlets. BusinessDay and Nairametrics readers are accustomed to both and expect dual currency for significant financial figures.</li>
+  <li><strong>Nigerian English uses British spelling conventions:</strong> "organisation" not "organization," "centre" not "center," "programme" not "program." Submitting a release with American spelling to a Lagos editor signals that the content was not localised and may have been produced for a different market.</li>
+  <li><strong>Include a local Lagos or Abuja dateline.</strong> A press release dateline reading "LAGOS, Nigeria" is more likely to be accepted by a Nigerian outlet than one with a foreign city dateline. If your announcement originates from outside Nigeria, the Nigerian angle should lead.</li>
+  <li><strong>Avoid referencing Nigerian competitors by name</strong> in a press release. It is considered professionally inappropriate in many Nigerian newsrooms, and editors will frequently remove such references or decline to run a story that positions itself against a named local competitor.</li>
+</ul>
+
+<p><strong>Writing a sponsored post for Nigerian media.</strong> Sponsored posts in Nigerian outlets occupy a different editorial register from editorial content. They can be promotional, can include calls to action, and can use the first-person voice of the brand. However, several conventions govern what will be accepted by reputable Nigerian publishers:</p>
+
+<ul>
+  <li><strong>Content must still provide value to the reader.</strong> Even a sponsored post that is openly promotional should give the reader something: information, context, a useful comparison, or a solution to a problem. Pure advertising copy rarely performs well on Nigerian editorial platforms because the audience expects more substance from long-form content.</li>
+  <li><strong>Include relevant, locally-sourced data.</strong> Nigerian readers respond more positively to data about the Nigerian market than to global statistics. If you can cite a Nigerian market research figure, a Central Bank of Nigeria (CBN) statistic, or data from the National Bureau of Statistics (NBS), do so. This signals that the content was produced for them specifically, not repurposed from an international campaign.</li>
+  <li><strong>The headline should read as editorial, not as an advert.</strong> Even in a clearly sponsored post, a headline that reads like a banner ad ("Get 50% Off Today!") is less likely to be clicked than one that frames the same offer as useful information ("Why More Nigerian SMEs Are Switching to Annual Software Subscriptions"). The editorial headline convention drives higher organic reach on most platforms.</li>
+</ul>
+
+<p><strong>Writing an op-ed for Nigerian media.</strong> Op-eds in Nigerian business and national publications are among the most credibility-building pieces a founder or executive can place. They are also among the most difficult to get right, because they require the author to genuinely hold and defend a point of view. The specific conventions for Nigerian op-eds include:</p>
+
+<ul>
+  <li><strong>Open with a provocation or a counter-intuitive claim.</strong> The most read op-eds in BusinessDay, The Guardian, and Nairametrics typically open with something that challenges a common assumption or takes a position that is not obvious. "Nigeria's fintech boom is not creating financial inclusion; it is deepening financial exclusion for rural communities" is more compelling than "Nigeria's fintech sector has grown rapidly."</li>
+  <li><strong>Build the argument in three to four distinct points.</strong> Nigerian op-eds that work well have a clear structure: an opening claim, three to four substantive supporting arguments each with evidence, and a conclusion that calls for a specific action or change. Rambling essays without a clear line of argument are rarely published in top-tier outlets.</li>
+  <li><strong>End with a specific, actionable recommendation.</strong> Opinion editors in Nigerian media prefer op-eds that conclude with something concrete. Rather than ending with "we must do better," end with "the Central Bank should require all licensed fintechs to maintain a physical presence in at least two states outside Lagos by 2027." Specific recommendations make the piece feel authoritative and policy-relevant.</li>
+</ul>
+
+<h2>How Nigerian Brands Use All Three Formats: Examples by Scenario</h2>
+<p>Abstract principles are easier to apply when illustrated with concrete scenarios. The following examples show how the three formats work together and separately across common Nigerian business situations.</p>
+
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th>Scenario</th>
+        <th>Press Release</th>
+        <th>Sponsored Post</th>
+        <th>Op-Ed</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Startup raises Series A funding</strong></td>
+        <td>Announce the round, the investors, the amount, and the use of funds. Distribute to TechCabal, TechPoint, BusinessDay, Nairametrics.</td>
+        <td>Not typically appropriate at this stage; editorial coverage is more credible for investor-facing news.</td>
+        <td>Founder op-ed on "What Nigerian investors get wrong about fintech in Tier 2 cities" placed 2–3 weeks after the funding announcement to extend the news cycle.</td>
+      </tr>
+      <tr>
+        <td><strong>Consumer brand launches new product</strong></td>
+        <td>Announce the launch with product specs, availability, and pricing. Distribute to Tier 1 nationals and lifestyle outlets.</td>
+        <td>Sponsored feature on BellaNaija or Pulse Nigeria targeting the specific consumer demographic with a promotional angle and direct call to action.</td>
+        <td>Not typically the right format for a consumer product launch unless there is a broader cultural or social angle the CEO can credibly address.</td>
+      </tr>
+      <tr>
+        <td><strong>Professional services firm builds sector authority</strong></td>
+        <td>Announce new clients, awards, or significant engagements as they occur. Place quarterly in business outlets.</td>
+        <td>Occasional sponsored features tied to specific service offerings or seasonal client needs.</td>
+        <td>Monthly or quarterly op-eds from the firm's managing partner or practice leaders on sector trends. This is the primary vehicle for authority-building in professional services.</td>
+      </tr>
+      <tr>
+        <td><strong>Non-profit communicates programme results</strong></td>
+        <td>Announce programme launches, partnerships with government or international organisations, and measurable results (beneficiaries reached, funds disbursed).</td>
+        <td>Rarely appropriate; the charitable context is better served by editorial placement that confers credibility without a "paid" label.</td>
+        <td>Op-eds from programme directors or beneficiary representatives on the policy issues the organisation addresses. These are often placed in national newspapers' opinion sections.</td>
+      </tr>
+      <tr>
+        <td><strong>Company responds to a negative news cycle</strong></td>
+        <td>Issue a factual response with verified data. This must be reactive and fast; credibility depends on promptness and factual precision.</td>
+        <td>Not appropriate during a negative news cycle; paid content in this context will be perceived as defensive and damage credibility further.</td>
+        <td>Op-ed from the CEO presenting the company's perspective on the broader issue. This is most effective when the CEO can speak to the systemic issue rather than simply defending the company.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<p>The pattern across these scenarios is consistent: press releases handle factual announcements, sponsored posts handle commercial promotion, and op-eds handle thought leadership and authority-building. Where organisations confuse these roles, they typically achieve less value from each format and sometimes actively undermine themselves by using the wrong format for a given objective.</p>
+
+<div class="box note">
+  <span class="box-label">Coordination Principle</span>
+  <p>The most effective Nigerian brand media strategies treat all three formats as complementary rather than competing. A press release creates the news event; an op-ed deepens the narrative; a sponsored post drives commercial conversion from the audience the news coverage has already primed. Each format amplifies the others when deployed in sequence around a central strategic objective.</p>
+</div>
+  <section aria-labelledby="faq-heading">
+    <h2 id="faq-heading">Frequently Asked Questions</h2>
+    <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">Which format gets the most editorial credibility?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">An op-ed carries the highest editorial credibility because it represents the publication's decision to give you a platform, subject to their editorial standards. It signals that an editor has validated your perspective. Sponsored posts and press releases are explicitly commercial and are read as such.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">Can we use all three formats in the same communications strategy?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Yes, and effective PR strategies often do. Press releases announce news. Sponsored posts guarantee placement for campaign messaging. Op-eds build thought leadership and credibility. Using all three in a coordinated campaign serves different communication objectives simultaneously.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">Do press releases still work in the age of social media?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Press releases work when they reach journalists who are actively covering your sector and when the news is genuinely newsworthy. As a broad distribution mechanism, their effectiveness has declined. As a formatted document that makes a journalist's job easier, they remain useful.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">How do sponsored posts affect SEO?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Sponsored posts on reputable publications can contribute to SEO if the links in them are do-follow and the publication has strong domain authority. Many publications use no-follow or sponsored link attributes on paid placements, which limits SEO value. Confirm the link policy before purchasing any sponsored placement.</div>
+    </div>
+    </div>
+  </section>
+  </div>
+
+  <section style="background:var(--bg-alt);padding:var(--sp-10) 0;">
+  <div class="wrap">
+    <h2 style="font-size:var(--ts-2xl);font-weight:700;margin-bottom:var(--sp-7);">Related Articles</h2>
+    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-5);">
+      <a href="/what-we-do/digital-pr-communication/blog/how-to-get-featured-in-nigerian-news-outlets/" class="rel-card">
+      <div class="rel-icon">📰</div>
+      <div class="rel-title">How to Get Featured in Nigerian News Outlets</div>
+      <div class="rel-link">Read article →</div>
+    </a><a href="/what-we-do/digital-pr-communication/blog/how-much-does-press-release-distribution-cost-in-nigeria/" class="rel-card">
+      <div class="rel-icon">📰</div>
+      <div class="rel-title">How Much Does Press Release Distribution Cost?</div>
+      <div class="rel-link">Read article →</div>
+    </a>
+    </div>
+  </div>
+</section>
+
+  <div class="article-cta">
+    <h2>Ready to Get Published?</h2>
+    <p>Submit your brief and our editorial team will review it within 24 hours. No payment required until your placement plan is confirmed.</p>
+    <div class="cta-btns">
+      <a href="/contact" class="btn-primary">Submit Your Brief</a>
+      <a href="/what-we-do/digital-pr-communication/bundles/" class="btn-outline">View Package Bundles</a>
+    </div>
+  </div>
+</main>
+<footer>
+
+  <!-- ── Main footer body ───────────────────────── -->
+  <div class="footer-main">
+    <div class="wrap footer-grid">
+
+      <!-- Col 1: Brand -->
+      <div>
+        <a href="/" class="footer-brand-logo" aria-label="GreaterHeight home">
+          <img src="/assets/images/logo/greaterheight-logo-white.png" alt="GreaterHeight Technologies" width="112" height="40" class="logo-img">
+        </a>
+        <div class="footer-brand-tagline">...helping you succeed</div>
+        <p class="footer-brand-p">AI-augmented engineering teams that ship production software. Lagos, Nigeria, serving the world.</p>
+        <address class="footer-brand-addr">
+          17B Debo Aina Street, Omole Phase 1<br>
+          Ikeja, Lagos, Nigeria<br>
+          <a href="tel:+2349139999700">+234 913 999 9700</a><br>
+          <a href="mailto:info@mail.greaterheight.tech">info@mail.greaterheight.tech</a>
+        </address>
+      </div>
+
+      <!-- Col 2: Company -->
+      <div>
+        <div class="footer-col-head">Company</div>
+        <ul class="footer-col-list">
+          <li><a href="/who-we-are/company-overview/">Who We Are</a></li>
+          <li><a href="/who-we-are/core-purpose-mission/">Purpose &amp; Mission</a></li>
+          <li><a href="/who-we-are/our-team/">Leadership Team</a></li>
+          <li><a href="/case-studies/">Case Studies</a></li>
+          <li><a href="/insights/">Insights</a></li>
+          <li><a href="/culture/career-opportunities/">Careers</a></li>
+          <li><a href="/insights/testimonials/">Clients &amp; Testimonials</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Our Expertise -->
+      <div>
+        <div class="footer-col-head">Our Expertise</div>
+        <ul class="footer-col-list">
+          <li><a href="/what-we-do/engineering/custom-software/">Software Product Engineering</a></li>
+          <li><a href="/what-we-do/engineering/mobile-app/">Application Development</a></li>
+          <li><a href="/what-we-do/engineering/web-application/">Web Application Development</a></li>
+          <li><a href="/what-we-do/engineering/cross-platform/">Cross Platform App Development</a></li>
+          <li><a href="/what-we-do/enterprise/digital-transformation/">Digital Transformation</a></li>
+          <li><a href="/what-we-do/data/engineering/">Data Science &amp; Engineering</a></li>
+          <li><a href="/what-we-do/data/cloud-migration/">Cloud Services</a></li>
+          <li><a href="/what-we-do/ai/agents-automation/">Artificial Intelligence &amp; ML</a></li>
+          <li><a href="/what-we-do/enterprise/blockchain/">Blockchain</a></li>
+          <li><a href="/what-we-do/enterprise/iot/">Internet of Things (IoT)</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 4: Digital Marketing -->
+      <div>
+        <div class="footer-col-head">Digital Marketing</div>
+        <ul class="footer-col-list">
+          <li><a href="/what-we-do/marketing/content/">Content Development Services</a></li>
+          <li><a href="/what-we-do/marketing/social-media/">Social Media Marketing</a></li>
+          <li><a href="/what-we-do/marketing/online-reputation/">Online Reputation Management</a></li>
+          <li><a href="/what-we-do/marketing/seo/">Search Engine Optimisation</a></li>
+          <li><a href="/what-we-do/marketing/ppc/">Pay-Per-Click (PPC)</a></li>
+          <li><a href="/what-we-do/marketing/link-building/">Link Building Service</a></li>
+          <li><a href="/what-we-do/marketing/display/">Display Advertising Campaigns</a></li>
+          <li><a href="/what-we-do/marketing/lead-gen/">Lead Gen Campaign</a></li>
+          <li><a href="/what-we-do/marketing/cro/">Conversion Rate Optimisation</a></li>
+          <li><a href="/what-we-do/marketing/pr/">Digital PR &amp; Communication</a></li>
+          <li><a href="/what-we-do/marketing/personal-branding/">Personal Branding</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 5: e-PR & Communication -->
+      <div>
+        <div class="footer-col-head">e-PR &amp; Communication</div>
+        <ul class="footer-col-list">
+          <li><a href="/what-we-do/digital-pr-communication/">About e-PR</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/thought-leadership/">Thought Leadership</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/media-placement/">Media Placement &amp; Pricing</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/quarterly-retainer/">Quarterly Retainer</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/bundles/">Package Bundles</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/blog-network/">Blog Network</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/blog/">Blog and Articles</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 6: Clients + Industries -->
+      <div>
+        <div class="footer-col-head">Clients We Serve</div>
+        <ul class="footer-col-list">
+          <li><a href="/who-we-serve/businesses/">For Startups</a></li>
+          <li><a href="/who-we-serve/businesses/">For Enterprises</a></li>
+        </ul>
+        <div class="footer-col-subhead">Industries</div>
+        <ul class="footer-col-list">
+          <li><a href="/industries/financial-technology/">Fintech</a></li>
+          <li><a href="/industries/financial-technology/">Banking</a></li>
+          <li><a href="/industries/healthcare/">Healthcare</a></li>
+          <li><a href="/industries/telecoms/">Telecommunications</a></li>
+          <li><a href="/industries/oil-gas/">Oil &amp; Gas</a></li>
+          <li><a href="/industries/public-sector/">Public Sector</a></li>
+          <li><a href="/industries/retail-ecommerce/">E-Commerce</a></li>
+          <li><a href="/industries/education-elearning/">Education</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ── Social + Resources ─────────────────────── -->
+  <div class="footer-lower">
+    <div class="wrap footer-lower-inner">
+      <div>
+        <div class="footer-follow-label">Follow Us</div>
+        <div class="footer-social-row">
+          <a href="https://www.facebook.com/greaterheighttech" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="https://twitter.com/greaterheightng" target="_blank" rel="noopener" aria-label="X / Twitter">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/company/greaterheight-tech" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://www.instagram.com/greaterheighttech" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@greaterheighttech" target="_blank" rel="noopener" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-resources-label">Resources &amp; Other Useful Links</div>
+        <div class="footer-resources-links">
+          <a href="/insights/blog/">Blog and Articles</a><span class="sep">|</span>
+          <a href="/insights/events/">Events, News &amp; Technologies</a><span class="sep">|</span>
+          <a href="/insights/white-papers/">White Papers</a><span class="sep">|</span>
+          <a href="/insights/webinars/">Webinar for Learning</a><span class="sep">|</span>
+          <a href="/insights/brochure/">Brochure</a><span class="sep">|</span>
+          <a href="/insights/videos/">Videos Articles for Learning</a><br>
+          <a href="/partners/">Become a Partner</a><span class="sep">|</span>
+          <a href="/why-nigeria/">Why Nigeria?</a><span class="sep">|</span>
+          <a href="/insights/faq/">FAQs</a><span class="sep">|</span>
+          <a href="/legal/disclaimer/">Disclaimer</a><span class="sep">|</span>
+          <a href="/legal/gdpr/">GDPR Compliance</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Copyright bar ──────────────────────────── -->
+  <div class="footer-copyright">
+    <div class="wrap footer-copyright-inner">
+      <span>&copy; 2026 GreaterHeight Technologies. All Rights Reserved.</span>
+      <div class="footer-copyright-policy">
+        <a href="/legal/privacy-policy/">Privacy Policy</a>
+        <a href="/legal/terms/">Terms of Use</a>
+        <a href="/legal/disclaimer/">Disclaimer</a>
+        <a href="/legal/cookies/">Cookie Policy</a>
+      </div>
+      <span>Developed by <a href="/">GreaterHeight Technologies</a></span>
+    </div>
+  </div>
+
+</footer>
+
+<!-- Search overlay -->
+<div id="search-overlay" role="dialog" aria-modal="true" aria-label="Site search" aria-hidden="true">
+  <div class="search-modal">
+    <div class="search-input-row">
+      <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      <input type="search" placeholder="Search services, solutions, roles, pages..." autocomplete="off" spellcheck="false" aria-label="Search">
+      <button class="search-esc-badge" aria-label="Close search">esc</button>
+    </div>
+    <div class="search-results" role="listbox" aria-live="polite"></div>
+    <div class="search-kbd-bar" aria-hidden="true">
+      <span><kbd>&#8593;</kbd><kbd>&#8595;</kbd> navigate</span>
+      <span><kbd>&#8629;</kbd> open</span>
+      <span><kbd>esc</kbd> close</span>
+      <span><kbd>/</kbd> or <kbd>Ctrl K</kbd> to open</span>
+    </div>
+  </div>
+</div>
+
+
+<a href="https://wa.me/2348091999991" class="wa-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.94 12.94 0 00-.569-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.096.541 4.064 1.489 5.776L0 24l6.395-1.676A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.007-1.37l-.36-.213-3.733.978.996-3.643-.234-.374A9.818 9.818 0 1112 21.818z"/></svg></a>
+<button id="back-top" aria-label="Back to top"><svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg></button>
+<script>
+(function(){
+'use strict';
+var preloader=document.getElementById('preloader');
+function hidePreloader(){if(preloader)preloader.classList.add('hidden');}
+if(sessionStorage.getItem('gh_visited')||window.matchMedia('(prefers-reduced-motion:reduce)').matches){hidePreloader();}
+else{setTimeout(hidePreloader,1100);sessionStorage.setItem('gh_visited','1');}
+var prog=document.getElementById('scroll-progress');var backTop=document.getElementById('back-top');var hdr=document.getElementById('site-header');
+function onScroll(){var total=document.documentElement.scrollHeight-window.innerHeight;if(prog)prog.style.width=(total>0?(window.scrollY/total)*100:0)+'%';if(backTop){backTop.classList.toggle('visible',window.scrollY>400);}if(hdr){hdr.classList.toggle('scrolled',window.scrollY>10);}}
+window.addEventListener('scroll',onScroll,{passive:true});
+if(backTop)backTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+var navItems=document.querySelectorAll('.nav-item[id]');
+function closeAll(){navItems.forEach(function(ni){ni.setAttribute('aria-expanded','false');var b=ni.querySelector('button');if(b)b.setAttribute('aria-expanded','false');var p=ni.querySelector('.mega-panel');if(p)p.style.transform='';});}
+navItems.forEach(function(item){var btn=item.querySelector('button');var panel=item.querySelector('.mega-panel');if(!btn||!panel)return;function clampOpen(){var r=btn.getBoundingClientRect();var c=r.left+r.width/2;var w=parseFloat(getComputedStyle(panel).minWidth)||280;var vw=document.documentElement.clientWidth;var m=16;var l=c-w/2;var ri=c+w/2;var sh=0;if(l<m)sh=m-l;else if(ri>vw-m)sh=(vw-m)-ri;panel.style.transform=sh?'translateX(calc(-50% + '+Math.round(sh)+'px)) translateY(0)':'';item.setAttribute('aria-expanded','true');btn.setAttribute('aria-expanded','true');}var t;function close(){t=setTimeout(function(){item.setAttribute('aria-expanded','false');btn.setAttribute('aria-expanded','false');panel.style.transform='';},150);}item.addEventListener('mouseenter',function(){clearTimeout(t);clampOpen();});item.addEventListener('mouseleave',close);panel.addEventListener('mouseenter',function(){clearTimeout(t);});panel.addEventListener('mouseleave',close);btn.addEventListener('click',function(){var ex=btn.getAttribute('aria-expanded')==='true';closeAll();if(!ex)clampOpen();});btn.addEventListener('keydown',function(e){if(e.key==='Escape'){close();btn.focus();}});panel.addEventListener('keydown',function(e){if(e.key==='Escape'){close();btn.focus();}});});
+document.addEventListener('click',function(e){if(!e.target.closest('.nav-item'))closeAll();});
+var hamBtn=document.getElementById('ham-btn');var mobileNav=document.getElementById('mobile-nav');var drawerClose=document.getElementById('drawer-close');
+function openMobile(){mobileNav.classList.add('open');hamBtn.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';}
+function closeMobile(){mobileNav.classList.remove('open');hamBtn.setAttribute('aria-expanded','false');document.body.style.overflow='';}
+if(hamBtn)hamBtn.addEventListener('click',openMobile);if(drawerClose)drawerClose.addEventListener('click',closeMobile);if(mobileNav)mobileNav.addEventListener('click',function(e){if(e.target===mobileNav)closeMobile();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&mobileNav&&mobileNav.classList.contains('open'))closeMobile();});
+window.toggleDrawer=function(btn){var sub=btn.nextElementSibling;var isOpen=sub.classList.contains('open');document.querySelectorAll('.drawer-sub.open').forEach(function(s){s.classList.remove('open');});if(!isOpen)sub.classList.add('open');};
+if(window.matchMedia('(prefers-reduced-motion:reduce)').matches){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('visible');});}
+else{var ro=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');ro.unobserve(e.target);}});},{threshold:0.1});document.querySelectorAll('.reveal').forEach(function(el){ro.observe(el);});}
+})();
+/* ---- SITE SEARCH ---- */
+var SEARCH_INDEX=[];
+var CATEGORY_ICONS={
+  company:'<circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>',
+  service:'<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>',
+  approach:'<path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>',
+  client:'<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
+  industry:'<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>',
+  contact:'<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>',
+};
+(function(){
+  var overlay=document.getElementById('search-overlay');
+  var btn=document.getElementById('search-btn');
+  var input,results,activeIdx=-1;
+  if(!overlay)return;
+  function openSearch(){overlay.classList.add('open');overlay.setAttribute('aria-hidden','false');if(input)input.focus();document.body.style.overflow='hidden';}
+  function closeSearch(){overlay.classList.remove('open');overlay.setAttribute('aria-hidden','true');document.body.style.overflow='';if(input)input.value='';if(results)results.innerHTML='';activeIdx=-1;}
+  if(btn)btn.addEventListener('click',openSearch);
+  document.addEventListener('keydown',function(e){
+    if((e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA')||(e.ctrlKey&&e.key==='k')){e.preventDefault();openSearch();}
+    if(e.key==='Escape'&&overlay.classList.contains('open'))closeSearch();
+  });
+  overlay.addEventListener('click',function(e){if(e.target===overlay)closeSearch();});
+  overlay.querySelector('.search-esc-badge').addEventListener('click',closeSearch);
+  input=overlay.querySelector('.search-input-row input');
+  results=overlay.querySelector('.search-results');
+  function escHtml(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+  function filter(q){
+    q=q.toLowerCase().trim();results.innerHTML='';activeIdx=-1;
+    if(!q)return;
+    var matched=SEARCH_INDEX.filter(function(item){return item.title.toLowerCase().includes(q)||item.group.toLowerCase().includes(q)||item.path.toLowerCase().includes(q);});
+    if(!matched.length){results.innerHTML='<p style="padding:1.5rem 1.25rem;color:var(--txt-3,#9A9A94);font-size:.9rem;">No results for <strong>'+escHtml(q)+'</strong></p>';return;}
+    var groups={};
+    matched.forEach(function(item){if(!groups[item.group])groups[item.group]=[];groups[item.group].push(item);});
+    Object.keys(groups).forEach(function(grp){
+      var head=document.createElement('div');head.className='search-result-group-head';head.textContent=grp;results.appendChild(head);
+      groups[grp].forEach(function(item){
+        var icon=CATEGORY_ICONS[item.category]||CATEGORY_ICONS.service;
+        var el=document.createElement('a');
+        el.className='search-result-item';
+        el.href=item.path;
+        el.setAttribute('role','option');
+        el.innerHTML='<div class="search-result-icon"><svg viewBox="0 0 24 24" aria-hidden="true">'+icon+'</svg></div>'
+          +'<div class="search-result-text"><div class="search-result-title">'+escHtml(item.title)+'</div>'
+          +'<div class="search-result-path">greaterheight.tech'+escHtml(item.path)+'</div></div>'
+          +'<span class="search-result-enter">&#8629; open</span>';
+        el.addEventListener('click',function(e){e.preventDefault();closeSearch();window.location.href=item.path;});
+        results.appendChild(el);
+      });
+    });
+  }
+  function getItems(){return Array.from(results.querySelectorAll('.search-result-item'));}
+  function setActive(idx){var items=getItems();items.forEach(function(el,i){el.classList.toggle('active',i===idx);});if(items[idx])items[idx].scrollIntoView({block:'nearest'});activeIdx=idx;}
+  input.addEventListener('input',function(){filter(input.value);});
+  overlay.addEventListener('keydown',function(e){
+    var items=getItems();
+    if(e.key==='ArrowDown'){e.preventDefault();setActive(Math.min(activeIdx+1,items.length-1));}
+    else if(e.key==='ArrowUp'){e.preventDefault();setActive(Math.max(activeIdx-1,0));}
+    else if(e.key==='Enter'&&activeIdx>=0&&items[activeIdx]){var href=items[activeIdx].href;closeSearch();window.location.href=href;}
+  });
+})();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js');
+  });
+}
+</script>
+
+<script>
+  document.querySelectorAll('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(i => {
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+</script>
+<script src="/assets/js/search-index.js" defer></script>
+<script src="/assets/js/site-search.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#003020">
+  <title>Does PR Help Your Google Ranking? | GreaterHeight</title>
+  <meta name="description" content="Does PR help your Google ranking? Learn how editorial placements affect SEO, backlinks and AI search visibility, and what press releases cannot do alone.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://greaterheight.tech/what-we-do/digital-pr-communication/blog/does-pr-help-google-ranking/">
+<link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="GreaterHeight Technologies">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:image" content="https://greaterheight.tech/assets/images/og/does-pr-help-google-ranking.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Does PR Help Your Google Ranking? What to Expect and What Not To">
+  <meta property="og:url" content="https://greaterheight.tech/what-we-do/digital-pr-communication/blog/does-pr-help-google-ranking/">
+  <meta property="og:title" content="Does PR Help Your Google Ranking? | GreaterHeight">
+  <meta property="og:description" content="Does PR help your Google ranking? Learn how editorial placements affect SEO, backlinks and AI search visibility, and what press releases cannot do alone.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Does PR Help Your Google Ranking? | GreaterHeight">
+  <meta name="twitter:description" content="Does PR help your Google ranking? Learn how editorial placements affect SEO, backlinks and AI search visibility, and what press releases cannot do alone.">
+  <meta name="twitter:image" content="https://greaterheight.tech/assets/images/og/does-pr-help-google-ranking.jpg">
+  <meta name="twitter:image:alt" content="Does PR Help Your Google Ranking? What to Expect and What Not To">
+  <link rel="icon" type="image/png" href="/assets/images/logo/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/images/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
+  <style>
+:root{--forest:#0D3D28;--forest-deep:#003020;--teal:#005A3C;--teal-mid:#1A7A5E;--teal-glow:#1EB496;--mint:#97EFC9;--teal-lite:#EAF5F1;--teal-pale:#F4FBF8;--cr:#8C0D0C;--cr-mid:#B41414;--cr-lite:#F5EDED;--cr-pale:#FDF6F6;--wine:#6B0F1A;--cream:#FDFAF4;--light:#E8E4DC;--white:#FFFFFF;--gold:#C9A84C;--amber:#D4850A;--grad-rule:linear-gradient(to right,#8C0D0C,#1EB496);--bg:#FDFAF4;--bg-alt:#F7F3EC;--bg-dark:#003020;--border:#E8E4DC;--txt:#2E2E2C;--txt-2:#6A6A64;--txt-3:#9A9A94;--font:"Lato",Arial,sans-serif;--r:12px;color-scheme:light;--sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-5:24px;--sp-6:32px;--sp-7:48px;--sp-8:64px;--sp-9:96px;--sp-10:128px;--ts-xs:.75rem;--ts-sm:.875rem;--ts-base:1rem;--ts-md:1.125rem;--ts-lg:1.25rem;--ts-xl:1.5rem;--ts-2xl:1.875rem;--ts-3xl:2.25rem;--ts-4xl:3rem;--sh-sm:0 1px 3px rgba(0,0,0,.06),0 1px 2px rgba(0,0,0,.04);--sh-md:0 4px 16px rgba(0,0,0,.07),0 2px 6px rgba(0,0,0,.04);--sh-lg:0 12px 40px rgba(0,0,0,.09),0 4px 12px rgba(0,0,0,.05);--ease-out:cubic-bezier(.16,1,.3,1);--dur-fast:220ms;--dur-med:380ms;--dur-slow:600ms;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{font-family:var(--font);background:var(--bg);color:var(--txt);line-height:1.6;-webkit-font-smoothing:antialiased;}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
+::selection{background:var(--cr-mid);color:var(--white);}
+:focus-visible{outline:2px solid var(--teal-glow);outline-offset:3px;}
+.skip-link{position:absolute;top:-40px;left:16px;padding:8px 16px;background:var(--cr);color:var(--white);border-radius:0 0 8px 8px;font-size:var(--ts-sm);font-weight:700;z-index:9999;transition:top var(--dur-fast);}
+.skip-link:focus{top:0;}
+#scroll-progress{position:fixed;top:0;left:0;height:3px;width:0%;background:var(--grad-rule);z-index:9998;transition:width 80ms linear;}
+#preloader{position:fixed;inset:0;background:var(--bg-dark);display:flex;align-items:center;justify-content:center;z-index:9999;transition:opacity var(--dur-slow) var(--ease-out),visibility var(--dur-slow);}
+#preloader.hidden{opacity:0;visibility:hidden;pointer-events:none;}
+.preloader-mark{width:52px;height:52px;background:var(--bg-dark);border-radius:10px;display:flex;align-items:center;justify-content:center;animation:preloaderPulse 1s ease-in-out infinite alternate;}
+.preloader-mark img{width:38px;height:38px;object-fit:contain;}
+@keyframes preloaderPulse{from{opacity:.5;transform:scale(.92);}to{opacity:1;transform:scale(1);}}
+@media(prefers-reduced-motion:reduce){.preloader-mark{animation:none;}}
+.site-header{position:sticky;top:0;z-index:900;background:rgba(253,250,244,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);transition:box-shadow var(--dur-fast);}
+.site-header.scrolled{box-shadow:var(--sh-md);}
+.header-inner{max-width:1400px;margin:0 auto;padding:0 var(--sp-6);height:72px;display:flex;align-items:center;gap:var(--sp-7);}
+.header-logo{display:flex;align-items:center;flex-shrink:0;}
+.logo-img{height:38px;width:auto;}
+.nav-links{display:flex;align-items:center;gap:0;margin-left:auto;list-style:none;}
+.nav-item{position:relative;}
+.nav-item>button,.nav-item>a{display:flex;align-items:center;gap:5px;padding:10px 14px;font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--txt);border-radius:6px;transition:color var(--dur-fast),background var(--dur-fast);white-space:nowrap;cursor:pointer;background:none;border:none;font-family:var(--font);}
+.nav-item>button:hover,.nav-item>a:hover,.nav-item>button[aria-expanded="true"]{color:var(--cr);background:var(--cr-lite);}
+.nav-item>button svg{width:14px;height:14px;transition:transform var(--dur-fast);stroke:currentColor;fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;}
+.nav-item>button[aria-expanded="true"] svg{transform:rotate(180deg);}
+.mega-panel{position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%) translateY(-8px);background:var(--white);border:1px solid var(--border);border-radius:16px;box-shadow:var(--sh-lg);padding:var(--sp-6);opacity:0;visibility:hidden;pointer-events:none;transition:opacity var(--dur-med) var(--ease-out),transform var(--dur-med) var(--ease-out),visibility var(--dur-med);min-width:520px;}
+.mega-panel.wide{min-width:640px;}
+.mega-panel.xxwide{min-width:1060px;}
+.nav-item[aria-expanded="true"] .mega-panel{opacity:1;visibility:visible;pointer-events:all;transform:translateX(-50%) translateY(0);}
+.mega-cols{display:grid;gap:var(--sp-4);}
+.mega-cols.c4{grid-template-columns:repeat(4,1fr);}
+.mega-cols.c3{grid-template-columns:repeat(3,1fr);}
+.mega-col-head{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--txt-3);margin-bottom:var(--sp-3);padding-bottom:var(--sp-2);border-bottom:1px solid var(--border);}
+.mega-col-subhead{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--txt-3);margin-top:var(--sp-5);margin-bottom:var(--sp-2);}
+.mega-links li a{display:block;padding:6px 10px;border-radius:8px;font-size:var(--ts-sm);color:var(--txt-2);transition:color var(--dur-fast),background var(--dur-fast);}
+.mega-links li a:hover{background:var(--teal-lite);color:var(--forest);}
+.mega-links li a[aria-current="page"]{color:var(--cr);font-weight:700;}
+.mega-panel-hd{margin-bottom:var(--sp-5);}
+.mega-panel-eyebrow{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--cr);margin-bottom:4px;}
+.mega-hdesc{font-size:var(--ts-sm);color:var(--txt-2);}
+.mega-panel-ft{margin-top:var(--sp-5);padding-top:var(--sp-4);border-top:1px solid var(--border);display:flex;align-items:center;gap:var(--sp-6);font-size:var(--ts-sm);color:var(--txt-2);}
+.mega-cta-link{font-weight:700;color:var(--cr);white-space:nowrap;}
+.mega-cta-link:hover{text-decoration:underline;}
+.nav-cta .btn-primary{display:inline-flex;align-items:center;gap:6px;padding:10px 22px;background:var(--cr);color:var(--white);border-radius:8px;font-size:var(--ts-sm);font-weight:700;transition:background var(--dur-fast),transform var(--dur-fast),box-shadow var(--dur-fast);border:none;cursor:pointer;font-family:var(--font);white-space:nowrap;}
+.nav-cta .btn-primary:hover{background:var(--cr-mid);transform:translateY(-1px);box-shadow:0 4px 14px rgba(140,13,12,.3);}
+.nav-search-trigger button{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border:none;background:none;cursor:pointer;border-radius:6px;color:var(--txt-2);transition:color var(--dur-fast),background var(--dur-fast);}
+.nav-search-trigger button:hover{color:var(--cr);background:var(--cr-pale);}
+.ham-btn{display:none;background:none;border:none;cursor:pointer;padding:6px;}
+.ham-btn svg{stroke:var(--txt);fill:none;stroke-width:2;stroke-linecap:round;}
+#mobile-nav{display:none;position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.5);}
+#mobile-nav.open{display:block;}
+.mobile-drawer{position:absolute;right:0;top:0;bottom:0;width:min(360px,90vw);background:var(--white);overflow-y:auto;display:flex;flex-direction:column;}
+.drawer-head{display:flex;align-items:center;justify-content:space-between;padding:var(--sp-5) var(--sp-6);border-bottom:1px solid var(--border);}
+.drawer-close{background:none;border:none;cursor:pointer;padding:4px;}
+.drawer-close svg{stroke:var(--txt);fill:none;stroke-width:2;stroke-linecap:round;width:20px;height:20px;}
+.drawer-links{padding:var(--sp-4) var(--sp-6);}
+.drawer-item{border-bottom:1px solid var(--border);}
+.drawer-item>button,.drawer-item>a{display:flex;justify-content:space-between;align-items:center;width:100%;padding:14px 0;font-size:var(--ts-sm);font-weight:600;color:var(--txt);background:none;border:none;cursor:pointer;font-family:var(--font);}
+.drawer-sub{display:none;padding-bottom:var(--sp-4);}
+.drawer-sub.open{display:block;}
+.drawer-sub-head{font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--txt-3);margin:var(--sp-3) 0 var(--sp-2);}
+.drawer-sub a{display:block;padding:6px 0;font-size:var(--ts-sm);color:var(--txt-2);}
+.drawer-cta{padding:var(--sp-5) 0;}
+.btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:12px 28px;background:var(--cr);color:var(--white);border-radius:8px;font-size:var(--ts-sm);font-weight:700;transition:background var(--dur-fast),transform var(--dur-fast),box-shadow var(--dur-fast);cursor:pointer;font-family:var(--font);}
+.btn-primary:hover{background:var(--cr-mid);transform:translateY(-1px);box-shadow:0 4px 14px rgba(140,13,12,.3);}
+.btn-outline-dark{display:inline-flex;align-items:center;gap:6px;padding:12px 28px;border:2px solid var(--teal);color:var(--teal);border-radius:8px;font-size:var(--ts-sm);font-weight:700;transition:border-color var(--dur-fast),background var(--dur-fast),color var(--dur-fast);}
+.btn-outline-dark:hover{background:var(--teal);color:var(--white);}
+.wrap{max-width:1200px;margin:0 auto;padding:0 var(--sp-6);}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity var(--dur-slow) var(--ease-out),transform var(--dur-slow) var(--ease-out);}
+.reveal.visible{opacity:1;transform:none;}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;}}
+.eyebrow{display:inline-block;font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--cr);margin-bottom:var(--sp-3);}
+.breadcrumb{padding:var(--sp-5) 0;border-bottom:1px solid var(--border);}
+.breadcrumb nav{font-size:var(--ts-sm);color:var(--txt-3);}
+.breadcrumb a{color:var(--txt-2);}
+.breadcrumb a:hover{color:var(--cr);}
+.breadcrumb .sep{margin:0 6px;}
+footer{background:var(--wine);color:rgba(255,255,255,.88);}
+.footer-main{padding:3.5rem 0 2.5rem;}
+.footer-grid{display:grid;grid-template-columns:190px 1fr 1.3fr 1.3fr 1fr 1fr;gap:1.5rem;}
+.footer-brand-logo{display:flex;align-items:center;gap:.6rem;text-decoration:none;margin-bottom:1.1rem;}
+.footer-brand-tagline{font-style:italic;font-size:.7rem;color:var(--mint);margin-top:.15rem;letter-spacing:.02em;}
+.footer-brand-p{font-size:.8rem;color:rgba(255,255,255,.68);line-height:1.8;margin-bottom:1rem;}
+.footer-brand-addr{font-style:normal;font-size:.76rem;color:rgba(255,255,255,.58);line-height:2;}
+.footer-brand-addr a{color:rgba(255,255,255,.65);}
+.footer-brand-addr a:hover{color:var(--mint);}
+.footer-col-head{font-size:.58rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:#fff;margin-bottom:.85rem;padding-bottom:.45rem;border-bottom:1px solid rgba(255,255,255,.14);}
+.footer-col-list{list-style:none;padding:0;margin:0 0 .3rem;display:flex;flex-direction:column;gap:.32rem;}
+.footer-col-list li{display:flex;align-items:baseline;gap:.32rem;font-size:.77rem;color:rgba(255,255,255,.75);}
+.footer-col-list li::before{content:"✓";font-size:.6rem;color:var(--mint);flex-shrink:0;}
+.footer-col-list a{color:inherit;}
+.footer-col-list a:hover{color:var(--mint);}
+.footer-col-subhead{font-size:.58rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:#fff;margin:1rem 0 .65rem;padding-bottom:.38rem;border-bottom:1px solid rgba(255,255,255,.1);}
+.footer-lower{background:rgba(0,0,0,.28);padding:1.3rem 0;}
+.footer-lower-inner{display:grid;grid-template-columns:auto 1fr;gap:3rem;align-items:start;}
+.footer-follow-label,.footer-resources-label{font-size:.58rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:rgba(255,255,255,.65);margin-bottom:.6rem;}
+.footer-social-row{display:flex;gap:.4rem;}
+.footer-social-row a{width:33px;height:33px;border-radius:50%;border:1px solid rgba(255,255,255,.28);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.65);transition:background .2s,border-color .2s,color .2s;}
+.footer-social-row a:hover{background:var(--teal);border-color:var(--teal);color:#fff;}
+.footer-social-row svg{width:13px;height:13px;fill:currentColor;}
+.footer-resources-links{display:flex;flex-wrap:wrap;align-items:center;gap:.08rem;font-size:.75rem;line-height:2;}
+.footer-resources-links a{color:rgba(255,255,255,.68);}
+.footer-resources-links a:hover{color:var(--mint);}
+.footer-resources-links .sep{color:rgba(255,255,255,.17);padding:0 .22rem;user-select:none;}
+.footer-copyright{background:rgba(0,0,0,.4);padding:.85rem 0;}
+.footer-copyright-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.55rem;font-size:.71rem;color:rgba(255,255,255,.52);}
+.footer-copyright-inner a{color:rgba(255,255,255,.65);}
+.footer-copyright-inner a:hover{color:var(--mint);}
+.footer-copyright-policy{display:flex;flex-wrap:wrap;gap:0;}
+.footer-copyright-policy a{padding:0 .35rem;}
+.footer-copyright-policy a+a::before{content:"·";color:rgba(255,255,255,.18);}
+.wa-float{position:fixed;bottom:84px;right:24px;z-index:800;width:48px;height:48px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(37,211,102,.4);transition:transform var(--dur-fast),box-shadow var(--dur-fast);}
+.wa-float:hover{transform:scale(1.08);}
+.wa-float svg{fill:var(--white);width:26px;height:26px;}
+#back-top{position:fixed;bottom:24px;right:24px;z-index:800;width:44px;height:44px;background:var(--cr);color:var(--white);border-radius:50%;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity var(--dur-fast),visibility var(--dur-fast),transform var(--dur-fast),background var(--dur-fast);}
+#back-top.visible{opacity:1;visibility:visible;transform:none;}
+#back-top:hover{background:var(--cr-mid);}
+#back-top svg{stroke:var(--white);fill:none;stroke-width:2.5;stroke-linecap:round;width:18px;height:18px;}
+/* article */
+.article-hero{background:var(--forest-deep);padding:var(--sp-10) 0 var(--sp-9);}
+.article-hero-inner{max-width:800px;margin:0 auto;padding:0 var(--sp-6);text-align:center;}
+.article-category{display:inline-block;font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--teal-glow);margin-bottom:var(--sp-4);}
+.article-hero h1{font-size:clamp(1.75rem,3.5vw,2.8rem);font-weight:700;color:var(--white);line-height:1.4;margin-bottom:var(--sp-5);}
+.article-meta{display:flex;align-items:center;gap:var(--sp-5);flex-wrap:wrap;justify-content:center;font-size:var(--ts-sm);color:rgba(255,255,255,.6);}
+.article-meta-item{display:flex;align-items:center;gap:6px;}
+.article-body{max-width:800px;margin:0 auto;padding:var(--sp-10) var(--sp-6);}
+.article-body h2{font-size:var(--ts-2xl);font-weight:700;color:var(--txt);margin:var(--sp-8) 0 var(--sp-4);line-height:1.25;}
+.article-body h3{font-size:var(--ts-xl);font-weight:700;color:var(--txt);margin:var(--sp-6) 0 var(--sp-3);}
+.article-body p{font-size:var(--ts-md);color:var(--txt-2);line-height:1.8;margin-bottom:var(--sp-5);}
+.article-body ul,.article-body ol{margin:var(--sp-4) 0 var(--sp-5) var(--sp-6);display:flex;flex-direction:column;gap:var(--sp-3);}
+.article-body ul li{list-style:disc;font-size:var(--ts-md);color:var(--txt-2);line-height:1.7;}
+.article-body ol li{list-style:decimal;font-size:var(--ts-md);color:var(--txt-2);line-height:1.7;}
+.article-body strong{color:var(--txt);font-weight:700;}
+.article-body a{color:var(--cr);text-decoration:underline;}
+.callout{background:var(--teal-pale);border-left:4px solid var(--teal-glow);border-radius:0 var(--r) var(--r) 0;padding:var(--sp-5) var(--sp-6);margin:var(--sp-6) 0;}
+.callout p{margin-bottom:0;color:var(--txt);}
+.article-cta{background:var(--forest-deep);padding:var(--sp-9) var(--sp-6);text-align:center;margin-top:var(--sp-9);}
+.article-cta h2{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:700;color:var(--white);margin-bottom:var(--sp-4);}
+.article-cta p{font-size:var(--ts-md);color:rgba(255,255,255,.7);max-width:520px;margin:0 auto var(--sp-6);}
+.cta-btns{display:flex;gap:var(--sp-4);justify-content:center;flex-wrap:wrap;}
+.btn-outline{display:inline-flex;align-items:center;gap:6px;padding:12px 28px;border:2px solid rgba(255,255,255,.5);color:var(--white);border-radius:8px;font-size:var(--ts-sm);font-weight:700;transition:border-color var(--dur-fast),background var(--dur-fast);}
+.btn-outline:hover{border-color:var(--white);background:rgba(255,255,255,.12);}
+@media(max-width:480px){.article-hero{padding:var(--sp-8) 0 var(--sp-7);}.article-hero-inner{padding:0 var(--sp-4);}.article-hero h1{font-size:1.5rem;}}
+@media(max-width:1200px){.footer-grid{grid-template-columns:1fr 1fr 1fr;}}
+@media(max-width:900px){.nav-links{display:none;}.ham-btn{display:flex;}.footer-grid{grid-template-columns:1fr 1fr;}.footer-lower-inner{grid-template-columns:1fr;}}
+@media(max-width:540px){.footer-grid{grid-template-columns:1fr;}.footer-copyright-inner{flex-direction:column;text-align:center;}}
+.rel-card{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:var(--sp-6);transition:box-shadow var(--dur-fast),transform var(--dur-fast);display:block;color:inherit;}
+.rel-card:hover{box-shadow:var(--sh-md);transform:translateY(-2px);}
+.rel-icon{font-size:1.6rem;margin-bottom:var(--sp-3);}
+.rel-title{font-size:var(--ts-md);font-weight:700;color:var(--txt);margin-bottom:var(--sp-3);line-height:1.4;}
+.rel-link{font-size:var(--ts-sm);font-weight:700;color:var(--cr);}
+  
+/* Component styles: stat tiles, tables, box callouts, steps list */
+.stat-row{display:flex;flex-wrap:wrap;gap:var(--sp-5);margin:var(--sp-6) 0;}
+.stat-tile{flex:1;min-width:140px;background:var(--teal-pale);border:1px solid var(--border);border-radius:var(--r);padding:var(--sp-5) var(--sp-6);text-align:center;}
+.stat-tile-value{display:block;font-size:var(--ts-3xl);font-weight:700;color:var(--cr);line-height:1;}
+.stat-tile-label{display:block;font-size:var(--ts-sm);color:var(--txt-2);margin-top:var(--sp-2);}
+.table-wrap{overflow-x:auto;margin:var(--sp-6) 0;}
+.table-wrap table{width:100%;border-collapse:collapse;font-size:var(--ts-sm);}
+.table-wrap th{background:var(--forest-deep);color:var(--white);padding:var(--sp-3) var(--sp-4);text-align:left;font-weight:700;}
+.table-wrap td{padding:var(--sp-3) var(--sp-4);border-bottom:1px solid var(--border);color:var(--txt-2);}
+.table-wrap tr:last-child td{border-bottom:none;}
+.table-wrap tr:nth-child(even) td{background:var(--bg-alt);}
+.box{border-radius:var(--r);padding:var(--sp-5) var(--sp-6);margin:var(--sp-6) 0;}
+.box.note{background:var(--teal-pale);border-left:4px solid var(--teal-glow);}
+.box.ok{background:#F0FFF4;border-left:4px solid #2D9F5D;}
+.box.warn{background:var(--cr-pale);border-left:4px solid var(--cr);}
+.box-label{display:block;font-size:var(--ts-xs);font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-bottom:var(--sp-3);}
+.box.note .box-label{color:var(--teal);}
+.box.ok .box-label{color:#2D9F5D;}
+.box.warn .box-label{color:var(--cr);}
+.box p{margin-bottom:0;color:var(--txt);}
+.steps-list{display:flex;flex-direction:column;gap:var(--sp-5);margin:var(--sp-6) 0;}
+.step-item{display:flex;gap:var(--sp-4);align-items:flex-start;}
+.step-num{flex-shrink:0;width:36px;height:36px;background:var(--cr);color:var(--white);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:var(--ts-sm);}
+.step-body h3{margin-top:0;margin-bottom:var(--sp-2);}
+.step-body p{margin-bottom:0;}
+/* Search overlay */
+#search-overlay{position:fixed;inset:0;z-index:8000;background:rgba(10,20,40,.88);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:flex;align-items:flex-start;justify-content:center;padding-top:8vh;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s;}
+#search-overlay.open{opacity:1;visibility:visible;}
+.search-modal{background:#fff;border-radius:14px;width:min(840px,94vw);box-shadow:0 24px 80px rgba(0,0,0,.3);overflow:hidden;max-height:80vh;display:flex;flex-direction:column;}
+.search-input-row{display:flex;align-items:center;gap:.75rem;padding:1rem 1.25rem;border-bottom:1px solid var(--border);}
+.search-input-row svg{flex-shrink:0;color:var(--txt-3);}
+.search-input-row input{flex:1;border:none;outline:none;font-family:var(--font);font-size:1rem;color:var(--txt);background:transparent;}
+.search-input-row input::placeholder{color:var(--txt-3);}
+.search-esc-badge{font-family:var(--font);font-size:.72rem;border:1px solid var(--border);border-radius:5px;padding:.2rem .55rem;color:var(--txt-3);cursor:pointer;flex-shrink:0;background:none;}
+.search-results{overflow-y:auto;flex:1;}
+.search-results:empty::before{content:"Start typing to search6";display:block;padding:2rem 1.25rem;color:var(--txt-3);font-size:.9rem;}
+.search-result-group-head{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);padding:.7rem 1.25rem .3rem;background:var(--bg,#FDFAF4);}
+.search-result-item{display:flex;align-items:center;gap:.9rem;padding:.65rem 1.25rem;cursor:pointer;transition:background .12s;text-decoration:none;color:inherit;}
+.search-result-item:hover,.search-result-item.active{background:#F0F4FF;}
+.search-result-icon{width:34px;height:34px;border-radius:8px;background:#EEF2FF;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.search-result-icon svg{width:16px;height:16px;stroke:#4F6EF7;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+.search-result-text{flex:1;min-width:0;}
+.search-result-title{font-size:.9rem;font-weight:600;color:var(--txt,#2E2E2C);}
+.search-result-path{font-size:.75rem;color:var(--txt-3,#9A9A94);margin-top:.1rem;}
+.search-result-enter{font-size:.72rem;color:var(--txt-3,#9A9A94);flex-shrink:0;opacity:0;white-space:nowrap;}
+.search-result-item.active .search-result-enter{opacity:1;}
+.search-kbd-bar{padding:.55rem 1.25rem;border-top:1px solid var(--border,#E8E4DC);display:flex;gap:1.2rem;font-size:.72rem;color:var(--txt-3,#9A9A94);}
+.search-kbd-bar kbd{font-family:var(--font);border:1px solid var(--border,#E8E4DC);border-radius:4px;padding:.1rem .35rem;font-size:.68rem;}
+
+
+.inline-img{margin:2.25rem 0;border-radius:8px;overflow:hidden;border:1px solid rgba(0,0,0,.08)}
+.inline-img img{width:100%;height:auto;display:block;min-height:220px;object-fit:cover;background:#F7F3EC}
+.inline-img figcaption{font-size:.8rem;color:#6B6B67;padding:.5rem .85rem;font-style:italic;border-top:1px solid rgba(0,0,0,.08);background:#F7F3EC;line-height:1.5}
+    /* AEO: In-short summary box */
+    .in-short{background:var(--teal-pale,#F4FBF8);border-left:4px solid var(--teal-glow,#1EB496);border-radius:0 8px 8px 0;padding:var(--sp-5) var(--sp-6);margin:0 0 var(--sp-8);}
+    .in-short-label{font-size:var(--ts-xs);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-mid,#1A7A5E);margin-bottom:var(--sp-2);}
+    .in-short p{font-size:var(--ts-md);color:var(--txt-2);line-height:1.7;margin:0;}
+      /* FAQ accordion */
+    .faq-list{margin:var(--sp-5) 0;}
+    .faq-item{border:1px solid var(--border);border-radius:8px;margin-bottom:var(--sp-3);overflow:hidden;}
+    .faq-q{width:100%;background:none;border:none;padding:var(--sp-4) var(--sp-5);display:flex;justify-content:space-between;align-items:center;gap:var(--sp-4);font-size:var(--ts-md);font-weight:600;color:var(--txt);text-align:left;cursor:pointer;}
+    .faq-q:hover{background:var(--teal-pale);}
+    .faq-q svg{flex-shrink:0;width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;transition:transform .2s;}
+    .faq-item.open .faq-q{background:var(--teal-pale);}
+    .faq-item.open .faq-q svg{transform:rotate(180deg);}
+    .faq-a{display:none;padding:0 var(--sp-5) var(--sp-4);font-size:var(--ts-md);color:var(--txt-2);line-height:1.7;}
+    .faq-item.open .faq-a{display:block;}
+  .article-hero-figure{max-width:1000px;margin:var(--sp-6) auto 0;padding:0 var(--sp-6);}.article-hero-img{display:block;width:100%;aspect-ratio:1200/630;object-fit:cover;border-radius:var(--r-lg,12px);}@media(max-width:480px){.article-hero-figure{padding:0 var(--sp-4);}}
+  @media(max-width:600px){.rel-card{min-width:0;overflow-wrap:anywhere;}}
+
+/* Header fit between the hamburger breakpoint (900px) and wide desktop */
+@media(min-width:901px) and (max-width:1240px){.header-inner{gap:var(--sp-3,.75rem);padding:0 var(--sp-4,1rem);}.nav-item>button,.nav-item>a{padding:10px 9px;gap:4px;letter-spacing:.04em;}.nav-item>button svg{width:12px;height:12px;}.nav-cta .btn-primary{padding:9px 14px;}.nav-search-trigger button{width:32px;height:32px;}}
+@media(min-width:901px) and (max-width:1060px){.logo-img{height:32px;}.nav-item>button,.nav-item>a{padding:10px 6px;font-size:.7rem;letter-spacing:.02em;}.nav-cta .btn-primary{padding:8px 10px;font-size:.75rem;}.nav-search-trigger button{width:28px;height:28px;}}
+@media(min-width:901px) and (max-width:960px){.header-inner{gap:.5rem;padding:0 .75rem;}.logo-img{height:28px;}.nav-item>button,.nav-item>a{padding:10px 4px;font-size:.66rem;letter-spacing:.01em;gap:3px;}.nav-cta .btn-primary{padding:7px 8px;font-size:.7rem;}.nav-search-trigger button{width:26px;height:26px;}}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does a press release itself improve Google rankings?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A press release submitted to a wire service does not directly improve rankings. What matters is whether that press release leads to genuine editorial coverage on authoritative websites that link back to yours. The coverage is the SEO asset, not the release itself."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What type of media coverage has the most SEO value?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Editorial coverage on high-authority news and industry publication websites, with a do-follow link pointing to your site. The higher the domain authority of the publication, the more weight that link carries in search engine algorithms."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can negative PR coverage harm our search rankings?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Negative coverage creates reputational problems but does not directly harm rankings unless it leads to fewer people clicking on your result or a surge of negative brand searches. Focus on generating positive coverage that displaces the negative in results rather than trying to remove it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many press releases should we issue per month for SEO benefit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Quality matters far more than quantity. One piece of coverage in a reputable publication is worth far more than ten press releases submitted to wire services. Focus on pitching stories that journalists actually want to run rather than issuing frequent announcements."
+      }
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Does PR Help Your Google Ranking? What to Expect and What Not To",
+  "url": "https://greaterheight.tech/what-we-do/digital-pr-communication/blog/does-pr-help-google-ranking/",
+  "image": "https://greaterheight.tech/assets/images/digital-pr-blog/dpr-article-19.jpg",
+  "datePublished": "2026-11-08",
+  "dateModified": "2026-11-08",
+  "author": {
+    "@type": "Person",
+    "name": "Segun Samuel",
+    "url": "https://greaterheight.tech/who-we-are/segun-samuel/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "GreaterHeight Technologies",
+    "url": "https://greaterheight.tech",
+    "logo": "https://greaterheight.tech/assets/images/logo/greaterheight-logo.png"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://greaterheight.tech/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "What We Do",
+      "item": "https://greaterheight.tech/what-we-do/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Digital PR & Communication",
+      "item": "https://greaterheight.tech/what-we-do/digital-pr-communication/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Blog & Articles",
+      "item": "https://greaterheight.tech/what-we-do/digital-pr-communication/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Does PR Help Your Google Ranking?",
+      "item": "https://greaterheight.tech/what-we-do/digital-pr-communication/blog/does-pr-help-google-ranking/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div id="scroll-progress" aria-hidden="true"></div>
+<div id="preloader" aria-hidden="true"><div class="preloader-mark"><img src="/assets/images/logo/favicon.png" alt=""></div></div>
+<header class="site-header" id="site-header">
+  <div class="header-inner">
+    <div class="header-logo"><a href="/" aria-label="GreaterHeight Technologies home"><img src="/assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="160" height="40" class="logo-img"></a></div>
+    <nav id="main-nav" role="navigation" aria-label="Main navigation">
+      <ul class="nav-links" role="list">
+        <li class="nav-item" id="nav-who-we-are"><button aria-haspopup="true" aria-expanded="false" aria-controls="panel-who-we-are">Who We Are<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button><div class="mega-panel xxwide" id="panel-who-we-are"><div class="mega-panel-hd"><div class="mega-panel-eyebrow">Who We Are</div><div class="mega-hdesc">Over two decades of IT Consulting and Software Development</div></div><div class="mega-cols c4"><div><div class="mega-col-head">About Us</div><ul class="mega-links"><li><a href="/about/">About GreaterHeight</a></li>
+<li><a href="/who-we-are/company-overview/">Company Overview</a></li><li><a href="/who-we-are/core-purpose-mission/">Core Purpose &amp; Mission</a></li><li><a href="/who-we-are/our-values/">Our Values</a></li><li><a href="/who-we-are/why-greaterheight/">Why GreaterHeight</a></li><li><a href="/who-we-are/our-team/">Our Team</a></li><li><a href="/who-we-are/our-approach/">Our Approach</a></li>
+<li><a href="/services/">Engagement Models</a></li></ul></div><div><div class="mega-col-head">Insights</div><ul class="mega-links"><li><a href="/insights/brochure/">Brochure</a></li><li><a href="/insights/webinars/">Webinars</a></li><li><a href="/case-studies/">Case Studies</a></li><li><a href="/insights/faq/">FAQ</a></li><li><a href="/insights/white-papers/">White Papers</a></li><li><a href="/insights/testimonials/">Client Reviews &amp; Testimonials</a></li><li><a href="/insights/blog/">Blog &amp; Articles</a></li></ul></div><div><div class="mega-col-head">Become a Partner</div><ul class="mega-links"><li><a href="/partners/strategic/">Strategic Partnership</a></li><li><a href="/partners/affiliate/">Affiliate Partnership</a></li><li><a href="/partners/referral/">Referral Partnership</a></li></ul></div><div><div class="mega-col-head">Our Culture</div><ul class="mega-links"><li><a href="/culture/career-overview/">Career Overview</a></li><li><a href="/culture/career-opportunities/">Career Opportunities</a></li><li><a href="/culture/csr/">Corporate Social Responsibility</a></li></ul></div></div><div class="mega-panel-ft"><a href="/contact/" class="mega-cta-link">Talk to Us &#8594;</a></div></div></li>
+        <li class="nav-item" id="nav-what-we-do"><button aria-haspopup="true" aria-expanded="false" aria-controls="panel-what-we-do">What We Do<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button><div class="mega-panel xxwide" id="panel-what-we-do"><div class="mega-panel-hd"><div class="mega-panel-eyebrow">What We Do</div><div class="mega-hdesc">Governed delivery in the AI era.</div></div><div class="mega-cols c4"><div><div class="mega-col-head">Products &amp; Solutions</div><ul class="mega-links"><li><a href="/products/digitalsiwes/">DigitalSIWES</a></li><li><a href="/products/searchartisans/">SearchArtisans</a></li><li><a href="/products/ecertman/">eCertMan</a></li><li><a href="/products/matrimonyroll/">MatrimonyRoll</a></li><li><a href="/products/greaterheight-academy/">GreaterHeight Academy</a></li></ul><div class="mega-col-subhead">AI &amp; Automation</div><ul class="mega-links"><li><a href="/what-we-do/ai/consulting/">AI Consulting</a></li><li><a href="/what-we-do/ai/augmented-development/">AI-Augmented Development</a></li><li><a href="/what-we-do/ai/generative-ai-llms/">Generative AI &amp; LLMs</a></li><li><a href="/what-we-do/ai/agents-automation/">AI Agents &amp; Automation</a></li><li><a href="/what-we-do/ai/production-assurance/">Production Assurance</a></li></ul></div><div><div class="mega-col-head">Product Engineering</div><ul class="mega-links"><li><a href="/what-we-do/engineering/custom-software/">Custom Software Development</a></li><li><a href="/what-we-do/engineering/cross-platform/">Cross Platform App Development</a></li><li><a href="/what-we-do/engineering/web-application/">Web Application Development</a></li><li><a href="/what-we-do/engineering/mobile-app/">Mobile App Development</a></li><li><a href="/what-we-do/engineering/mvp/">MVP Development</a></li><li><a href="/what-we-do/engineering/saas/">SaaS Development</a></li><li><a href="/what-we-do/engineering/maintenance/">Software App Maintenance</a></li><li><a href="/what-we-do/engineering/qa/">Quality Assurance &amp; Testing</a></li><li><a href="/what-we-do/engineering/support/">Product Maintenance &amp; Support</a></li><li><a href="/what-we-do/engineering/prototyping/">Product Prototyping</a></li></ul></div><div><div class="mega-col-head">Data &amp; Cloud</div><ul class="mega-links"><li><a href="/what-we-do/data/engineering/">Data Engineering</a></li><li><a href="/what-we-do/data/analytics-bi/">Analytics &amp; BI</a></li><li><a href="/what-we-do/data/warehouse/">Data Warehouse</a></li><li><a href="/what-we-do/data/cloud-migration/">Cloud Migration</a></li><li><a href="/what-we-do/data/cloud-devops/">Cloud &amp; DevOps</a></li><li><a href="/what-we-do/data/devops-solutions/">DevOps Solutions</a></li><li><a href="/what-we-do/data/cloud-solutions/">Cloud Solutions</a></li></ul><div class="mega-col-subhead">Enterprise &amp; Advisory</div><ul class="mega-links"><li><a href="/what-we-do/enterprise/legacy-modernisation/">Legacy Modernisation</a></li><li><a href="/what-we-do/enterprise/digital-transformation/">Digital Transformation</a></li><li><a href="/what-we-do/enterprise/consulting/">Business / Technology Consulting</a></li><li><a href="/what-we-do/enterprise/it-strategy/">IT Strategy &amp; Consulting</a></li><li><a href="/what-we-do/enterprise/iot/">Internet of Things (IoT)</a></li></ul></div><div><div class="mega-col-head">Digital Marketing</div><ul class="mega-links"><li><a href="/what-we-do/marketing/content/">Content Development Services</a></li><li><a href="/what-we-do/marketing/social-media/">Social Media Marketing</a></li><li><a href="/what-we-do/marketing/reputation/">Online Reputation Management</a></li><li><a href="/what-we-do/marketing/seo/">Search Engine Optimisation</a></li><li><a href="/what-we-do/marketing/ppc/">Pay Per Click</a></li><li><a href="/what-we-do/marketing/link-building/">Link Building Service</a></li><li><a href="/what-we-do/marketing/personal-branding/">Personal Branding</a></li><li><a href="/what-we-do/digital-pr-communication/">Digital PR &amp; Communication</a></li></ul><div class="mega-col-subhead">Processes</div><ul class="mega-links"><li><a href="/who-we-are/processes/methodology/">Development Methodology</a></li><li><a href="/who-we-are/processes/delivery-models/">Delivery Models</a></li><li><a href="/who-we-are/processes/pricing-models/">Pricing Models</a></li></ul></div></div><div class="mega-panel-ft"><p>Not sure where to start? Project Scoping is a fixed-fee 2&#8211;4 week engagement that de-risks any build &#8212; proof before estimate.</p><a href="/contact/" class="mega-cta-link">Scope Your Project &#8594;</a></div></div></li>
+        <li class="nav-item"><a href="/how-we-do-it/">How We Do It</a></li>
+        <li class="nav-item" id="nav-who-we-serve"><button aria-haspopup="true" aria-expanded="false" aria-controls="panel-who-we-serve">Who We Serve<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button><div class="mega-panel" id="panel-who-we-serve"><div class="mega-cols"><ul class="mega-links"><li><a href="/who-we-serve/individuals">Individuals</a></li><li><a href="/who-we-serve/businesses">Businesses</a></li><li><a href="/who-we-serve/organisations">Organisations</a></li><li><a href="/who-we-serve/nations">Nations</a></li></ul></div></div></li>
+        <li class="nav-item" id="nav-industries"><button aria-haspopup="true" aria-expanded="false" aria-controls="panel-industries">Industries<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button><div class="mega-panel wide" id="panel-industries"><div class="mega-cols c3"><div><ul class="mega-links"><li><a href="/industries/agriculture">Agriculture</a></li><li><a href="/industries/media-entertainment">Media &amp; Entertainment</a></li><li><a href="/industries/education-elearning">Education &amp; eLearning</a></li><li><a href="/industries/travel-hospitality">Travel &amp; Hospitality</a></li></ul></div><div><ul class="mega-links"><li><a href="/industries/logistics">Logistics</a></li><li><a href="/industries/financial-technology">Financial Technology</a></li><li><a href="/industries/retail-ecommerce">Retail &amp; eCommerce</a></li><li><a href="/industries/healthcare">HealthCare</a></li></ul></div><div><ul class="mega-links"><li><a href="/industries/automotive">Automotive</a></li><li><a href="/industries/isvs-product-companies">ISVs &amp; Product Companies</a></li><li><a href="/industries/digital-marketing-agencies">Digital &amp; Marketing Agencies</a></li><li><a href="/industries/real-estate">Real Estate</a></li></ul></div></div></div></li>
+        <li class="nav-item"><a href="/contact/">Where We Are</a></li>
+        <li class="nav-item nav-search-trigger">
+        <button id="search-btn" aria-label="Search site" aria-haspopup="dialog" aria-controls="search-overlay">
+          <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        </button>
+      </li>
+        <li class="nav-item nav-cta"><a href="/contact" class="btn-primary">Start a Project</a></li>
+      </ul>
+    </nav>
+    <button class="ham-btn" id="ham-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav"><svg viewBox="0 0 24 24" width="24" height="24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+  </div>
+</header>
+<div id="mobile-nav" role="dialog" aria-modal="true" aria-label="Navigation menu">
+  <div class="mobile-drawer">
+    <div class="drawer-head"><a href="/" aria-label="GreaterHeight home"><img src="/assets/images/logo/greaterheight-logo.png" alt="GreaterHeight Technologies" width="140" height="38" class="logo-img"></a><button class="drawer-close" id="drawer-close" aria-label="Close navigation"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div>
+    <nav class="drawer-links" aria-label="Mobile navigation">
+      <div class="drawer-item"><button onclick="toggleDrawer(this)">Who We Are <span>+</span></button><div class="drawer-sub"><div class="drawer-sub-head">About Us</div><a href="/about/">About GreaterHeight</a>
+<a href="/who-we-are/company-overview">Company Overview</a><a href="/who-we-are/our-team">Our Team</a>
+<a href="/services/">Engagement Models</a></div></div>
+      <div class="drawer-item"><button onclick="toggleDrawer(this)">What We Do <span>+</span></button><div class="drawer-sub"><div class="drawer-sub-head">AI &amp; Automation</div><a href="/what-we-do/ai/consulting/">AI Consulting</a><a href="/what-we-do/ai/augmented-development/">AI-Augmented Dev</a><div class="drawer-sub-head">Product Engineering</div><a href="/what-we-do/engineering/custom-software">Custom Software</a><a href="/what-we-do/engineering/mobile-app">Mobile App Dev</a><div class="drawer-sub-head">Digital Marketing</div><a href="/what-we-do/marketing/seo"><a href="/what-we-do/marketing/seo/">SEO</a></a><a href="/what-we-do/marketing/social-media">Social Media</a><div class="drawer-sub-head">Digital PR &amp; Comms</div><a href="/what-we-do/digital-pr-communication/">About e-PR</a><a href="/what-we-do/digital-pr-communication/thought-leadership/">Thought Leadership</a><a href="/what-we-do/digital-pr-communication/media-placement/">Media Placement</a><a href="/what-we-do/digital-pr-communication/bundles/">PR Bundles</a><a href="/what-we-do/digital-pr-communication/blog-network/">Blog Network</a></div></div>
+      <div class="drawer-item"><a href="/how-we-do-it/">How We Do It</a></div>
+      <div class="drawer-item"><a href="/contact/">Where We Are</a></div>
+      <div class="drawer-cta"><a href="/contact" class="btn-primary" style="width:100%;">Start a Project</a></div>
+    </nav>
+  </div>
+</div>
+<main id="main">
+  <div class="breadcrumb"><div class="wrap"><nav aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span> <a href="/what-we-do/">What We Do</a><span class="sep">/</span> <a href="/what-we-do/digital-pr-communication/">Digital PR &amp; Communication</a><span class="sep">/</span> <a href="/what-we-do/digital-pr-communication/blog/">Blog</a><span class="sep">/</span> <span aria-current="page">Does PR Help Your Google Ranking? What to Expect and What Not To</span></nav></div></div>
+
+  <div class="article-hero">
+    <div class="article-hero-inner">
+      <span class="article-category">SEO & Visibility</span>
+      <h1>Does PR Help Your Google Ranking? What to Expect and What Not To</h1>
+      <div class="article-meta">
+        <span class="article-meta-item">📅 8 November 2026</span>
+        <span class="article-meta-item">⏱ 15 min read</span>
+        <span class="article-meta-item">✍️ GreaterHeight Editorial Team</span>
+      </div>
+    </div>
+    <div class="article-hero-figure">
+        <img src="/assets/images/digital-pr-blog/dpr-article-19.jpg" alt="Does PR Help Your Google Ranking? What to Expect and What Not To" width="1200" height="630" loading="eager" class="article-hero-img">
+    </div>
+  </div>
+
+  <div class="article-body">
+
+<div class="in-short" role="note" aria-label="Summary">
+  <div class="in-short-label">In short</div>
+  <p>PR and search rankings are more directly connected than most business owners realise, but the mechanism is not what most people assume. It is not the press release itself that moves rankings; it is the quality of the coverage and the links it generates. This article explains the relationship and how to run PR campaigns that deliver genuine <a href="/what-we-do/marketing/seo/">SEO value</a>.</p>
+</div>
+    <p>Press releases can help your Google ranking, but not in the way most people assume. This article explains what actually happens when your story goes live across Nigeria's editorial platforms ,  and what you should not expect.</p>
+
+<h2>How Editorial Placements Affect SEO</h2>
+<figure class="inline-img">
+  <img src="/assets/images/digital-pr-blog/dpr-article-3-body-1.jpg" alt="Editorial placement on Nigerian digital media building brand authority for search performance" loading="lazy" width="800" height="450">
+  <figcaption>Editorial placement on a trusted Nigerian outlet builds brand authority signals that contribute to organic search performance over time. The editorial link is the signal; the brand mention is the reinforcement.</figcaption>
+</figure>
+
+<p>When your story is published on an authoritative platform like Vanguard, BusinessDay, or TechCabal, it creates a citation of your brand on a trusted domain. Google's algorithm weighs these citations as signals of credibility and relevance. Over time, consistent coverage on authoritative Nigerian and global outlets builds what SEO practitioners call <strong>domain authority by association</strong> ,  your brand becomes associated with credible editorial platforms.</p>
+<p>This does not translate directly into an immediate rankings jump for your target keywords. What it does is build the authority profile that makes your site more competitive over time.</p>
+
+<h2>The Backlink Question</h2>
+<p>Not all press coverage creates the same SEO value. The critical variable is whether the outlet includes a <strong>dofollow backlink</strong> to your website.</p>
+<ul>
+<li><strong>Dofollow links</strong> pass link equity from the outlet's domain to yours. These directly contribute to your site's authority in Google's eyes.</li>
+<li><strong>Nofollow links</strong> tell Google not to pass equity. They still create brand mentions and referral traffic, but their SEO impact is indirect.</li>
+</ul>
+<p>At GreaterHeight, we include dofollow backlinks as standard on blog network placements and confirm the link type for each national outlet placement before distribution. Your analytics report documents every live backlink.</p>
+
+<h2>What Google Indexes</h2>
+<p>When your story goes live on a site that Google regularly crawls ,  which every outlet in our network is ,  Google typically indexes that page within 24–72 hours. That indexed page then:</p>
+<ul>
+<li>Appears in search results for queries related to your brand or story topic</li>
+<li>Creates a Knowledge Panel signal if your brand is mentioned consistently across multiple authoritative sites</li>
+<li>Contributes to the news carousel for recent or time-sensitive announcements</li>
+</ul>
+<p>We track indexing on every placed article and confirm it as part of your completion report.</p>
+
+<h2>AI Platforms and Brand Mentions</h2>
+<p>This is an increasingly important dimension of <a href="/what-we-do/digital-pr-communication/">digital PR</a> that most distribution services do not address. AI platforms ,  Perplexity, ChatGPT, Google's AI Overviews ,  pull information from indexed editorial sources when answering questions about brands, companies, and industries.</p>
+<p>If your story appears on authoritative editorial outlets and is indexed, it becomes part of the information landscape that AI platforms draw from when someone asks about your company or sector. This is why we specifically track AI discoverability as part of our completion reporting.</p>
+
+<div class="callout"><p><strong>Practical example:</strong> A Lagos fintech that placed stories on BusinessDay, Nairametrics, and TechCabal over three months found that their CEO's name began appearing in Perplexity answers about Nigerian fintech leadership ,  without any direct paid presence on those platforms.</p></div>
+
+<h2>What You Should Not Expect</h2>
+<p>Honest disclaimer: press release distribution is not a shortcut to page one for competitive keywords. If you are trying to rank for "best bank in Nigeria" or "top Lagos tech company," you need a sustained content and SEO strategy alongside PR. What PR does:</p>
+<ul>
+<li>Builds authority signals that support your overall SEO effort</li>
+<li>Creates indexed pages that rank for your brand name and story keywords</li>
+<li>Generates referral traffic from people who read your story on the outlet</li>
+<li>Establishes brand presence in the editorial record ,  important for trust</li>
+</ul>
+<p>What PR does not do on its own: replace technical SEO, keyword optimisation, or a consistent content strategy on your own site.</p>
+
+<h2>How to Maximise SEO from Your PR Placements</h2>
+<figure class="inline-img">
+  <img src="/assets/images/digital-pr-blog/dpr-article-9-body-1.jpg" alt="PR placement strategy session: mapping target outlets and story angles for search authority" loading="lazy" width="800" height="450">
+  <figcaption>PR placement strategy session: mapping target outlets, story angles, and publication timing to maximise both media coverage and long-term search authority. These two objectives reinforce each other when the strategy is designed with both in mind.</figcaption>
+</figure>
+
+<ul>
+<li>Include a clear link to a specific page on your site (not just the homepage) in every press release</li>
+<li>Use your target keyword naturally in the headline and opening paragraph</li>
+<li>Time announcements to coincide with existing search interest ,  a product launch, an industry event, a trending topic</li>
+<li>Place consistently, not in one burst ,  Google rewards sustained editorial presence</li>
+</ul>
+<p>Our team can advise on how to structure your press releases for maximum SEO benefit as part of the brief review process.</p>
+
+
+<h2>The Difference Between Wire Distribution and Editorial Placement</h2>
+<p>Not all press release services deliver the same SEO benefit, and this is one of the most important distinctions to understand when evaluating a PR investment for its digital impact.</p>
+
+<p>Wire distribution services push your release to hundreds of sites simultaneously through automated syndication. The resulting placements typically appear on content aggregators, low-authority directories, and republication sites that exist primarily to absorb syndicated content. These placements can produce a large volume of live URLs for your announcement, but the SEO value is minimal for two reasons. First, the sites themselves have low domain authority; a backlink from a site with a domain rating of 15 contributes almost nothing to your own authority profile. Second, Google's algorithms are increasingly able to identify syndicated content and discount duplicate placements from automated distribution networks.</p>
+
+<p>Editorial placements are different. An editor at Vanguard, BusinessDay, TechCabal, or Nairametrics has made a deliberate decision that your story is worth publishing on their platform. That editorial decision signal is what Google's quality systems are designed to detect and reward. The resulting placement on a domain with a rating of 60 or higher transfers meaningful authority to your site, and the original, non-duplicate nature of the coverage (each outlet typically rewrites rather than reprints) strengthens the signal further.</p>
+
+<p>When evaluating any digital PR service, the question to ask is not "how many sites will publish my release?" but "which specific outlets and what are their domain authority scores?" A single placement on BusinessDay is worth more to your SEO than fifty placements on aggregator sites you have never heard of.</p>
+
+<h2>Nigerian Outlet Domain Authority: What You Need to Know</h2>
+<p>Domain authority (DA) is a third-party metric that estimates how influential a website is likely to be in search rankings, based on the quantity and quality of sites linking to it. For Nigerian businesses targeting Nigerian search results, the relevant comparison is not against global outlets but against the domestic editorial landscape.</p>
+
+<p>Major Nigerian news outlets typically carry domain authority scores in the 50 to 75 range, comparable to mid-tier regional publications in other markets. This makes a placement on a site like Punch, Vanguard, BusinessDay, or The Nation genuinely valuable for your domain authority profile. Technology-focused outlets like TechCabal and Techpoint typically carry scores in the 40 to 60 range, strong for the sector but reflecting their younger age and narrower scope.</p>
+
+<p>What this means in practice: five editorial placements on credible Nigerian news outlets, over the course of a quarter, can produce a measurable improvement in your site's overall authority profile. The improvement compounds over time as the placed articles continue to age and accumulate their own inbound links from related coverage.</p>
+
+<p>Compare this to a typical aggregator placement (DA 5 to 20) or a sponsored blog post on a site that publishes three times per week with minimal readership: the nominal placement exists, but the SEO contribution approaches zero.</p>
+
+<h2>E-E-A-T and Why Editorial Coverage Has Become a Ranking Signal</h2>
+<p>Google's quality guidelines place heavy weight on what it calls E-E-A-T: Experience, Expertise, Authoritativeness, and Trustworthiness. These are not just abstract principles. They are the qualities Google is trying to surface when it ranks content, and they are qualities that editorial coverage directly builds.</p>
+
+<p>When a journalist at Vanguard, BusinessDay, or TechCabal writes about your company, they are exercising editorial judgement about whether your brand is worth their readers' attention. That judgement, reflected in the placement on an authoritative domain, is precisely the kind of signal Google's quality guidelines are designed to reward. A wire-submitted press release that lands on aggregator sites carries almost none of this signal. Genuine editorial coverage on a site with its own editorial standards carries a great deal.</p>
+
+<p>This distinction matters practically because it explains why two companies can run identical press release campaigns and get different SEO outcomes. The company whose releases lead to genuine editorial coverage on respected platforms accumulates E-E-A-T signals. The company whose releases land only on no-name aggregators does not.</p>
+
+<h2>Local SEO Benefits for Nigerian Businesses</h2>
+<p>For businesses serving Nigerian markets, local editorial coverage carries a specific benefit beyond general domain authority. Google's local search results weight citations on locally authoritative sources, and Nigerian news outlets are precisely those sources for the Nigerian market.</p>
+
+<p>When your company is mentioned consistently on platforms like Vanguard, Nairametrics, Daily Trust, and The Nation, it builds what Google treats as a local authority profile. This matters for:</p>
+<ul>
+  <li><strong>Google Maps and Business Profile:</strong> Consistent name, address, and phone number mentions across editorial sources reinforce your Google Business Profile, which is a direct signal into local pack rankings.</li>
+  <li><strong>Localised search queries:</strong> Searches like "top fintech companies in Lagos" or "best software developers in Nigeria" pull results influenced by editorial mentions in Nigerian publications.</li>
+  <li><strong>AI search for Nigerian context:</strong> When someone asks an AI assistant about companies operating in a specific Nigerian sector, the AI's answer draws from the indexed editorial record on Nigerian news sites. No presence in that record means no presence in the answer.</li>
+</ul>
+
+<p>Clients in professional services, fintech, and healthcare have found this particularly valuable. These are sectors where trust is a purchase criterion, and trust in Nigerian markets is partly mediated through the editorial record. An investor, a government procurement officer, or a corporate decision-maker researching your company will likely encounter your editorial coverage before they encounter your website.</p>
+
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th>Benefit Type</th>
+        <th>What Editorial Coverage Delivers</th>
+        <th>Timeframe</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Backlink authority</td>
+        <td>Domain authority transfer from high-DA Nigerian outlets</td>
+        <td>2–6 weeks after indexing</td>
+      </tr>
+      <tr>
+        <td>Brand search ranking</td>
+        <td>Your company name ranks with associated credible media mentions</td>
+        <td>Immediate to 2 weeks</td>
+      </tr>
+      <tr>
+        <td>E-E-A-T signal accumulation</td>
+        <td>Consistent editorial mentions build authority profile</td>
+        <td>3–6 months sustained campaign</td>
+      </tr>
+      <tr>
+        <td>AI platform citation</td>
+        <td>Brand mentioned in AI answers about your sector</td>
+        <td>4–8 weeks after indexing</td>
+      </tr>
+      <tr>
+        <td>Local SEO authority</td>
+        <td>Stronger presence in Nigerian market searches</td>
+        <td>2–4 months sustained campaign</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<h2>How to Track the SEO Impact of Your PR Placements</h2>
+<p>The connection between a press placement and an SEO outcome is not always direct or immediate, which is why tracking matters. Without measurement, it is easy to dismiss PR as "soft" marketing when in fact its SEO contribution may be substantial but delayed. Here is a practical tracking framework:</p>
+
+<h3>Tools to use</h3>
+<ul>
+  <li><strong>Google Search Console:</strong> Monitor impressions and clicks for your brand name queries in the weeks following a campaign. A spike in brand search impressions is a reliable indicator that editorial coverage is driving awareness and that people are actively looking you up.</li>
+  <li><strong>Google Analytics 4:</strong> Check referral traffic from each placed outlet. Even a small volume of direct referral clicks indicates that readers engaged enough to visit your site, which is a quality signal.</li>
+  <li><strong>Ahrefs or SEMrush (or Ubersuggest for a free option):</strong> Monitor your domain rating and the number of referring domains over time. Consistent coverage should produce a measurable upward trend in referring domains over a quarter.</li>
+  <li><strong>Google Alerts:</strong> Set an alert for your brand name to track organic pickup, where other sites reference your original coverage without direct commissioning.</li>
+</ul>
+
+<h3>What our completion reports include</h3>
+<p>Every GreaterHeight Digital PR placement comes with a completion report that documents: the live URLs of each placed article, the confirmed backlink type (dofollow or nofollow) for each placement, the estimated reach of each outlet, and the initial indexing status. This gives you a baseline from which to measure SEO movement over the following weeks and months.</p>
+
+<div class="box note">
+  <span class="box-label">Important note on attribution</span>
+  <p>PR's contribution to SEO is rarely a straight line. A backlink from BusinessDay does not cause an instant keyword ranking jump. What it does is contribute to an authority profile that, over time and combined with on-site SEO, makes your site more competitive across a range of queries. Measure over quarters, not days.</p>
+</div>
+
+<h2>How Long Before You See Results?</h2>
+<p>This is the question most clients ask and the one that most agencies answer dishonestly. The honest answer, broken down by result type:</p>
+
+<ul>
+  <li><strong>Brand name searches:</strong> You will typically see your press coverage appearing in brand name search results within one to two weeks of publication, as Google indexes the editorial pages. This is the fastest and most reliable SEO outcome from PR.</li>
+  <li><strong>Referral traffic:</strong> This begins immediately after publication and peaks in the first 48 to 72 hours, when the article is featured on the outlet's homepage or social feeds. It then drops to a low steady trickle as the article ages.</li>
+  <li><strong>Domain authority improvement:</strong> Meaningful movement in domain authority metrics requires sustained coverage over three to six months. A single placement rarely moves the needle. A quarterly retainer with consistent placements does.</li>
+  <li><strong>AI platform citation:</strong> This varies considerably by platform and query, but clients have reported seeing their company appear in AI-generated answers within four to eight weeks of a campaign that places them on multiple authoritative Nigerian outlets.</li>
+  <li><strong>Competitive keyword rankings:</strong> PR alone will not deliver this. Combined with on-site content that targets specific keywords, editorial backlinks from high-DA Nigerian outlets provide the authority boost that can tip a competitive keyword ranking. Plan for six to twelve months of sustained effort for competitive terms.</li>
+</ul>
+
+<p>If you are running a one-off placement to test the channel, the most visible and attributable outcome you should look for is brand name search performance and referral traffic, not keyword rankings. Set expectations at that level and you will be able to judge the ROI accurately.</p>
+
+
+<h2>The Compound Effect: Why Consistent Coverage Outperforms Bursts</h2>
+<p>Many companies approach PR as a campaign activity: commission a flurry of placements for a product launch, then go quiet for six months. From an SEO perspective, this is significantly less effective than a steady, consistent programme of editorial coverage.</p>
+
+<p>The compound effect works because search engines treat a consistent pattern of <a href="/what-we-do/digital-pr-communication/thought-leadership/">editorial</a> mentions as a signal of sustained relevance. A brand that appears in credible editorial sources every month is algorithmically treated differently from a brand that generates a cluster of coverage once a year. The former is building an authority profile; the latter is generating noise that decays quickly.</p>
+
+<p>Beyond the algorithmic benefit, consistent coverage keeps your brand in what we call the AI training window. The large language models behind AI-powered search tools like Google AI Overviews, Perplexity, and ChatGPT are trained on and updated from web content. A brand that appears consistently in crawled editorial content is more likely to appear as a named entity in AI-generated answers about its market than a brand that made a single splash and then disappeared from the editorial record.</p>
+
+<h3>What "consistent" means in practice</h3>
+<p>Consistency does not require a press release every week. For most businesses, a programme of three to four editorial placements per month, structured around genuine announcements, thought leadership pieces, and reactive commentary on sector news, is sufficient to build a sustained authority signal. Our <a href="/what-we-do/digital-pr-communication/quarterly-retainer/">quarterly retainer</a> is structured around this cadence, with a planned content calendar that ensures coverage is sequenced around your business milestones rather than invented for its own sake.</p>
+
+<p>Stories that work for consistent coverage include: team and hiring announcements that signal growth, partnerships and contracts that demonstrate market trust, commentary on regulatory or industry developments in your sector, award wins and rankings, and client success stories (with the client's permission). None of these require a major product launch. They require a business that is active, growing, and willing to document that activity publicly.</p>
+
+
+<h2>PR and Your Google Business Profile</h2>
+<p>Google's local search ecosystem is built on a web of consistent signals, and your Google Business Profile (GBP) sits at the centre of local search visibility. Editorial coverage in credible Nigerian media contributes to this ecosystem in ways that most businesses do not fully leverage.</p>
+
+<p>When an editorial piece on a credible outlet mentions your company name alongside your city, sector, and sometimes your physical address, it creates what local SEO practitioners call a citation. Citations are one of Google's key signals for determining whether a business is real, established, and relevant to local searches in a given area. A consistent set of citations from authoritative Nigerian news outlets strengthens your GBP and your visibility in local search results, including map packs and local finder results.</p>
+
+<p>This benefit is separate from the backlink authority benefit discussed earlier. Even when an editorial placement does not include a link to your website, the mention of your business name in combination with your location and sector creates a citation signal that is indexed by Google and contributes to your local authority profile.</p>
+
+<p>To maximise this benefit, ensure that your company's name, address, and phone number (NAP) are stated consistently across your website, your GBP, and your press releases. Inconsistencies in how your company name is spelled, or whether you use "Street" versus "St." in your address, reduce the value of citation signals because Google cannot confidently match them to the same entity.</p>
+
+<h2>Integrating PR With Your Broader Digital Strategy</h2>
+<p>PR placements deliver their strongest SEO benefit when they are integrated with the rest of your digital strategy rather than operated as a standalone channel. Here is how to make that integration work:</p>
+
+<ul>
+  <li><strong>Brief your content team on each placement.</strong> Every editorial placement is a credible source you can reference in your own blog posts, social media content, and email newsletters. Citing your press coverage in your own content reinforces the same topical associations you are trying to build with Google.</li>
+  <li><strong>Build internal links from your website to the placement.</strong> When you publish a blog post or update a service page, link to your editorial coverage where relevant. Internal links to external editorial sources signal to search engines that you are associating yourself with that credible reference, which is a positive signal for your E-E-A-T profile.</li>
+  <li><strong>Align PR topics with your keyword targets.</strong> If your SEO strategy is targeting the keyword cluster "Lagos fintech compliance software," your PR placements should be generating stories that naturally include those same terms. Aligning your PR narrative with your SEO targets creates a multiplier effect: the editorial coverage generates authority, and your on-site content captures the search volume.</li>
+  <li><strong>Use your press coverage in your retargeting audiences.</strong> Visitors who arrive on your site from an editorial referral are pre-qualified leads who have already encountered your brand in a credible editorial context. Build a retargeting audience from that traffic and serve them more specific conversion-oriented content. The PR generates the awareness; retargeting completes the journey.</li>
+</ul>
+
+
+<h2>Setting Realistic Expectations With Your Stakeholders</h2>
+<p>One of the most common sources of disappointment with PR-driven SEO is not poor results but poorly set expectations. If you have told your board or your investors that a press release campaign will produce a first-page Google ranking in 30 days, you will be disappointed, not because the PR did not work but because that is not how the system operates.</p>
+
+<p>The framing that works is this: editorial coverage is an investment in your digital authority profile, and like all authority investments, it compounds over time rather than delivering a single dramatic moment. The correct comparison is not to a paid search campaign that delivers traffic on day one. The correct comparison is to a reputation: it is built incrementally through consistent, credible actions, it is very difficult to build quickly, and once built, it is very difficult for competitors to displace.</p>
+
+<p>When reporting to stakeholders on PR-driven SEO, track these leading indicators: growth in brand search impressions (via Google Search Console), growth in referring domains (via Ahrefs or similar), improvement in domain authority over successive quarters, and the appearance of your company in AI-generated answers about your sector. These indicators show that the authority profile is being built. The keyword rankings and organic traffic will follow, on a timeline that is measured in quarters, not weeks.</p>
+
+<h2>PR vs Paid Advertising for SEO</h2>
+<p>A question that comes up often: if the goal is SEO, should we be spending on PR placements or on paid links and sponsored content?</p>
+
+<p>The distinction matters. Google explicitly penalises paid links: links that are sold or bought with the primary purpose of manipulating rankings violate Google's guidelines and can result in manual penalties. Editorial placements from genuine news coverage are not paid links in this sense. They are earned media that happens to carry link equity.</p>
+
+<p>Sponsored content, clearly disclosed as advertising, operates in a different category. Some publications mark sponsored posts with nofollow attributes, which means they carry no link equity. Others do not mark them at all, which is a risk: if Google identifies a pattern of paid links, all links from that domain can be discounted.</p>
+
+<p>The consistent editorial coverage that GreaterHeight provides, through genuine news placements, sits squarely in the "earned media" category and carries the authority that Google is designed to reward. It is not a shortcut. It is a sustained investment in the kind of authority that keeps compounding.</p>
+
+  <section aria-labelledby="faq-heading">
+    <h2 id="faq-heading">Frequently Asked Questions</h2>
+    <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">Does a press release itself improve Google rankings?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">A press release submitted to a wire service does not directly improve rankings. What matters is whether that press release leads to genuine editorial coverage on authoritative websites that link back to yours. The coverage is the SEO asset, not the release itself.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">What type of media coverage has the most SEO value?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Editorial coverage on high-authority news and industry publication websites, with a do-follow link pointing to your site. The higher the domain authority of the publication, the more weight that link carries in search engine algorithms.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">Can negative PR coverage harm our search rankings?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Negative coverage creates reputational problems but does not directly harm rankings unless it leads to fewer people clicking on your result or a surge of negative brand searches. Focus on generating positive coverage that displaces the negative in results rather than trying to remove it.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">How many press releases should we issue per month for SEO benefit?<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="faq-a">Quality matters far more than quantity. One piece of coverage in a reputable publication is worth far more than ten press releases submitted to wire services. Focus on pitching stories that journalists actually want to run rather than issuing frequent announcements.</div>
+    </div>
+    </div>
+  </section>
+  </div>
+
+  <section style="background:var(--bg-alt);padding:var(--sp-10) 0;">
+  <div class="wrap">
+    <h2 style="font-size:var(--ts-2xl);font-weight:700;margin-bottom:var(--sp-7);">Related Articles</h2>
+    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-5);">
+      <a href="/what-we-do/digital-pr-communication/blog/how-long-does-it-take-to-get-published/" class="rel-card">
+      <div class="rel-icon">📰</div>
+      <div class="rel-title">How Long Does It Take to Get Published?</div>
+      <div class="rel-link">Read article →</div>
+    </a><a href="/what-we-do/digital-pr-communication/blog/how-much-does-press-release-distribution-cost-in-nigeria/" class="rel-card">
+      <div class="rel-icon">📰</div>
+      <div class="rel-title">How Much Does Press Release Distribution Cost?</div>
+      <div class="rel-link">Read article →</div>
+    </a>
+    </div>
+  </div>
+</section>
+
+  <div class="article-cta">
+    <h2>Ready to Get Published?</h2>
+    <p>Submit your brief and our editorial team will review it within 24 hours. No payment required until your placement plan is confirmed.</p>
+    <div class="cta-btns">
+      <a href="/contact" class="btn-primary">Submit Your Brief</a>
+      <a href="/what-we-do/digital-pr-communication/bundles/" class="btn-outline">View Package Bundles</a>
+    </div>
+  </div>
+</main>
+<footer>
+
+  <!-- ── Main footer body ───────────────────────── -->
+  <div class="footer-main">
+    <div class="wrap footer-grid">
+
+      <!-- Col 1: Brand -->
+      <div>
+        <a href="/" class="footer-brand-logo" aria-label="GreaterHeight home">
+          <img src="/assets/images/logo/greaterheight-logo-white.png" alt="GreaterHeight Technologies" width="112" height="40" class="logo-img">
+        </a>
+        <div class="footer-brand-tagline">...helping you succeed</div>
+        <p class="footer-brand-p">AI-augmented engineering teams that ship production software. Lagos, Nigeria, serving the world.</p>
+        <address class="footer-brand-addr">
+          17B Debo Aina Street, Omole Phase 1<br>
+          Ikeja, Lagos, Nigeria<br>
+          <a href="tel:+2349139999700">+234 913 999 9700</a><br>
+          <a href="mailto:info@mail.greaterheight.tech">info@mail.greaterheight.tech</a>
+        </address>
+      </div>
+
+      <!-- Col 2: Company -->
+      <div>
+        <div class="footer-col-head">Company</div>
+        <ul class="footer-col-list">
+          <li><a href="/who-we-are/company-overview/">Who We Are</a></li>
+          <li><a href="/who-we-are/core-purpose-mission/">Purpose &amp; Mission</a></li>
+          <li><a href="/who-we-are/our-team/">Leadership Team</a></li>
+          <li><a href="/case-studies/">Case Studies</a></li>
+          <li><a href="/insights/">Insights</a></li>
+          <li><a href="/culture/career-opportunities/">Careers</a></li>
+          <li><a href="/insights/testimonials/">Clients &amp; Testimonials</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Our Expertise -->
+      <div>
+        <div class="footer-col-head">Our Expertise</div>
+        <ul class="footer-col-list">
+          <li><a href="/what-we-do/engineering/custom-software/">Software Product Engineering</a></li>
+          <li><a href="/what-we-do/engineering/mobile-app/">Application Development</a></li>
+          <li><a href="/what-we-do/engineering/web-application/">Web Application Development</a></li>
+          <li><a href="/what-we-do/engineering/cross-platform/">Cross Platform App Development</a></li>
+          <li><a href="/what-we-do/enterprise/digital-transformation/">Digital Transformation</a></li>
+          <li><a href="/what-we-do/data/engineering/">Data Science &amp; Engineering</a></li>
+          <li><a href="/what-we-do/data/cloud-migration/">Cloud Services</a></li>
+          <li><a href="/what-we-do/ai/agents-automation/">Artificial Intelligence &amp; ML</a></li>
+          <li><a href="/what-we-do/enterprise/blockchain/">Blockchain</a></li>
+          <li><a href="/what-we-do/enterprise/iot/">Internet of Things (IoT)</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 4: Digital Marketing -->
+      <div>
+        <div class="footer-col-head">Digital Marketing</div>
+        <ul class="footer-col-list">
+          <li><a href="/what-we-do/marketing/content/">Content Development Services</a></li>
+          <li><a href="/what-we-do/marketing/social-media/">Social Media Marketing</a></li>
+          <li><a href="/what-we-do/marketing/online-reputation/">Online Reputation Management</a></li>
+          <li><a href="/what-we-do/marketing/seo/">Search Engine Optimisation</a></li>
+          <li><a href="/what-we-do/marketing/ppc/">Pay-Per-Click (PPC)</a></li>
+          <li><a href="/what-we-do/marketing/link-building/">Link Building Service</a></li>
+          <li><a href="/what-we-do/marketing/display/">Display Advertising Campaigns</a></li>
+          <li><a href="/what-we-do/marketing/lead-gen/">Lead Gen Campaign</a></li>
+          <li><a href="/what-we-do/marketing/cro/">Conversion Rate Optimisation</a></li>
+          <li><a href="/what-we-do/marketing/pr/">Digital PR &amp; Communication</a></li>
+          <li><a href="/what-we-do/marketing/personal-branding/">Personal Branding</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 5: e-PR & Communication -->
+      <div>
+        <div class="footer-col-head">e-PR &amp; Communication</div>
+        <ul class="footer-col-list">
+          <li><a href="/what-we-do/digital-pr-communication/">About e-PR</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/thought-leadership/">Thought Leadership</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/media-placement/">Media Placement &amp; Pricing</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/quarterly-retainer/">Quarterly Retainer</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/bundles/">Package Bundles</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/blog-network/">Blog Network</a></li>
+          <li><a href="/what-we-do/digital-pr-communication/blog/">Blog and Articles</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 6: Clients + Industries -->
+      <div>
+        <div class="footer-col-head">Clients We Serve</div>
+        <ul class="footer-col-list">
+          <li><a href="/who-we-serve/businesses/">For Startups</a></li>
+          <li><a href="/who-we-serve/businesses/">For Enterprises</a></li>
+        </ul>
+        <div class="footer-col-subhead">Industries</div>
+        <ul class="footer-col-list">
+          <li><a href="/industries/financial-technology/">Fintech</a></li>
+          <li><a href="/industries/financial-technology/">Banking</a></li>
+          <li><a href="/industries/healthcare/">Healthcare</a></li>
+          <li><a href="/industries/telecoms/">Telecommunications</a></li>
+          <li><a href="/industries/oil-gas/">Oil &amp; Gas</a></li>
+          <li><a href="/industries/public-sector/">Public Sector</a></li>
+          <li><a href="/industries/retail-ecommerce/">E-Commerce</a></li>
+          <li><a href="/industries/education-elearning/">Education</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ── Social + Resources ─────────────────────── -->
+  <div class="footer-lower">
+    <div class="wrap footer-lower-inner">
+      <div>
+        <div class="footer-follow-label">Follow Us</div>
+        <div class="footer-social-row">
+          <a href="https://www.facebook.com/greaterheighttech" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="https://twitter.com/greaterheightng" target="_blank" rel="noopener" aria-label="X / Twitter">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/company/greaterheight-tech" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://www.instagram.com/greaterheighttech" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@greaterheighttech" target="_blank" rel="noopener" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-resources-label">Resources &amp; Other Useful Links</div>
+        <div class="footer-resources-links">
+          <a href="/insights/blog/">Blog and Articles</a><span class="sep">|</span>
+          <a href="/insights/events/">Events, News &amp; Technologies</a><span class="sep">|</span>
+          <a href="/insights/white-papers/">White Papers</a><span class="sep">|</span>
+          <a href="/insights/webinars/">Webinar for Learning</a><span class="sep">|</span>
+          <a href="/insights/brochure/">Brochure</a><span class="sep">|</span>
+          <a href="/insights/videos/">Videos Articles for Learning</a><br>
+          <a href="/partners/">Become a Partner</a><span class="sep">|</span>
+          <a href="/why-nigeria/">Why Nigeria?</a><span class="sep">|</span>
+          <a href="/insights/faq/">FAQs</a><span class="sep">|</span>
+          <a href="/legal/disclaimer/">Disclaimer</a><span class="sep">|</span>
+          <a href="/legal/gdpr/">GDPR Compliance</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Copyright bar ──────────────────────────── -->
+  <div class="footer-copyright">
+    <div class="wrap footer-copyright-inner">
+      <span>&copy; 2026 GreaterHeight Technologies. All Rights Reserved.</span>
+      <div class="footer-copyright-policy">
+        <a href="/legal/privacy-policy/">Privacy Policy</a>
+        <a href="/legal/terms/">Terms of Use</a>
+        <a href="/legal/disclaimer/">Disclaimer</a>
+        <a href="/legal/cookies/">Cookie Policy</a>
+      </div>
+      <span>Developed by <a href="/">GreaterHeight Technologies</a></span>
+    </div>
+  </div>
+
+</footer>
+
+<!-- Search overlay -->
+<div id="search-overlay" role="dialog" aria-modal="true" aria-label="Site search" aria-hidden="true">
+  <div class="search-modal">
+    <div class="search-input-row">
+      <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      <input type="search" placeholder="Search services, solutions, roles, pages..." autocomplete="off" spellcheck="false" aria-label="Search">
+      <button class="search-esc-badge" aria-label="Close search">esc</button>
+    </div>
+    <div class="search-results" role="listbox" aria-live="polite"></div>
+    <div class="search-kbd-bar" aria-hidden="true">
+      <span><kbd>&#8593;</kbd><kbd>&#8595;</kbd> navigate</span>
+      <span><kbd>&#8629;</kbd> open</span>
+      <span><kbd>esc</kbd> close</span>
+      <span><kbd>/</kbd> or <kbd>Ctrl K</kbd> to open</span>
+    </div>
+  </div>
+</div>
+
+
+<a href="https://wa.me/2348091999991" class="wa-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.94 12.94 0 00-.569-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.096.541 4.064 1.489 5.776L0 24l6.395-1.676A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.007-1.37l-.36-.213-3.733.978.996-3.643-.234-.374A9.818 9.818 0 1112 21.818z"/></svg></a>
+<button id="back-top" aria-label="Back to top"><svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg></button>
+<script>
+(function(){
+'use strict';
+var preloader=document.getElementById('preloader');
+function hidePreloader(){if(preloader)preloader.classList.add('hidden');}
+if(sessionStorage.getItem('gh_visited')||window.matchMedia('(prefers-reduced-motion:reduce)').matches){hidePreloader();}
+else{setTimeout(hidePreloader,1100);sessionStorage.setItem('gh_visited','1');}
+var prog=document.getElementById('scroll-progress');var backTop=document.getElementById('back-top');var hdr=document.getElementById('site-header');
+function onScroll(){var total=document.documentElement.scrollHeight-window.innerHeight;if(prog)prog.style.width=(total>0?(window.scrollY/total)*100:0)+'%';if(backTop){backTop.classList.toggle('visible',window.scrollY>400);}if(hdr){hdr.classList.toggle('scrolled',window.scrollY>10);}}
+window.addEventListener('scroll',onScroll,{passive:true});
+if(backTop)backTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+var navItems=document.querySelectorAll('.nav-item[id]');
+function closeAll(){navItems.forEach(function(ni){ni.setAttribute('aria-expanded','false');var b=ni.querySelector('button');if(b)b.setAttribute('aria-expanded','false');var p=ni.querySelector('.mega-panel');if(p)p.style.transform='';});}
+navItems.forEach(function(item){var btn=item.querySelector('button');var panel=item.querySelector('.mega-panel');if(!btn||!panel)return;function clampOpen(){var r=btn.getBoundingClientRect();var c=r.left+r.width/2;var w=parseFloat(getComputedStyle(panel).minWidth)||280;var vw=document.documentElement.clientWidth;var m=16;var l=c-w/2;var ri=c+w/2;var sh=0;if(l<m)sh=m-l;else if(ri>vw-m)sh=(vw-m)-ri;panel.style.transform=sh?'translateX(calc(-50% + '+Math.round(sh)+'px)) translateY(0)':'';item.setAttribute('aria-expanded','true');btn.setAttribute('aria-expanded','true');}var t;function close(){t=setTimeout(function(){item.setAttribute('aria-expanded','false');btn.setAttribute('aria-expanded','false');panel.style.transform='';},150);}item.addEventListener('mouseenter',function(){clearTimeout(t);clampOpen();});item.addEventListener('mouseleave',close);panel.addEventListener('mouseenter',function(){clearTimeout(t);});panel.addEventListener('mouseleave',close);btn.addEventListener('click',function(){var ex=btn.getAttribute('aria-expanded')==='true';closeAll();if(!ex)clampOpen();});btn.addEventListener('keydown',function(e){if(e.key==='Escape'){close();btn.focus();}});panel.addEventListener('keydown',function(e){if(e.key==='Escape'){close();btn.focus();}});});
+document.addEventListener('click',function(e){if(!e.target.closest('.nav-item'))closeAll();});
+var hamBtn=document.getElementById('ham-btn');var mobileNav=document.getElementById('mobile-nav');var drawerClose=document.getElementById('drawer-close');
+function openMobile(){mobileNav.classList.add('open');hamBtn.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';}
+function closeMobile(){mobileNav.classList.remove('open');hamBtn.setAttribute('aria-expanded','false');document.body.style.overflow='';}
+if(hamBtn)hamBtn.addEventListener('click',openMobile);if(drawerClose)drawerClose.addEventListener('click',closeMobile);if(mobileNav)mobileNav.addEventListener('click',function(e){if(e.target===mobileNav)closeMobile();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&mobileNav&&mobileNav.classList.contains('open'))closeMobile();});
+window.toggleDrawer=function(btn){var sub=btn.nextElementSibling;var isOpen=sub.classList.contains('open');document.querySelectorAll('.drawer-sub.open').forEach(function(s){s.classList.remove('open');});if(!isOpen)sub.classList.add('open');};
+if(window.matchMedia('(prefers-reduced-motion:reduce)').matches){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('visible');});}
+else{var ro=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');ro.unobserve(e.target);}});},{threshold:0.1});document.querySelectorAll('.reveal').forEach(function(el){ro.observe(el);});}
+})();
+/* ---- SITE SEARCH ---- */
+var SEARCH_INDEX=[];
+var CATEGORY_ICONS={
+  company:'<circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>',
+  service:'<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>',
+  approach:'<path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>',
+  client:'<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
+  industry:'<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>',
+  contact:'<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>',
+};
+(function(){
+  var overlay=document.getElementById('search-overlay');
+  var btn=document.getElementById('search-btn');
+  var input,results,activeIdx=-1;
+  if(!overlay)return;
+  function openSearch(){overlay.classList.add('open');overlay.setAttribute('aria-hidden','false');if(input)input.focus();document.body.style.overflow='hidden';}
+  function closeSearch(){overlay.classList.remove('open');overlay.setAttribute('aria-hidden','true');document.body.style.overflow='';if(input)input.value='';if(results)results.innerHTML='';activeIdx=-1;}
+  if(btn)btn.addEventListener('click',openSearch);
+  document.addEventListener('keydown',function(e){
+    if((e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA')||(e.ctrlKey&&e.key==='k')){e.preventDefault();openSearch();}
+    if(e.key==='Escape'&&overlay.classList.contains('open'))closeSearch();
+  });
+  overlay.addEventListener('click',function(e){if(e.target===overlay)closeSearch();});
+  overlay.querySelector('.search-esc-badge').addEventListener('click',closeSearch);
+  input=overlay.querySelector('.search-input-row input');
+  results=overlay.querySelector('.search-results');
+  function escHtml(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+  function filter(q){
+    q=q.toLowerCase().trim();results.innerHTML='';activeIdx=-1;
+    if(!q)return;
+    var matched=SEARCH_INDEX.filter(function(item){return item.title.toLowerCase().includes(q)||item.group.toLowerCase().includes(q)||item.path.toLowerCase().includes(q);});
+    if(!matched.length){results.innerHTML='<p style="padding:1.5rem 1.25rem;color:var(--txt-3,#9A9A94);font-size:.9rem;">No results for <strong>'+escHtml(q)+'</strong></p>';return;}
+    var groups={};
+    matched.forEach(function(item){if(!groups[item.group])groups[item.group]=[];groups[item.group].push(item);});
+    Object.keys(groups).forEach(function(grp){
+      var head=document.createElement('div');head.className='search-result-group-head';head.textContent=grp;results.appendChild(head);
+      groups[grp].forEach(function(item){
+        var icon=CATEGORY_ICONS[item.category]||CATEGORY_ICONS.service;
+        var el=document.createElement('a');
+        el.className='search-result-item';
+        el.href=item.path;
+        el.setAttribute('role','option');
+        el.innerHTML='<div class="search-result-icon"><svg viewBox="0 0 24 24" aria-hidden="true">'+icon+'</svg></div>'
+          +'<div class="search-result-text"><div class="search-result-title">'+escHtml(item.title)+'</div>'
+          +'<div class="search-result-path">greaterheight.tech'+escHtml(item.path)+'</div></div>'
+          +'<span class="search-result-enter">&#8629; open</span>';
+        el.addEventListener('click',function(e){e.preventDefault();closeSearch();window.location.href=item.path;});
+        results.appendChild(el);
+      });
+    });
+  }
+  function getItems(){return Array.from(results.querySelectorAll('.search-result-item'));}
+  function setActive(idx){var items=getItems();items.forEach(function(el,i){el.classList.toggle('active',i===idx);});if(items[idx])items[idx].scrollIntoView({block:'nearest'});activeIdx=idx;}
+  input.addEventListener('input',function(){filter(input.value);});
+  overlay.addEventListener('keydown',function(e){
+    var items=getItems();
+    if(e.key==='ArrowDown'){e.preventDefault();setActive(Math.min(activeIdx+1,items.length-1));}
+    else if(e.key==='ArrowUp'){e.preventDefault();setActive(Math.max(activeIdx-1,0));}
+    else if(e.key==='Enter'&&activeIdx>=0&&items[activeIdx]){var href=items[activeIdx].href;closeSearch();window.location.href=href;}
+  });
+})();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js');
+  });
+}
+</script>
+
+<script>
+  document.querySelectorAll('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(i => {
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+</script>
+<script src="/assets/js/search-index.js" defer></script>
+<script src="/assets/js/site-search.js" defer></script>
+</body>
+</html>
