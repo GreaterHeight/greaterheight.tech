@@ -47,7 +47,7 @@
 
 ## Products
 
-- [Products Overview](https://greaterheight.tech/products-solutions/)
+- [Products Overview](https://greaterheight.tech/products/)
 - [DigitalSiWes](https://greaterheight.tech/products/digitalsiwes/): Digital management platform for the Nigerian SIWES programme.
 - [SearchArtisans](https://greaterheight.tech/products/searchartisans/): Local business search and discovery platform.
 - [eCertMan](https://greaterheight.tech/products/ecertman/): Digital certificate management system.
@@ -69,5 +69,5 @@
 ## Optional
 
 - [Privacy Policy](https://greaterheight.tech/legal/privacy-policy/)
-- [Terms of Use](https://greaterheight.tech/terms/)
+- [Terms of Use](https://greaterheight.tech/legal/terms/)
 - [Disclaimer](https://greaterheight.tech/legal/disclaimer/)

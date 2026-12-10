@@ -109,5 +109,5 @@
 ## Contact & Legal
 - [Contact Us](https://greaterheight.tech/contact/)
 - [Privacy Policy](https://greaterheight.tech/legal/privacy-policy/)
-- [Terms of Use](https://greaterheight.tech/terms/)
+- [Terms of Use](https://greaterheight.tech/legal/terms/)
 - [Disclaimer](https://greaterheight.tech/legal/disclaimer/)
