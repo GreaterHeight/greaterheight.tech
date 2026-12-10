@@ -2,7 +2,7 @@
 
 How we plan, write, illustrate, publish and quality-check every article, so that a new article is indistinguishable in standard from the 35 existing ones.
 
-Status: updated 10 December 2026 after the audit of 9 December and the fixes made since (sections 12, 13 and 16 to 19). Prose spelling is British/Nigerian English (one slip found: "license" used as a noun twice in the fintech article; the noun is "licence"). House rule for new articles: no em dashes in copy (use commas, colons or parentheses). The existing articles do not fully follow this yet: 18 em dashes remain in 7 articles, and the validator now lists them as warnings (gap 7 in section 12).
+Status: updated 10 December 2026 after the audit of 9 December and the fixes made since (sections 12, 13 and 16 to 19). Prose spelling is British/Nigerian English. House rule for new articles: no em dashes in copy (use commas, colons or parentheses). The prose em dashes in the seven older articles were removed on 10 December and the validator now reports none.
 
 ---
 
@@ -184,9 +184,9 @@ On every publish: add the article to `sitemap.xml` (with `lastmod`), `llms.txt` 
 2. **Five older-template articles** (`does-pr-help-google-ranking`, `how-long-does-it-take-to-get-published`, `how-much-does-press-release-distribution-cost-in-nigeria`, `how-to-get-featured-in-nigerian-news-outlets`, `press-release-vs-sponsored-post-vs-oped`) have no table of contents, author byline, Continue Reading, sources block or methodology note, use "GreaterHeight Editorial Team" as the visible author, and use the older "In short" paragraph instead of the short version box.
 3. **Two crisis articles** (`crisis-reputation-72-hour`, `crisis-reputation-first-24-hours`) have no Sources block.
 4. **Insights listing thumbnails** still use the old 420 x 210 placeholder images in `/assets/images/blog/` instead of the new hero images.
-5. **Summary box variants:** 26 articles use the short version box, 6 use the older "In short" paragraph: the five older-template articles above plus `ai-transforming-african-tech` (Insights), which otherwise has the full anatomy.
+5. **Summary box variants:** 27 articles use the short version box, 5 use the older "In short" paragraph: the five older-template articles above (`ai-transforming-african-tech` was converted on 10 December).
 6. **Dates (fixed 10 Dec 2026):** the owner confirmed the first-of-the-month 2025 dates on the older Insights articles are real, so the listing cards were changed to match each article's `datePublished` and the lists are sorted newest first. The 11 Digital PR cards that differed by 1 to 7 days were also aligned to their article pages; the owner has not separately confirmed those dates. Rule from now on: `data-date` equals `datePublished`.
-7. **Em dashes and one spelling slip:** 18 em dashes in the prose of 7 articles (`15-years-it-consulting-lagos`, `ai-transforming-african-tech`, `data-engineering-african-enterprises`, `why-cloud-migrations-fail`, `geo-ai-search-recommendations`, `how-much-does-press-release-distribution-cost-in-nigeria`, `tech-startup-pr-nigeria`), and "license" as a noun in `fintech-nigeria-software-teams`. The validator warns about the dashes.
+7. **Em dashes and one spelling slip: fixed on 10 December.** The 18 prose em dashes in 7 articles were replaced, and "license" as a noun in `fintech-nigeria-software-teams` is now "licence". The shared mega-menu call to action still contains one dash entity (`&#8212;`) on every page, which the validator does not count as article prose.
 8. **Internal files (partly fixed 10 Dec 2026):** `ARTICLE-PLAYBOOK.md`, `Image-prompts.md`, `tools/`, `*.py` and `_notes/` are excluded from the website build in `_config.yml`, so they are not served at greaterheight.tech. The GitHub repository is public, so anyone can still read them on GitHub. Only a private repository (GitHub Pages on a private repo needs a paid plan) makes them truly private.
 
 ## 13. Decisions needed

@@ -749,7 +749,12 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 #back-top{position:fixed;bottom:5.5rem;right:2rem;z-index:500;width:40px;height:40px;border-radius:50%;background:var(--forest);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s;cursor:pointer;border:none;}
 #back-top.visible{opacity:1;pointer-events:auto;}
 #back-top svg{width:16px;height:16px;stroke:#fff;fill:none;stroke-width:2.5;}
-      .in-short{background:var(--teal-pale,#F4FBF8);border-left:4px solid var(--teal-glow,#1EB496);border-radius:0 8px 8px 0;padding:var(--sp-5) var(--sp-6);margin:0 0 var(--sp-8);}.in-short-label{font-size:var(--ts-xs);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-mid,#1A7A5E);margin-bottom:var(--sp-2);}.in-short p{font-size:var(--ts-md);color:var(--txt-2);line-height:1.7;margin:0;}
+      .tldr-box{background:var(--forest,#0D3D28);border-radius:var(--r-lg,12px);padding:1.5rem 1.75rem;margin:0 0 2.25rem}
+.tldr-head{display:flex;align-items:center;gap:.6rem;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mint,#97EFC9);margin-bottom:.9rem}
+.tldr-icon{width:18px;height:18px;stroke:var(--mint,#97EFC9);stroke-width:2.5;fill:none;flex-shrink:0}
+.tldr-list{margin:0;padding-left:1.3rem;display:flex;flex-direction:column;gap:.6rem}
+.tldr-list li{font-size:.95rem;line-height:1.65;color:rgba(255,255,255,.88)}
+.in-short{background:var(--teal-pale,#F4FBF8);border-left:4px solid var(--teal-glow,#1EB496);border-radius:0 8px 8px 0;padding:var(--sp-5) var(--sp-6);margin:0 0 var(--sp-8);}.in-short-label{font-size:var(--ts-xs);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-mid,#1A7A5E);margin-bottom:var(--sp-2);}.in-short p{font-size:var(--ts-md);color:var(--txt-2);line-height:1.7;margin:0;}
   .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.75rem 0;border-radius:var(--r-md,8px);border:1px solid var(--border,rgba(0,0,0,.1));background:var(--white,#fff)}.table-wrap table{width:100%;border-collapse:collapse;min-width:480px;font-size:.88rem}.table-wrap caption{font-size:.8rem;font-style:italic;color:var(--txt-3,#6B6B67);padding:.5rem 1rem;text-align:left;caption-side:bottom}.table-wrap th{background:var(--forest,#0D3D28);color:#fff;font-weight:700;padding:.7rem 1rem;text-align:left;border-bottom:2px solid var(--teal,#005A3C);font-size:.85rem}.table-wrap td{padding:.65rem 1rem;border-bottom:1px solid var(--border,rgba(0,0,0,.08));vertical-align:top;color:var(--txt-2,#4A4A47);line-height:1.55}.table-wrap tr:last-child td{border-bottom:none}.table-wrap tr:nth-child(even) td{background:var(--bg-alt,#F7F3EC)}.table-wrap td strong{color:var(--txt,#2E2E2C)}
 </style>
 <script type="application/ld+json">
@@ -1259,10 +1264,18 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 
         <!-- BODY -->
         <article class="article-body" id="article-body">
-        <div class="in-short" role="note" aria-label="Summary">
-          <div class="in-short-label">In short</div>
-          <p>AI tooling is being adopted by engineering teams across Africa, with code assistants and cloud-based models becoming standard workflow tools in larger organisations. Adoption works best when teams adapt tool configurations for bandwidth constraints and treat AI as an assistant to skilled developers rather than a replacement. GreaterHeight Technologies sees the strongest productivity gains where AI handles repetitive code generation and documentation while engineers focus on architecture and business-specific logic.</p>
-        </div>
+<div class="tldr-box">
+  <div class="tldr-head">
+    <svg viewBox="0 0 24 24" aria-hidden="true" class="tldr-icon"><path d="M9 11l3 3 8-8"/><path d="M5 13l3 3 1-1"/></svg>
+    <span>The Short Version</span>
+  </div>
+  <ul class="tldr-list">
+    <li>AI tooling is being adopted by engineering teams across Africa, with code assistants and cloud-based models becoming standard workflow tools in larger organisations.</li>
+    <li>Adoption works best when teams adapt tool configurations for bandwidth constraints.</li>
+    <li>AI works best as an assistant to skilled developers, not a replacement for them.</li>
+    <li>GreaterHeight Technologies sees the strongest productivity gains where AI handles repetitive code generation and documentation while engineers focus on architecture and business-specific logic.</li>
+  </ul>
+</div>
 
           <p>Across engineering offices in Lagos, Nairobi, Accra, and Johannesburg, the conversation has shifted. AI is no longer a speculative topic. It is part of daily workflow for a growing share of software teams. But production adoption looks very different from what the global narrative suggests, and understanding that gap matters for anyone building technology in African market conditions.</p>
 
@@ -1477,25 +1490,25 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         <td><strong>Code generation assistants</strong></td>
         <td>Accuracy on the frameworks your team actually uses; latency on a typical Nigerian internet connection</td>
         <td>Many tools assume fast broadband; a tool that times out or becomes unusable on a 3G connection is not production-viable here</td>
-        <td>Your team has not yet established strong code review practices — AI-generated code requires experienced reviewers to catch confident-sounding errors</td>
+        <td>Your team has not yet established strong code review practices: AI-generated code requires experienced reviewers to catch confident-sounding errors</td>
       </tr>
       <tr>
         <td><strong>AI-assisted customer support</strong></td>
         <td>Accuracy on Nigerian English and Pidgin inputs; fallback behaviour when confidence is low</td>
         <td>A support tool trained only on American English may misinterpret Nigerian phrasing and give unhelpful or wrong responses</td>
-        <td>Your support volume is low enough that human agents handle it without bottlenecks — automation adds cost and complexity before it adds value</td>
+        <td>Your support volume is low enough that human agents handle it without bottlenecks; automation adds cost and complexity before it adds value</td>
       </tr>
       <tr>
         <td><strong>Predictive analytics and ML models</strong></td>
         <td>Whether training data includes African population behaviour; model performance on local demographics</td>
         <td>Credit scoring, demand forecasting, and fraud detection models trained on US or European data perform poorly on Nigerian patterns</td>
-        <td>You do not have sufficient clean historical data to train a meaningful model — the model will learn noise, not signal</td>
+        <td>You do not have sufficient clean historical data to train a meaningful model; the model will learn noise, not signal</td>
       </tr>
       <tr>
         <td><strong>Document processing and extraction</strong></td>
         <td>Accuracy on the specific document types your business handles: Nigerian invoices, CBN filings, local contracts</td>
         <td>OCR tools trained on clean printed text may struggle with poorly scanned Nigerian government documents or handwritten forms</td>
-        <td>Document volume does not justify automation — processing 50 documents a week manually is cheaper than building and maintaining an AI pipeline</td>
+        <td>Document volume does not justify automation: processing 50 documents a week manually is cheaper than building and maintaining an AI pipeline</td>
       </tr>
       <tr>
         <td><strong>AI-generated content (marketing, comms)</strong></td>
@@ -1510,7 +1523,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 
 <div class="box warn">
   <span class="box-label">Hype vs Practical Value</span>
-  <p>The gap between what AI tools promise in vendor demonstrations and what they deliver in production is wide. It is wider still in Nigerian and African contexts, where most tools are benchmarked and optimised on data from the US and Europe. Teams that adopt AI tools based on demonstrations — without testing on their own data, in their own network conditions, with their own team's ability to interpret and correct the output — consistently report that the value arrives later and at higher cost than expected. The teams that derive early value are those that run small, controlled pilots on a single use case, measure rigorously, and expand only when the numbers support it.</p>
+  <p>The gap between what AI tools promise in vendor demonstrations and what they deliver in production is wide. It is wider still in Nigerian and African contexts, where most tools are benchmarked and optimised on data from the US and Europe. Teams that adopt AI tools based on demonstrations (without testing on their own data, in their own network conditions, with their own team's ability to interpret and correct the output) consistently report that the value arrives later and at higher cost than expected. The teams that derive early value are those that run small, controlled pilots on a single use case, measure rigorously, and expand only when the numbers support it.</p>
 </div>
 
 <h2 id="nigerian-developer-pipeline">AI and the Nigerian Developer Pipeline</h2>
