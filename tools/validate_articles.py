@@ -25,8 +25,11 @@ for f in FILES:
     slug = f.split('/')[-2]
     e, w = [], []
     title = re.search(r'<title>(.*?)</title>', h, re.S)
-    if not title or not title.group(1).strip().endswith('| GreaterHeight Technologies'):
-        e.append('title missing or not "[Title] | GreaterHeight Technologies"')
+    tt = html.unescape(title.group(1).strip()) if title else ''
+    if not tt.endswith(('| GreaterHeight Technologies', '| GreaterHeight')):
+        e.append('title missing or not "[Title] | GreaterHeight Technologies" (or the short "| GreaterHeight")')
+    elif len(tt) > 60:
+        e.append(f'title is {len(tt)} chars (max 60): {tt}')
     desc = meta(h, 'name', 'description')
     if not desc: e.append('meta description missing')
     elif not 150 <= len(desc) <= 160: w.append(f'meta description is {len(desc)} chars (target 150-160)')

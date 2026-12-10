@@ -75,6 +75,30 @@ for t, us in titles.items():
     if len(us) > 1:
         warns.append(f'duplicate title "{t}": {", ".join(us)}')
 
+# search snippets: titles up to 60 chars, descriptions 120-160 (blocking only when they would be cut off or are absent)
+for p, kind in info.items():
+    if kind not in ('real', 'article') or p in ('404.html', 'offline.html'):
+        continue
+    s = read(p)
+    t = re.search(r'<title>(.*?)</title>', s, re.S)
+    d = re.search(r'<meta\s+name="description"\s+content="(.*?)"', s, re.S)
+    tt = html.unescape(t.group(1).strip()) if t else ''
+    dd = html.unescape(d.group(1).strip()) if d else ''
+    if not tt:
+        errors.append(f'{p}: missing <title>')
+    elif len(tt) > 60:
+        errors.append(f'{p}: title is {len(tt)} chars (max 60): {tt}')
+    if not dd:
+        errors.append(f'{p}: missing meta description')
+    elif len(dd) > 160:
+        errors.append(f'{p}: meta description is {len(dd)} chars (max 160)')
+    elif len(dd) < 120:
+        warns.append(f'{p}: meta description is only {len(dd)} chars (aim for 120-160)')
+    for key, want in (('og:title', tt), ('twitter:title', tt)):
+        m = re.search(r'<meta\s+(?:property|name)="%s"\s+content="(.*?)"' % re.escape(key), s, re.S)
+        if m and html.unescape(m.group(1).strip()) != want:
+            warns.append(f'{p}: {key} differs from the page title')
+
 if os.path.isfile('sitemap.xml'):
     sm = read('sitemap.xml')
     listed = {norm(re.sub(r'^https?://[^/]+', '', u)) for u in re.findall(r'<loc>([^<]+)</loc>', sm)}

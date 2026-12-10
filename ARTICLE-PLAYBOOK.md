@@ -48,7 +48,7 @@ Nothing is written until each line below is answered in a short brief saved with
 ## 4. Content standard
 
 - **Length:** 3,500 to 5,000 words. Do not pad. If the argument is complete earlier, add a worked example or a checklist, not filler.
-- **Title:** states the benefit or question plainly. Page title format is `[Article Title] | GreaterHeight Technologies`. One H1 only, identical to the article title.
+- **Title:** states the benefit or question plainly. Page title format is `[Short Title] | GreaterHeight Technologies`, or `[Short Title] | GreaterHeight` when the long suffix would push it past 60 characters. The `<title>` may be a shortened form of the H1; the H1 keeps the full article title. One H1 only.
 - **Structure:** 12 to 15 H2 sections, each with a keyword-aware `id`. Use H3 for steps and sub-points. Open each section with the answer, then explain.
 - **Evidence over assertion:** every statistic is sourced in the Sources block or clearly labelled as our own experience or an estimate. Never invent figures, retention rates, client results or quotes. (A fabricated-statistics problem was found and removed from the testimonials page; do not repeat it.)
 - **Useful artefacts in every article:** at least 2 comparison tables, at least 1 numbered step list or checklist, and where the topic allows it a worked example, a decision framework or a mistakes list.
@@ -76,7 +76,7 @@ Copy these from the reference template. The class names are the ones already sty
 ## 6. SEO, AEO and GEO checklist (all mandatory)
 
 **SEO**
-- `<title>`: `[Article Title] | GreaterHeight Technologies`.
+- `<title>`: `[Short Title] | GreaterHeight Technologies` or `| GreaterHeight`, 60 characters at most. `og:title` and `twitter:title` equal the `<title>`.
 - Meta description: 150 to 160 characters, primary keyword in the first sentence, plain text only (never HTML).
 - Canonical URL set to the article's own absolute URL.
 - One H1, H2s for sections, keyword-aware `id`s.
