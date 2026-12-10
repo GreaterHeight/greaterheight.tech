@@ -235,7 +235,7 @@ def build(slug, cfg):
     toc.append(('faqs', 'Frequently Asked Questions'))
 
     words = word_count(body) + word_count(' '.join(a for q, a in items))
-    mins = max(3, round(words / 230))
+    mins = max(3, round(words / 250))
 
     # ----- shell from reference -----
     shell = ref
