@@ -1540,22 +1540,7 @@ var searchBtn=document.getElementById('search-btn');
 var searchInput=searchOverlay?searchOverlay.querySelector('input'):null;
 var searchResults=searchOverlay?searchOverlay.querySelector('.search-results'):null;
 var searchEsc=searchOverlay?searchOverlay.querySelector('.search-esc-badge'):null;
-var SEARCH_INDEX=[
-  {title:'Financial Technology',url:'/industries/financial-technology',desc:'Payments, core banking, fraud detection'},
-  {title:'Healthcare',url:'/industries/healthcare',desc:'Patient management, telemedicine, health records'},
-  {title:'Education & eLearning',url:'/industries/education-elearning',desc:'LMS, student portals, digital certification'},
-  {title:'Retail & eCommerce',url:'/industries/retail-ecommerce',desc:'Online stores, marketplace platforms, inventory'},
-  {title:'Agriculture',url:'/industries/agriculture',desc:'Farm management, agri-fintech, supply chain'},
-  {title:'Logistics',url:'/industries/logistics',desc:'Fleet management, last-mile delivery, warehousing'},
-  {title:'Media & Entertainment',url:'/industries/media-entertainment',desc:'Content platforms, subscriptions, publishing'},
-  {title:'Travel & Hospitality',url:'/industries/travel-hospitality',desc:'Booking engines, hotel systems, guest experience'},
-  {title:'Real Estate',url:'/industries/real-estate',desc:'Property portals, estate management, CRM'},
-  {title:'Automotive',url:'/industries/automotive',desc:'Dealership systems, vehicle tracking, fleet'},
-  {title:'ISVs & Product Companies',url:'/industries/isvs-product-companies',desc:'Product engineering, staff augmentation'},
-  {title:'Digital Marketing Agencies',url:'/industries/digital-marketing-agencies',desc:'White-label development, agency portals'},
-  {title:'What We Do',url:'/what-we-do/',desc:'Full service catalogue'},
-  {title:'Contact',url:'/contact/',desc:'Start a project conversation'}
-];
+var SEARCH_INDEX=[];
 function openSearch(){if(!searchOverlay) return;searchOverlay.classList.add('open');searchOverlay.setAttribute('aria-hidden','false');if(searchInput){searchInput.value='';searchInput.focus();}if(searchResults) searchResults.innerHTML='';}
 function closeSearch(){if(!searchOverlay) return;searchOverlay.classList.remove('open');searchOverlay.setAttribute('aria-hidden','true');}
 if(searchBtn) searchBtn.addEventListener('click',openSearch);
@@ -1586,5 +1571,7 @@ if ('serviceWorker' in navigator) {
   });
 }
 </script>
+<script src="/assets/js/search-index.js" defer></script>
+<script src="/assets/js/site-search.js" defer></script>
 </body>
 </html>

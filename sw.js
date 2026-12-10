@@ -1,9 +1,10 @@
 /* GreaterHeight Technologies — Service Worker
-   Cache strategy: cache-first with network fallback.
+   Cache strategy: pages, scripts, styles and data are network-first (visitors always get the latest
+   version when online, the cached copy when offline); images and fonts are cache-first.
    Navigation misses (offline) fall back to /offline.html.
    Update: bump CACHE_NAME to invalidate on next deploy. */
 
-const CACHE_NAME = 'gh-v1';
+const CACHE_NAME = 'gh-v2';
 
 const CORE_ASSETS = [
   '/',
@@ -40,7 +41,18 @@ self.addEventListener('activate', event => {
   self.clients.claim();
 });
 
-/* ── Fetch ── cache-first, network fallback ────────────────────── */
+/* ── Fetch ── network-first for pages, code and data; cache-first for images and fonts ── */
+const FRESH = /\.(?:js|css|json|xml|txt|webmanifest)$/i;
+
+function store(request, response) {
+  /* Cache successful same-origin responses */
+  if (response.ok && response.type === 'basic' && !response.url.includes('/contact')) {
+    const clone = response.clone();
+    caches.open(CACHE_NAME).then(cache => cache.put(request, clone));
+  }
+  return response;
+}
+
 self.addEventListener('fetch', event => {
   const { request } = event;
 
@@ -48,30 +60,29 @@ self.addEventListener('fetch', event => {
   if (request.method !== 'GET') return;
   if (!request.url.startsWith('http')) return;
 
+  const url = new URL(request.url);
+  const wantsFresh = request.mode === 'navigate' || (url.origin === location.origin && FRESH.test(url.pathname));
+
+  if (wantsFresh) {
+    event.respondWith(
+      fetch(request)
+        .then(response => store(request, response))
+        .catch(() =>
+          caches.match(request).then(cached =>
+            cached || (request.mode === 'navigate' ? caches.match('/offline.html') : undefined)
+          )
+        )
+    );
+    return;
+  }
+
   event.respondWith(
     caches.match(request).then(cached => {
       if (cached) return cached;
-
       return fetch(request)
-        .then(response => {
-          /* Cache successful same-origin responses */
-          if (
-            response.ok &&
-            response.type === 'basic' &&
-            !response.url.includes('/contact') /* skip form endpoints */
-          ) {
-            const clone = response.clone();
-            caches.open(CACHE_NAME).then(cache => cache.put(request, clone));
-          }
-          return response;
-        })
+        .then(response => store(request, response))
         .catch(() => {
-          /* Navigation request and we are offline — serve fallback page */
-          if (request.mode === 'navigate') {
-            return caches.match('/offline.html');
-          }
-          /* For non-navigation requests (images, scripts) return nothing;
-             the browser's normal error handling applies */
+          /* Offline and not cached: the browser's normal error handling applies */
         });
     })
   );

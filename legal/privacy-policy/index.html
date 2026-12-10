@@ -1080,64 +1080,7 @@ var searchResults = searchOverlay ? searchOverlay.querySelector('.search-results
 var searchBtn = document.getElementById('search-btn');
 var searchEscBtn = searchOverlay ? searchOverlay.querySelector('.search-esc-badge') : null;
 
-var SEARCH_INDEX = [
-  {title:'Home',url:'/',cat:'Pages'},
-  {title:'Company Overview',url:'/who-we-are/company-overview/',cat:'Who We Are'},
-  {title:'Core Purpose & Mission',url:'/who-we-are/core-purpose-mission/',cat:'Who We Are'},
-  {title:'Our Values',url:'/who-we-are/our-values/',cat:'Who We Are'},
-  {title:'Why GreaterHeight',url:'/who-we-are/why-greaterheight/',cat:'Who We Are'},
-  {title:'Our Team',url:'/who-we-are/our-team/',cat:'Who We Are'},
-  {title:'Our Approach',url:'/who-we-are/our-approach/',cat:'Who We Are'},
-  {title:'AI Consulting',url:'/what-we-do/ai/consulting/',cat:'AI & Automation'},
-  {title:'AI-Augmented Development',url:'/what-we-do/ai/augmented-development/',cat:'AI & Automation'},
-  {title:'Generative AI & LLMs',url:'/what-we-do/ai/generative-ai-llms/',cat:'AI & Automation'},
-  {title:'AI Agents & Automation',url:'/what-we-do/ai/agents-automation/',cat:'AI & Automation'},
-  {title:'Custom Software Development',url:'/what-we-do/engineering/custom-software/',cat:'Product Engineering'},
-  {title:'Cross Platform App Development',url:'/what-we-do/engineering/cross-platform/',cat:'Product Engineering'},
-  {title:'Web Application Development',url:'/what-we-do/engineering/web-application/',cat:'Product Engineering'},
-  {title:'Mobile App Development',url:'/what-we-do/engineering/mobile-app/',cat:'Product Engineering'},
-  {title:'MVP Development',url:'/what-we-do/engineering/mvp/',cat:'Product Engineering'},
-  {title:'SaaS Development',url:'/what-we-do/engineering/saas/',cat:'Product Engineering'},
-  {title:'Quality Assurance & Testing',url:'/what-we-do/engineering/qa/',cat:'Product Engineering'},
-  {title:'Data Engineering',url:'/what-we-do/data/engineering/',cat:'Data & Cloud'},
-  {title:'Analytics & BI',url:'/what-we-do/data/analytics-bi/',cat:'Data & Cloud'},
-  {title:'Cloud Migration',url:'/what-we-do/data/cloud-migration/',cat:'Data & Cloud'},
-  {title:'Cloud Solutions',url:'/what-we-do/data/cloud-solutions/',cat:'Data & Cloud'},
-  {title:'Digital Transformation',url:'/what-we-do/enterprise/digital-transformation/',cat:'Enterprise & Advisory'},
-  {title:'Legacy Modernisation',url:'/what-we-do/enterprise/legacy-modernisation/',cat:'Enterprise & Advisory'},
-  {title:'Content Development Services',url:'/what-we-do/marketing/content/',cat:'Digital Marketing'},
-  {title:'SEO',url:'/what-we-do/marketing/seo/',cat:'Digital Marketing'},
-  {title:'Social Media Marketing',url:'/what-we-do/marketing/social-media/',cat:'Digital Marketing'},
-  {title:'DigitalSIWES',url:'/products/digitalsiwes/',cat:'Products'},
-  {title:'SearchArtisans',url:'/products/searchartisans/',cat:'Products'},
-  {title:'eCertMan',url:'/products/ecertman/',cat:'Products'},
-  {title:'MatrimonyRoll',url:'/products/matrimonyroll/',cat:'Products'},
-  {title:'GreaterHeight Academy',url:'/products/greaterheight-academy/',cat:'Products'},
-  {title:'Financial Technology',url:'/industries/financial-technology/',cat:'Industries'},
-  {title:'Healthcare',url:'/industries/healthcare/',cat:'Industries'},
-  {title:'Education & eLearning',url:'/industries/education-elearning/',cat:'Industries'},
-  {title:'Retail & eCommerce',url:'/industries/retail-ecommerce/',cat:'Industries'},
-  {title:'Logistics',url:'/industries/logistics/',cat:'Industries'},
-  {title:'Automotive',url:'/industries/automotive/',cat:'Industries'},
-  {title:'Agriculture',url:'/industries/agriculture/',cat:'Industries'},
-  {title:'Real Estate',url:'/industries/real-estate/',cat:'Industries'},
-  {title:'How We Do It',url:'/how-we-do-it/',cat:'Pages'},
-  {title:'Individuals',url:'/who-we-serve/individuals/',cat:'Who We Serve'},
-  {title:'Businesses',url:'/who-we-serve/businesses/',cat:'Who We Serve'},
-  {title:'Organisations',url:'/who-we-serve/organisations/',cat:'Who We Serve'},
-  {title:'Nations',url:'/who-we-serve/nations/',cat:'Who We Serve'},
-  {title:'Case Studies',url:'/case-studies/',cat:'Insights'},
-  {title:'Testimonials',url:'/insights/testimonials/',cat:'Insights'},
-  {title:'Blog & Articles',url:'/insights/blog/',cat:'Insights'},
-  {title:'White Papers',url:'/insights/white-papers/',cat:'Insights'},
-  {title:'FAQ',url:'/insights/faq/',cat:'Insights'},
-  {title:'Contact & Offices',url:'/contact/',cat:'Pages'},
-  {title:'Strategic Partnership',url:'/partners/strategic/',cat:'Partners'},
-  {title:'Affiliate Partnership',url:'/partners/affiliate/',cat:'Partners'},
-  {title:'Referral Partnership',url:'/partners/referral/',cat:'Partners'},
-  {title:'Career Overview',url:'/culture/career-overview/',cat:'Culture'},
-  {title:'Career Opportunities',url:'/culture/career-opportunities/',cat:'Culture'},
-];
+var SEARCH_INDEX = [];
 
 function openSearch(){
   if(!searchOverlay) return;
@@ -1189,5 +1132,7 @@ if ('serviceWorker' in navigator) {
   });
 }
 </script>
+<script src="/assets/js/search-index.js" defer></script>
+<script src="/assets/js/site-search.js" defer></script>
 </body>
 </html>

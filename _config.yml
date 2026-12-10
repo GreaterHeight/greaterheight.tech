@@ -3,6 +3,10 @@
 # Jekyll's own defaults are repeated here because setting `exclude` replaces them.
 exclude:
   - ARTICLE-PLAYBOOK.md
+  - Image-prompts.md
+  - tools
+  - "*.py"
+  - _notes
   - Gemfile
   - Gemfile.lock
   - node_modules

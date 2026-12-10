@@ -2010,44 +2010,7 @@ if(window.matchMedia('(prefers-reduced-motion:reduce)').matches){
 }
 
 /* ---- SITE SEARCH ---- */
-var SEARCH_INDEX = [
-  {title:'Who We Are',path:'/who-we-are/',group:'Company',category:'company'},
-  {title:'Our Story & History',path:'/who-we-are/#story',group:'Company',category:'company'},
-  {title:'Our Values',path:'/who-we-are/#values',group:'Company',category:'company'},
-  {title:'Our Approach',path:'/who-we-are/#approach',group:'Company',category:'company'},
-  {title:'Meet the Team',path:'/who-we-are/#team',group:'Company',category:'company'},
-  {title:'Careers & Culture',path:'/who-we-are/#careers',group:'Company',category:'company'},
-  {title:'What We Do',path:'/services/',group:'Services',category:'service'},
-  {title:'Software Engineering',path:'/what-we-do/engineering/',group:'Services',category:'service'},
-  {title:'Cloud & DevOps',path:'/what-we-do/data/cloud-devops/',group:'Services',category:'service'},
-  {title:'AI & Machine Learning',path:'/what-we-do/ai/',group:'Services',category:'service'},
-  {title:'Mobile Development',path:'/what-we-do/engineering/mobile-app/',group:'Services',category:'service'},
-  {title:'QA & Testing',path:'/what-we-do/engineering/qa/',group:'Services',category:'service'},
-  {title:'Data Engineering & Analytics',path:'/what-we-do/data/engineering/',group:'Services',category:'service'},
-  {title:'Embedded & IoT Systems',path:'/what-we-do/enterprise/iot/',group:'Services',category:'service'},
-  {title:'How We Do It',path:'/how-we-do-it/',group:'Approach',category:'approach'},
-  {title:'Offsite Delivery',path:'/who-we-are/processes/delivery-models/',group:'Approach',category:'approach'},
-  {title:'Delivery Pods',path:'/services/delivery-pods/',group:'Approach',category:'approach'},
-  {title:'AI-Augmented Workflow',path:'/what-we-do/ai/augmented-development/',group:'Approach',category:'approach'},
-  {title:'Who We Serve',path:'/who-we-serve/',group:'Clients',category:'client'},
-  {title:'Startups & Scale-ups',path:'/who-we-serve/businesses/',group:'Clients',category:'client'},
-  {title:'Digital Agencies',path:'/industries/digital-marketing-agencies/',group:'Clients',category:'client'},
-  {title:'NGOs & Public Sector',path:'/who-we-serve/organisations/',group:'Clients',category:'client'},
-  {title:'Industries Overview',path:'/industries/',group:'Industries',category:'industry'},
-  {title:'Fintech',path:'/industries/financial-technology/',group:'Industries',category:'industry'},
-  {title:'Healthtech',path:'/industries/healthcare/',group:'Industries',category:'industry'},
-  {title:'EdTech',path:'/industries/education-elearning/',group:'Industries',category:'industry'},
-  {title:'Logistics & Supply Chain',path:'/industries/logistics/',group:'Industries',category:'industry'},
-  {title:'Retail & E-commerce',path:'/industries/retail-ecommerce/',group:'Industries',category:'industry'},
-  {title:'Real Estate',path:'/industries/real-estate/',group:'Industries',category:'industry'},
-  {title:'Where We Are',path:'/contact/',group:'Contact',category:'contact'},
-  {title:'Lagos Office',path:'/contact/#lagos',group:'Contact',category:'contact'},
-  {title:'Blog & Articles',path:'/insights/blog/',group:'Insights',category:'company'},
-  {title:'Case Studies',path:'/case-studies/',group:'Insights',category:'company'},
-  {title:'White Papers',path:'/insights/white-papers/',group:'Insights',category:'company'},
-  {title:'Webinars',path:'/insights/webinars/',group:'Insights',category:'company'},
-  {title:'AI Transforming African Tech',path:'/insights/blog/ai-transforming-african-tech/',group:'Blog',category:'company'},
-];
+var SEARCH_INDEX = [];
 
 var CATEGORY_ICONS = {
   company:'<circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>',
@@ -2218,5 +2181,7 @@ if ('serviceWorker' in navigator) {
   });
 }
 </script>
+<script src="/assets/js/search-index.js" defer></script>
+<script src="/assets/js/site-search.js" defer></script>
 </body>
 </html>

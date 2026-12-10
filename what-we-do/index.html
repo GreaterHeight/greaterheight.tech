@@ -1721,28 +1721,7 @@ if(!window.matchMedia('(prefers-reduced-motion:reduce)').matches){
 }
 
 /* ---- SEARCH ---- */
-var SEARCH_INDEX=[
-  {title:'AI Consulting',url:'/what-we-do/ai/consulting',desc:'AI strategy and roadmap services'},
-  {title:'Generative AI & LLMs',url:'/what-we-do/ai/generative-ai-llms',desc:'LLM integrations and RAG pipelines'},
-  {title:'AI Agents & Automation',url:'/what-we-do/ai/agents-automation',desc:'Autonomous workflow automation'},
-  {title:'Custom Software Development',url:'/what-we-do/engineering/custom-software',desc:'Bespoke software for your workflows'},
-  {title:'Web Application Development',url:'/what-we-do/engineering/web-application',desc:'Enterprise and SaaS web apps'},
-  {title:'Mobile App Development',url:'/what-we-do/engineering/mobile-app',desc:'iOS and Android development'},
-  {title:'MVP Development',url:'/what-we-do/engineering/mvp',desc:'Rapid validated prototypes'},
-  {title:'SaaS Development',url:'/what-we-do/engineering/saas',desc:'Multi-tenant cloud software'},
-  {title:'Data Engineering',url:'/what-we-do/data/engineering',desc:'Pipelines and data infrastructure'},
-  {title:'Cloud Migration',url:'/what-we-do/data/cloud-migration',desc:'Structured cloud migration programmes'},
-  {title:'Cloud Solutions',url:'/what-we-do/data/cloud-solutions',desc:'Cloud architecture and managed ops'},
-  {title:'SEO',url:'/what-we-do/marketing/seo',desc:'Search engine optimisation'},
-  {title:'Social Media Marketing',url:'/what-we-do/marketing/social-media',desc:'Audience building and paid social'},
-  {title:'Digital Transformation',url:'/what-we-do/enterprise/digital-transformation',desc:'Technology transformation programmes'},
-  {title:'IT Strategy & Consulting',url:'/what-we-do/enterprise/it-strategy',desc:'Security audits, compliance, strategy'},
-  {title:'Legacy Modernisation',url:'/what-we-do/enterprise/legacy-modernisation',desc:'Migrate and re-architect legacy systems'},
-  {title:'DigitalSIWES',url:'/products/digitalsiwes',desc:'SIWES management platform'},
-  {title:'Contact Us',url:'/contact/',desc:'Start a project conversation'},
-  {title:'Who We Are',url:'/who-we-are/',desc:'About GreaterHeight Technologies'},
-  {title:'Case Studies',url:'/case-studies',desc:'Client success stories'}
-];
+var SEARCH_INDEX=[];
 var searchOverlay=document.getElementById('search-overlay');
 var searchBtn=document.getElementById('search-btn');
 var searchInput=searchOverlay?searchOverlay.querySelector('input'):null;
@@ -1791,5 +1770,7 @@ if ('serviceWorker' in navigator) {
   });
 }
 </script>
+<script src="/assets/js/search-index.js" defer></script>
+<script src="/assets/js/site-search.js" defer></script>
 </body>
 </html>

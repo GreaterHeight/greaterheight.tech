@@ -1344,16 +1344,7 @@ var searchBtn=document.getElementById('search-btn');
 var searchInput=searchOverlay?searchOverlay.querySelector('input'):null;
 var searchResults=searchOverlay?searchOverlay.querySelector('.search-results'):null;
 var searchEsc=searchOverlay?searchOverlay.querySelector('.search-esc-badge'):null;
-var SEARCH_INDEX=[
-  {title:'AI Consulting',url:'/what-we-do/ai/consulting',desc:'AI strategy and roadmap'},
-  {title:'Custom Software Development',url:'/what-we-do/engineering/custom-software',desc:'Bespoke software builds'},
-  {title:'Cloud Solutions',url:'/what-we-do/data/cloud-solutions',desc:'Cloud architecture and managed ops'},
-  {title:'Digital Transformation',url:'/what-we-do/enterprise/digital-transformation',desc:'Technology transformation programmes'},
-  {title:'SEO',url:'/what-we-do/marketing/seo',desc:'Search engine optimisation'},
-  {title:'How We Do It',url:'/how-we-do-it/',desc:'Delivery methodology and engagement models'},
-  {title:'Delivery Models',url:'/who-we-are/processes/delivery-models',desc:'Project, dedicated team, staff augmentation'},
-  {title:'Contact Us',url:'/contact/',desc:'Start a project conversation'}
-];
+var SEARCH_INDEX=[];
 function openSearch(){if(!searchOverlay) return;searchOverlay.classList.add('open');searchOverlay.setAttribute('aria-hidden','false');if(searchInput){searchInput.value='';searchInput.focus();}if(searchResults) searchResults.innerHTML='';}
 function closeSearch(){if(!searchOverlay) return;searchOverlay.classList.remove('open');searchOverlay.setAttribute('aria-hidden','true');}
 if(searchBtn) searchBtn.addEventListener('click',openSearch);
@@ -1384,5 +1375,7 @@ if ('serviceWorker' in navigator) {
   });
 }
 </script>
+<script src="/assets/js/search-index.js" defer></script>
+<script src="/assets/js/site-search.js" defer></script>
 </body>
 </html>

@@ -147,7 +147,7 @@ for p, kind in info.items():
         errors.append(f'{p}: no BreadcrumbList')
     if '#org"' in read(p):
         errors.append(f'{p}: old Organization @id #org (use #organization)')
-for _tool in ('sync_faq_schema.py', 'sync_breadcrumbs.py', 'sync_entity_schema.py'):
+for _tool in ('sync_faq_schema.py', 'sync_breadcrumbs.py', 'sync_entity_schema.py', 'build_search_index.py', 'sync_search.py'):
     _r = _sp.run([_sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), _tool), '--check'], capture_output=True, text=True)
     if _r.returncode:
         errors.append(f'structured data out of step: run tools/{_tool} ({_r.stdout.strip().splitlines()[0] if _r.stdout.strip() else "see --check output"})')
