@@ -2,7 +2,7 @@
 
 How we plan, write, illustrate, publish and quality-check every article, so that a new article is indistinguishable in standard from the 32 existing ones.
 
-Status: based on the live site audit of 9 December 2026. Prose spelling is British/Nigerian English (one slip found: "license" used as a noun twice in the fintech article; the noun is "licence"). House rule for new articles: no em dashes in copy (use commas, colons or parentheses). The existing articles do not fully follow this yet: 18 em dashes remain in 7 articles, and the validator now lists them as warnings (gap 7 in section 12).
+Status: updated 10 December 2026 after the audit of 9 December and the fixes made since (sections 12, 13 and 16 to 19). Prose spelling is British/Nigerian English (one slip found: "license" used as a noun twice in the fintech article; the noun is "licence"). House rule for new articles: no em dashes in copy (use commas, colons or parentheses). The existing articles do not fully follow this yet: 18 em dashes remain in 7 articles, and the validator now lists them as warnings (gap 7 in section 12).
 
 ---
 
@@ -19,7 +19,7 @@ An article ships only when it is useful to a named reader, grounded in the Niger
 | Listing page | `/insights/blog/` | `/what-we-do/digital-pr-communication/blog/` |
 | Hero image | `/assets/images/insights/<short-name>-thumb.jpg` | `/assets/images/digital-pr-blog/dpr-article-<n>.jpg` (next number: 24) |
 | Body images | `/assets/images/insights/` or the relevant service folder | `/assets/images/digital-pr-blog/dpr-article-<n>-body-<k>.jpg` |
-| Current size (measured, approximate) | 9 articles, about 4,000 to 4,500 words | 23 articles, about 3,500 to 4,750 words |
+| Current size (measured, approximate) | 12 articles, about 3,600 to 4,500 words | 23 articles, about 3,500 to 4,750 words |
 | Reference template | `insights/blog/rag-pipelines-production/` | `what-we-do/digital-pr-communication/blog/geo-ai-search-recommendations/` |
 
 Rule: always start a new article by copying the nearest reference template, never an older-template page (see section 12). Slugs are lowercase, hyphenated, 3 to 8 words, contain the main keyword, and never change after publishing.
@@ -136,7 +136,13 @@ Write the prompt entry before generating, and check there is not already an entr
    ```
    python3 tools/build_og_cards.py
    python3 tools/sync_og_images.py
+   python3 tools/sync_faq_schema.py
+   python3 tools/sync_footer.py
+   python3 tools/build_search_index.py
+   python3 tools/sync_discovery_files.py
    python3 tools/validate_articles.py
+   python3 tools/page_inventory.py
+   python3 tools/ui_smoke_test.py
    ```
 7. Add the article to the listing page (section 11) and to `sitemap.xml`, `llms.txt` and `llms-full.txt` (section 12).
 8. Add links from 2 to 3 older articles to the new one, and fill the new article's Continue Reading.
@@ -174,20 +180,20 @@ On every publish: add the article to `sitemap.xml` (with `lastmod`), `llms.txt` 
 
 **Known gaps today (fix these so the older articles match this standard):**
 
-1. **Sitemap and llms files:** none of the 32 article URLs appears in `sitemap.xml`, `llms.txt` or `llms-full.txt` (only the blog index pages are listed). This directly limits discovery by search engines and AI tools.
+1. **Sitemap and llms files (fixed 10 Dec 2026):** every real page is now in `sitemap.xml` and `llms-full.txt`; `llms.txt` is a curated shorter list and still omits about 57 pages by design. `tools/sync_discovery_files.py` keeps them in step.
 2. **Five older-template articles** (`does-pr-help-google-ranking`, `how-long-does-it-take-to-get-published`, `how-much-does-press-release-distribution-cost-in-nigeria`, `how-to-get-featured-in-nigerian-news-outlets`, `press-release-vs-sponsored-post-vs-oped`) have no table of contents, author byline, Continue Reading, sources block or methodology note, use "GreaterHeight Editorial Team" as the visible author, and use the older "In short" paragraph instead of the short version box.
 3. **Two crisis articles** (`crisis-reputation-72-hour`, `crisis-reputation-first-24-hours`) have no Sources block.
 4. **Insights listing thumbnails** still use the old 420 x 210 placeholder images in `/assets/images/blog/` instead of the new hero images.
 5. **Summary box variants:** 26 articles use the short version box, 6 use the older "In short" paragraph: the five older-template articles above plus `ai-transforming-african-tech` (Insights), which otherwise has the full anatomy.
-6. **Dates disagree:** for 19 of the 32 articles the listing card date (`data-date`) differs from the article's own `datePublished`. 8 of the 9 Insights articles (all except `ai-transforming-african-tech`) show first-of-the-month 2025 dates on the page (March to October) but Oct to Nov 2026 dates on the listing; 11 Digital PR articles differ by 1 to 9 days, the page always later than the listing. Search engines and readers see two dates for one article. Git cannot settle which is right, because every article file was first committed in late November or December 2026.
+6. **Dates (fixed 10 Dec 2026):** the owner confirmed the first-of-the-month 2025 dates on the older Insights articles are real, so the listing cards were changed to match each article's `datePublished` and the lists are sorted newest first. The 11 Digital PR cards that differed by 1 to 7 days were also aligned to their article pages; the owner has not separately confirmed those dates. Rule from now on: `data-date` equals `datePublished`.
 7. **Em dashes and one spelling slip:** 18 em dashes in the prose of 7 articles (`15-years-it-consulting-lagos`, `ai-transforming-african-tech`, `data-engineering-african-enterprises`, `why-cloud-migrations-fail`, `geo-ai-search-recommendations`, `how-much-does-press-release-distribution-cost-in-nigeria`, `tech-startup-pr-nigeria`), and "license" as a noun in `fintech-nigeria-software-teams`. The validator warns about the dashes.
-8. **Internal files may be public:** this playbook, `Image-prompts.md` and `tools/` sit in the site folder, which GitHub Pages publishes. The playbook is excluded through `_config.yml`; `Image-prompts.md` and `tools/` are not, pending your decision.
+8. **Internal files (partly fixed 10 Dec 2026):** `ARTICLE-PLAYBOOK.md`, `Image-prompts.md`, `tools/`, `*.py` and `_notes/` are excluded from the website build in `_config.yml`, so they are not served at greaterheight.tech. The GitHub repository is public, so anyone can still read them on GitHub. Only a private repository (GitHub Pages on a private repo needs a paid plan) makes them truly private.
 
 ## 13. Decisions needed
 
 1. **Summary box:** keep the short version box (bullets) as the house standard and require a direct-answer opening sentence, or add the 2 to 3 sentence "In short..." paragraph above it as well. The original brief asked for the paragraph; 26 of 32 articles use the bullets.
 2. **URLs:** `/articles/<slug>` was not adopted, to avoid breaking existing links. Revisit only with a redirect plan.
-3. **Real publication dates:** which date is true for the 19 mismatched articles (the dates on the pages or the dates on the listings). Only you know when each was actually published. From now on `data-date` must equal `datePublished`, and the validator can enforce it.
+3. **Real publication dates:** resolved for the nine older Insights articles (owner: real). The 11 Digital PR articles whose card and page dates differed now use the page dates; confirm them if they matter for press or citations.
 4. **Cadence:** a sustainable rhythm (suggested: 2 articles a month per section, alternating service clusters) is a recommendation, not a commitment yet.
 
 ## 14. Topic strategy: write to support the services
@@ -208,4 +214,62 @@ Choosing the next topic: pick the cluster with the thinnest coverage that maps t
 ## 15. Ownership and upkeep
 
 - Review each published article every 6 months: refresh facts, sources, prices and dates, update `dateModified` and the sitemap `lastmod`.
-- Keep this playbook and the three scripts in `tools/` in step. If the page standard changes, change the reference templates, the validator and this document together.
+- Keep this playbook and the scripts in `tools/` (section 16) in step. If the page standard changes, change the reference templates, the validator and this document together.
+
+## 16. Tools in `tools/` and when to run them
+
+Run all from the repo root. Each script that changes files also has `--check` (changes nothing, exits 1 if something is out of step), except where noted.
+
+| Script | What it does | Run it when |
+|---|---|---|
+| `validate_articles.py` | Publish gate for every article: title, meta, canonical, H1, OG and Twitter tags, schema, images, sources, em dashes | Before every push that touches an article |
+| `page_inventory.py` | Classifies every HTML page; flags missing metadata, over-long alt text, stale search index, schema out of step | Before every push |
+| `ui_smoke_test.py` | Loads every real page in headless Chromium; checks overflow and JavaScript errors | After layout or script changes (needs Playwright) |
+| `build_og_cards.py`, `sync_og_images.py` | 1200x630 share cards for articles; points each article's social tags at the right file | After adding or re-heroing an article |
+| `build_page_og_cards.py`, `sync_page_social_tags.py` | Same for non-article pages | After adding a page |
+| `sync_faq_schema.py` | Writes FAQPage JSON-LD only from FAQ a visitor can see; removes it where no FAQ is visible (saving the Q and A to `_notes/`) | After any FAQ change |
+| `publish_faqs.py` | One-off: published the reviewed FAQ sections on 23 pages from `_notes/faq-markup-removed.json` (decisions in `_notes/faq-review.json`) | Not needed again; use it as the pattern |
+| `sync_breadcrumbs.py` | BreadcrumbList on every real page from the URL path | After adding a page |
+| `sync_entity_schema.py` | One identical Organization entity in every JSON-LD block | After changing company details |
+| `sync_footer.py` | One standard footer on every page (canonical = the Culture page footer) | After any footer change; `--check` in review |
+| `build_search_index.py`, `sync_search.py` | The shared site search index and its wiring | After adding, renaming or removing a page |
+| `sync_discovery_files.py` | Adds new pages to `sitemap.xml`, `llms.txt`, `llms-full.txt` (redirect stubs are skipped) | After adding a page |
+| `apply_meta.py` | Applies a {path: {title, description}} map | Bulk metadata edits |
+
+## 17. Site facts register (single source of truth)
+
+When any page repeats one of these, it must match. Change it here first, then on the site.
+
+- **Experience:** "15+ years" (the company began in 2010; do not write other year counts).
+- **Offices:** two, Lagos and Sheridan, Wyoming.
+- **Clients:** "clients in multiple countries". Do not state a number of continents unless the owner confirms it.
+- **Address:** 17B Debo Aina Street, Omole Phase 1, Ikeja, Lagos, Nigeria.
+- **Email:** info@mail.greaterheight.tech.
+- **WhatsApp:** +234 809 199 9991 (every `wa.me` link).
+- **Phone:** two real Lagos lines, +234 913 999 9700 (primary: footer and schema) and +234 913 999 9300 (shown with the other on the contact page).
+- **Positioning:** eyebrow "Technology. Strategy. Business."; H1 "We Engineer the Technology Behind Lasting Businesses".
+- **Delivery phases (six):** Discovery, Architecture, Development, Quality Assurance, Deployment, Support & Growth. Master wording: How We Do It; Methodology uses the same names; Our Approach uses its own narrative names for the same six stages.
+- **Commercial delivery models (six):** Public-Private Partnership, Offsite Delivery, Co-Development, Vendor Financing, Social Responsibility, Build-Operate Transfer. **Engagement structures (six):** Dedicated Team, Fixed-Scope Project, Staff Augmentation, Managed Services, Advisory Retainer, Discovery Sprint. Master page: `/who-we-are/processes/delivery-models/`.
+- **Redirects:** GitHub Pages cannot send 301s, so moved pages are meta-refresh stubs (`<meta http-equiv="refresh">` plus canonical). Keep legal-page stubs; plan to remove other stubs 4 to 6 months after the move.
+
+## 18. Evidence, disclosure and claim rules
+
+1. No invented statistics, quotes, prices or sources. A figure is either sourced, or labelled as our own assumption, estimate or experience, with the assumptions shown.
+2. If an article compares options GreaterHeight also sells (delivery models, hosting, hiring versus outsourcing, AI build or buy), it carries a one-line disclosure of that interest and tells the reader to test the advice against a second opinion.
+3. Articles that touch law (data protection, contracts, employment, regulation) carry a "not legal advice" box; GreaterHeight is not a law firm, and the wording needs a lawyer's review before it is promoted.
+4. Do not name individual authors, thinkers or public figures in article copy or replies unless the owner asks.
+5. Do not publish unpublished commercial commitments (response times, notice periods, minimum terms, tier names, prices) as FAQ or body text. If it is not on the page or in a signed document, leave it out or say "agreed in the SLA".
+6. FAQ markup mirrors visible text only. Answers that describe how GreaterHeight works ("we", "our") must be confirmed by the owner; general explainers need no confirmation.
+7. Inline images that are not real photographs are captioned "Illustrative image"; each has a replacement brief in `Image-prompts.md`. Replace by saving a real photo at the same path.
+8. Dates: `datePublished` equals the listing `data-date`; `dateModified` changes only when content changes.
+9. No em dashes in new copy; no HTML in meta descriptions or JSON-LD text; British and Nigerian English.
+
+## 19. Building a long article from a text source
+
+For the 10 December 2026 rebuilds (the three Insights articles rebuilt from `/insights/<slug>/` into `/insights/blog/<slug>/`), the builder is `_notes/rebuild/build.py`:
+
+1. Write `_notes/rebuild/<slug>.md` (body) and `<slug>.json` (title, h1, description, hero, tags, three related cards, methodology note).
+2. Body syntax: `## id | Heading`, `- ` lists, `[text](url)`, `**bold**`, and blocks closed by `::end`: `::tldr`, `::table <caption>`, `::box ok|warn|note <Label>`, `::steps` (`Title :: text`), `::quote`, `::list`, `::faq` (`Q:`/`A:`), `::sources`; single-line `::img path | alt | caption` and `::meta-row`.
+3. Run `python3 _notes/rebuild/build.py <slug>` to produce the page from the RAG reference template (table of contents, word count, read time, schema, breadcrumbs, related cards).
+4. Replace the old URL with a redirect stub, update home and listing cards, then run the section 8 tool sequence.
+Note: `_notes/` is excluded from the site build but visible in the public repository.
