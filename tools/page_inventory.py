@@ -99,6 +99,19 @@ for p, kind in info.items():
         if m and html.unescape(m.group(1).strip()) != want:
             warns.append(f'{p}: {key} differs from the page title')
 
+# image alt text: every <img> needs an alt attribute (empty is allowed for decorative images); long alts are cut off by screen readers
+for p, kind in info.items():
+    if kind not in ('real', 'article'):
+        continue
+    for m in re.finditer(r'<img\b[^>]*>', read(p)):
+        tag = m.group(0)
+        a = re.search(r'\balt="(.*?)"', tag, re.S)
+        src = (re.search(r'\bsrc="(.*?)"', tag) or [None, '?'])[1]
+        if a is None:
+            errors.append(f'{p}: <img> without alt attribute: {src}')
+        elif len(html.unescape(a.group(1)).strip()) > 125:
+            errors.append(f'{p}: alt text over 125 chars ({len(a.group(1))}): {src}')
+
 if os.path.isfile('sitemap.xml'):
     sm = read('sitemap.xml')
     listed = {norm(re.sub(r'^https?://[^/]+', '', u)) for u in re.findall(r'<loc>([^<]+)</loc>', sm)}
