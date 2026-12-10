@@ -41,9 +41,20 @@ EDIT = {  # small removals of unsourced figures, superlatives or names
  107: [("and scales well through hundreds of tenants", "and scales well for many products")],
 }
 
+def _dash(sentence):
+    n = sentence.count(' — ')
+    if n == 0: return sentence
+    if n >= 2:  # paired dashes around an aside: use commas
+        return sentence.replace(' — ', ', ')
+    before, after = sentence.split(' — ')
+    # an aside or example continues the clause (comma); an explanation is a new clause (colon)
+    if re.match(r'(for example|such as|including|typically|usually|which|and |or |but )', after, re.I):
+        return before + ', ' + after
+    return before + ': ' + after
+
 def clean_text(s):
-    s = s.replace(' — ', ', ').replace('—', ', ')
-    return re.sub(r'\s+', ' ', s).strip()
+    s = re.sub(r'\s+', ' ', s).strip()
+    return ' '.join(_dash(x) for x in re.split(r'(?<=[.!?])\s+', s))
 
 CSS = """
     .ghfaq-wrap{max-width:820px;margin:0 auto;}
@@ -79,12 +90,12 @@ def section(items):
         body = ''.join(f'<p>{html.escape(p, quote=False)}</p>' for p in paras(a))
         rows += (f'          <div class="ghfaq-item">\n'
                  f'            <button class="ghfaq-q" type="button" id="faq-q-{i}" aria-expanded="false" aria-controls="faq-a-{i}"><span>{html.escape(q, quote=False)}</span><span class="ghfaq-icon" aria-hidden="true"></span></button>\n'
-                 f'            <div class="ghfaq-a" id="faq-a-{i}" role="region" aria-labelledby="faq-q-{i}" hidden>{body}</div>\n'
+                 f'            <div class="ghfaq-a" id="faq-a-{i}" role="region" aria-labelledby="faq-q-{i}">{body}</div>\n'
                  f'          </div>\n')
     return ('  <section class="section section-alt" id="faq" aria-labelledby="faq-heading">\n    <div class="container">\n      <div class="ghfaq-wrap">\n'
             '        <h2 class="section-title" id="faq-heading">Frequently asked questions</h2>\n        <div class="ghfaq-list">\n' + rows +
             '        </div>\n      </div>\n    </div>\n'
-            "    <script>document.querySelectorAll('.ghfaq-q').forEach(function(b){b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));document.getElementById(b.getAttribute('aria-controls')).hidden=o;});});</script>\n"
+            "    <script>document.querySelectorAll('.ghfaq-q').forEach(function(b){var a=document.getElementById(b.getAttribute('aria-controls'));a.hidden=true;b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));a.hidden=o;});});</script>\n"
             '  </section>\n\n')
 
 n = 0; log = []; published = 0
