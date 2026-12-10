@@ -1,6 +1,6 @@
 # GreaterHeight Technologies
 
-> GreaterHeight Technologies Limited is a Lagos-based IT consulting and software development firm founded in 2010. We deliver software engineering, cloud, AI, data, and digital transformation services to individuals, businesses, organisations, and nations in Nigeria, Africa, the UK, USA, and Dubai. Our tagline is "Raising the bar of Technology."
+> GreaterHeight Technologies Limited is a Lagos-based IT consulting and software development firm founded in 2010. We deliver software engineering, cloud, AI, data, and digital transformation services to individuals, businesses, organisations, and nations in Nigeria, Africa, the UK, USA, and Dubai. We sit where technology and business strategy are one: software and data engineering, analytics, AI, consulting, cloud, and digital PR and authority, the full technology and business stack in one team.
 
 ## Services
 
