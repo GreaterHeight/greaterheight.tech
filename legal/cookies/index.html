@@ -1134,24 +1134,7 @@ document.getElementById('back-to-top').classList.toggle('visible', s > 400); }
     /* Back to top */
     document.getElementById('back-to-top').addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
 
-    /* Mega menu */
-    const navItems = document.querySelectorAll('.nav-item');
-    let activePanel = null;
-    function closeAll() { navItems.forEach(function (item) { const btn = item.querySelector('.nav-link'); const panel = item.querySelector('.mega-panel'); if (btn) btn.setAttribute('aria-expanded', 'false'); if (panel) panel.classList.remove('open'); }); activePanel = null; }
-    navItems.forEach(function (item) {
-      const btn = item.querySelector('button.nav-link'), panel = item.querySelector('.mega-panel');
-      if (!btn || !panel) return;
-      btn.addEventListener('click', function (e) { e.stopPropagation(); const isOpen = panel.classList.contains('open'); closeAll(); if (!isOpen) { btn.setAttribute('aria-expanded', 'true'); panel.classList.add('open'); activePanel = panel; const r = panel.getBoundingClientRect(); if (r.right > window.innerWidth - 16) { panel.style.left = 'auto'; panel.style.right = '0'; panel.style.transform = 'translateY(0)'; } } });
-      let _t;
-      function open() { closeAll(); btn.setAttribute('aria-expanded', 'true'); panel.classList.add('open'); activePanel = panel; const r = panel.getBoundingClientRect(); if (r.right > window.innerWidth - 16) { panel.style.left = 'auto'; panel.style.right = '0'; panel.style.transform = 'translateY(0)'; } }
-      function close() { _t = setTimeout(function () { btn.setAttribute('aria-expanded', 'false'); panel.classList.remove('open'); activePanel = null; panel.style.left = ''; panel.style.right = ''; panel.style.transform = ''; }, 150); }
-      item.addEventListener('mouseenter', function () { clearTimeout(_t); open(); });
-      item.addEventListener('mouseleave', close);
-      panel.addEventListener('mouseenter', function () { clearTimeout(_t); });
-      panel.addEventListener('mouseleave', close);
-    });
-    document.addEventListener('click', closeAll);
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeAll(); });
+
 
     /* Scroll reveal */
     if ('IntersectionObserver' in window) { const io = new IntersectionObserver(function (entries) { entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } }); }, { threshold: 0.12 }); document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); }); } else { document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('visible'); }); }
@@ -1257,6 +1240,7 @@ document.addEventListener('click', function(e){
 
 /* ---- MOBILE NAV (canonical) ---- */
 var hamBtn = document.getElementById('ham-btn');
+var mobileNav = document.getElementById('mobile-nav');
 var drawerClose = document.getElementById('drawer-close');
 function openMobile(){
   if(mobileNav) mobileNav.classList.add('open');
@@ -1282,49 +1266,6 @@ window.toggleDrawer = function(btn){
   if(!isOpen) sub.classList.add('open');
 };
 
-/* ---- SEARCH (canonical) ---- */
-var searchInput = searchOverlay ? searchOverlay.querySelector('input[type="search"]') : null;
-var searchResults = searchOverlay ? searchOverlay.querySelector('.search-results') : null;
-var searchBtn = document.getElementById('search-btn');
-var searchEscBtn = searchOverlay ? searchOverlay.querySelector('.search-esc-badge') : null;
-function openSearch(){
-  if(!searchOverlay) return;
-  searchOverlay.setAttribute('aria-hidden','false');
-  if(searchInput){ searchInput.value=''; searchInput.focus(); }
-  if(searchResults) searchResults.innerHTML='';
-}
-function closeSearch(){
-  if(!searchOverlay) return;
-  searchOverlay.setAttribute('aria-hidden','true');
-}
-if(searchBtn) searchBtn.addEventListener('click', openSearch);
-if(searchEscBtn) searchEscBtn.addEventListener('click', closeSearch);
-if(searchOverlay) searchOverlay.addEventListener('click', function(e){
-  if(e.target===searchOverlay) closeSearch();
-});
-document.addEventListener('keydown', function(e){
-  if(e.key==='Escape' && searchOverlay && searchOverlay.classList.contains('open')) closeSearch();
-  if((e.key==='/' || (e.ctrlKey && e.key==='k')) && !searchOverlay.classList.contains('open')){
-    e.preventDefault(); openSearch();
-  }
-});
-if(searchInput) searchInput.addEventListener('input', function(){
-  var q = this.value.trim().toLowerCase();
-  if(!searchResults) return;
-  searchResults.innerHTML = '';
-  if(!q) return;
-  var hits = SEARCH_INDEX.filter(function(item){
-    return item.title.toLowerCase().includes(q) || (item.cat && item.cat.toLowerCase().includes(q));
-  }).slice(0,8);
-  hits.forEach(function(item){
-    var a = document.createElement('a');
-    a.href = item.url;
-    a.className = 'search-result-item';
-    a.setAttribute('role','option');
-    a.innerHTML = '<div class="search-result-text"><div class="search-result-title">'+item.title+'</div><div class="search-result-path">'+item.url+'</div></div>';
-    searchResults.appendChild(a);
-  });
-});
 
     }());
   </script>
@@ -1334,6 +1275,141 @@ if ('serviceWorker' in navigator) {
     navigator.serviceWorker.register('/sw.js');
   });
 }
+</script>
+<script>
+/* ---- SITE SEARCH ---- */
+var SEARCH_INDEX=[
+  {title:'Who We Are',path:'/who-we-are/',group:'Company',category:'company'},
+  {title:'Company Overview',path:'/who-we-are/company-overview/',group:'Company',category:'company'},
+  {title:'Core Purpose & Mission',path:'/who-we-are/core-purpose-mission/',group:'Company',category:'company'},
+  {title:'Our Values',path:'/who-we-are/our-values/',group:'Company',category:'company'},
+  {title:'Our Approach',path:'/who-we-are/our-approach/',group:'Company',category:'company'},
+  {title:'Our Team',path:'/who-we-are/our-team/',group:'Company',category:'company'},
+  {title:'Why GreaterHeight',path:'/who-we-are/why-greaterheight/',group:'Company',category:'company'},
+  {title:'Careers',path:'/culture/career-opportunities/',group:'Company',category:'company'},
+  {title:'Case Studies',path:'/case-studies/',group:'Company',category:'company'},
+  {title:'Insights',path:'/insights/',group:'Company',category:'company'},
+  {title:'Client Testimonials',path:'/insights/testimonials/',group:'Company',category:'company'},
+  {title:'What We Do',path:'/what-we-do/',group:'Services',category:'service'},
+  {title:'Custom Software Development',path:'/what-we-do/engineering/custom-software/',group:'Services',category:'service'},
+  {title:'Mobile App Development',path:'/what-we-do/engineering/mobile-app/',group:'Services',category:'service'},
+  {title:'Web Application Development',path:'/what-we-do/engineering/web-application/',group:'Services',category:'service'},
+  {title:'Cross Platform App Development',path:'/what-we-do/engineering/cross-platform/',group:'Services',category:'service'},
+  {title:'MVP Development',path:'/what-we-do/engineering/mvp/',group:'Services',category:'service'},
+  {title:'SaaS Development',path:'/what-we-do/engineering/saas/',group:'Services',category:'service'},
+  {title:'AI Consulting',path:'/what-we-do/ai/consulting/',group:'Services',category:'service'},
+  {title:'AI-Augmented Development',path:'/what-we-do/ai/augmented-development/',group:'Services',category:'service'},
+  {title:'Generative AI & LLMs',path:'/what-we-do/ai/generative-ai-llms/',group:'Services',category:'service'},
+  {title:'AI Agents & Automation',path:'/what-we-do/ai/agents-automation/',group:'Services',category:'service'},
+  {title:'Data Engineering',path:'/what-we-do/data/engineering/',group:'Services',category:'service'},
+  {title:'Analytics & Business Intelligence',path:'/what-we-do/data/analytics-bi/',group:'Services',category:'service'},
+  {title:'Cloud Migration',path:'/what-we-do/data/cloud-migration/',group:'Services',category:'service'},
+  {title:'Cloud & DevOps',path:'/what-we-do/data/cloud-devops/',group:'Services',category:'service'},
+  {title:'Digital Transformation',path:'/what-we-do/enterprise/digital-transformation/',group:'Services',category:'service'},
+  {title:'Legacy Modernisation',path:'/what-we-do/enterprise/legacy-modernisation/',group:'Services',category:'service'},
+  {title:'IT Strategy Consulting',path:'/what-we-do/enterprise/consulting/',group:'Services',category:'service'},
+  {title:'Blockchain',path:'/what-we-do/enterprise/blockchain/',group:'Services',category:'service'},
+  {title:'Internet of Things (IoT)',path:'/what-we-do/enterprise/iot/',group:'Services',category:'service'},
+  {title:'SEO — Search Engine Optimisation',path:'/what-we-do/marketing/seo/',group:'Digital Marketing',category:'service'},
+  {title:'Personal Branding',path:'/what-we-do/marketing/personal-branding/',group:'Digital Marketing',category:'service'},
+  {title:'Social Media Marketing',path:'/what-we-do/marketing/social-media/',group:'Digital Marketing',category:'service'},
+  {title:'Content Development',path:'/what-we-do/marketing/content/',group:'Digital Marketing',category:'service'},
+  {title:'PPC Advertising',path:'/what-we-do/marketing/ppc/',group:'Digital Marketing',category:'service'},
+  {title:'Online Reputation Management',path:'/what-we-do/marketing/online-reputation/',group:'Digital Marketing',category:'service'},
+  {title:'Display Advertising',path:'/what-we-do/marketing/display/',group:'Digital Marketing',category:'service'},
+  {title:'Lead Generation',path:'/what-we-do/marketing/lead-gen/',group:'Digital Marketing',category:'service'},
+  {title:'CRO — Conversion Rate Optimisation',path:'/what-we-do/marketing/cro/',group:'Digital Marketing',category:'service'},
+  {title:'Digital PR & Communication',path:'/what-we-do/digital-pr-communication/',group:'Digital Marketing',category:'service'},
+  {title:'Thought Leadership',path:'/what-we-do/digital-pr-communication/thought-leadership/',group:'Digital Marketing',category:'service'},
+  {title:'Media Placement & Pricing',path:'/what-we-do/digital-pr-communication/media-placement/',group:'Digital Marketing',category:'service'},
+  {title:'DigitalSIWES',path:'/products/digitalsiwes/',group:'Products',category:'service'},
+  {title:'SearchArtisans',path:'/products/searchartisans/',group:'Products',category:'service'},
+  {title:'eCertMan',path:'/products/ecertman/',group:'Products',category:'service'},
+  {title:'MatrimonyRoll',path:'/products/matrimonyroll/',group:'Products',category:'service'},
+  {title:'GreaterHeight Academy',path:'/products/greaterheight-academy/',group:'Products',category:'service'},
+  {title:'Personal Brand Authority — Dr. Julius Olugbade',path:'/case-studies/julius-olugbade/',group:'Case Studies',category:'client'},
+  {title:'Fintech Platform Case Study',path:'/case-studies/fintech-platform/',group:'Case Studies',category:'client'},
+  {title:'AI Telehealth Case Study',path:'/case-studies/ai-telehealth/',group:'Case Studies',category:'client'},
+  {title:'Salon Booking App Case Study',path:'/case-studies/salon-booking/',group:'Case Studies',category:'client'},
+  {title:'For Individuals',path:'/who-we-serve/individuals/',group:'Clients',category:'client'},
+  {title:'For Businesses & Startups',path:'/who-we-serve/businesses/',group:'Clients',category:'client'},
+  {title:'For Organisations',path:'/who-we-serve/organisations/',group:'Clients',category:'client'},
+  {title:'For Nations',path:'/who-we-serve/nations/',group:'Clients',category:'client'},
+  {title:'Industries',path:'/industries/',group:'Industries',category:'industry'},
+  {title:'Fintech & Banking',path:'/industries/financial-technology/',group:'Industries',category:'industry'},
+  {title:'Healthcare',path:'/industries/healthcare/',group:'Industries',category:'industry'},
+  {title:'Telecoms',path:'/industries/telecoms/',group:'Industries',category:'industry'},
+  {title:'Oil & Gas',path:'/industries/oil-gas/',group:'Industries',category:'industry'},
+  {title:'Public Sector',path:'/industries/public-sector/',group:'Industries',category:'industry'},
+  {title:'Retail & E-Commerce',path:'/industries/retail-ecommerce/',group:'Industries',category:'industry'},
+  {title:'Education & eLearning',path:'/industries/education-elearning/',group:'Industries',category:'industry'},
+  {title:'Real Estate',path:'/industries/real-estate/',group:'Industries',category:'industry'},
+  {title:'How We Do It',path:'/how-we-do-it/',group:'Approach',category:'approach'},
+  {title:'Contact Us',path:'/contact/',group:'Contact',category:'contact'},
+  {title:'Blog & Articles',path:'/insights/blog/',group:'Insights',category:'company'},
+  {title:'White Papers',path:'/insights/white-papers/',group:'Insights',category:'company'},
+  {title:'Webinars',path:'/insights/webinars/',group:'Insights',category:'company'},
+  {title:'FAQs',path:'/insights/faq/',group:'Insights',category:'company'},
+];
+var CATEGORY_ICONS={
+  company:'<circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>',
+  service:'<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>',
+  approach:'<path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>',
+  client:'<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
+  industry:'<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>',
+  contact:'<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>',
+};
+(function(){
+  var overlay=document.getElementById('search-overlay');
+  var btn=document.getElementById('search-btn');
+  var input,results,activeIdx=-1;
+  if(!overlay)return;
+  function openSearch(){overlay.classList.add('open');overlay.setAttribute('aria-hidden','false');if(input)input.focus();document.body.style.overflow='hidden';}
+  function closeSearch(){overlay.classList.remove('open');overlay.setAttribute('aria-hidden','true');document.body.style.overflow='';if(input)input.value='';if(results)results.innerHTML='';activeIdx=-1;}
+  if(btn)btn.addEventListener('click',openSearch);
+  document.addEventListener('keydown',function(e){
+    if((e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA')||(e.ctrlKey&&e.key==='k')){e.preventDefault();openSearch();}
+    if(e.key==='Escape'&&overlay.classList.contains('open'))closeSearch();
+  });
+  overlay.addEventListener('click',function(e){if(e.target===overlay)closeSearch();});
+  overlay.querySelector('.search-esc-badge').addEventListener('click',closeSearch);
+  input=overlay.querySelector('.search-input-row input');
+  results=overlay.querySelector('.search-results');
+  function escHtml(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+  function filter(q){
+    q=q.toLowerCase().trim();results.innerHTML='';activeIdx=-1;
+    if(!q)return;
+    var matched=SEARCH_INDEX.filter(function(item){return item.title.toLowerCase().includes(q)||item.group.toLowerCase().includes(q)||item.path.toLowerCase().includes(q);});
+    if(!matched.length){results.innerHTML='<p style="padding:1.5rem 1.25rem;color:var(--txt-3,#9A9A94);font-size:.9rem;">No results for <strong>'+escHtml(q)+'</strong></p>';return;}
+    var groups={};
+    matched.forEach(function(item){if(!groups[item.group])groups[item.group]=[];groups[item.group].push(item);});
+    Object.keys(groups).forEach(function(grp){
+      var head=document.createElement('div');head.className='search-result-group-head';head.textContent=grp;results.appendChild(head);
+      groups[grp].forEach(function(item){
+        var icon=CATEGORY_ICONS[item.category]||CATEGORY_ICONS.service;
+        var el=document.createElement('a');
+        el.className='search-result-item';
+        el.href=item.path;
+        el.setAttribute('role','option');
+        el.innerHTML='<div class="search-result-icon"><svg viewBox="0 0 24 24" aria-hidden="true">'+icon+'</svg></div>'
+          +'<div class="search-result-text"><div class="search-result-title">'+escHtml(item.title)+'</div>'
+          +'<div class="search-result-path">greaterheight.tech'+escHtml(item.path)+'</div></div>'
+          +'<span class="search-result-enter">&#8629; open</span>';
+        el.addEventListener('click',function(e){e.preventDefault();closeSearch();window.location.href=item.path;});
+        results.appendChild(el);
+      });
+    });
+  }
+  function getItems(){return Array.from(results.querySelectorAll('.search-result-item'));}
+  function setActive(idx){var items=getItems();items.forEach(function(el,i){el.classList.toggle('active',i===idx);});if(items[idx])items[idx].scrollIntoView({block:'nearest'});activeIdx=idx;}
+  input.addEventListener('input',function(){filter(input.value);});
+  overlay.addEventListener('keydown',function(e){
+    var items=getItems();
+    if(e.key==='ArrowDown'){e.preventDefault();setActive(Math.min(activeIdx+1,items.length-1));}
+    else if(e.key==='ArrowUp'){e.preventDefault();setActive(Math.max(activeIdx-1,0));}
+    else if(e.key==='Enter'&&activeIdx>=0&&items[activeIdx]){var href=items[activeIdx].href;closeSearch();window.location.href=href;}
+  });
+})();
 </script>
 </body>
 </html>

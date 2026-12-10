@@ -1361,20 +1361,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
     window.addEventListener('scroll',function(){var s=window.scrollY,d=document.documentElement.scrollHeight-window.innerHeight;progressBar.style.width=(d>0?(s/d)*100:0)+'%';
 btt.classList.toggle('visible',s>400)},{passive:true});
     btt.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
-    function closeAll(){navItems.forEach(function(item){var btn=item.querySelector('.nav-link'),panel=item.querySelector('.mega-panel');if(btn)btn.setAttribute('aria-expanded','false');if(panel)panel.classList.remove('open')})}
-    navItems.forEach(function(item){
-      var btn=item.querySelector('button.nav-link'),panel=item.querySelector('.mega-panel');
-      if(!btn||!panel)return;
-      var _t;
-      function openP(){closeAll();btn.setAttribute('aria-expanded','true');panel.classList.add('open');var r=panel.getBoundingClientRect();if(r.right>window.innerWidth-16){panel.style.left='auto';panel.style.right='0';panel.style.transform='translateY(0)';}}
-      function closeP(){_t=setTimeout(function(){btn.setAttribute('aria-expanded','false');panel.classList.remove('open');panel.style.left='';panel.style.right='';panel.style.transform='';},150);}
-      item.addEventListener('mouseenter',function(){clearTimeout(_t);openP();});
-      item.addEventListener('mouseleave',closeP);
-      panel.addEventListener('mouseenter',function(){clearTimeout(_t);});
-      panel.addEventListener('mouseleave',closeP);
-      btn.addEventListener('click',function(e){e.stopPropagation();var isOpen=panel.classList.contains('open');closeAll();if(!isOpen){btn.setAttribute('aria-expanded','true');panel.classList.add('open')}});
-    });
-    document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll()});
+
     
     
     if('IntersectionObserver'in window){var io=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting){entry.target.classList.add('visible');io.unobserve(entry.target)}})},{threshold:0.1});document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)})}else{document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('visible')})}

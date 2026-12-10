@@ -122,6 +122,21 @@ for fn in ('llms.txt', 'llms-full.txt'):
             elif os.path.isfile(target) and 'http-equiv="refresh"' in read(target):
                 errors.append(f'{fn} links to a redirect stub: {u}')
 
+# inline search index: every entry must point at a real page (a stale entry sends searchers to a 404)
+for p, kind in info.items():
+    if kind not in ('real', 'article'):
+        continue
+    m = re.search(r'var SEARCH_INDEX\s*=\s*\[(.*?)\n\s*\];', read(p), re.S)
+    if not m:
+        continue
+    for u in sorted(set(re.findall(r"(?:path|url):\s*'([^']+)'", m.group(1)))):
+        q = u.split('#')[0].split('?')[0].strip('/')
+        target = 'index.html' if q == '' else q + '/index.html'
+        if not os.path.isfile(target):
+            errors.append(f'{p}: search index entry points at a missing page: {u}')
+        elif 'http-equiv="refresh"' in read(target):
+            errors.append(f'{p}: search index entry points at a redirect stub: {u}')
+
 if os.path.isfile('sitemap.xml'):
     sm = read('sitemap.xml')
     listed = {norm(re.sub(r'^https?://[^/]+', '', u)) for u in re.findall(r'<loc>([^<]+)</loc>', sm)}

@@ -47,32 +47,7 @@
     ]
   }
   </script>
-  <script>
-var SEARCH_INDEX=[
-  {title:'Who We Are',path:'/who-we-are/',group:'Company',category:'company'},
-  {title:'Company Overview',path:'/who-we-are/company-overview/',group:'Company',category:'company'},
-  {title:'Our Team',path:'/who-we-are/our-team/',group:'Company',category:'company'},
-  {title:'Case Studies',path:'/case-studies/',group:'Company',category:'company'},
-  {title:'Insights',path:'/insights/',group:'Company',category:'company'},
-  {title:'Careers',path:'/culture/career-opportunities/',group:'Company',category:'company'},
-  {title:'What We Do',path:'/what-we-do/',group:'Services',category:'service'},
-  {title:'AI Consulting',path:'/what-we-do/ai/consulting/',group:'Services',category:'service'},
-  {title:'Generative AI & LLMs',path:'/what-we-do/ai/generative-ai-llms/',group:'Services',category:'service'},
-  {title:'AI Agents & Automation',path:'/what-we-do/ai/agents-automation/',group:'Services',category:'service'},
-  {title:'Production Assurance',path:'/what-we-do/ai/production-assurance/',group:'Services',category:'service'},
-  {title:'Data Engineering',path:'/what-we-do/data/engineering/',group:'Services',category:'service'},
-  {title:'Data Warehouse',path:'/what-we-do/data/warehouse/',group:'Services',category:'service'},
-  {title:'Analytics & BI',path:'/what-we-do/data/analytics-bi/',group:'Services',category:'service'},
-  {title:'Cloud Migration',path:'/what-we-do/data/cloud-migration/',group:'Services',category:'service'},
-  {title:'Cloud & DevOps',path:'/what-we-do/data/cloud-devops/',group:'Services',category:'service'},
-  {title:'Custom Software Development',path:'/what-we-do/engineering/custom-software/',group:'Services',category:'service'},
-  {title:'SaaS Development',path:'/what-we-do/engineering/saas/',group:'Services',category:'service'},
-  {title:'SEO',path:'/what-we-do/marketing/seo/',group:'Digital Marketing',category:'service'},
-  {title:'Contact Us',path:'/contact/',group:'Contact',category:'contact'},
-];
-var CATEGORY_ICONS={company:'<circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>',service:'<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>',contact:'<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>'};
-(function(){var overlay=document.getElementById('search-overlay');var btn=document.getElementById('search-btn');var input,results,activeIdx=-1;if(!overlay)return;function openSearch(){overlay.classList.add('open');overlay.setAttribute('aria-hidden','false');if(input)input.focus();document.body.style.overflow='hidden';}function closeSearch(){overlay.classList.remove('open');overlay.setAttribute('aria-hidden','true');document.body.style.overflow='';if(input)input.value='';if(results)results.innerHTML='';activeIdx=-1;}if(btn)btn.addEventListener('click',openSearch);document.addEventListener('keydown',function(e){if((e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA')||(e.ctrlKey&&e.key==='k')){e.preventDefault();openSearch();}if(e.key==='Escape'&&overlay.classList.contains('open'))closeSearch();});overlay.addEventListener('click',function(e){if(e.target===overlay)closeSearch();});overlay.querySelector('.search-esc-badge').addEventListener('click',closeSearch);input=overlay.querySelector('.search-input-row input');results=overlay.querySelector('.search-results');function escHtml(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}function filter(q){q=q.toLowerCase().trim();results.innerHTML='';activeIdx=-1;if(!q)return;var matched=SEARCH_INDEX.filter(function(item){return item.title.toLowerCase().includes(q)||item.group.toLowerCase().includes(q)||item.path.toLowerCase().includes(q);});if(!matched.length){results.innerHTML='<p style="padding:1.5rem 1.25rem;color:var(--txt-3,#9A9A94);font-size:.9rem;">No results for <strong>'+escHtml(q)+'</strong></p>';return;}var groups={};matched.forEach(function(item){if(!groups[item.group])groups[item.group]=[];groups[item.group].push(item);});Object.keys(groups).forEach(function(grp){var head=document.createElement('div');head.className='search-result-group-head';head.textContent=grp;results.appendChild(head);groups[grp].forEach(function(item){var icon=CATEGORY_ICONS[item.category]||CATEGORY_ICONS.service;var el=document.createElement('a');el.className='search-result-item';el.href=item.path;el.setAttribute('role','option');el.innerHTML='<div class="search-result-icon"><svg viewBox="0 0 24 24" aria-hidden="true">'+icon+'</svg></div><div class="search-result-text"><div class="search-result-title">'+escHtml(item.title)+'</div><div class="search-result-path">greaterheight.tech'+escHtml(item.path)+'</div></div><span class="search-result-enter">&#8629; open</span>';el.addEventListener('click',function(e){e.preventDefault();closeSearch();window.location.href=item.path;});results.appendChild(el);});});} function getItems(){return Array.from(results.querySelectorAll('.search-result-item'));}function setActive(idx){var items=getItems();items.forEach(function(el,i){el.classList.toggle('active',i===idx);});if(items[idx])items[idx].scrollIntoView({block:'nearest'});activeIdx=idx;}input.addEventListener('input',function(){filter(input.value);});overlay.addEventListener('keydown',function(e){var items=getItems();if(e.key==='ArrowDown'){e.preventDefault();setActive(Math.min(activeIdx+1,items.length-1));}else if(e.key==='ArrowUp'){e.preventDefault();setActive(Math.max(activeIdx-1,0));}else if(e.key==='Enter'&&activeIdx>=0&&items[activeIdx]){var href=items[activeIdx].href;closeSearch();window.location.href=href;}});})();
-  </script>
+  
 
   <style>
     :root{--forest:#0D3D28;--forest-deep:#003020;--teal:#005A3C;--teal-mid:#1A7A5E;--teal-glow:#1EB496;--mint:#97EFC9;--teal-lite:#EAF5F1;--teal-pale:#F4FBF8;--cr:#8C0D0C;--cr-mid:#B41414;--cr-lite:#F5EDED;--cr-pale:#FDF6F6;--wine:#6B0F1A;--cream:#FDFAF4;--light:#E8E4DC;--white:#FFFFFF;--gold:#C9A84C;--grad-rule:linear-gradient(to right,#8C0D0C,#1EB496);--bg:#FDFAF4;--bg-alt:#F7F3EC;--bg-dark:#003020;--bg-card:#FFFFFF;--border:#E8E4DC;--txt:#2E2E2C;--txt-2:#6A6A64;--txt-3:#9A9A94;--font:"Lato",Arial,sans-serif;--r:12px;color-scheme:light;--sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-5:24px;--sp-6:32px;--sp-7:48px;--sp-8:64px;--sp-9:96px;--sp-10:128px;--ts-xs:.75rem;--ts-sm:.875rem;--ts-base:1rem;--ts-md:1.125rem;--ts-lg:1.25rem;--ts-xl:1.5rem;--ts-2xl:1.875rem;--ts-3xl:2.25rem;--ts-4xl:3rem;--ts-5xl:3.75rem;--sh-sm:0 1px 3px rgba(0,0,0,.06),0 1px 2px rgba(0,0,0,.04);--sh-md:0 4px 16px rgba(0,0,0,.07),0 2px 6px rgba(0,0,0,.04);--sh-lg:0 12px 40px rgba(0,0,0,.09),0 4px 12px rgba(0,0,0,.05);--ease-out:cubic-bezier(.16,1,.3,1);--dur-fast:220ms;--dur-med:380ms;--dur-slow:600ms;}
@@ -541,5 +516,31 @@ var CATEGORY_ICONS={company:'<circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.
   if('IntersectionObserver' in window){var io=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}});},{threshold:.08});revealEls.forEach(function(el){io.observe(el);});}else{revealEls.forEach(function(el){el.classList.add('visible');});}
 })();
 </script>
+<script>
+var SEARCH_INDEX=[
+  {title:'Who We Are',path:'/who-we-are/',group:'Company',category:'company'},
+  {title:'Company Overview',path:'/who-we-are/company-overview/',group:'Company',category:'company'},
+  {title:'Our Team',path:'/who-we-are/our-team/',group:'Company',category:'company'},
+  {title:'Case Studies',path:'/case-studies/',group:'Company',category:'company'},
+  {title:'Insights',path:'/insights/',group:'Company',category:'company'},
+  {title:'Careers',path:'/culture/career-opportunities/',group:'Company',category:'company'},
+  {title:'What We Do',path:'/what-we-do/',group:'Services',category:'service'},
+  {title:'AI Consulting',path:'/what-we-do/ai/consulting/',group:'Services',category:'service'},
+  {title:'Generative AI & LLMs',path:'/what-we-do/ai/generative-ai-llms/',group:'Services',category:'service'},
+  {title:'AI Agents & Automation',path:'/what-we-do/ai/agents-automation/',group:'Services',category:'service'},
+  {title:'Production Assurance',path:'/what-we-do/ai/production-assurance/',group:'Services',category:'service'},
+  {title:'Data Engineering',path:'/what-we-do/data/engineering/',group:'Services',category:'service'},
+  {title:'Data Warehouse',path:'/what-we-do/data/warehouse/',group:'Services',category:'service'},
+  {title:'Analytics & BI',path:'/what-we-do/data/analytics-bi/',group:'Services',category:'service'},
+  {title:'Cloud Migration',path:'/what-we-do/data/cloud-migration/',group:'Services',category:'service'},
+  {title:'Cloud & DevOps',path:'/what-we-do/data/cloud-devops/',group:'Services',category:'service'},
+  {title:'Custom Software Development',path:'/what-we-do/engineering/custom-software/',group:'Services',category:'service'},
+  {title:'SaaS Development',path:'/what-we-do/engineering/saas/',group:'Services',category:'service'},
+  {title:'SEO',path:'/what-we-do/marketing/seo/',group:'Digital Marketing',category:'service'},
+  {title:'Contact Us',path:'/contact/',group:'Contact',category:'contact'},
+];
+var CATEGORY_ICONS={company:'<circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>',service:'<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>',contact:'<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>'};
+(function(){var overlay=document.getElementById('search-overlay');var btn=document.getElementById('search-btn');var input,results,activeIdx=-1;if(!overlay)return;function openSearch(){overlay.classList.add('open');overlay.setAttribute('aria-hidden','false');if(input)input.focus();document.body.style.overflow='hidden';}function closeSearch(){overlay.classList.remove('open');overlay.setAttribute('aria-hidden','true');document.body.style.overflow='';if(input)input.value='';if(results)results.innerHTML='';activeIdx=-1;}if(btn)btn.addEventListener('click',openSearch);document.addEventListener('keydown',function(e){if((e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA')||(e.ctrlKey&&e.key==='k')){e.preventDefault();openSearch();}if(e.key==='Escape'&&overlay.classList.contains('open'))closeSearch();});overlay.addEventListener('click',function(e){if(e.target===overlay)closeSearch();});overlay.querySelector('.search-esc-badge').addEventListener('click',closeSearch);input=overlay.querySelector('.search-input-row input');results=overlay.querySelector('.search-results');function escHtml(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}function filter(q){q=q.toLowerCase().trim();results.innerHTML='';activeIdx=-1;if(!q)return;var matched=SEARCH_INDEX.filter(function(item){return item.title.toLowerCase().includes(q)||item.group.toLowerCase().includes(q)||item.path.toLowerCase().includes(q);});if(!matched.length){results.innerHTML='<p style="padding:1.5rem 1.25rem;color:var(--txt-3,#9A9A94);font-size:.9rem;">No results for <strong>'+escHtml(q)+'</strong></p>';return;}var groups={};matched.forEach(function(item){if(!groups[item.group])groups[item.group]=[];groups[item.group].push(item);});Object.keys(groups).forEach(function(grp){var head=document.createElement('div');head.className='search-result-group-head';head.textContent=grp;results.appendChild(head);groups[grp].forEach(function(item){var icon=CATEGORY_ICONS[item.category]||CATEGORY_ICONS.service;var el=document.createElement('a');el.className='search-result-item';el.href=item.path;el.setAttribute('role','option');el.innerHTML='<div class="search-result-icon"><svg viewBox="0 0 24 24" aria-hidden="true">'+icon+'</svg></div><div class="search-result-text"><div class="search-result-title">'+escHtml(item.title)+'</div><div class="search-result-path">greaterheight.tech'+escHtml(item.path)+'</div></div><span class="search-result-enter">&#8629; open</span>';el.addEventListener('click',function(e){e.preventDefault();closeSearch();window.location.href=item.path;});results.appendChild(el);});});} function getItems(){return Array.from(results.querySelectorAll('.search-result-item'));}function setActive(idx){var items=getItems();items.forEach(function(el,i){el.classList.toggle('active',i===idx);});if(items[idx])items[idx].scrollIntoView({block:'nearest'});activeIdx=idx;}input.addEventListener('input',function(){filter(input.value);});overlay.addEventListener('keydown',function(e){var items=getItems();if(e.key==='ArrowDown'){e.preventDefault();setActive(Math.min(activeIdx+1,items.length-1));}else if(e.key==='ArrowUp'){e.preventDefault();setActive(Math.max(activeIdx-1,0));}else if(e.key==='Enter'&&activeIdx>=0&&items[activeIdx]){var href=items[activeIdx].href;closeSearch();window.location.href=href;}});})();
+  </script>
 </body>
 </html>
