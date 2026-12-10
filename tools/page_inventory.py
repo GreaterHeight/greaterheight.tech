@@ -112,6 +112,16 @@ for p, kind in info.items():
         elif len(html.unescape(a.group(1)).strip()) > 125:
             errors.append(f'{p}: alt text over 125 chars ({len(a.group(1))}): {src}')
 
+# llms files: every link must resolve to a real page (not missing, not a redirect stub)
+for fn in ('llms.txt', 'llms-full.txt'):
+    if os.path.isfile(fn):
+        for u in sorted(set(re.findall(r'\]\(https://greaterheight\.tech([^)\s]*)\)', read(fn)))):
+            target = 'index.html' if u in ('', '/') else u.strip('/') + '/index.html'
+            if not (os.path.isfile(target) or os.path.isfile(u.strip('/'))):
+                errors.append(f'{fn} links to a page that does not exist: {u}')
+            elif os.path.isfile(target) and 'http-equiv="refresh"' in read(target):
+                errors.append(f'{fn} links to a redirect stub: {u}')
+
 if os.path.isfile('sitemap.xml'):
     sm = read('sitemap.xml')
     listed = {norm(re.sub(r'^https?://[^/]+', '', u)) for u in re.findall(r'<loc>([^<]+)</loc>', sm)}
