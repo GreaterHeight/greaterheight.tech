@@ -46,7 +46,7 @@ def rewrite(path, s):
     og_title = have.get('og:title') or title
     og_desc = have.get('og:description') or desc
     img = f'{SITE}/assets/images/og/pages/{slug_for(path)}.jpg'
-    alt = esc(h1_text(s)) + ', GreaterHeight Technologies'
+    alt = 'GreaterHeight Technologies: ' + esc(h1_text(s))
     block = [
         ('property', 'og:type', have.get('og:type') or 'website'),
         ('property', 'og:url', have.get('og:url') or url),
