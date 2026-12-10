@@ -332,6 +332,54 @@
 @media(min-width:901px) and (max-width:1060px){.logo-img{height:32px;}.nav-item>button,.nav-item>a{padding:10px 6px;font-size:.7rem;letter-spacing:.02em;}.nav-cta .btn-primary{padding:8px 10px;font-size:.75rem;}.nav-search-trigger button{width:28px;height:28px;}}
 @media(min-width:901px) and (max-width:960px){.header-inner{gap:.5rem;padding:0 .75rem;}.logo-img{height:28px;}.nav-item>button,.nav-item>a{padding:10px 4px;font-size:.66rem;letter-spacing:.01em;gap:3px;}.nav-cta .btn-primary{padding:7px 8px;font-size:.7rem;}.nav-search-trigger button{width:26px;height:26px;}}
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you handle connectivity in locations with poor or unreliable GSM coverage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "This is the first question we ask in any Nigerian IoT engagement because it determines the architecture of the connectivity and edge layers. We evaluate the specific site locations against available network options — 2G, 3G, 4G LTE, LoRaWAN, NB-IoT, and satellite uplinks where other options are insufficient. Edge devices store data locally during outages and transmit in bulk when connectivity is restored, so there are no gaps in the historical record. For applications where real-time alerting is critical regardless of connectivity, we design local alert logic that operates without cloud connectivity."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the typical cost of an IoT deployment?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "This varies enormously based on the number of assets being monitored, the sensor types required, the connectivity approach, and the complexity of the application layer. A cold chain monitoring system for a 10-vehicle fleet is a very different cost profile from a predictive maintenance system for 60 production machines with vibration and acoustic sensors. We provide detailed estimates after a scoping engagement in which we define the system boundaries, sensor specifications, connectivity requirements, and application features. We do not quote without scoping because an unscoped quote is not a useful number."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you integrate with our existing ERP or SCADA system?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, in most cases. The platform layer of an IoT system exposes data through APIs, and we build integration connectors between those APIs and existing enterprise systems. The complexity and feasibility depend on what integration capabilities the target system exposes. We assess this during scoping and will tell you clearly if the target system's integration options are insufficient for the use case you have in mind. SAP, Oracle, and most modern ERP platforms have well-documented APIs. Older SCADA systems sometimes require a bespoke OPC-UA bridge to extract the data at all."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does it take to have sensors deployed and data flowing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A proof-of-concept deployment covering a small number of assets — enough to validate the architecture and demonstrate value at a specific site — can be live within 6 to 10 weeks from project start. A full production deployment across all target assets, with the application layer, alerting, integrations, and reporting fully developed, typically takes 4 to 9 months depending on scale. The longest lead times are usually hardware procurement and site access scheduling, not development time."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who owns the platform after deployment?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The client owns the platform. We build on cloud infrastructure registered to the client's accounts and hand over full access and documentation at deployment. We offer ongoing managed service contracts for organisations that prefer not to manage the platform infrastructure themselves — covering monitoring, updates, and hardware replacement under agreed SLAs. We also offer post-deployment support engagements for clients whose internal teams will manage the platform but who want access to our engineers for problem-solving and system expansion. Neither is mandatory."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a href="#main-content" class="skip-link">Skip to main content</a>

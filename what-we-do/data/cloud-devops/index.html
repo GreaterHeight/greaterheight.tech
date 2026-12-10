@@ -31,22 +31,56 @@
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {"@type":"Organization","@id":"https://greaterheight.tech/#organization","name":"GreaterHeight Technologies Limited","url":"https://greaterheight.tech"},
-      {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},{"@type":"ListItem","position":2,"name":"What We Do","item":"https://greaterheight.tech/what-we-do/"},{"@type":"ListItem","position":3,"name":"Data & Cloud","item":"https://greaterheight.tech/what-we-do/data/"},{"@type":"ListItem","position":4,"name":"Cloud & DevOps","item":"https://greaterheight.tech/what-we-do/data/cloud-devops/"}]},
-      {"@type":"Service","name":"Cloud & DevOps","description":"Cloud-native architecture design and DevOps engineering. We build infrastructure as code with Terraform, design and implement CI/CD pipelines, orchestrate containerised workloads with Kubernetes, and implement DevSecOps practices for organisations that need reliable, secure, and cost-efficient cloud infrastructure.","provider":{"@id":"https://greaterheight.tech/#organization"},"url":"https://greaterheight.tech/what-we-do/data/cloud-devops/"},
-      {"@type":"FAQPage","mainEntity":[
-        {"@type":"Question","name":"What is infrastructure as code and why does it matter?","acceptedAnswer":{"@type":"Answer","text":"Infrastructure as code (IaC) is the practice of defining and managing cloud infrastructure in configuration files that are version-controlled, reviewed, and deployed through automated pipelines, rather than configured manually through cloud console interfaces or ad hoc scripts. It matters for three reasons. First, repeatability: an IaC-defined environment can be reproduced exactly, which makes disaster recovery reliable and staging environments consistent with production. Second, auditability: every infrastructure change is a code commit with an author, a timestamp, and a review trail, so you can answer the question 'what changed and when' for any infrastructure component. Third, velocity: infrastructure changes that go through a code review and automated deployment pipeline are faster and safer than manual changes, because the automation catches mistakes before they reach production. The leading IaC tools are Terraform, which supports all major cloud providers and is provider-agnostic, and cloud-native tools such as CloudFormation (AWS), Bicep (Azure), and Deployment Manager (GCP), which are tightly integrated with their respective platforms."}},
-        {"@type":"Question","name":"What is Kubernetes and when should we use it?","acceptedAnswer":{"@type":"Answer","text":"Kubernetes is an open-source container orchestration platform that automates the deployment, scaling, and management of containerised applications. It is the right choice when you need to run multiple containerised services, manage traffic routing between them, scale individual services independently based on demand, and deploy updates without downtime. For a single application or a small number of services with predictable load, managed container services such as AWS ECS, Azure Container Apps, or Google Cloud Run may be a simpler and lower-cost alternative to a full Kubernetes cluster. For organisations with complex multi-service architectures, significant scale requirements, or multi-cloud deployment needs, Kubernetes provides the abstraction layer that makes infrastructure consistent across environments. Managed Kubernetes services (AWS EKS, Azure AKS, Google GKE) reduce the operational overhead of running Kubernetes itself while preserving the full platform capabilities."}},
-        {"@type":"Question","name":"What is a CI/CD pipeline and what should ours include?","acceptedAnswer":{"@type":"Answer","text":"A CI/CD pipeline is an automated workflow that takes code from a developer's commit to a running production deployment, with a series of validation and promotion stages in between. CI (Continuous Integration) covers the stages that run on every commit: compilation, unit tests, integration tests, security scans, and code quality checks. CD (Continuous Delivery or Continuous Deployment) covers the stages that promote validated code through environments: build artefact creation, deployment to staging, acceptance tests, approval gates (for Continuous Delivery) or automatic deployment (for Continuous Deployment), and deployment to production. A well-designed pipeline should provide fast feedback (a failing test should be visible within minutes of a commit), clear promotion criteria (what does code need to pass to move to the next environment), and reliable rollback (if a production deployment causes an issue, how quickly can it be reversed). The leading CI/CD tools are GitHub Actions, GitLab CI, Jenkins, and CircleCI on the CI side, and ArgoCD and FluxCD for Kubernetes-native GitOps delivery."}},
-        {"@type":"Question","name":"What is DevSecOps and how does it differ from traditional security approaches?","acceptedAnswer":{"@type":"Answer","text":"DevSecOps integrates security practices into the software development and deployment pipeline, rather than treating security as a separate review that happens after development is complete. In a traditional approach, a security team reviews the application after it has been built and before it is deployed, which means that security findings are expensive to fix (the code is already written) and slow to resolve (the team has moved on). In a DevSecOps approach, security checks are automated and run on every commit: static application security testing (SAST) scans code for vulnerabilities, software composition analysis (SCA) scans dependencies for known CVEs, container image scanning checks base images and installed packages, and secrets scanning prevents credentials from being committed to source control. Infrastructure security is validated with policy-as-code tools such as OPA or Checkov, which check Terraform configurations against security baselines before they are applied. The result is security findings that surface when they are cheapest to fix, and a continuous audit trail of every security check run against every deployment."}},
-        {"@type":"Question","name":"How do you manage cloud costs in a DevOps environment?","acceptedAnswer":{"@type":"Answer","text":"Cloud cost management in a DevOps environment requires visibility, attribution, and governance at every layer of the stack. We implement tagging strategies that attribute every cloud resource to a team, service, and environment, so that cost dashboards show which services and teams are driving spending. We implement automated policies that shut down non-production environments outside business hours, right-size compute resources based on observed utilisation patterns, and alert when spending exceeds defined thresholds. For predictable workloads, we implement Reserved Instance or Savings Plan strategies that reduce on-demand pricing by 40 to 70 per cent in exchange for a commitment to consistent usage. For Kubernetes environments, we implement cluster autoscaling and pod resource requests and limits that ensure the cluster uses only the compute it needs. Cost management is not a one-time optimisation but a continuous practice, and we establish the tooling, dashboards, and review cadences that keep cost under control as the system grows."}}
-      ]}
-    ]
-  }
-  </script>
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://greaterheight.tech/#organization",
+      "name": "GreaterHeight Technologies Limited",
+      "url": "https://greaterheight.tech"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What We Do",
+          "item": "https://greaterheight.tech/what-we-do/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Data & Cloud",
+          "item": "https://greaterheight.tech/what-we-do/data/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Cloud & DevOps",
+          "item": "https://greaterheight.tech/what-we-do/data/cloud-devops/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Cloud & DevOps",
+      "description": "Cloud-native architecture design and DevOps engineering. We build infrastructure as code with Terraform, design and implement CI/CD pipelines, orchestrate containerised workloads with Kubernetes, and implement DevSecOps practices for organisations that need reliable, secure, and cost-efficient cloud infrastructure.",
+      "provider": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "url": "https://greaterheight.tech/what-we-do/data/cloud-devops/"
+    }
+  ]
+}
+</script>
   
 
   <style>

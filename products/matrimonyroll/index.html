@@ -38,56 +38,87 @@
 
   <!-- Schema.org -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://greaterheight.tech/#organization",
-        "name": "GreaterHeight Technologies Limited",
-        "url": "https://greaterheight.tech",
-        "logo": "https://greaterheight.tech/assets/images/logo/greaterheight-logo.png",
-        "foundingDate": "2010",
-        "foundingLocation": "Lagos, Nigeria",
-        "description": "GreaterHeight Technologies is a Lagos-based IT consultancy specialising in software engineering, cloud, AI, data, and digital transformation for businesses across Africa and globally.",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "17B Debo Aina Street, Omole Phase 1, Ikeja",
-          "addressLocality": "Lagos",
-          "addressCountry": "NG"
-        },
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "telephone": "+234-913-999-9700",
-          "contactType": "customer service",
-          "email": "info@mail.greaterheight.tech"
-        },
-        "sameAs": [
-          "https://www.linkedin.com/company/greaterheight-tech"
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://greaterheight.tech/#organization",
+      "name": "GreaterHeight Technologies Limited",
+      "url": "https://greaterheight.tech",
+      "logo": "https://greaterheight.tech/assets/images/logo/greaterheight-logo.png",
+      "foundingDate": "2010",
+      "foundingLocation": "Lagos, Nigeria",
+      "description": "GreaterHeight Technologies is a Lagos-based IT consultancy specialising in software engineering, cloud, AI, data, and digital transformation for businesses across Africa and globally.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "17B Debo Aina Street, Omole Phase 1",
+        "addressLocality": "Ikeja",
+        "addressRegion": "Lagos",
+        "addressCountry": "NG"
       },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://greaterheight.tech/" },
-          { "@type": "ListItem", "position": 2, "name": "What We Do", "item": "https://greaterheight.tech/what-we-do/" },
-          { "@type": "ListItem", "position": 3, "name": "Products & Solutions", "item": "https://greaterheight.tech/products/" },
-          { "@type": "ListItem", "position": 4, "name": "MatrimonyRoll", "item": "https://greaterheight.tech/products/matrimonyroll/" }
-        ]
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+234-913-999-9700",
+        "contactType": "customer service",
+        "email": "info@mail.greaterheight.tech"
       },
-      {
-        "@type": "SoftwareApplication",
-        "name": "MatrimonyRoll",
-        "applicationCategory": "GovernmentApplication",
-        "operatingSystem": "Web",
-        "description": "Enterprise platform for end-to-end marriage registration management. Governs pre-registration, ceremony scheduling, certificate issuance, and cross-border verification for local government registries, state marriage authorities, and government ministries.",
-        "url": "https://greaterheight.tech/products/matrimonyroll/",
-        "offers": { "@type": "Offer", "priceCurrency": "NGN", "availability": "https://schema.org/InStock" },
-        "provider": { "@id": "https://greaterheight.tech/#organization" }
+      "sameAs": [
+        "https://www.linkedin.com/company/greaterheight-tech",
+        "https://twitter.com/greaterheightng",
+        "https://www.facebook.com/greaterheighttech",
+        "https://www.instagram.com/greaterheighttech",
+        "https://www.youtube.com/@greaterheighttech"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What We Do",
+          "item": "https://greaterheight.tech/what-we-do/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Products & Solutions",
+          "item": "https://greaterheight.tech/products/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "MatrimonyRoll",
+          "item": "https://greaterheight.tech/products/matrimonyroll/"
+        }
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "MatrimonyRoll",
+      "applicationCategory": "GovernmentApplication",
+      "operatingSystem": "Web",
+      "description": "Enterprise platform for end-to-end marriage registration management. Governs pre-registration, ceremony scheduling, certificate issuance, and cross-border verification for local government registries, state marriage authorities, and government ministries.",
+      "url": "https://greaterheight.tech/products/matrimonyroll/",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "NGN",
+        "availability": "https://schema.org/InStock"
+      },
+      "provider": {
+        "@id": "https://greaterheight.tech/#organization"
       }
-    ]
-  }
-  </script>
+    }
+  ]
+}
+</script>
 
   <style>
     /* ============================================================
@@ -582,6 +613,62 @@
       .stat-item:first-child,.stat-item:nth-child(2){border-top:none;}
     }
   </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can MatrimonyRoll be deployed at a single LGA level, or must it cover an entire state?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MatrimonyRoll is designed to scale from a single local government registry to a full state-wide deployment. The platform supports isolated registry instances that can later be federated into a broader network. A phased geographic rollout is the most common deployment pattern: one or two pilot registries in Phase 5, then full state coverage in Phase 6. Configuration for each registry, including its officer pool, fee schedule, and approval chain, is independent of others on the platform."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the platform handle the volume of backlogged paper-based records from before digitisation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Historical records are addressed in Phase 4 of the implementation programme through a structured data migration process. Physical registers are scanned, records are transcribed to a validated data schema, and each historical entry is reviewed against quality rules before being imported. Duplicate records are flagged for resolution before import, not after. The scope and timeline for historical migration is agreed at the project scoping stage based on the volume and condition of the existing records."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the minimum technical requirements for a registry office to operate the system?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MatrimonyRoll is a web-based SaaS platform. Registry staff require a device with a modern browser, a stable internet connection, and a government-issued identity credential for access. No local software installation is required. Marriage officers in the field can operate on a smartphone or tablet to submit ceremony reports. Where reliable internet connectivity is limited in certain locations, offline capability for ceremony report submission is available as an optional module, with records syncing to the platform when connectivity is restored."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can embassies outside Nigeria use the verification portal without creating an account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The public verification portal is designed for anonymous use. No registration, account, or login is required. Any party worldwide, including foreign embassy staff, immigration officers, legal representatives, and financial institutions, can enter a certificate reference number and immediately receive a confirmation of the registry record. The portal response includes the issuing authority, the date of registration, and the current status of the record. It does not display biographical information beyond what the issuing registry makes publicly verifiable."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the platform handle retrospective registration for existing religious or traditional marriages?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MatrimonyRoll includes a dedicated retrospective registration workflow. Couples who were married in a religious or traditional ceremony and now require civil registration submit their existing documentation through the platform, including evidence of the ceremony date, officiant, and witnesses. The application passes through the standard multi-tier review process. Where the retrospective application is approved, the platform issues a legal certificate marked with the original ceremony date and the civil registration date, in accordance with applicable marriage law. The resulting certificate meets embassy documentation standards."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What recourse exists when a couple disputes a declined application or a data error?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MatrimonyRoll includes a formal appeals workflow. When an application is declined, the decline reason is recorded and communicated to the applicant through the platform. The applicant can submit additional documentation and lodge a formal appeal, which is routed to a senior review tier not involved in the original decision. Data correction requests are handled through a separate amendment workflow that requires supervisor approval and creates an audited record of the change. All appeal and amendment actions are time-stamped and attributable. The platform does not support informal or undocumented corrections to any approved record."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>

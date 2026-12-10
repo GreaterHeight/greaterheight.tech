@@ -31,22 +31,56 @@
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {"@type":"Organization","@id":"https://greaterheight.tech/#organization","name":"GreaterHeight Technologies Limited","url":"https://greaterheight.tech"},
-      {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},{"@type":"ListItem","position":2,"name":"What We Do","item":"https://greaterheight.tech/what-we-do/"},{"@type":"ListItem","position":3,"name":"Product Engineering","item":"https://greaterheight.tech/what-we-do/engineering/"},{"@type":"ListItem","position":4,"name":"Product Maintenance & Support","item":"https://greaterheight.tech/what-we-do/engineering/support/"}]},
-      {"@type":"Service","name":"Product Maintenance & Support","description":"SLA-backed technical support, bug triage, feature updates, infrastructure monitoring, and product operations services for live software products in production.","provider":{"@id":"https://greaterheight.tech/#organization"},"url":"https://greaterheight.tech/what-we-do/engineering/support/"},
-      {"@type":"FAQPage","mainEntity":[
-        {"@type":"Question","name":"What is the difference between Product Maintenance and Product Support?","acceptedAnswer":{"@type":"Answer","text":"Support is reactive: a user reports something, a ticket is raised, the team investigates and resolves it. Maintenance is planned: a schedule of updates, dependency upgrades, performance tuning, and backlog work that happens regardless of whether anything breaks. The two work together — a well-maintained product generates fewer support tickets, and a support team that spots recurring issues feeds them back into the maintenance backlog. GreaterHeight provides both under a single retainer, so the same team that answers your support tickets is also managing the planned maintenance cycle."}},
-        {"@type":"Question","name":"How quickly does GreaterHeight respond to critical issues?","acceptedAnswer":{"@type":"Answer","text":"Response times are defined in the SLA for each support tier. On the Professional tier, critical issues (production system down, data loss risk) receive an initial response within two hours during business hours; on Enterprise, critical response is available within one hour, including weekends. First response means a named engineer has acknowledged the ticket and begun investigation — not an automated acknowledgement. Resolution time depends on the nature of the issue, but we commit to continuous progress updates at defined intervals until the issue is resolved."}},
-        {"@type":"Question","name":"Can GreaterHeight take over support for a product another team built?","acceptedAnswer":{"@type":"Answer","text":"Yes, with a structured handover process. When inheriting an existing product, we begin with a 2-to-4-week transition period: we review the codebase, existing documentation, infrastructure, and outstanding bugs; we set up our monitoring and alerting; we shadow existing support channels; and we produce a product health report that documents what we found, what risks we identified, and what our plan is for the first 90 days. We do not take on a product cold — the transition period is mandatory, because inheriting a system without understanding it means inheriting its risks without the context to manage them."}},
-        {"@type":"Question","name":"What does a support retainer include each month?","acceptedAnswer":{"@type":"Answer","text":"Every retainer includes ticket handling for reported issues, infrastructure monitoring with alerting, a monthly health report, and a defined allocation of maintenance hours for planned work. The allocation varies by tier: Essential covers routine support and urgent fixes; Professional adds proactive monitoring, a larger maintenance allocation, and regular strategy calls; Enterprise adds dedicated engineering capacity, SLA guarantees across all priority levels, and direct access to a named account engineer. Each retainer is scoped during a brief discovery session before the engagement starts."}},
-        {"@type":"Question","name":"How is a support retainer priced?","acceptedAnswer":{"@type":"Answer","text":"Retainer pricing is based on three factors: the tier (which sets the SLA, response guarantees, and feature scope), the size and complexity of the product being supported (number of services, infrastructure components, integrations), and the volume of maintenance hours allocated per month. We quote after a brief product assessment — usually a one-hour call and a codebase review — so the quote reflects what your product actually needs rather than a generic bracket. Minimum engagement is three months; most ongoing relationships run on rolling 12-month terms with a 90-day exit notice."}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://greaterheight.tech/#organization",
+      "name": "GreaterHeight Technologies Limited",
+      "url": "https://greaterheight.tech"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What We Do",
+          "item": "https://greaterheight.tech/what-we-do/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Product Engineering",
+          "item": "https://greaterheight.tech/what-we-do/engineering/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Product Maintenance & Support",
+          "item": "https://greaterheight.tech/what-we-do/engineering/support/"
         }
-      ]}
-    ]
-  }</script>
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Product Maintenance & Support",
+      "description": "SLA-backed technical support, bug triage, feature updates, infrastructure monitoring, and product operations services for live software products in production.",
+      "provider": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "url": "https://greaterheight.tech/what-we-do/engineering/support/"
+    }
+  ]
+}
+</script>
 
   <style>
     :root {

@@ -31,21 +31,102 @@
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {"@type":"Organization","@id":"https://greaterheight.tech/#organization","name":"GreaterHeight Technologies Limited","url":"https://greaterheight.tech"},
-      {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},{"@type":"ListItem","position":2,"name":"What We Do","item":"https://greaterheight.tech/what-we-do/"},{"@type":"ListItem","position":3,"name":"Product Engineering","item":"https://greaterheight.tech/what-we-do/engineering/"},{"@type":"ListItem","position":4,"name":"Custom Software Development","item":"https://greaterheight.tech/what-we-do/engineering/custom-software/"}]},
-      {"@type":"Service","name":"Custom Software Development","description":"End-to-end custom software development for businesses that have outgrown off-the-shelf tools. From discovery to handover.","provider":{"@id":"https://greaterheight.tech/#organization"},"url":"https://greaterheight.tech/what-we-do/engineering/custom-software/","areaServed":"Worldwide"},
-      {"@type":"FAQPage","mainEntity":[
-        {"@type":"Question","name":"How long does a custom software project take?","acceptedAnswer":{"@type":"Answer","text":"A well-scoped custom software project typically reaches first production deployment in 12 to 20 weeks, depending on complexity. We work in iterations, so you see working software throughout the build rather than only at the end."}},
-        {"@type":"Question","name":"Do we own the source code?","acceptedAnswer":{"@type":"Answer","text":"Yes. Full IP ownership transfers to you on completion. The source code, database schema, documentation, and all build artefacts are yours. We retain no licence rights over anything delivered."}},
-        {"@type":"Question","name":"What happens if requirements change mid-project?","acceptedAnswer":{"@type":"Answer","text":"Change is normal in software development. Our delivery model uses short sprint cycles precisely to accommodate change without derailing the whole programme. New requirements are assessed, prioritised, and incorporated at the next sprint boundary rather than treated as project failures."}},
-        {"@type":"Question","name":"How is your pricing structured?","acceptedAnswer":{"@type":"Answer","text":"We offer two primary models: fixed-price for projects with well-defined scope, and time-and-materials for projects where scope needs to evolve. Both models include transparent weekly reporting. We discuss both options during scoping so you can choose what suits your governance requirements."}},
-        {"@type":"Question","name":"Can you integrate with our existing systems?","acceptedAnswer":{"@type":"Answer","text":"Integration is part of every engagement, not an add-on. During discovery we map your existing technology landscape and design the new system to connect to your current tools. We have experience integrating with ERP systems, payment gateways, government APIs, and industry-specific platforms across the African market."}}
-      ]}
-    ]
-  }</script>
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://greaterheight.tech/#organization",
+      "name": "GreaterHeight Technologies Limited",
+      "url": "https://greaterheight.tech"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What We Do",
+          "item": "https://greaterheight.tech/what-we-do/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Product Engineering",
+          "item": "https://greaterheight.tech/what-we-do/engineering/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Custom Software Development",
+          "item": "https://greaterheight.tech/what-we-do/engineering/custom-software/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Custom Software Development",
+      "description": "End-to-end custom software development for businesses that have outgrown off-the-shelf tools. From discovery to handover.",
+      "provider": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "url": "https://greaterheight.tech/what-we-do/engineering/custom-software/",
+      "areaServed": "Worldwide"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How long does a custom software project take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A well-scoped custom software project typically reaches first production deployment in 12 to 20 weeks, depending on complexity. We work in iterations, so you see working software throughout the build rather than only at the end. Very large or complex systems may take longer, but the sprint model means value is delivered continuously rather than in a single big-bang release."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if requirements change mid-project?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Change is a normal part of building software — not a failure. Our sprint-based delivery model is designed to accommodate change without derailing the whole programme. New requirements are assessed, prioritised, and incorporated at the next sprint boundary. When a change affects scope or cost, we document it transparently before proceeding, so you are never surprised by an invoice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do we own the source code at the end?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Full IP ownership transfers to you on project completion. The source code, database schema, build pipelines, documentation, and all project artefacts are yours. We retain no licence rights over anything delivered. You can take the system to any other team after handover without restriction."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is your pricing structured?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We offer two primary models: fixed-price for projects with well-defined scope, and time-and-materials for projects where scope needs to evolve. Both include transparent weekly reporting. We discuss both options during scoping so you can choose what suits your governance and budgeting requirements. We do not offer \"cheap\" engagements that cut discovery, architecture, or quality assurance — those decisions always cost more in the long run."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you integrate with our existing systems?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Integration is designed into the system from the start, not bolted on at the end. During discovery we map your existing technology landscape and design the new system to connect to your current tools. We have experience integrating with ERP systems, payment gateways, government APIs, HR platforms, and industry-specific software across the African market. If a system has an API, we can connect to it."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 
   <style>
     :root {

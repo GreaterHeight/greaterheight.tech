@@ -31,21 +31,101 @@
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {"@type":"Organization","@id":"https://greaterheight.tech/#organization","name":"GreaterHeight Technologies Limited","url":"https://greaterheight.tech"},
-      {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},{"@type":"ListItem","position":2,"name":"What We Do","item":"https://greaterheight.tech/what-we-do/"},{"@type":"ListItem","position":3,"name":"Product Engineering","item":"https://greaterheight.tech/what-we-do/engineering/"},{"@type":"ListItem","position":4,"name":"Web Application Development","item":"https://greaterheight.tech/what-we-do/engineering/web-application/"}]},
-      {"@type":"Service","name":"Web Application Development","description":"Purpose-built web applications designed for production workloads. Portals, platforms, dashboards, internal tools, and customer-facing systems that run your business operations reliably.","provider":{"@id":"https://greaterheight.tech/#organization"},"url":"https://greaterheight.tech/what-we-do/engineering/web-application/"},
-      {"@type":"FAQPage","mainEntity":[
-        {"@type":"Question","name":"What is the difference between a website and a web application?","acceptedAnswer":{"@type":"Answer","text":"A website primarily presents information to visitors. A web application processes actions: a user logs in, submits data, triggers workflows, retrieves records, or collaborates with others in real time. The distinction matters for how the system is built. Web applications require authentication, session management, real-time data handling, complex state, and carefully designed APIs. They are closer in engineering complexity to traditional desktop software than to a marketing website."}},
-        {"@type":"Question","name":"Can you build an application that integrates with our existing systems?","acceptedAnswer":{"@type":"Answer","text":"Yes. Integration is a core part of most web application projects. We regularly build applications that connect to existing ERPs, CRMs, payment gateways, SMS and email platforms, government APIs, and third-party services. We assess the integration landscape during scoping and design the architecture to handle it cleanly rather than bolting connectors on after the fact."}},
-        {"@type":"Question","name":"What technology stack do you use for web applications?","acceptedAnswer":{"@type":"Answer","text":"We work across several modern stacks and choose based on the project's requirements and your team's context. For React-heavy frontends we commonly pair with Node.js or Django backends. For enterprise systems requiring predictable performance, Java Spring Boot or .NET are well-suited. For data-intensive applications, Python-based backends with FastAPI are a frequent choice. The database depends on the data model — PostgreSQL for relational structures, MongoDB where document storage is a better fit, Redis for session and caching layers."}},
-        {"@type":"Question","name":"How do you handle security in web applications?","acceptedAnswer":{"@type":"Answer","text":"Security is applied at every layer, not added at the end. This includes input validation and sanitisation, SQL injection and XSS prevention, CSRF protection, secure session management, encrypted data at rest and in transit, role-based access control, audit logging, and dependency vulnerability scanning in the CI pipeline. For applications handling sensitive financial or personal data, we apply additional hardening and can support penetration testing as part of the delivery."}},
-        {"@type":"Question","name":"Do you provide hosting and infrastructure as well as development?","acceptedAnswer":{"@type":"Answer","text":"We can. We deploy to AWS, Google Cloud, Azure, or DigitalOcean — whichever best fits the application's performance requirements and your budget. If you already have an infrastructure team, we work alongside them. If you do not, we provision, configure, and hand over production infrastructure as part of the engagement. We also offer post-launch monitoring and support as a separate retainer."}}
-      ]}
-    ]
-  }</script>
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://greaterheight.tech/#organization",
+      "name": "GreaterHeight Technologies Limited",
+      "url": "https://greaterheight.tech"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What We Do",
+          "item": "https://greaterheight.tech/what-we-do/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Product Engineering",
+          "item": "https://greaterheight.tech/what-we-do/engineering/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Web Application Development",
+          "item": "https://greaterheight.tech/what-we-do/engineering/web-application/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Web Application Development",
+      "description": "Purpose-built web applications designed for production workloads. Portals, platforms, dashboards, internal tools, and customer-facing systems that run your business operations reliably.",
+      "provider": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "url": "https://greaterheight.tech/what-we-do/engineering/web-application/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the difference between a website and a web application?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A website primarily presents information to visitors. A web application processes actions: a user logs in, submits data, triggers workflows, retrieves records, or collaborates with others in real time. The distinction matters for how the system is built. Web applications require authentication, session management, real-time data handling, complex state, and carefully designed APIs. They are closer in engineering complexity to traditional software than to a marketing website."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you build an application that integrates with our existing systems?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Integration is a core part of most web application projects. We regularly build applications that connect to existing ERPs, CRMs, payment gateways, SMS and email platforms, government APIs, and third-party services. We assess the integration landscape during scoping and design the architecture to handle it cleanly rather than bolting connectors on after the fact."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you handle security in web applications?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Security is applied at every layer, not added at the end. This includes input validation and sanitisation, SQL injection and XSS prevention, CSRF protection, secure session management, encrypted data at rest and in transit, role-based access control, audit logging, and dependency vulnerability scanning in the CI pipeline. For applications handling sensitive financial or personal data, we apply additional hardening and can support penetration testing as part of the delivery."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who owns the code and intellectual property?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You do. Full source code ownership is transferred to you at handover. The delivery includes all source code, database schemas, infrastructure configuration, documentation, and any assets created during the engagement. We retain no rights to resell or reuse any code written specifically for your application."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you provide hosting and infrastructure as well as development?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can. We deploy to AWS, Google Cloud, Azure, or DigitalOcean — whichever best fits the application's performance requirements and your budget. If you already have an infrastructure team, we work alongside them. If you do not, we provision, configure, and hand over production infrastructure as part of the engagement. We also offer post-launch monitoring and support as a separate retainer."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 
   <style>
     :root {

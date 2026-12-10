@@ -31,21 +31,56 @@
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {"@type":"Organization","@id":"https://greaterheight.tech/#organization","name":"GreaterHeight Technologies Limited","url":"https://greaterheight.tech"},
-      {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},{"@type":"ListItem","position":2,"name":"What We Do","item":"https://greaterheight.tech/what-we-do/"},{"@type":"ListItem","position":3,"name":"Product Engineering","item":"https://greaterheight.tech/what-we-do/engineering/"},{"@type":"ListItem","position":4,"name":"SaaS Development","item":"https://greaterheight.tech/what-we-do/engineering/saas/"}]},
-      {"@type":"Service","name":"SaaS Development","description":"Multi-tenant SaaS platform development. Billing, tenant isolation, onboarding flows, usage analytics, and the architecture decisions that determine whether a SaaS product can scale.","provider":{"@id":"https://greaterheight.tech/#organization"},"url":"https://greaterheight.tech/what-we-do/engineering/saas/"},
-      {"@type":"FAQPage","mainEntity":[
-        {"@type":"Question","name":"What makes a SaaS product different to build than a standard web application?","acceptedAnswer":{"@type":"Answer","text":"A SaaS product must solve a problem that is worth paying for repeatedly, not just once. That changes the engineering priorities significantly. Multi-tenancy means the data model must enforce isolation between customers at the schema level. Billing integration is a first-class concern from day one. Onboarding must be self-serve and must guide a new user to their first moment of genuine value as quickly as possible. Usage analytics must track the behaviours that predict conversion and retention, not just page views. These are not features added late; they are architecture decisions made early."}},
-        {"@type":"Question","name":"Should SaaS applications use shared or separate databases per tenant?","acceptedAnswer":{"@type":"Answer","text":"The right model depends on the product's customer base and compliance requirements. Shared database with row-level tenant isolation is the most cost-effective starting point for most SaaS products and scales well through hundreds of tenants. Separate schema per tenant (database-per-tenant) is appropriate when customers require demonstrable data isolation, often in regulated industries. We recommend one of these two approaches based on the product's target market and advise against hybrid models, which create operational complexity without clear benefit."}},
-        {"@type":"Question","name":"How is billing typically handled in a SaaS product you build?","acceptedAnswer":{"@type":"Answer","text":"We integrate with Stripe for most SaaS billing. This covers subscription creation, plan changes, proration, failed payment recovery, invoice generation, and usage-based billing where required. Paystack is used for products that are primarily targeting Nigerian or West African customers. The billing system is one of the most consequential decisions in a SaaS build; we do not build bespoke billing logic in-house when a mature provider can handle it reliably. We spend our engineering attention on the product, not on reimplementing what Stripe already does well."}},
-        {"@type":"Question","name":"What does GreaterHeight include in an onboarding flow for a SaaS product?","acceptedAnswer":{"@type":"Answer","text":"Onboarding is the period between a user creating an account and reaching their first genuine value moment — the point at which they have done enough in the product to understand why they should keep paying. We build the account creation flow, the guided setup sequence, the empty-state design for every screen, the in-app tooltips and contextual help, and the activation email sequence. We also define and instrument the activation event — the specific action that tells you a user has completed onboarding — so you can measure whether the onboarding is working."}},
-        {"@type":"Question","name":"Can you migrate an existing product to a SaaS business model?","acceptedAnswer":{"@type":"Answer","text":"Yes. Many of the engagements we work on are conversions of existing software — a one-time-sale desktop application, a bespoke enterprise system, or a service-based business where the core process can be productised. We start with a product and business model audit: what the current architecture can support, what needs to change, and what the subscription pricing model will look like. The technical migration is usually straightforward; the harder work is defining the subscription tiers and what belongs in each one."}}
-      ]}
-    ]
-  }</script>
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://greaterheight.tech/#organization",
+      "name": "GreaterHeight Technologies Limited",
+      "url": "https://greaterheight.tech"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What We Do",
+          "item": "https://greaterheight.tech/what-we-do/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Product Engineering",
+          "item": "https://greaterheight.tech/what-we-do/engineering/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "SaaS Development",
+          "item": "https://greaterheight.tech/what-we-do/engineering/saas/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "SaaS Development",
+      "description": "Multi-tenant SaaS platform development. Billing, tenant isolation, onboarding flows, usage analytics, and the architecture decisions that determine whether a SaaS product can scale.",
+      "provider": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "url": "https://greaterheight.tech/what-we-do/engineering/saas/"
+    }
+  ]
+}
+</script>
 
   <style>
     :root {

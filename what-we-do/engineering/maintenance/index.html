@@ -31,21 +31,56 @@
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {"@type":"Organization","@id":"https://greaterheight.tech/#organization","name":"GreaterHeight Technologies Limited","url":"https://greaterheight.tech"},
-      {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},{"@type":"ListItem","position":2,"name":"What We Do","item":"https://greaterheight.tech/what-we-do/"},{"@type":"ListItem","position":3,"name":"Product Engineering","item":"https://greaterheight.tech/what-we-do/engineering/"},{"@type":"ListItem","position":4,"name":"Software App Maintenance","item":"https://greaterheight.tech/what-we-do/engineering/maintenance/"}]},
-      {"@type":"Service","name":"Software App Maintenance","description":"Ongoing software application maintenance covering bug fixes, security patches, dependency management, performance monitoring, and technical debt reduction. Structured retainer plans for production systems.","provider":{"@id":"https://greaterheight.tech/#organization"},"url":"https://greaterheight.tech/what-we-do/engineering/maintenance/"},
-      {"@type":"FAQPage","mainEntity":[
-        {"@type":"Question","name":"What is included in a software maintenance retainer?","acceptedAnswer":{"@type":"Answer","text":"A maintenance retainer covers the ongoing work needed to keep a production application healthy. This includes bug investigation and resolution, security patch application, dependency updates, performance monitoring and incident response, minor feature adjustments within agreed scope, and monthly technical review reports. The scope is defined in a Service Level Agreement before the engagement begins, so there is no ambiguity about what is covered."}},
-        {"@type":"Question","name":"How does GreaterHeight handle emergency incidents?","acceptedAnswer":{"@type":"Answer","text":"Emergency incidents are handled under the response time defined in the client's SLA tier. For critical production outages — systems that are completely unavailable or losing data — our standard critical response target is two hours from report to first engineer on the problem. We triage the issue, implement a fix or rollback, and provide a written incident report within 24 hours covering root cause, resolution steps, and measures taken to prevent recurrence."}},
-        {"@type":"Question","name":"Can you take over maintenance of software built by another team?","acceptedAnswer":{"@type":"Answer","text":"Yes. We start with a codebase audit — a structured assessment of the application's architecture, dependency status, security posture, test coverage, and documentation quality. This gives us a clear picture of the technical health of the system before we take responsibility for it. The audit typically takes five to ten business days depending on the complexity of the codebase, and it produces a written health report that we review with the client before the maintenance engagement begins."}},
-        {"@type":"Question","name":"What is the difference between maintenance and support?","acceptedAnswer":{"@type":"Answer","text":"Maintenance is technical work on the software itself — fixing bugs, applying patches, updating libraries, improving performance. Support is assistance provided to users of the software — answering questions, resolving account or data issues, handling requests. The two are often bundled together but they are distinct. Our Software App Maintenance service focuses on the technical health of the application. Our Product Maintenance and Support service covers both user-facing support operations and technical maintenance together."}},
-        {"@type":"Question","name":"How is a maintenance retainer priced?","acceptedAnswer":{"@type":"Answer","text":"Maintenance retainers are priced on a monthly basis based on the complexity of the application, the response time SLAs required, and the volume of maintenance work expected per month. We offer three tiers — Essential, Professional, and Enterprise — each with defined included hours, response times, and reporting. The monthly fee is predictable: clients know what maintenance costs before it happens, rather than receiving variable invoices for ad hoc work."}}
-      ]}
-    ]
-  }</script>
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://greaterheight.tech/#organization",
+      "name": "GreaterHeight Technologies Limited",
+      "url": "https://greaterheight.tech"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What We Do",
+          "item": "https://greaterheight.tech/what-we-do/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Product Engineering",
+          "item": "https://greaterheight.tech/what-we-do/engineering/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Software App Maintenance",
+          "item": "https://greaterheight.tech/what-we-do/engineering/maintenance/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Software App Maintenance",
+      "description": "Ongoing software application maintenance covering bug fixes, security patches, dependency management, performance monitoring, and technical debt reduction. Structured retainer plans for production systems.",
+      "provider": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "url": "https://greaterheight.tech/what-we-do/engineering/maintenance/"
+    }
+  ]
+}
+</script>
 
   <style>
     :root {

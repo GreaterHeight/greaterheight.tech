@@ -122,6 +122,36 @@ for fn in ('llms.txt', 'llms-full.txt'):
             elif os.path.isfile(target) and 'http-equiv="refresh"' in read(target):
                 errors.append(f'{fn} links to a redirect stub: {u}')
 
+# structured data: every JSON-LD block must parse, hold only data, and describe the page honestly
+import json as _json, html as _html, subprocess as _sp, sys as _sys
+_LD = re.compile(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', re.S)
+for p, kind in info.items():
+    if kind not in ('real', 'article'):
+        continue
+    blocks, types = [], set()
+    for m in _LD.finditer(read(p)):
+        try:
+            j = _json.loads(m.group(1))
+        except Exception as e:
+            errors.append(f'{p}: JSON-LD does not parse ({e})')
+            continue
+        blocks.append(j)
+        for it in (j.get('@graph') if isinstance(j, dict) and '@graph' in j else [j]):
+            if isinstance(it, dict):
+                t = it.get('@type'); types.update(t if isinstance(t, list) else [t])
+        if re.search(r'&(#\d+|[a-z]+);', m.group(1), re.I):
+            errors.append(f'{p}: JSON-LD text contains an HTML entity (write the plain character)')
+        if re.search(r'\bdocument\.|function\s*\(|=>\s*\{|addEventListener', m.group(1)):
+            errors.append(f'{p}: JavaScript inside a JSON-LD block')
+    if p not in ('index.html', '404.html', 'offline.html') and 'BreadcrumbList' not in types:
+        errors.append(f'{p}: no BreadcrumbList')
+    if '#org"' in read(p):
+        errors.append(f'{p}: old Organization @id #org (use #organization)')
+for _tool in ('sync_faq_schema.py', 'sync_breadcrumbs.py', 'sync_entity_schema.py'):
+    _r = _sp.run([_sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), _tool), '--check'], capture_output=True, text=True)
+    if _r.returncode:
+        errors.append(f'structured data out of step: run tools/{_tool} ({_r.stdout.strip().splitlines()[0] if _r.stdout.strip() else "see --check output"})')
+
 # inline search index: every entry must point at a real page (a stale entry sends searchers to a 404)
 for p, kind in info.items():
     if kind not in ('real', 'article'):

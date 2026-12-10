@@ -31,22 +31,56 @@
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {"@type":"Organization","@id":"https://greaterheight.tech/#organization","name":"GreaterHeight Technologies Limited","url":"https://greaterheight.tech"},
-      {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},{"@type":"ListItem","position":2,"name":"What We Do","item":"https://greaterheight.tech/what-we-do/"},{"@type":"ListItem","position":3,"name":"AI & Automation","item":"https://greaterheight.tech/what-we-do/ai/"},{"@type":"ListItem","position":4,"name":"Generative AI & LLMs","item":"https://greaterheight.tech/what-we-do/ai/generative-ai-llms/"}]},
-      {"@type":"Service","name":"Generative AI & LLMs","description":"LLM application development, Retrieval-Augmented Generation (RAG), model fine-tuning, prompt engineering, multi-model orchestration, and AI content pipelines. We build generative AI systems that stay grounded in real data and are evaluated rigorously before they reach production.","provider":{"@id":"https://greaterheight.tech/#organization"},"url":"https://greaterheight.tech/what-we-do/ai/generative-ai-llms/"},
-      {"@type":"FAQPage","mainEntity":[
-        {"@type":"Question","name":"What is Retrieval-Augmented Generation (RAG) and why does it matter?","acceptedAnswer":{"@type":"Answer","text":"RAG is an architecture that connects a language model to an external knowledge source, typically a vector database containing your organisation's documents, records, or data. Instead of relying purely on the model's pre-trained knowledge, every generation is grounded in retrieved content from your data. This dramatically reduces hallucination, keeps responses current, and allows the model to answer questions about proprietary information it was never trained on. For most business applications, RAG is the right starting point before considering model fine-tuning."}},
-        {"@type":"Question","name":"When should a business fine-tune a language model rather than use RAG?","acceptedAnswer":{"@type":"Answer","text":"Fine-tuning is appropriate when you need the model to change how it responds, not just what it responds about. Use cases that benefit from fine-tuning include: adopting a highly specific communication style or tone; learning domain-specific terminology that the base model consistently misunderstands; reducing latency by baking frequently needed knowledge into the model weights rather than retrieving it at runtime; and classification or extraction tasks where a fine-tuned smaller model can outperform a larger base model. For most knowledge-retrieval use cases, RAG is simpler, cheaper, more auditable, and easier to update — fine-tuning should not be the default."}},
-        {"@type":"Question","name":"How do you ensure LLM outputs are accurate and reliable?","acceptedAnswer":{"@type":"Answer","text":"We apply evaluation-driven development to every LLM application we build. This means: defining a test set of expected inputs and outputs before writing any code; building automated evaluation pipelines that measure accuracy, coherence, groundedness (whether the response is supported by retrieved context), and task-specific metrics; running structured human evaluations for edge cases; and maintaining regression test suites so that model or prompt changes can be validated before deployment. We also build systems that log every query and response, enabling post-deployment monitoring and catching accuracy regressions early."}},
-        {"@type":"Question","name":"Can you build LLM applications that keep our data private?","acceptedAnswer":{"@type":"Answer","text":"Yes. We design for data privacy at the architecture level, not as an afterthought. Options include deploying open-weight models on your own infrastructure so no data leaves your environment; using API-based models only with verified data-processing agreements where your inputs are not used for training; applying data anonymisation and PII scrubbing before any content reaches an external model API; and implementing access controls so that RAG retrieval only surfaces documents that the querying user is authorised to see. The right approach depends on your specific regulatory context and risk tolerance; we assess this during the AI strategy phase."}},
-        {"@type":"Question","name":"What models do you work with?","acceptedAnswer":{"@type":"Answer","text":"We work across the major model families: OpenAI GPT-4o and earlier GPT series, Google Gemini, Anthropic Claude, Meta Llama, Mistral, and other open-weight models depending on the use case. We are model-agnostic: the right model for a given application is determined by the task requirements, latency constraints, cost profile, data privacy requirements, and evaluation results, not by a vendor preference. We also design systems so that the model can be swapped without rebuilding the application, which protects you against vendor lock-in and allows you to adopt improved models as they become available."}}
-      ]}
-    ]
-  }
-  </script>
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://greaterheight.tech/#organization",
+      "name": "GreaterHeight Technologies Limited",
+      "url": "https://greaterheight.tech"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What We Do",
+          "item": "https://greaterheight.tech/what-we-do/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI & Automation",
+          "item": "https://greaterheight.tech/what-we-do/ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Generative AI & LLMs",
+          "item": "https://greaterheight.tech/what-we-do/ai/generative-ai-llms/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Generative AI & LLMs",
+      "description": "LLM application development, Retrieval-Augmented Generation (RAG), model fine-tuning, prompt engineering, multi-model orchestration, and AI content pipelines. We build generative AI systems that stay grounded in real data and are evaluated rigorously before they reach production.",
+      "provider": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "url": "https://greaterheight.tech/what-we-do/ai/generative-ai-llms/"
+    }
+  ]
+}
+</script>
   
 
   <style>

@@ -31,22 +31,56 @@
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {"@type":"Organization","@id":"https://greaterheight.tech/#organization","name":"GreaterHeight Technologies Limited","url":"https://greaterheight.tech"},
-      {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},{"@type":"ListItem","position":2,"name":"What We Do","item":"https://greaterheight.tech/what-we-do/"},{"@type":"ListItem","position":3,"name":"AI & Automation","item":"https://greaterheight.tech/what-we-do/ai/"},{"@type":"ListItem","position":4,"name":"Production Assurance","item":"https://greaterheight.tech/what-we-do/ai/production-assurance/"}]},
-      {"@type":"Service","name":"AI Production Assurance","description":"Model performance monitoring, data and concept drift detection, A/B testing and model comparison, retraining pipeline automation, AI audit and compliance logging, and alerting and incident response. We build the operational infrastructure that keeps AI systems accurate, reliable, and accountable after deployment.","provider":{"@id":"https://greaterheight.tech/#organization"},"url":"https://greaterheight.tech/what-we-do/ai/production-assurance/"},
-      {"@type":"FAQPage","mainEntity":[
-        {"@type":"Question","name":"What is model drift and why does it matter?","acceptedAnswer":{"@type":"Answer","text":"Model drift is the degradation of an AI model's performance over time, caused by changes in the real-world data it encounters in production. There are two types: data drift, where the statistical distribution of input data changes (for example, a fraud detection model encounters transaction patterns it was not trained on); and concept drift, where the relationship between inputs and the correct output changes (for example, what constitutes a suspicious transaction shifts as fraud tactics evolve). Both types cause a model to become progressively less accurate without producing any visible errors. Without monitoring, organisations often discover drift only after it has already caused significant business harm."}},
-        {"@type":"Question","name":"How do you detect when an AI model is degrading in production?","acceptedAnswer":{"@type":"Answer","text":"We implement three layers of monitoring. First, we track ground-truth performance metrics: for models where the correct output can be verified, we measure accuracy, precision, recall, and other task-specific metrics against labelled samples from production data on a continuous basis. Second, we monitor input data distributions using statistical tests that detect when production inputs are diverging from the training distribution, flagging potential data drift before it affects measured performance. Third, we monitor output distributions: when the model's predicted distribution shifts without a corresponding change in input distribution, this often indicates concept drift. These three layers together give early warning of degradation before it reaches a level that causes visible business impact."}},
-        {"@type":"Question","name":"What is a retraining pipeline and when should it be triggered?","acceptedAnswer":{"@type":"Answer","text":"A retraining pipeline is an automated system that collects new labelled training data, prepares it, trains a new version of the model, evaluates it against a held-out test set, and promotes it to production if it passes evaluation criteria. Retraining triggers can be time-based (retrain monthly), performance-based (retrain when measured accuracy drops below a threshold), distribution-based (retrain when input drift exceeds a statistical threshold), or manual (retrain on demand when a significant real-world event changes the business context). We design retraining pipelines that are automated where the triggers are well-understood, and human-gated where model updates carry significant business risk."}},
-        {"@type":"Question","name":"What does AI audit and compliance logging cover?","acceptedAnswer":{"@type":"Answer","text":"AI audit logging creates a verifiable record of how an AI system made its decisions over time. For regulatory compliance purposes, this typically includes: logging every model prediction with its input, output, confidence score, and model version at the time; recording model version history with deployment dates and the evaluation results that justified each deployment; maintaining data lineage records for training data; and providing an audit trail of model changes and the approvals that authorised them. The specific requirements depend on your industry and jurisdiction: financial services, healthcare, and regulated sectors each have their own standards. We implement logging architectures that satisfy the requirements you face, with the ability to produce compliance reports on demand."}},
-        {"@type":"Question","name":"How is AI production assurance different from standard software monitoring?","acceptedAnswer":{"@type":"Answer","text":"Standard software monitoring tells you when a system is failing: response times are high, error rates have increased, a service is down. AI production assurance must also detect when a system is producing wrong outputs that look correct. A model that predicts the wrong outcome returns a valid prediction — there is no exception to catch, no 500 error to alert on. This silent degradation requires a fundamentally different monitoring approach: statistical distribution testing, ground-truth performance tracking, and business-metric correlation analysis. Additionally, AI systems require model versioning and rollback capabilities that standard software deployments do not need, and compliance documentation requirements that go beyond standard operational logs."}}
-      ]}
-    ]
-  }
-  </script>
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://greaterheight.tech/#organization",
+      "name": "GreaterHeight Technologies Limited",
+      "url": "https://greaterheight.tech"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What We Do",
+          "item": "https://greaterheight.tech/what-we-do/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI & Automation",
+          "item": "https://greaterheight.tech/what-we-do/ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Production Assurance",
+          "item": "https://greaterheight.tech/what-we-do/ai/production-assurance/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "AI Production Assurance",
+      "description": "Model performance monitoring, data and concept drift detection, A/B testing and model comparison, retraining pipeline automation, AI audit and compliance logging, and alerting and incident response. We build the operational infrastructure that keeps AI systems accurate, reliable, and accountable after deployment.",
+      "provider": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "url": "https://greaterheight.tech/what-we-do/ai/production-assurance/"
+    }
+  ]
+}
+</script>
   
 
   <style>

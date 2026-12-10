@@ -38,45 +38,65 @@
 
   <!-- Schema.org -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://greaterheight.tech/#organization",
-        "name": "GreaterHeight Technologies Limited",
-        "url": "https://greaterheight.tech",
-        "logo": "https://greaterheight.tech/assets/images/logo/greaterheight-logo.png",
-        "foundingDate": "2010",
-        "foundingLocation": "Lagos, Nigeria",
-        "description": "GreaterHeight Technologies is a Lagos-based IT consultancy specialising in software engineering, cloud, AI, data, and digital transformation for businesses across Africa and globally.",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "17B Debo Aina Street, Omole Phase 1, Ikeja",
-          "addressLocality": "Lagos",
-          "addressCountry": "NG"
-        },
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "telephone": "+234-913-999-9700",
-          "contactType": "customer service",
-          "email": "info@mail.greaterheight.tech"
-        },
-        "sameAs": [
-          "https://www.linkedin.com/company/greaterheight-tech"
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://greaterheight.tech/#organization",
+      "name": "GreaterHeight Technologies Limited",
+      "url": "https://greaterheight.tech",
+      "logo": "https://greaterheight.tech/assets/images/logo/greaterheight-logo.png",
+      "foundingDate": "2010",
+      "foundingLocation": "Lagos, Nigeria",
+      "description": "GreaterHeight Technologies is a Lagos-based IT consultancy specialising in software engineering, cloud, AI, data, and digital transformation for businesses across Africa and globally.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "17B Debo Aina Street, Omole Phase 1",
+        "addressLocality": "Ikeja",
+        "addressRegion": "Lagos",
+        "addressCountry": "NG"
       },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://greaterheight.tech/" },
-          { "@type": "ListItem", "position": 2, "name": "What We Do", "item": "https://greaterheight.tech/what-we-do/" },
-          { "@type": "ListItem", "position": 3, "name": "eCertMan", "item": "https://greaterheight.tech/products/ecertman/" }
-        ]
-      }
-    ]
-  }
-  </script>
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+234-913-999-9700",
+        "contactType": "customer service",
+        "email": "info@mail.greaterheight.tech"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/greaterheight-tech",
+        "https://twitter.com/greaterheightng",
+        "https://www.facebook.com/greaterheighttech",
+        "https://www.instagram.com/greaterheighttech",
+        "https://www.youtube.com/@greaterheighttech"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What We Do",
+          "item": "https://greaterheight.tech/what-we-do/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "eCertMan",
+          "item": "https://greaterheight.tech/products/ecertman/"
+        }
+      ]
+    }
+  ]
+}
+</script>
 
   <style>
     /* ============================================================
@@ -1144,6 +1164,62 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
 }
 
     </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How does eCertMan integrate with our existing student or membership records system?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "eCertMan connects to your existing records database through a secure integration layer. We support direct database connections, API-based integrations, and scheduled data export formats. Our implementation team works with your IT department to map your record structure during the configuration phase, so the verification engine reads your data in its existing format rather than requiring you to restructure anything."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does implementation take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most institutions are live within 4 to 8 weeks of contract signing. The timeline depends on the complexity of your records integration and the number of collection centres or delivery points to configure. We have a structured onboarding process that covers system configuration, staff training, and a parallel-run period before you decommission any existing manual process."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can eCertMan handle the certificate volumes our institution produces each session?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "eCertMan is designed for institutional scale. The platform manages high-volume, concurrent request intake without degradation, whether your session cohort is 2,000 or 200,000 candidates. Infrastructure is provisioned to meet your peak demand profile, and the system scales horizontally during high-activity periods such as annual convocations and examination result releases."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens if a candidate's record cannot be found in our database?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If a candidate's record cannot be verified against your source database, the request is flagged and held. The candidate is notified, and your records office receives a case for review. The platform supports a managed exception workflow where your team can investigate and either approve or decline the case after offline verification. No certificate enters production until a resolution decision is recorded in the system."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the third-party verification portal work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every certificate issued through eCertMan carries a unique verification code and QR tag. Employers, embassies, and academic institutions can enter this code at a public verification portal — hosted on your domain or ours — to confirm the certificate's authenticity, the holder's name, the qualification details, and the issuing institution. The verification is instant and returns only what the verifier needs, without exposing the full underlying record or requiring any action from your records office."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What support model does GreaterHeight provide after go-live?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Post-launch support includes a dedicated account manager, a technical support helpdesk with defined SLAs, and a quarterly review process to assess throughput, flag emerging issues, and plan any configuration changes. Priority support tiers are available for institutions that require guaranteed response times during critical processing periods such as convocation seasons."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>

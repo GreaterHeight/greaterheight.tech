@@ -31,21 +31,101 @@
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {"@type":"Organization","@id":"https://greaterheight.tech/#organization","name":"GreaterHeight Technologies Limited","url":"https://greaterheight.tech"},
-      {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},{"@type":"ListItem","position":2,"name":"What We Do","item":"https://greaterheight.tech/what-we-do/"},{"@type":"ListItem","position":3,"name":"Product Engineering","item":"https://greaterheight.tech/what-we-do/engineering/"},{"@type":"ListItem","position":4,"name":"Cross Platform App Development","item":"https://greaterheight.tech/what-we-do/engineering/cross-platform/"}]},
-      {"@type":"Service","name":"Cross Platform App Development","description":"Build once, deploy to iOS, Android, and web with a shared codebase. Faster time to market, lower maintenance cost, consistent user experience across platforms.","provider":{"@id":"https://greaterheight.tech/#organization"},"url":"https://greaterheight.tech/what-we-do/engineering/cross-platform/"},
-      {"@type":"FAQPage","mainEntity":[
-        {"@type":"Question","name":"Does cross-platform mean lower quality than native?","acceptedAnswer":{"@type":"Answer","text":"Not with modern frameworks. React Native and Flutter produce applications that are indistinguishable from native apps in most use cases, with performance measured in milliseconds difference. The trade-off matters only for very specific, hardware-intensive features — camera-heavy applications, AR experiences, or apps pushing device hardware limits. For the vast majority of business applications, cross-platform delivers equivalent quality at significantly lower build and maintenance cost."}},
-        {"@type":"Question","name":"How much of the codebase is actually shared?","acceptedAnswer":{"@type":"Answer","text":"With Flutter, 80 to 95 percent of the codebase is shared across iOS, Android, and web. With React Native, typically 70 to 85 percent. The remaining code handles platform-specific behaviour: navigation patterns that feel native on each platform, platform-specific APIs, and minor UI adjustments. We write that platform-specific layer properly rather than forcing one pattern everywhere."}},
-        {"@type":"Question","name":"Which framework do you use — React Native or Flutter?","acceptedAnswer":{"@type":"Answer","text":"We work with both. The choice depends on your team's existing technology stack, your performance requirements, and your roadmap. If your team already builds in JavaScript and React, React Native is often the better fit. If you are starting fresh and want maximum code sharing including web, or if performance is a primary concern, Flutter is typically the stronger choice. We discuss this during scoping and make a recommendation with clear reasoning."}},
-        {"@type":"Question","name":"Can cross-platform apps access device hardware features?","acceptedAnswer":{"@type":"Answer","text":"Yes. Both React Native and Flutter have access to camera, GPS, biometrics, Bluetooth, push notifications, and local storage. Some advanced device features require native modules written in Swift, Kotlin, or Objective-C, but these are well-established patterns that we implement as part of the build rather than workarounds."}},
-        {"@type":"Question","name":"What about App Store and Google Play submission?","acceptedAnswer":{"@type":"Answer","text":"We handle both App Store and Google Play submission as part of the deployment phase. This includes creating developer accounts if needed, preparing all required metadata and screenshots, managing code signing and provisioning profiles, and responding to any review feedback."}}
-      ]}
-    ]
-  }</script>
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://greaterheight.tech/#organization",
+      "name": "GreaterHeight Technologies Limited",
+      "url": "https://greaterheight.tech"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What We Do",
+          "item": "https://greaterheight.tech/what-we-do/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Product Engineering",
+          "item": "https://greaterheight.tech/what-we-do/engineering/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Cross Platform App Development",
+          "item": "https://greaterheight.tech/what-we-do/engineering/cross-platform/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Cross Platform App Development",
+      "description": "Build once, deploy to iOS, Android, and web with a shared codebase. Faster time to market, lower maintenance cost, consistent user experience across platforms.",
+      "provider": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "url": "https://greaterheight.tech/what-we-do/engineering/cross-platform/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does cross-platform mean lower quality than native?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not with modern frameworks. React Native and Flutter produce applications that are indistinguishable from native apps in most use cases. The performance difference, where it exists at all, is measured in milliseconds. The trade-off matters for very specific hardware-intensive applications — camera-heavy apps, AR experiences, or apps pushing device limits. For the vast majority of business applications, cross-platform delivers equivalent quality at significantly lower build and maintenance cost."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much of the codebase is actually shared?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "With Flutter, 80 to 95 percent of the codebase is typically shared across iOS, Android, and web. With React Native, typically 70 to 85 percent. The remaining code handles platform-specific behaviour: navigation patterns that feel native on each platform, platform-specific APIs, and minor UI adjustments. We write that platform-specific layer properly rather than forcing one pattern everywhere — that is where the native feel is earned."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which framework do you use — React Native or Flutter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We work with both, and we also build PWAs and.NET MAUI applications. The choice depends on your team's existing technology, your performance requirements, and your roadmap. If your team already builds in JavaScript and React, React Native is often the better fit. If you are starting fresh and want maximum code sharing including web and desktop, or if performance is a primary concern, Flutter is typically the stronger choice. We discuss this during scoping and make a recommendation with clear reasoning."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can cross-platform apps access camera, GPS, and other device features?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Both React Native and Flutter have access to camera, GPS, biometrics, Bluetooth, push notifications, and local storage. Some advanced device features require native modules written in Swift, Kotlin, or Objective-C, but these are well-established patterns that we implement as part of the build rather than workarounds. We document which features require native modules during the architecture phase so there are no surprises."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you manage App Store and Google Play submission?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We handle both App Store and Google Play submission as part of the deployment phase. This includes setting up developer accounts if needed, preparing all required metadata and screenshots, managing code signing and provisioning profiles, addressing any review feedback from Apple or Google, and monitoring the submission status through to approval. App store submission is included in the build, not billed as a separate engagement."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 
   <style>
     :root {

@@ -31,21 +31,56 @@
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {"@type":"Organization","@id":"https://greaterheight.tech/#organization","name":"GreaterHeight Technologies Limited","url":"https://greaterheight.tech"},
-      {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},{"@type":"ListItem","position":2,"name":"What We Do","item":"https://greaterheight.tech/what-we-do/"},{"@type":"ListItem","position":3,"name":"Product Engineering","item":"https://greaterheight.tech/what-we-do/engineering/"},{"@type":"ListItem","position":4,"name":"Quality Assurance & Testing","item":"https://greaterheight.tech/what-we-do/engineering/qa/"}]},
-      {"@type":"Service","name":"Quality Assurance & Testing","description":"Manual and automated QA testing services including functional testing, regression suites, performance and load testing, accessibility audits, and security testing for web and mobile applications.","provider":{"@id":"https://greaterheight.tech/#organization"},"url":"https://greaterheight.tech/what-we-do/engineering/qa/"},
-      {"@type":"FAQPage","mainEntity":[
-        {"@type":"Question","name":"What types of testing does GreaterHeight provide?","acceptedAnswer":{"@type":"Answer","text":"We provide functional testing, regression testing, automated end-to-end testing, performance and load testing, security and penetration testing, accessibility testing, API testing, and mobile app testing. The mix varies by project: a startup preparing for launch typically needs functional and regression coverage first; a high-traffic platform under scaling pressure needs load and performance profiling; a consumer application seeking WCAG compliance needs an accessibility audit. We assess what a project needs and build a test strategy accordingly rather than applying a fixed suite to every engagement."}},
-        {"@type":"Question","name":"How does GreaterHeight approach test automation?","acceptedAnswer":{"@type":"Answer","text":"We build automated test suites that run on every commit or pull request as part of a CI/CD pipeline. The automation covers the most stable, highest-value paths first — user journeys that must work on every release — and grows incrementally rather than trying to automate everything at once. We use Playwright, Cypress, Selenium, Appium, Jest, Pytest, and k6 depending on the technology stack. The test suite becomes a permanent asset of the codebase, not a one-time deliverable that becomes unmaintained after the engagement ends."}},
-        {"@type":"Question","name":"Can GreaterHeight improve QA on an existing project?","acceptedAnswer":{"@type":"Answer","text":"Yes. Many of our QA engagements start with a coverage audit: we assess what testing already exists, what is missing, and what the highest-risk areas of the application are. From the audit we produce a prioritised testing plan. We then build out the missing coverage incrementally. For projects with no testing at all, we start with smoke and regression tests for the most critical flows, then expand coverage into edge cases and negative scenarios over subsequent sprints."}},
-        {"@type":"Question","name":"What is the difference between QA and QC?","acceptedAnswer":{"@type":"Answer","text":"Quality Assurance is process-oriented: it sets up the conditions, workflows, and standards that prevent defects from being introduced in the first place — test planning, review processes, standards, checklists. Quality Control is product-oriented: it checks whether the product meets the required standards — running tests, finding defects, reporting them. In practice the two work together. Our QA service covers both: we design the testing process and standards (QA), and we execute the testing that finds and reports defects (QC)."}},
-        {"@type":"Question","name":"How is a QA engagement structured and priced?","acceptedAnswer":{"@type":"Answer","text":"QA engagements are structured in two ways. A project-based engagement covers a defined scope of work — a release, a migration, an audit — with a fixed deliverable and timeframe. A retainer-based engagement provides ongoing QA support across a team's development cycle, reviewing releases and maintaining the test suite. Pricing depends on the scope and the mix of manual versus automated testing required. We quote after a brief discovery call where we assess the application, the stack, the team's existing process, and the coverage gaps to be addressed."}}
-      ]}
-    ]
-  }</script>
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://greaterheight.tech/#organization",
+      "name": "GreaterHeight Technologies Limited",
+      "url": "https://greaterheight.tech"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What We Do",
+          "item": "https://greaterheight.tech/what-we-do/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Product Engineering",
+          "item": "https://greaterheight.tech/what-we-do/engineering/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Quality Assurance & Testing",
+          "item": "https://greaterheight.tech/what-we-do/engineering/qa/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Quality Assurance & Testing",
+      "description": "Manual and automated QA testing services including functional testing, regression suites, performance and load testing, accessibility audits, and security testing for web and mobile applications.",
+      "provider": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "url": "https://greaterheight.tech/what-we-do/engineering/qa/"
+    }
+  ]
+}
+</script>
 
   <style>
     :root {

@@ -38,50 +38,73 @@
 
   <!-- Schema.org -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://greaterheight.tech/#organization",
-        "name": "GreaterHeight Technologies Limited",
-        "url": "https://greaterheight.tech",
-        "logo": "https://greaterheight.tech/assets/images/logo/greaterheight-logo.png",
-        "foundingDate": "2010",
-        "foundingLocation": "Lagos, Nigeria",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "17B Debo Aina Street, Omole Phase 1, Ikeja",
-          "addressLocality": "Lagos",
-          "addressCountry": "NG"
-        },
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "telephone": "+234-913-999-9700",
-          "contactType": "customer service",
-          "email": "info@mail.greaterheight.tech"
-        }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://greaterheight.tech/#organization",
+      "name": "GreaterHeight Technologies Limited",
+      "url": "https://greaterheight.tech",
+      "logo": "https://greaterheight.tech/assets/images/logo/greaterheight-logo.png",
+      "foundingDate": "2010",
+      "foundingLocation": "Lagos, Nigeria",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "17B Debo Aina Street, Omole Phase 1",
+        "addressLocality": "Ikeja",
+        "addressRegion": "Lagos",
+        "addressCountry": "NG"
       },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},
-          {"@type":"ListItem","position":2,"name":"What We Do","item":"https://greaterheight.tech/what-we-do/"},
-          {"@type":"ListItem","position":3,"name":"Digital PR &amp; Communication","item":"https://greaterheight.tech/what-we-do/digital-pr-communication/"},
-          {"@type":"ListItem","position":4,"name":"Blog &amp; Articles","item":"https://greaterheight.tech/what-we-do/digital-pr-communication/blog/"}
-        ]
-      },
-      {
-        "@type": "CollectionPage",
-        "@id": "https://greaterheight.tech/what-we-do/digital-pr-communication/blog/#collectionpage",
-        "name": "Digital PR Blog &amp; Articles",
-        "description": "Practical insights on reputation management, digital PR, personal branding, and AI search visibility for Nigerian executives and businesses.",
-        "url": "https://greaterheight.tech/what-we-do/digital-pr-communication/blog/",
-        "publisher": {"@id": "https://greaterheight.tech/#organization"}
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+234-913-999-9700",
+        "contactType": "customer service",
+        "email": "info@mail.greaterheight.tech"
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What We Do",
+          "item": "https://greaterheight.tech/what-we-do/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Digital PR & Communication",
+          "item": "https://greaterheight.tech/what-we-do/digital-pr-communication/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Blog & Articles",
+          "item": "https://greaterheight.tech/what-we-do/digital-pr-communication/blog/"
+        }
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://greaterheight.tech/what-we-do/digital-pr-communication/blog/#collectionpage",
+      "name": "Digital PR Blog & Articles",
+      "description": "Practical insights on reputation management, digital PR, personal branding, and AI search visibility for Nigerian executives and businesses.",
+      "url": "https://greaterheight.tech/what-we-do/digital-pr-communication/blog/",
+      "publisher": {
+        "@id": "https://greaterheight.tech/#organization"
+      }
+    }
+  ]
+}
+</script>
 
   <style>
     /* ============================================================

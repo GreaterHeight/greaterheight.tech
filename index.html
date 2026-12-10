@@ -37,76 +37,102 @@
 <!-- Schema.org Structured Data -->
 <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@graph":[
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@type":["Organization","LocalBusiness"],
-      "@id":"https://greaterheight.tech/#org",
-      "name":"GreaterHeight Technologies",
-      "legalName":"GreaterHeight Technologies Limited",
-      "url":"https://greaterheight.tech/",
-      "logo":"https://greaterheight.tech/assets/logo.png",
-      "description":"A technology and business firm where engineering and strategy are one: software and data engineering, AI, cloud, consulting and digital authority. 15+ years serving individuals, businesses, organisations, and nations across Africa and the world.",
-      "foundingDate":"2010",
-      "slogan":"...helping you succeed",
-      "address":{
-        "@type":"PostalAddress",
-        "streetAddress":"17B Debo Aina Street, Omole Phase 1",
-        "addressLocality":"Ikeja",
-        "addressRegion":"Lagos",
-        "addressCountry":"NG"
-      },
-      "contactPoint":[
-        {"@type":"ContactPoint","telephone":"+2349139999700","contactType":"customer service","areaServed":"NG","availableLanguage":"English"},
-        {"@type":"ContactPoint","telephone":"+2349139999700","contactType":"sales","contactOption":"TollFree"}
+      "@type": [
+        "Organization",
+        "LocalBusiness"
       ],
-      "email":"info@mail.greaterheight.tech",
-      "sameAs":[
+      "@id": "https://greaterheight.tech/#organization",
+      "name": "GreaterHeight Technologies",
+      "legalName": "GreaterHeight Technologies Limited",
+      "url": "https://greaterheight.tech/",
+      "logo": "https://greaterheight.tech/assets/images/logo/greaterheight-logo.png",
+      "description": "A technology and business firm where engineering and strategy are one: software and data engineering, AI, cloud, consulting and digital authority. 15+ years serving individuals, businesses, organisations, and nations across Africa and the world.",
+      "foundingDate": "2010",
+      "slogan": "...helping you succeed",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "17B Debo Aina Street, Omole Phase 1",
+        "addressLocality": "Ikeja",
+        "addressRegion": "Lagos",
+        "addressCountry": "NG"
+      },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "+2349139999700",
+          "contactType": "customer service",
+          "areaServed": "NG",
+          "availableLanguage": "English"
+        },
+        {
+          "@type": "ContactPoint",
+          "telephone": "+2349139999700",
+          "contactType": "sales"
+        }
+      ],
+      "email": "info@mail.greaterheight.tech",
+      "sameAs": [
         "https://www.linkedin.com/company/greaterheight-tech",
         "https://twitter.com/greaterheightng",
         "https://www.facebook.com/greaterheighttech",
         "https://www.instagram.com/greaterheighttech",
-        "https://www.youtube.com/@greaterheighttech",
-        "https://www.crunchbase.com/organization/greaterheight-technologies"
-      ],
-      "numberOfEmployees":{"@type":"QuantitativeValue","value":97},
-      "iso6523Code":"NG"
+        "https://www.youtube.com/@greaterheighttech"
+      ]
     },
     {
-      "@type":"WebSite",
-      "@id":"https://greaterheight.tech/#website",
-      "url":"https://greaterheight.tech/",
-      "name":"GreaterHeight Technologies",
-      "publisher":{"@id":"https://greaterheight.tech/#org"}
+      "@type": "WebSite",
+      "@id": "https://greaterheight.tech/#website",
+      "url": "https://greaterheight.tech/",
+      "name": "GreaterHeight Technologies",
+      "publisher": {
+        "@id": "https://greaterheight.tech/#organization"
+      }
     },
     {
-      "@type":"FAQPage",
-      "@id":"https://greaterheight.tech/#faq",
-      "mainEntity":[
+      "@type": "FAQPage",
+      "mainEntity": [
         {
-          "@type":"Question",
-          "name":"How quickly can GreaterHeight onboard engineers to my team?",
-          "acceptedAnswer":{"@type":"Answer","text":"We can provide shortlisted profiles within 48 hours and have engineers onboarded within 1–2 weeks for most roles. Our bench of pre-vetted engineers means you are not starting from scratch every time."}
+          "@type": "Question",
+          "name": "How quickly can GreaterHeight onboard engineers to my team?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can provide shortlisted profiles within 48 hours and have engineers onboarded within 1–2 weeks for most roles. Our bench of pre-vetted engineers means you are not starting from scratch every time."
+          }
         },
         {
-          "@type":"Question",
-          "name":"What is the 10-Day Replacement Guarantee?",
-          "acceptedAnswer":{"@type":"Answer","text":"If an engineer does not meet your expectations within the first 10 days, we replace them at no extra charge. No difficult conversations, no downtime."}
+          "@type": "Question",
+          "name": "What is the 10-Day Replacement Guarantee?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If an engineer does not meet your expectations within the first 10 days, we replace them at no extra charge. No difficult conversations, no downtime."
+          }
         },
         {
-          "@type":"Question",
-          "name":"How do you ensure code quality and security standards?",
-          "acceptedAnswer":{"@type":"Answer","text":"All engineers follow mandatory code review, automated test coverage thresholds, and security scans before any PR merges. We align to your security policies and compliance frameworks."}
+          "@type": "Question",
+          "name": "How do you ensure code quality and security standards?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "All engineers follow mandatory code review, automated test coverage thresholds, and security scans before any PR merges. We align to your security policies and compliance frameworks."
+          }
         },
         {
-          "@type":"Question",
-          "name":"Do you work with early-stage startups or only enterprises?",
-          "acceptedAnswer":{"@type":"Answer","text":"Both. We work with funded startups from Series A through to scale-up, and with enterprises running complex modernisation or AI programmes."}
+          "@type": "Question",
+          "name": "Do you work with early-stage startups or only enterprises?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both. We work with funded startups from Series A through to scale-up, and with enterprises running complex modernisation or AI programmes."
+          }
         },
         {
-          "@type":"Question",
-          "name":"What time zones do your engineers work in?",
-          "acceptedAnswer":{"@type":"Answer","text":"Our primary delivery centres are Lagos (WAT, UTC+1) and Nairobi (EAT, UTC+3), with significant overlap with European and Middle Eastern business hours."}
+          "@type": "Question",
+          "name": "What time zones do your engineers work in?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our primary delivery centres are Lagos (WAT, UTC+1) and Nairobi (EAT, UTC+3), with significant overlap with European and Middle Eastern business hours."
+          }
         }
       ]
     }

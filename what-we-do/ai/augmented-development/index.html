@@ -31,22 +31,56 @@
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {"@type":"Organization","@id":"https://greaterheight.tech/#organization","name":"GreaterHeight Technologies Limited","url":"https://greaterheight.tech"},
-      {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},{"@type":"ListItem","position":2,"name":"What We Do","item":"https://greaterheight.tech/what-we-do/"},{"@type":"ListItem","position":3,"name":"AI & Automation","item":"https://greaterheight.tech/what-we-do/ai/"},{"@type":"ListItem","position":4,"name":"AI-Augmented Development","item":"https://greaterheight.tech/what-we-do/ai/augmented-development/"}]},
-      {"@type":"Service","name":"AI-Augmented Development","description":"Software engineering accelerated by AI at every stage: code generation, intelligent testing, automated documentation, code review, performance profiling, and CI/CD pipeline intelligence. Faster delivery without compromising quality or maintainability.","provider":{"@id":"https://greaterheight.tech/#organization"},"url":"https://greaterheight.tech/what-we-do/ai/augmented-development/"},
-      {"@type":"FAQPage","mainEntity":[
-        {"@type":"Question","name":"What does AI-augmented development actually mean in practice?","acceptedAnswer":{"@type":"Answer","text":"It means that AI tools are embedded into every stage of the engineering workflow rather than used ad hoc by individual developers. In practice this means: AI-assisted code generation with structured review to catch hallucinations before they reach a codebase; LLM-powered test generation that dramatically increases coverage without proportional engineering time; automated documentation that stays current as the code changes; AI-driven code review for consistency, security patterns, and performance issues; and pipeline intelligence that surfaces build failures and performance regressions faster than manual monitoring."}},
-        {"@type":"Question","name":"Does using AI tools reduce the quality of the code?","acceptedAnswer":{"@type":"Answer","text":"Only if the AI output is not reviewed. AI code generation tools hallucinate: they produce plausible-looking code that may contain subtle logic errors, security weaknesses, or dependencies on non-existent library functions. The quality benefit of AI augmentation comes not from blindly accepting AI output but from using it to accelerate the parts of engineering that benefit from drafting — boilerplate, test scaffolding, documentation — while applying disciplined human review to everything that ships. Our engineering process treats AI output as a first draft, not a final artefact."}},
-        {"@type":"Question","name":"How much faster does AI augmentation make software delivery?","acceptedAnswer":{"@type":"Answer","text":"Across the engagements we have run, teams using AI augmentation consistently deliver features at roughly twice the speed of teams without it, for comparable scope and quality targets. The gains are largest in test writing (where AI can generate a substantial portion of the test suite from a specification), documentation (which is often skipped under time pressure and therefore does not appear in velocity comparisons), and boilerplate-heavy work such as API client generation and data model scaffolding. The gains are smallest — and most depend on team discipline — in complex business logic and security-sensitive code."}},
-        {"@type":"Question","name":"Does GreaterHeight use AI tools on client projects or only on internal work?","acceptedAnswer":{"@type":"Answer","text":"We use AI tools on client projects. We disclose which tools are in use and how they affect the engineering process. For clients with data privacy constraints — particularly those in regulated industries — we operate with local or private-deployment models where AI tools cannot exfiltrate code or data to a third-party API. We will not use a cloud AI tool on a codebase where the client has not consented to that tool's data handling terms."}},
-        {"@type":"Question","name":"What is CI/CD pipeline intelligence and how does it work?","acceptedAnswer":{"@type":"Answer","text":"Pipeline intelligence refers to AI-driven analysis of your build, test, and deployment pipelines. Rather than waiting for a build to fail and then investigating manually, pipeline intelligence systems analyse historical build data, current test results, and deployment metrics to surface anomalies and predict failure patterns before they cause incidents. In practice this means catching a flaky test suite before it blocks a release, identifying the specific commit that introduced a performance regression, and prioritising which failing tests are most likely to indicate genuine defects versus infrastructure noise."}}
-      ]}
-    ]
-  }
-  </script>
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://greaterheight.tech/#organization",
+      "name": "GreaterHeight Technologies Limited",
+      "url": "https://greaterheight.tech"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What We Do",
+          "item": "https://greaterheight.tech/what-we-do/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI & Automation",
+          "item": "https://greaterheight.tech/what-we-do/ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "AI-Augmented Development",
+          "item": "https://greaterheight.tech/what-we-do/ai/augmented-development/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "AI-Augmented Development",
+      "description": "Software engineering accelerated by AI at every stage: code generation, intelligent testing, automated documentation, code review, performance profiling, and CI/CD pipeline intelligence. Faster delivery without compromising quality or maintainability.",
+      "provider": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "url": "https://greaterheight.tech/what-we-do/ai/augmented-development/"
+    }
+  ]
+}
+</script>
   
 
   <style>

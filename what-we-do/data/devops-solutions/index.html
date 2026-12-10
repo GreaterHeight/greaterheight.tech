@@ -31,22 +31,56 @@
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {"@type":"Organization","@id":"https://greaterheight.tech/#organization","name":"GreaterHeight Technologies Limited","url":"https://greaterheight.tech"},
-      {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},{"@type":"ListItem","position":2,"name":"What We Do","item":"https://greaterheight.tech/what-we-do/"},{"@type":"ListItem","position":3,"name":"Data & Cloud","item":"https://greaterheight.tech/what-we-do/data/"},{"@type":"ListItem","position":4,"name":"DevOps Solutions","item":"https://greaterheight.tech/what-we-do/data/devops-solutions/"}]},
-      {"@type":"Service","name":"DevOps Solutions","description":"DevOps maturity assessment, pipeline standardisation, GitOps implementation, release engineering, and Site Reliability Engineering practices for organisations that want delivery velocity to become a durable competitive advantage, measured against DORA metrics and industry benchmarks.","provider":{"@id":"https://greaterheight.tech/#organization"},"url":"https://greaterheight.tech/what-we-do/data/devops-solutions/"},
-      {"@type":"FAQPage","mainEntity":[
-        {"@type":"Question","name":"What are DORA metrics and why do they matter for DevOps?","acceptedAnswer":{"@type":"Answer","text":"DORA (DevOps Research and Assessment) metrics are four empirically validated measures of software delivery performance: Deployment Frequency (how often code is deployed to production), Lead Time for Changes (the time from a code commit to it running in production), Change Failure Rate (the percentage of deployments that require a hotfix or rollback), and Mean Time to Recovery (how long it takes to restore service after a production incident). They matter because they are objective: rather than arguing about whether a team's DevOps practices are good, you measure the four metrics, compare them to industry benchmarks (elite, high, medium, and low performance bands), and identify precisely which metric to improve first. The DORA research has also established that high performers on all four metrics are significantly more likely to report high organisational performance, which makes the metrics a credible argument for DevOps investment."}},
-        {"@type":"Question","name":"What is GitOps and how is it different from traditional CI/CD?","acceptedAnswer":{"@type":"Answer","text":"GitOps is an operational model where the desired state of infrastructure and application configuration is stored in a Git repository, and an automated operator continuously reconciles the actual state of the system to match what is in the repository. In a traditional CI/CD pipeline, the pipeline pushes changes to the deployment environment. In a GitOps model, an operator running inside the environment pulls changes from the Git repository and applies them, which means the deployment environment never needs to expose credentials to an external system. The practical consequences are significant: every change to the running system has a corresponding Git commit with an author and a timestamp; rollback is a Git revert; drift detection is automatic because the operator continuously checks whether reality matches the repository; and audit compliance becomes a function of Git history rather than manual documentation. The leading GitOps operators are ArgoCD and FluxCD, both of which are designed for Kubernetes environments."}},
-        {"@type":"Question","name":"What is Site Reliability Engineering and how does it relate to DevOps?","acceptedAnswer":{"@type":"Answer","text":"Site Reliability Engineering (SRE) is a discipline that applies software engineering practices to operations problems. Where DevOps focuses on the cultural and process changes that enable development and operations teams to work effectively together, SRE provides specific engineering approaches for reliability: Service Level Objectives (SLOs) that define the target reliability of a service in measurable terms; error budgets derived from those SLOs that quantify how much unreliability is acceptable; blameless post-incident reviews that treat incidents as system failures to be learned from rather than individual errors to be punished; and toil reduction that automates repetitive operational work so the team can focus on reliability improvements. SRE and DevOps are complementary. DevOps establishes the practices; SRE provides the engineering framework for making reliability a quantified, manageable property of the system."}},
-        {"@type":"Question","name":"How do you assess an organisation's current DevOps maturity?","acceptedAnswer":{"@type":"Answer","text":"A DevOps maturity assessment covers five dimensions: delivery practices (how code moves from development to production, including branching strategy, pipeline coverage, and deployment frequency), operational practices (incident management, on-call, monitoring, and observability), security integration (how security checks are incorporated into the development and deployment workflow), collaboration and culture (the degree to which development and operations teams share goals, tooling, and responsibility), and measurement (whether the organisation measures delivery performance and uses that measurement to drive improvement). We gather data through interviews with engineers and leads, review of existing pipelines and tooling, and analysis of historical incident and deployment data where it is available. The output is a current-state assessment against each dimension, comparison to DORA performance bands, and a prioritised improvement roadmap that identifies the two or three changes most likely to have the largest impact on delivery performance."}},
-        {"@type":"Question","name":"How long does a DevOps transformation typically take?","acceptedAnswer":{"@type":"Answer","text":"A DevOps transformation is not a project with a fixed end date; it is a capability that is built incrementally. The first phase, which typically runs for six to twelve weeks, focuses on the highest-impact improvements identified in the maturity assessment: standardising the CI/CD pipeline, implementing automated testing gates, and establishing basic monitoring and alerting. The second phase, running for three to six months, focuses on more structural changes: GitOps adoption, incident management processes, SLO definition, and error budget tracking. Sustained improvement then continues as a continuous practice. The timeline depends on the starting point, the scope of the engagement, and the organisation's capacity to absorb change. Organisations that try to transform everything simultaneously tend to stall; those that focus on two or three measurable improvements at a time, verify the impact, and then move to the next improvement tend to make durable progress."}}
-      ]}
-    ]
-  }
-  </script>
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://greaterheight.tech/#organization",
+      "name": "GreaterHeight Technologies Limited",
+      "url": "https://greaterheight.tech"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What We Do",
+          "item": "https://greaterheight.tech/what-we-do/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Data & Cloud",
+          "item": "https://greaterheight.tech/what-we-do/data/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "DevOps Solutions",
+          "item": "https://greaterheight.tech/what-we-do/data/devops-solutions/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "DevOps Solutions",
+      "description": "DevOps maturity assessment, pipeline standardisation, GitOps implementation, release engineering, and Site Reliability Engineering practices for organisations that want delivery velocity to become a durable competitive advantage, measured against DORA metrics and industry benchmarks.",
+      "provider": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "url": "https://greaterheight.tech/what-we-do/data/devops-solutions/"
+    }
+  ]
+}
+</script>
   
 
   <style>

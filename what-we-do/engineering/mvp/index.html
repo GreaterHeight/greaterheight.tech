@@ -31,21 +31,56 @@
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {"@type":"Organization","@id":"https://greaterheight.tech/#organization","name":"GreaterHeight Technologies Limited","url":"https://greaterheight.tech"},
-      {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},{"@type":"ListItem","position":2,"name":"What We Do","item":"https://greaterheight.tech/what-we-do/"},{"@type":"ListItem","position":3,"name":"Product Engineering","item":"https://greaterheight.tech/what-we-do/engineering/"},{"@type":"ListItem","position":4,"name":"MVP Development","item":"https://greaterheight.tech/what-we-do/engineering/mvp/"}]},
-      {"@type":"Service","name":"MVP Development","description":"Minimum viable product development for founders and product teams. We build focused, testable MVPs that validate assumptions with real users before a full product investment is made.","provider":{"@id":"https://greaterheight.tech/#organization"},"url":"https://greaterheight.tech/what-we-do/engineering/mvp/"},
-      {"@type":"FAQPage","mainEntity":[
-        {"@type":"Question","name":"How is an MVP different from a prototype or a proof of concept?","acceptedAnswer":{"@type":"Answer","text":"A prototype is a demonstration — it shows what a product could look like but is not built to run in production. A proof of concept tests whether something is technically possible. An MVP is different: it is a working product, with real users, that tests a specific hypothesis about whether the product solves a real problem people will pay for or return to. It is production-quality where the user experience requires it, and deliberately limited in scope everywhere else."}},
-        {"@type":"Question","name":"How long does it take to build an MVP?","acceptedAnswer":{"@type":"Answer","text":"For most products, an MVP takes between 6 and 14 weeks from a clear brief to launch. The range depends on the complexity of the core feature set, the platforms involved (web only, or native mobile as well), whether integrations with third-party systems are required, and how quickly decisions can be made on each side. Projects with a very clear scope and fast decision cycles are at the lower end. Projects that discover mid-build that the scope was larger than assumed are at the higher end."}},
-        {"@type":"Question","name":"What does GreaterHeight include in an MVP engagement?","acceptedAnswer":{"@type":"Answer","text":"Every MVP engagement includes a scoping session to agree what the MVP is testing, a defined feature list (and an explicit list of what is out of scope), UI design for the core flows, development of the agreed features, deployment to a live environment, and a post-launch review session at four weeks. We do not scope an MVP without first agreeing the success criteria — the specific user behaviour or metric that will tell you whether the hypothesis passed or failed."}},
-        {"@type":"Question","name":"Can an MVP codebase be used for the full product?","acceptedAnswer":{"@type":"Answer","text":"Yes, with the right engineering decisions at the start. We write MVP codebases in production frameworks with clean architecture, so that building on them is straightforward. We deliberately avoid shortcuts that would require a full rewrite to scale. The decisions that are worth revisiting after MVP validation are the infrastructure choices — hosting, database tier, CDN — which are easy to upgrade. The application architecture itself is built to last."}},
-        {"@type":"Question","name":"What if we already have designs or a partial codebase?","acceptedAnswer":{"@type":"Answer","text":"We start where you are. If you have Figma designs, we review them, flag any usability or development concerns, and build from them. If you have a partial codebase, we audit it before continuing — to understand the architecture, any technical debt, and what needs to change. In both cases, we do not bill for time spent correcting what was there before we started. We agree scope and cost on the basis of what we find."}}
-      ]}
-    ]
-  }</script>
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://greaterheight.tech/#organization",
+      "name": "GreaterHeight Technologies Limited",
+      "url": "https://greaterheight.tech"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What We Do",
+          "item": "https://greaterheight.tech/what-we-do/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Product Engineering",
+          "item": "https://greaterheight.tech/what-we-do/engineering/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "MVP Development",
+          "item": "https://greaterheight.tech/what-we-do/engineering/mvp/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "MVP Development",
+      "description": "Minimum viable product development for founders and product teams. We build focused, testable MVPs that validate assumptions with real users before a full product investment is made.",
+      "provider": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "url": "https://greaterheight.tech/what-we-do/engineering/mvp/"
+    }
+  ]
+}
+</script>
 
   <style>
     :root {

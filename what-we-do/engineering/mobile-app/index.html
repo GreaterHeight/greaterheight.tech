@@ -31,21 +31,101 @@
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {"@type":"Organization","@id":"https://greaterheight.tech/#organization","name":"GreaterHeight Technologies Limited","url":"https://greaterheight.tech"},
-      {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},{"@type":"ListItem","position":2,"name":"What We Do","item":"https://greaterheight.tech/what-we-do/"},{"@type":"ListItem","position":3,"name":"Product Engineering","item":"https://greaterheight.tech/what-we-do/engineering/"},{"@type":"ListItem","position":4,"name":"Mobile App Development","item":"https://greaterheight.tech/what-we-do/engineering/mobile-app/"}]},
-      {"@type":"Service","name":"Mobile App Development","description":"Native iOS and Android mobile applications, and cross-platform apps, built for production workloads. Consumer apps, enterprise tools, field applications, and customer-facing mobile experiences.","provider":{"@id":"https://greaterheight.tech/#organization"},"url":"https://greaterheight.tech/what-we-do/engineering/mobile-app/"},
-      {"@type":"FAQPage","mainEntity":[
-        {"@type":"Question","name":"Should we build a native app or a cross-platform app?","acceptedAnswer":{"@type":"Answer","text":"The answer depends on the nature of your application. Native iOS (Swift/SwiftUI) or Android (Kotlin/Jetpack Compose) is the right choice when your app requires deep platform integration — camera, Bluetooth, NFC, offline sync, biometrics, background processing, or platform-specific UI conventions that users expect. Cross-platform (React Native or Flutter) works very well for apps where the core UI and logic are largely the same on both platforms, your team needs to ship quickly, and the app does not depend on cutting-edge platform APIs. We assess the specific requirements before recommending either direction."}},
-        {"@type":"Question","name":"How do you handle offline functionality in mobile apps?","acceptedAnswer":{"@type":"Answer","text":"Offline capability is an architecture decision made at the design stage, not a feature added afterward. We determine which data must be available offline, how conflicts between local and server state are resolved, and how synchronisation is triggered. Depending on the complexity, we use local SQLite databases, Core Data on iOS, Room on Android, or Redux Persist for React Native apps. For enterprise field apps where connectivity is unreliable, offline-first architecture is built as the foundation."}},
-        {"@type":"Question","name":"How is the app published to the App Store and Google Play?","acceptedAnswer":{"@type":"Answer","text":"We handle the full submission process for both stores. This includes configuring signing certificates and provisioning profiles, meeting App Store Review Guidelines and Google Play policy requirements, preparing screenshots, descriptions, and metadata, and submitting the initial build. For enterprise clients with existing developer accounts, we work within your account. For new apps, we can set up accounts and advise on the entity best suited to hold the developer membership."}},
-        {"@type":"Question","name":"Can you rebuild an existing app that is outdated or needs significant changes?","acceptedAnswer":{"@type":"Answer","text":"Yes. App modernisation is a substantial portion of our mobile work. The process starts with an audit of the existing codebase, platform compatibility, and user experience. We then recommend whether to refactor in place, rebuild with the existing logic preserved, or take the opportunity to redesign alongside the rebuild. We preserve your existing data, user accounts, and subscription state through the transition."}},
-        {"@type":"Question","name":"Do you offer ongoing maintenance after the app is launched?","acceptedAnswer":{"@type":"Answer","text":"Yes. Mobile apps require ongoing maintenance that is different from web applications — Apple and Google release OS updates regularly that can break existing behaviour, and each app store has its own review and policy update cycle. We offer post-launch retainers covering OS compatibility updates, bug fixes, performance monitoring, and feature additions. We also monitor crash reporting and user feedback channels as part of active maintenance engagements."}}
-      ]}
-    ]
-  }</script>
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://greaterheight.tech/#organization",
+      "name": "GreaterHeight Technologies Limited",
+      "url": "https://greaterheight.tech"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What We Do",
+          "item": "https://greaterheight.tech/what-we-do/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Product Engineering",
+          "item": "https://greaterheight.tech/what-we-do/engineering/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Mobile App Development",
+          "item": "https://greaterheight.tech/what-we-do/engineering/mobile-app/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Mobile App Development",
+      "description": "Native iOS and Android mobile applications, and cross-platform apps, built for production workloads. Consumer apps, enterprise tools, field applications, and customer-facing mobile experiences.",
+      "provider": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "url": "https://greaterheight.tech/what-we-do/engineering/mobile-app/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Should we build a native app or a cross-platform app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Native iOS (Swift/SwiftUI) or Android (Kotlin/Jetpack Compose) is the right choice when your app requires deep platform integration — camera, Bluetooth, NFC, offline sync, biometrics, background processing, or platform-specific UI conventions that users expect. Cross-platform (React Native or Flutter) works very well for apps where the core UI and logic are largely the same on both platforms, your team needs to ship quickly, and the app does not depend on cutting-edge platform APIs. We assess the specific requirements before recommending either direction."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you handle offline functionality in mobile apps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Offline capability is an architecture decision made at the design stage, not a feature added afterward. We determine which data must be available offline, how conflicts between local and server state are resolved, and how synchronisation is triggered. Depending on the complexity, we use local SQLite databases, Core Data on iOS, Room on Android, or Redux Persist for React Native apps. For enterprise field apps where connectivity is unreliable, offline-first architecture is built as the foundation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is the app published to the App Store and Google Play?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We handle the full submission process for both stores. This includes configuring signing certificates and provisioning profiles, meeting App Store Review Guidelines and Google Play policy requirements, preparing screenshots, descriptions, and metadata, and submitting the initial build. For enterprise clients with existing developer accounts, we work within your account. For new apps, we can set up accounts and advise on the entity best suited to hold the developer membership."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you rebuild an existing app that is outdated or needs significant changes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. App modernisation is a substantial portion of our mobile work. The process starts with an audit of the existing codebase, platform compatibility, and user experience. We then recommend whether to refactor in place, rebuild with the existing logic preserved, or take the opportunity to redesign alongside the rebuild. We preserve your existing data, user accounts, and subscription state through the transition."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer ongoing maintenance after the app is launched?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Mobile apps require ongoing maintenance that is different from web applications — Apple and Google release OS updates regularly that can break existing behaviour, and each app store has its own review and policy update cycle. We offer post-launch retainers covering OS compatibility updates, bug fixes, performance monitoring, and feature additions. We also monitor crash reporting and user feedback channels as part of active maintenance engagements."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 
   <style>
     :root {

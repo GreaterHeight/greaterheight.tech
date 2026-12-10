@@ -31,22 +31,56 @@
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {"@type":"Organization","@id":"https://greaterheight.tech/#organization","name":"GreaterHeight Technologies Limited","url":"https://greaterheight.tech"},
-      {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},{"@type":"ListItem","position":2,"name":"What We Do","item":"https://greaterheight.tech/what-we-do/"},{"@type":"ListItem","position":3,"name":"AI & Automation","item":"https://greaterheight.tech/what-we-do/ai/"},{"@type":"ListItem","position":4,"name":"AI Consulting","item":"https://greaterheight.tech/what-we-do/ai/consulting/"}]},
-      {"@type":"Service","name":"AI Consulting","description":"AI strategy and implementation consulting. Business problem diagnosis, use case validation, data readiness assessment, vendor evaluation, and governance framework design for organisations building with artificial intelligence.","provider":{"@id":"https://greaterheight.tech/#organization"},"url":"https://greaterheight.tech/what-we-do/ai/consulting/"},
-      {"@type":"FAQPage","mainEntity":[
-        {"@type":"Question","name":"What does an AI consulting engagement with GreaterHeight typically cover?","acceptedAnswer":{"@type":"Answer","text":"We begin with a business problem diagnosis rather than a technology conversation. This covers the specific processes or decisions you want AI to improve, the data you currently hold and its quality, the regulatory and governance constraints relevant to your industry, and the realistic business value at stake. From this we produce a prioritised AI roadmap: use cases ranked by impact and feasibility, a data readiness plan, a vendor and tool recommendation with rationale, and a governance framework. The engagement typically spans four to eight weeks depending on scope."}},
-        {"@type":"Question","name":"How do you evaluate which AI tools or vendors to recommend?","acceptedAnswer":{"@type":"Answer","text":"We are vendor agnostic by principle. We evaluate tools against the specific requirements of your use case: the data types involved, the latency requirements, the integration complexity, the total cost of ownership including inference costs at scale, and the contractual terms around your data. We will recommend an open-source model where it genuinely serves you better than a proprietary API, and we will tell you when the most sophisticated solution is not the right one for your problem."}},
-        {"@type":"Question","name":"What is data readiness and why does it matter before investing in AI?","acceptedAnswer":{"@type":"Answer","text":"Data readiness refers to whether the data you hold is sufficient in volume, quality, recency, and structure to train, fine-tune, or ground an AI system effectively. Many AI projects stall or produce poor results not because the technology is wrong but because the underlying data is incomplete, inconsistent, or inaccessible. We assess your data estate early: what you have, what you are missing, what needs to be cleaned or labelled, and what pipelines need to be built before an AI model can be reliably trained or run on it."}},
-        {"@type":"Question","name":"Does GreaterHeight help with AI governance and responsible use?","acceptedAnswer":{"@type":"Answer","text":"Yes. AI governance is not a compliance checkbox we add at the end of a project. We build governance requirements into the roadmap from the first session. This includes defining acceptable use boundaries for the AI systems you build, establishing accountability and human oversight structures, designing audit logging so decisions made by AI can be reviewed, addressing bias and fairness in the data and model, and aligning with applicable regulations such as Nigeria's data protection framework and, where relevant, the EU AI Act."}},
-        {"@type":"Question","name":"How is AI consulting different from a standard technology strategy engagement?","acceptedAnswer":{"@type":"Answer","text":"A standard technology strategy engagement typically assesses systems, infrastructure, and processes. AI consulting specifically focuses on where machine learning, large language models, computer vision, or automation can change the economics of a process — and equally, where they cannot or should not. The domain knowledge required is different: understanding model behaviour, training data requirements, inference costs, hallucination risks, and the operational overhead of maintaining a live AI system in production. These are considerations that do not appear in a standard IT strategy engagement."}}
-      ]}
-    ]
-  }
-  </script>
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://greaterheight.tech/#organization",
+      "name": "GreaterHeight Technologies Limited",
+      "url": "https://greaterheight.tech"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What We Do",
+          "item": "https://greaterheight.tech/what-we-do/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI & Automation",
+          "item": "https://greaterheight.tech/what-we-do/ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "AI Consulting",
+          "item": "https://greaterheight.tech/what-we-do/ai/consulting/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "AI Consulting",
+      "description": "AI strategy and implementation consulting. Business problem diagnosis, use case validation, data readiness assessment, vendor evaluation, and governance framework design for organisations building with artificial intelligence.",
+      "provider": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "url": "https://greaterheight.tech/what-we-do/ai/consulting/"
+    }
+  ]
+}
+</script>
   /* ---- SITE SEARCH ---- */
 
 

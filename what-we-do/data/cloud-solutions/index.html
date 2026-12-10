@@ -31,22 +31,56 @@
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {"@type":"Organization","@id":"https://greaterheight.tech/#organization","name":"GreaterHeight Technologies Limited","url":"https://greaterheight.tech"},
-      {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},{"@type":"ListItem","position":2,"name":"What We Do","item":"https://greaterheight.tech/what-we-do/"},{"@type":"ListItem","position":3,"name":"Data & Cloud","item":"https://greaterheight.tech/what-we-do/data/"},{"@type":"ListItem","position":4,"name":"Cloud Solutions","item":"https://greaterheight.tech/what-we-do/data/cloud-solutions/"}]},
-      {"@type":"Service","name":"Cloud Solutions","description":"End-to-end cloud solutions covering architecture design, managed cloud operations, governance and compliance, multi-cloud strategy, cost optimisation, and cloud modernisation on AWS, Azure, and Google Cloud Platform. We help organisations move from cloud adoption to cloud maturity.","provider":{"@id":"https://greaterheight.tech/#organization"},"url":"https://greaterheight.tech/what-we-do/data/cloud-solutions/"},
-      {"@type":"FAQPage","mainEntity":[
-        {"@type":"Question","name":"What is the difference between cloud adoption and cloud maturity?","acceptedAnswer":{"@type":"Answer","text":"Cloud adoption is the initial act of moving workloads to a cloud provider. Cloud maturity is what comes after: a systematic set of practices that ensure the organisation is extracting value from cloud infrastructure rather than just running the same workloads in a different location. Mature cloud organisations have clear governance frameworks that define who can provision what; cost management practices that attribute spending to teams and services and prevent uncontrolled growth; security postures that apply consistent policies across all accounts and regions; reliability practices that have defined recovery targets and test against them; and automation that reduces the operational overhead of managing cloud resources. The gap between adoption and maturity is where most organisations lose the value that the cloud promised when they moved."}},
-        {"@type":"Question","name":"What is a Landing Zone and why does it matter for cloud governance?","acceptedAnswer":{"@type":"Answer","text":"A Landing Zone is a pre-configured, well-architected cloud environment that serves as the foundation for all subsequent cloud workloads. It defines the account structure, network topology, identity and access management architecture, logging and monitoring configuration, and baseline security policies that apply to everything built on top of it. Without a Landing Zone, cloud environments tend to grow organically, with different teams making different choices about networking, IAM, and logging, which creates inconsistency that is difficult to govern and expensive to fix retroactively. With a Landing Zone, every new workload inherits the governance baseline automatically. AWS provides AWS Control Tower as a managed Landing Zone service; Azure offers Azure Landing Zones; GCP offers the Google Cloud Foundation toolkit. We design and implement Landing Zones on all three platforms, tailored to the organisation's industry, compliance requirements, and team structure."}},
-        {"@type":"Question","name":"How do you approach cloud cost optimisation?","acceptedAnswer":{"@type":"Answer","text":"Cloud cost optimisation is a continuous practice, not a one-time exercise. We approach it in three phases. First, visibility: implementing a tagging strategy that attributes every resource to a team, service, and environment, and setting up cost dashboards that make spending patterns visible at the level of individual services and teams. Second, right-sizing: analysing utilisation patterns for compute, database, and storage resources and adjusting capacity to match actual demand, which typically identifies 20 to 40 per cent in savings without any change to architecture. Third, commitment-based savings: for predictable workloads, purchasing Reserved Instances or Savings Plans on AWS, Reserved Capacity on Azure, or Committed Use Discounts on GCP, which reduce on-demand pricing by 40 to 70 per cent. Beyond these, we implement automated policies that shut down non-production resources outside business hours, identify and remove orphaned resources, and alert when spending trends indicate the monthly budget will be exceeded. Cost governance becomes a practice the team can sustain through regular review cadences and clear accountability for cloud spending."}},
-        {"@type":"Question","name":"What is a multi-cloud strategy and when does it make sense?","acceptedAnswer":{"@type":"Answer","text":"A multi-cloud strategy is the deliberate use of more than one cloud provider for different parts of an organisation's infrastructure. It makes sense in several situations: when different workloads have genuinely different requirements that are better served by different platforms (for example, using AWS for the main application platform, GCP for data analytics, and Azure for Microsoft-dependent workloads); when vendor lock-in reduction is a genuine business requirement; or when regulatory requirements mandate geographic distribution across providers. It does not make sense as a default strategy, because operating across multiple cloud providers increases operational complexity, training costs, and tooling overhead significantly. For most organisations at an early stage of cloud maturity, a primary-cloud strategy with selective use of best-of-breed services from other providers is more practical. We help organisations assess whether a multi-cloud approach is genuinely warranted by their situation, and if so, design the governance and operational model that makes it manageable."}},
-        {"@type":"Question","name":"What does managed cloud operations involve?","acceptedAnswer":{"@type":"Answer","text":"Managed cloud operations covers the ongoing management of cloud infrastructure after it has been designed and deployed: monitoring and alerting to detect and respond to infrastructure events before they affect users; patch management for operating systems and cloud-managed services; backup verification to ensure that recovery procedures work before they are needed; capacity planning to ensure that compute and storage resources scale appropriately as the system grows; security review to identify and remediate misconfigurations and policy violations; cost review to identify and act on savings opportunities; and incident response for infrastructure-level events such as availability zone outages, network disruptions, or security alerts. The goal of managed operations is to give the organisation the operational stability of an experienced cloud team without the overhead of building and retaining that team in-house."}}
-      ]}
-    ]
-  }
-  </script>
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://greaterheight.tech/#organization",
+      "name": "GreaterHeight Technologies Limited",
+      "url": "https://greaterheight.tech"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What We Do",
+          "item": "https://greaterheight.tech/what-we-do/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Data & Cloud",
+          "item": "https://greaterheight.tech/what-we-do/data/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Cloud Solutions",
+          "item": "https://greaterheight.tech/what-we-do/data/cloud-solutions/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Cloud Solutions",
+      "description": "End-to-end cloud solutions covering architecture design, managed cloud operations, governance and compliance, multi-cloud strategy, cost optimisation, and cloud modernisation on AWS, Azure, and Google Cloud Platform. We help organisations move from cloud adoption to cloud maturity.",
+      "provider": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "url": "https://greaterheight.tech/what-we-do/data/cloud-solutions/"
+    }
+  ]
+}
+</script>
   
 
   <style>
