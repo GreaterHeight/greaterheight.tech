@@ -191,7 +191,7 @@ On every publish: add the article to `sitemap.xml` (with `lastmod`), `llms.txt` 
 
 ## 13. Decisions needed
 
-1. **Summary box:** keep the short version box (bullets) as the house standard and require a direct-answer opening sentence, or add the 2 to 3 sentence "In short..." paragraph above it as well. The original brief asked for the paragraph; 26 of 32 articles use the bullets.
+1. **Summary box:** keep the short version box (bullets) as the house standard and require a direct-answer opening sentence, or add the 2 to 3 sentence "In short..." paragraph above it as well. The original brief asked for the paragraph; 27 of 32 articles use the bullets.
 2. **URLs:** `/articles/<slug>` was not adopted, to avoid breaking existing links. Revisit only with a redirect plan.
 3. **Real publication dates:** resolved for the nine older Insights articles (owner: real). The 11 Digital PR articles whose card and page dates differed now use the page dates; confirm them if they matter for press or citations.
 4. **Cadence:** a sustainable rhythm (suggested: 2 articles a month per section, alternating service clusters) is a recommendation, not a commitment yet.
