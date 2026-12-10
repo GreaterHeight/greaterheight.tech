@@ -96,6 +96,32 @@ for p, kind in info.items():
     if kind == 'real' and p not in ('index.html', '404.html', 'offline.html') and norm(url_of(p)) not in linked:
         warns.append(f'orphan page, no internal links: {url_of(p)}')
 
+# social cards: every real page and article needs a full tag set pointing at an image file that exists
+NEED = ['og:type', 'og:url', 'og:title', 'og:description', 'og:image', 'twitter:card', 'twitter:image']
+for p, kind in info.items():
+    if kind not in ('real', 'article') or p in ('404.html', 'offline.html'):
+        continue
+    s = read(p)
+    tags = {}
+    for m in re.finditer(r'<meta\s+(?:property|name)="((?:og|twitter):[^"]+)"\s+content="([^"]*)"', s):
+        tags.setdefault(m.group(1), m.group(2))
+    miss = [k for k in NEED if not tags.get(k)]
+    if miss:
+        errors.append(f'{p}: missing social tags {", ".join(miss)}')
+    for k in ('og:image', 'twitter:image'):
+        v = tags.get(k)
+        if v:
+            loc = re.sub(r'^https://greaterheight\.tech', '', v)
+            if not v.startswith('https://greaterheight.tech/'):
+                errors.append(f'{p}: {k} is not an absolute greaterheight.tech URL: {v}')
+            elif not os.path.isfile(loc.lstrip('/')):
+                errors.append(f'{p}: {k} file does not exist: {loc}')
+            elif os.path.getsize(loc.lstrip('/')) > 1_500_000:
+                warns.append(f'{p}: {k} is over 1.5 MB ({loc})')
+    c = re.search(r'<link\s+rel="canonical"\s+href="([^"]*)"', s)
+    if c and tags.get('og:url') and tags['og:url'] != c.group(1):
+        errors.append(f'{p}: og:url {tags["og:url"]} differs from canonical {c.group(1)}')
+
 count = collections.Counter(info.values())
 print(f"{len(pages)} HTML files: {count['real']} real, {count['article']} articles, {count['stub']} redirect stubs")
 if '--list' in sys.argv:
