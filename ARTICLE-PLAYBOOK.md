@@ -70,7 +70,7 @@ Copy these from the reference template. The class names are the ones already sty
 7. **FAQ:** `faq-list` accordion with 4 to 5 questions, each answered in 2 to 4 sentences. The same questions and answers (plain text) appear in the FAQPage JSON-LD.
 8. **Sources & Further Reading:** real, checkable sources.
 9. **Methodology note:** one short paragraph stating how the article was researched and what is our own experience.
-10. **Author byline** (`author-byline`): Segun Samuel, Founder & CEO, with the standard social links and profile link.
+10. **Author byline** (`author-byline`): Segun Samuel, Founder & CEO, with the standard social links and the profile link, which goes to https://segunsamuel.com.
 11. **Continue Reading** (`related-reads`): 3 related cards linking to relevant articles.
 12. Closing call to action, footer (6-column wine footer, internal links only), WhatsApp float, back to top.
 
