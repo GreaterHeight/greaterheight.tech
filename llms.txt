@@ -44,7 +44,7 @@
 - [Our Values](https://greaterheight.tech/who-we-are/our-values/)
 - [Our Team](https://greaterheight.tech/who-we-are/our-team/)
 - [Our Approach](https://greaterheight.tech/who-we-are/our-approach/)
-- [Engagement Models](https://greaterheight.tech/services/): How clients work with GreaterHeight: AI engineering, delivery pods, development centres, IT consulting and team extension.
+- [Engagement Models](https://greaterheight.tech/services/): How clients work with GreaterHeight: AI engineering, IT consulting, staff augmentation and enterprise advisory.
 - [Why GreaterHeight](https://greaterheight.tech/who-we-are/why-greaterheight/)
 
 ## Products

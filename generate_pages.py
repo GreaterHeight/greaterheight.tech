@@ -614,7 +614,7 @@ cs1_html = """
           <div style="display:flex;flex-direction:column;gap:.5rem;margin-top:.5rem;">
             <a href="/what-we-do/ai/" style="color:var(--cr);font-size:.88rem;font-weight:600;">AI Engineering</a>
             <a href="/what-we-do/engineering/custom-software/" style="color:var(--cr);font-size:.88rem;font-weight:600;">Custom Software Development</a>
-            <a href="/services/delivery-pods/" style="color:var(--cr);font-size:.88rem;font-weight:600;">Delivery Pods</a>
+            <a href="/services/" style="color:var(--cr);font-size:.88rem;font-weight:600;">Delivery Pods</a>
           </div>
         </div>
         <div style="margin-top:1.5rem;">
@@ -1336,9 +1336,9 @@ slow_hiring_html = """
         <div class="sidebar-box">
           <h3>Related Services</h3>
           <div style="display:flex;flex-direction:column;gap:.6rem;margin-top:.5rem;">
-            <a href="/services/team-extension/" style="color:var(--cr);font-size:.88rem;font-weight:600;">Team Extension</a>
-            <a href="/services/delivery-pods/" style="color:var(--cr);font-size:.88rem;font-weight:600;">Delivery Pods</a>
-            <a href="/services/development-centres/" style="color:var(--cr);font-size:.88rem;font-weight:600;">Development Centres</a>
+            <a href="/services/" style="color:var(--cr);font-size:.88rem;font-weight:600;">Team Extension</a>
+            <a href="/services/" style="color:var(--cr);font-size:.88rem;font-weight:600;">Delivery Pods</a>
+            <a href="/services/" style="color:var(--cr);font-size:.88rem;font-weight:600;">Development Centres</a>
           </div>
         </div>
         <div class="sidebar-box">
@@ -1358,7 +1358,7 @@ slow_hiring_html = """
       <h2>Dealing with unfilled engineering roles?</h2>
       <p>Our team extension and delivery pod services can close the gap in days, not months.</p>
       <div class="hero-cta-row">
-        <a href="/services/team-extension/" class="btn-primary">Explore Team Extension</a>
+        <a href="/services/" class="btn-primary">Explore Team Extension</a>
         <a href="/contact/" class="btn-secondary">Talk to Us</a>
       </div>
     </div>
@@ -1649,12 +1649,12 @@ svc_hub_html = """
           <h3>AI Engineering Service</h3>
           <p>Dedicated AI engineers and data scientists who build, deploy, and maintain production ML systems inside your existing technology team.</p>
         </a>
-        <a href="/services/delivery-pods/" style="text-decoration:none;" class="card">
+        <a href="/services/" style="text-decoration:none;" class="card">
           <div class="card-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
           <h3>Delivery Pods</h3>
           <p>Self-managing, cross-functional teams — engineers, tech lead, delivery manager — deployed against a defined scope and timeline.</p>
         </a>
-        <a href="/services/development-centres/" style="text-decoration:none;" class="card">
+        <a href="/services/" style="text-decoration:none;" class="card">
           <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
           <h3>Development Centres</h3>
           <p>Your own offshore engineering team, fully managed, with dedicated infrastructure and a permanent bench of skilled engineers.</p>
@@ -1664,7 +1664,7 @@ svc_hub_html = """
           <h3>IT Consulting</h3>
           <p>Strategic technology advisory — architecture review, technology selection, digital transformation roadmaps, and CTO-as-a-Service.</p>
         </a>
-        <a href="/services/team-extension/" style="text-decoration:none;" class="card">
+        <a href="/services/" style="text-decoration:none;" class="card">
           <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div>
           <h3>Team Extension</h3>
           <p>Pre-vetted engineers embedded into your team within days — covering skill gaps, sprint velocity needs, and project peaks without permanent headcount.</p>
@@ -1825,80 +1825,6 @@ PAGES.append({
 })
 
 PAGES.append({
-    "path": "/services/delivery-pods",
-    "title": "Delivery Pods",
-    "meta": "GreaterHeight Delivery Pods are self-managing, cross-functional engineering teams deployed against a defined scope — from architecture through to production deployment.",
-    "og": "services.jpg",
-    "schema": webpage_schema("/services/delivery-pods", "Delivery Pods", "Self-managing cross-functional engineering teams for defined software delivery."),
-    "css": SVC_CSS,
-    "html": service_page(
-        "/services/delivery-pods", "Delivery Pods",
-        "Service — Delivery Pods",
-        "Complete Engineering Teams<br>That Own the Delivery",
-        "A Delivery Pod is a self-managing, cross-functional team — engineers, tech lead, and delivery manager — deployed against a defined scope, timeline, and quality standard. You manage the outcome. We manage the delivery.",
-        [
-            {"num": "50+", "label": "Pods Delivered to Production"},
-            {"num": "94%", "label": "On-Time Delivery Rate"},
-            {"num": "2 weeks", "label": "Average Pod Mobilisation Time"},
-            {"num": "100%", "label": "Dedicated Delivery Managers Per Pod"},
-        ],
-        "<p>A Delivery Pod removes the overhead of team management from your internal leadership. Each pod is staffed with engineers matched to your tech stack, led by a technical lead who makes day-to-day architecture decisions, and managed by a dedicated delivery manager who runs sprints, communicates progress, and escalates blockers.</p><p>You receive weekly sprint reports, bi-weekly stakeholder demos, and a full handover package at project close — including documentation, runbooks, and a knowledge transfer session for your internal team.</p>",
-        [
-            {"title": "Scoping & Kickoff", "body": "A structured kickoff process defines the technical scope, non-functional requirements, delivery milestones, and communication cadence."},
-            {"title": "Sprint Delivery", "body": "Two-week sprints with planning, daily standups, mid-sprint check-ins, and sprint reviews open to your stakeholders."},
-            {"title": "Quality Gates", "body": "Mandatory code review, automated testing, security scanning, and performance benchmarking at each milestone."},
-            {"title": "Handover & Transition", "body": "Full documentation, runbooks, monitoring setup, and a knowledge transfer session before the pod disengages."},
-        ],
-        [
-            {"title": "Fixed scope, predictable cost", "body": "Clear milestones and budgets — no scope creep, no surprise invoices."},
-            {"title": "No management overhead", "body": "You don't manage the team — the pod's tech lead and delivery manager handle that."},
-            {"title": "Proven quality process", "body": "Every pod follows GreaterHeight's structured delivery methodology with built-in quality gates."},
-            {"title": "Knowledge transferred on exit", "body": "Your team inherits a well-documented, well-tested system they can maintain and extend."},
-        ],
-        "Have a project that needs a team?",
-        "Tell us the scope and timeline. We'll propose a pod structure and a fixed-price delivery plan.",
-    ),
-    "aria": None,
-})
-
-PAGES.append({
-    "path": "/services/development-centres",
-    "title": "Development Centres",
-    "meta": "GreaterHeight Development Centres give you a permanent, managed offshore engineering team in Lagos — with dedicated infrastructure and stable costs, without the recruitment overhead.",
-    "og": "services.jpg",
-    "schema": webpage_schema("/services/development-centres", "Development Centres", "Permanent managed offshore engineering teams in Lagos for sustained software delivery."),
-    "css": SVC_CSS,
-    "html": service_page(
-        "/services/development-centres", "Development Centres",
-        "Service — Development Centres",
-        "Your Own Engineering Team<br>in Lagos, Fully Managed",
-        "A GreaterHeight Development Centre gives you a permanent bench of dedicated engineers operating in Lagos — with stable monthly costs, no recruitment overhead, and GreaterHeight managing the HR, infrastructure, and culture.",
-        [
-            {"num": "10+", "label": "Active Development Centres"},
-            {"num": "5–50", "label": "Engineer Range Per Centre"},
-            {"num": "2 months", "label": "Average Set-Up Time"},
-            {"num": "40%", "label": "Average Cost Saving vs Direct Hire"},
-        ],
-        "<p>A Development Centre is different from staff augmentation. Instead of placing individual engineers with you, we build and manage a dedicated team that operates as a functional extension of your engineering organisation — with its own management structure, rituals, and infrastructure, all in Lagos.</p><p>Your lead engineers set the technical direction. GreaterHeight handles everything else: hiring, HR, payroll, office space, equipment, and the cultural environment that keeps engineers productive and retained.</p>",
-        [
-            {"title": "Requirements & Sizing", "body": "We work with you to define the team structure, skill requirements, and engagement model — then design a centre configuration to match."},
-            {"title": "Hiring & Onboarding", "body": "GreaterHeight recruits against your bar, using our established talent network and technical interview process, with your sign-off on final hires."},
-            {"title": "Infrastructure & Set-Up", "body": "Office space, equipment, security setup, and tooling access configured to your standards within 60 days of contract signature."},
-            {"title": "Ongoing Management", "body": "Monthly performance reviews, quarterly calibrations, and an embedded GreaterHeight delivery lead who manages the day-to-day."},
-        ],
-        [
-            {"title": "Lower cost than direct hire", "body": "No employer taxes, office lease, or equipment depreciation. One monthly invoice, all-in."},
-            {"title": "Your team, your culture", "body": "Engineers are dedicated to you — not shared across multiple clients, not rotated off projects."},
-            {"title": "Talent stability", "body": "GreaterHeight's retention-focused culture and structured career development keep engineers in place longer than in-house models."},
-            {"title": "Scalable", "body": "Add engineers as your roadmap grows — without restarting a recruitment process from scratch."},
-        ],
-        "Ready to build a permanent engineering presence in Lagos?",
-        "We'll walk you through the model, the costs, and the typical timeline for getting a development centre operational.",
-    ),
-    "aria": None,
-})
-
-PAGES.append({
     "path": "/services/it-consulting",
     "title": "IT Consulting",
     "meta": "GreaterHeight IT Consulting provides strategic technology advisory — architecture review, technology selection, digital transformation roadmaps, and CTO-as-a-Service for African enterprises.",
@@ -1931,43 +1857,6 @@ PAGES.append({
         ],
         "Ready for strategic technology clarity?",
         "Whether you are preparing for a major platform decision, planning a digital transformation, or need a trusted technology partner at board level — we are ready to engage.",
-    ),
-    "aria": None,
-})
-
-PAGES.append({
-    "path": "/services/team-extension",
-    "title": "Team Extension",
-    "meta": "GreaterHeight Team Extension places pre-vetted engineers inside your existing team within days — covering skill gaps, sprint velocity needs, and project peaks without permanent headcount.",
-    "og": "services.jpg",
-    "schema": webpage_schema("/services/team-extension", "Team Extension", "Pre-vetted engineers embedded in your team within days for immediate capacity."),
-    "css": SVC_CSS,
-    "html": service_page(
-        "/services/team-extension", "Team Extension",
-        "Service — Team Extension",
-        "Pre-Vetted Engineers,<br>In Your Team Within Days",
-        "When you need engineering capacity quickly — for a skill gap, a sprint velocity problem, or a project peak — Team Extension places pre-vetted GreaterHeight engineers directly inside your existing team within days, not months.",
-        [
-            {"num": "72hrs", "label": "Average Time to First CV"},
-            {"num": "1 week", "label": "Typical Time to Embedding"},
-            {"num": "95%", "label": "Satisfaction Rate at 90-Day Mark"},
-            {"num": "Month", "label": "Minimum Engagement Duration"},
-        ],
-        "<p>Team Extension is the fastest way to close a skills gap without committing to permanent headcount. Engineers embed directly into your existing team — using your tools, joining your standups, participating in your code reviews, and operating under your tech lead's direction.</p><p>GreaterHeight manages the contractual relationship, payroll, and HR. You manage the engineer's day-to-day work. It is the simplest possible model: extra hands that work exactly like your own team.</p>",
-        [
-            {"title": "Requirements Brief", "body": "You share the skills needed, the tech stack, the timeline, and the team culture. We match against our bench within 48 hours."},
-            {"title": "CV Review & Selection", "body": "We present 2–3 pre-vetted candidates. You review CVs and conduct a brief technical interview before making a selection."},
-            {"title": "Embedding & Onboarding", "body": "The engineer joins within days — getting access to your tools, meeting the team, and attending their first standup."},
-            {"title": "Active Engagement", "body": "The engineer works under your tech lead's direction. We provide monthly check-ins and handle any performance or HR issues."},
-        ],
-        [
-            {"title": "Fast", "body": "First CVs within 72 hours. Engineers typically start within a week of contract signature."},
-            {"title": "Pre-vetted", "body": "Every engineer has passed GreaterHeight's technical assessment and reference check process — no surprise mismatches."},
-            {"title": "Flexible terms", "body": "Month-by-month contracts with 30 days notice — scale up, scale down, or extend with no long-term commitment."},
-            {"title": "Seamless integration", "body": "Engineers embed into your team's culture and tools from day one. No separate processes or reporting overhead."},
-        ],
-        "Need engineers this week?",
-        "Tell us the skills and tech stack you need. We will have candidates for you within 72 hours.",
     ),
     "aria": None,
 })
@@ -2698,7 +2587,7 @@ wn_html = """
       <p class="hero-lead">Why are global technology companies, startups, and enterprises increasingly building their engineering teams in Nigeria? The answer is talent, scale, time zones, and cost — but it is more nuanced than any single factor.</p>
       <div class="hero-cta-row">
         <a href="/contact/" class="btn-primary">Build Your Team Here</a>
-        <a href="/services/development-centres/" class="btn-secondary">Our Development Centres</a>
+        <a href="/services/" class="btn-secondary">Our Development Centres</a>
       </div>
     </div>
   </section>
@@ -2779,7 +2668,7 @@ wn_html = """
       <p>GreaterHeight can establish your development centre, place engineers with your team, or deliver your project end-to-end from Lagos.</p>
       <div class="hero-cta-row">
         <a href="/contact/" class="btn-primary">Start the Conversation</a>
-        <a href="/services/development-centres/" class="btn-secondary">Our Development Centres</a>
+        <a href="/services/" class="btn-secondary">Our Development Centres</a>
       </div>
     </div>
   </section>
