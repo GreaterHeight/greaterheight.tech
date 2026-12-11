@@ -532,6 +532,68 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   ]
 }
 </script>
+<style id="gh-answer-faq">
+.answer-box{max-width:820px;margin:0 auto;padding:1.25rem 1.5rem;background:#fff;border:1px solid var(--border,#E8E4DC);border-left:4px solid var(--cr,#8C0D0C);border-radius:8px;font-family:inherit;}
+.answer-box-label{font-size:.85rem;font-weight:700;color:var(--cr,#8C0D0C);margin:0 0 .4rem;}
+.answer-box p:last-child{font-size:1.05rem;line-height:1.7;color:var(--txt,#2E2E2C);margin:0;}
+.gh-inner{max-width:880px;margin:0 auto;padding:0 24px;}
+.gh-answer-sec{padding:2.5rem 0 0;}
+.gh-faq-sec{padding:4rem 0;background:var(--bg-alt,#F7F3EC);}
+.ghfaq-wrap{max-width:820px;margin:0 auto;}
+.ghfaq-wrap h2{font-size:clamp(1.6rem,2.8vw,2.1rem);font-weight:700;color:var(--txt,#2E2E2C);line-height:1.2;margin:0 0 8px;}
+.ghfaq-list{margin-top:1.5rem;border-top:1px solid var(--border,#E8E4DC);}
+.ghfaq-item{border-bottom:1px solid var(--border,#E8E4DC);}
+.ghfaq-q{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;width:100%;padding:1.25rem 0;background:none;border:none;cursor:pointer;text-align:left;font-family:inherit;font-size:1.1rem;font-weight:700;color:var(--txt,#2E2E2C);line-height:1.4;}
+.ghfaq-q:hover{color:var(--cr,#8C0D0C);}
+.ghfaq-icon{flex-shrink:0;width:22px;height:22px;position:relative;margin-top:2px;}
+.ghfaq-icon::before,.ghfaq-icon::after{content:'';position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:var(--cr,#8C0D0C);transition:transform .2s;}
+.ghfaq-icon::after{transform:rotate(90deg);}
+.ghfaq-q[aria-expanded="true"] .ghfaq-icon::after{transform:rotate(0deg);}
+.ghfaq-a{padding:0 2rem 1.25rem 0;}
+.ghfaq-a[hidden]{display:none;}
+.ghfaq-a p{font-size:1rem;color:var(--txt-2,#6A6A64);line-height:1.75;max-width:70ch;margin:0;}
+@media(max-width:640px){.ghfaq-a{padding-right:0;}.ghfaq-q{font-size:1rem;}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What are the phases of a GreaterHeight project?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There are six: discovery, architecture, development, quality assurance, deployment, and support and growth. Discovery ends with a detailed statement of work before any code is written."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long are your development sprints?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Development runs in two-week Agile sprints, with daily stand-ups and an end-of-sprint demo so you see working progress regularly."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How will I know where my project stands?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Each engagement has a named project manager. You receive a written progress report every Friday and have access to a live task board in Jira, Asana or the tool you prefer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you protect quality?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No code ships without review by a second engineer. Automated tests and security scans run on every build, performance is tested before major releases, and structured user acceptance testing comes before go-live."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -949,6 +1011,16 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   </div>
 </section>
 
+  <section class="gh-answer-sec">
+    <div class="gh-inner">
+      <div class="answer-box">
+        <p class="answer-box-label">In short</p>
+        <p>Every GreaterHeight project follows six phases: discovery, architecture, development, quality assurance, deployment, and support and growth. Work runs in two-week Agile sprints with peer code review and automated testing, and clients get weekly written progress reports and a named project manager.</p>
+      </div>
+    </div>
+  </section>
+
+
 <!-- =============================================
      DELIVERY PHASES
 ============================================= -->
@@ -990,7 +1062,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         <div class="phase-card reveal" style="transition-delay:.4s;">
           <div class="phase-num">06</div>
           <div class="phase-name">Support &amp; Growth</div>
-          <div class="phase-desc">Post-launch SLA-backed monitoring, incident response, and regular review cycles to improve performance, add capability, and respond to user feedback.</div>
+          <div class="phase-desc">Post-launch monitoring and support, on terms agreed per engagement, incident response, and regular review cycles to improve performance, add capability, and respond to user feedback.</div>
         </div>
       </div>
     </div>
@@ -1052,7 +1124,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
           <svg viewBox="0 0 24 24"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
         </div>
         <div class="qa-name">Automated Testing</div>
-        <div class="qa-desc">Unit, integration, and regression test suites run on every commit. Coverage thresholds are enforced — builds below the minimum do not advance to review.</div>
+        <div class="qa-desc">Unit, integration, and regression test suites run on every commit. Coverage thresholds are set per project, and builds below the minimum do not advance to review.</div>
       </div>
       <div class="qa-card reveal" style="transition-delay:.07s;">
         <div class="qa-icon">
@@ -1337,6 +1409,33 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 <!-- =============================================
      CTA
 ============================================= -->
+  <section class="gh-faq-sec" id="faq" aria-labelledby="faq-heading">
+    <div class="gh-inner">
+      <div class="ghfaq-wrap">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="ghfaq-list">
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-1" aria-expanded="false" aria-controls="faq-a-1"><span>What are the phases of a GreaterHeight project?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1"><p>There are six: discovery, architecture, development, quality assurance, deployment, and support and growth. Discovery ends with a detailed statement of work before any code is written.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2"><span>How long are your development sprints?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2"><p>Development runs in two-week Agile sprints, with daily stand-ups and an end-of-sprint demo so you see working progress regularly.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3"><span>How will I know where my project stands?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3"><p>Each engagement has a named project manager. You receive a written progress report every Friday and have access to a live task board in Jira, Asana or the tool you prefer.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4"><span>How do you protect quality?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4"><p>No code ships without review by a second engineer. Automated tests and security scans run on every build, performance is tested before major releases, and structured user acceptance testing comes before go-live.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>document.querySelectorAll('.ghfaq-q').forEach(function(b){var a=document.getElementById(b.getAttribute('aria-controls'));a.hidden=true;b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));a.hidden=o;});});</script>
+  </section>
+
 <section class="cta-band" aria-labelledby="cta-h2">
   <div class="wrap">
     <h2 id="cta-h2" class="reveal">Let's Talk About Your Project</h2>

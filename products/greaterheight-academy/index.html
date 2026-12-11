@@ -1038,6 +1038,68 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-area-inset-left,0px));padding-right:max(1.5rem,env(safe-area-inset-right,0px));}
 
     </style>
+<style id="gh-answer-faq">
+.answer-box{max-width:820px;margin:0 auto;padding:1.25rem 1.5rem;background:#fff;border:1px solid var(--border,#E8E4DC);border-left:4px solid var(--cr,#8C0D0C);border-radius:8px;font-family:inherit;}
+.answer-box-label{font-size:.85rem;font-weight:700;color:var(--cr,#8C0D0C);margin:0 0 .4rem;}
+.answer-box p:last-child{font-size:1.05rem;line-height:1.7;color:var(--txt,#2E2E2C);margin:0;}
+.gh-inner{max-width:880px;margin:0 auto;padding:0 24px;}
+.gh-answer-sec{padding:2.5rem 0 0;}
+.gh-faq-sec{padding:4rem 0;background:var(--bg-alt,#F7F3EC);}
+.ghfaq-wrap{max-width:820px;margin:0 auto;}
+.ghfaq-wrap h2{font-size:clamp(1.6rem,2.8vw,2.1rem);font-weight:700;color:var(--txt,#2E2E2C);line-height:1.2;margin:0 0 8px;}
+.ghfaq-list{margin-top:1.5rem;border-top:1px solid var(--border,#E8E4DC);}
+.ghfaq-item{border-bottom:1px solid var(--border,#E8E4DC);}
+.ghfaq-q{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;width:100%;padding:1.25rem 0;background:none;border:none;cursor:pointer;text-align:left;font-family:inherit;font-size:1.1rem;font-weight:700;color:var(--txt,#2E2E2C);line-height:1.4;}
+.ghfaq-q:hover{color:var(--cr,#8C0D0C);}
+.ghfaq-icon{flex-shrink:0;width:22px;height:22px;position:relative;margin-top:2px;}
+.ghfaq-icon::before,.ghfaq-icon::after{content:'';position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:var(--cr,#8C0D0C);transition:transform .2s;}
+.ghfaq-icon::after{transform:rotate(90deg);}
+.ghfaq-q[aria-expanded="true"] .ghfaq-icon::after{transform:rotate(0deg);}
+.ghfaq-a{padding:0 2rem 1.25rem 0;}
+.ghfaq-a[hidden]{display:none;}
+.ghfaq-a p{font-size:1rem;color:var(--txt-2,#6A6A64);line-height:1.75;max-width:70ch;margin:0;}
+@media(max-width:640px){.ghfaq-a{padding-right:0;}.ghfaq-q{font-size:1rem;}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What courses does GreaterHeight Academy offer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Learning paths cover software development, cloud computing, data engineering and analytics, cybersecurity, and AI and machine learning. Corporate and team training is also available."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How are the programmes delivered?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can learn in an instructor-led classroom, in live online sessions, or through a blended self-paced format, depending on the programme."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who teaches the programmes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Programmes are designed and taught by engineers and practitioners who have delivered production systems for clients, so training uses real problems and tools."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will I get a certificate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Academy certificates are issued through eCertMan, our digital credential platform, so employers can verify them online."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -1444,6 +1506,16 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
       </div>
     </section>
 
+  <section class="gh-answer-sec">
+    <div class="gh-inner">
+      <div class="answer-box">
+        <p class="answer-box-label">In short</p>
+        <p>GreaterHeight Academy runs practical technology training programmes taught by working engineers. Learning paths cover software development, cloud computing, data engineering and analytics, cybersecurity, and AI and machine learning, with corporate team training also available. Programmes are delivered in the classroom, live online, or as blended self-paced learning.</p>
+      </div>
+    </div>
+  </section>
+
+
     <!-- ── ABOUT ─────────────────────────────────────────────────────── -->
     <section class="content-section bg-light" aria-labelledby="about-heading">
       <div class="container">
@@ -1455,7 +1527,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
           </div>
           <div>
             <h2>Industry-Aligned Outcomes</h2>
-            <p>Our curriculum is mapped to recognised professional certifications where relevant — AWS, Azure, GCP, CompTIA, Cisco, Google Analytics — and our eCertMan-issued Academy certificates carry cryptographic verification that employers can check instantly.</p>
+            <p>Our curriculum is aligned to the skills that recognised professional certifications test where relevant, such as those from AWS, Azure, GCP, CompTIA, Cisco and Google Analytics, and our eCertMan-issued Academy certificates can be verified online by employers.</p>
             <p>Learners who complete Academy programmes are not just certified — they have shipped code, built infrastructure, analysed data, or managed a simulated security incident under supervised, real-world conditions. That difference matters at interview.</p>
           </div>
         </div>
@@ -1557,6 +1629,33 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
     </section>
 
     <!-- ── CTA ───────────────────────────────────────────────────────── -->
+  <section class="gh-faq-sec" id="faq" aria-labelledby="faq-heading">
+    <div class="gh-inner">
+      <div class="ghfaq-wrap">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="ghfaq-list">
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-1" aria-expanded="false" aria-controls="faq-a-1"><span>What courses does GreaterHeight Academy offer?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1"><p>Learning paths cover software development, cloud computing, data engineering and analytics, cybersecurity, and AI and machine learning. Corporate and team training is also available.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2"><span>How are the programmes delivered?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2"><p>You can learn in an instructor-led classroom, in live online sessions, or through a blended self-paced format, depending on the programme.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3"><span>Who teaches the programmes?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3"><p>Programmes are designed and taught by engineers and practitioners who have delivered production systems for clients, so training uses real problems and tools.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4"><span>Will I get a certificate?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4"><p>Yes. Academy certificates are issued through eCertMan, our digital credential platform, so employers can verify them online.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>document.querySelectorAll('.ghfaq-q').forEach(function(b){var a=document.getElementById(b.getAttribute('aria-controls'));a.hidden=true;b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));a.hidden=o;});});</script>
+  </section>
+
     <section class="content-section cta-band" aria-labelledby="cta-heading">
       <div class="container">
         <div class="cta-band-inner">

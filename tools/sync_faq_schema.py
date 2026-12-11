@@ -42,6 +42,17 @@ def visible_faq(s):
         a = re.sub(r'\s+([.,;:!?])', r'\1', a)
         if q and a and q not in seen:
             seen.add(q); out.append((q, a))
+    # native <details> accordions: <summary class="faq-q"> followed by a .faq-a panel
+    for sm in soup.find_all('summary'):
+        if not cls(sm, 'faq-q'):
+            continue
+        q = re.sub(r'\s+', ' ', sm.get_text(' ')).strip()
+        panel = sm.find_next_sibling(lambda t: t.name in ('div', 'section', 'p') and cls(t, 'faq-a', 'faq-panel', 'faq-body'))
+        if not panel: continue
+        a = re.sub(r'\s+', ' ', panel.get_text(' ')).strip()
+        a = re.sub(r'\s+([.,;:!?])', r'\1', a)
+        if q and a and q not in seen:
+            seen.add(q); out.append((q, a))
     return out
 
 def faq_block(pairs):

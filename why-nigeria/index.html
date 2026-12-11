@@ -580,6 +580,68 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   ]
 }
 </script>
+<style id="gh-answer-faq">
+.answer-box{max-width:820px;margin:0 auto;padding:1.25rem 1.5rem;background:#fff;border:1px solid var(--border,#E8E4DC);border-left:4px solid var(--cr,#8C0D0C);border-radius:8px;font-family:inherit;}
+.answer-box-label{font-size:.85rem;font-weight:700;color:var(--cr,#8C0D0C);margin:0 0 .4rem;}
+.answer-box p:last-child{font-size:1.05rem;line-height:1.7;color:var(--txt,#2E2E2C);margin:0;}
+.gh-inner{max-width:880px;margin:0 auto;padding:0 24px;}
+.gh-answer-sec{padding:2.5rem 0 0;}
+.gh-faq-sec{padding:4rem 0;background:var(--bg-alt,#F7F3EC);}
+.ghfaq-wrap{max-width:820px;margin:0 auto;}
+.ghfaq-wrap h2{font-size:clamp(1.6rem,2.8vw,2.1rem);font-weight:700;color:var(--txt,#2E2E2C);line-height:1.2;margin:0 0 8px;}
+.ghfaq-list{margin-top:1.5rem;border-top:1px solid var(--border,#E8E4DC);}
+.ghfaq-item{border-bottom:1px solid var(--border,#E8E4DC);}
+.ghfaq-q{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;width:100%;padding:1.25rem 0;background:none;border:none;cursor:pointer;text-align:left;font-family:inherit;font-size:1.1rem;font-weight:700;color:var(--txt,#2E2E2C);line-height:1.4;}
+.ghfaq-q:hover{color:var(--cr,#8C0D0C);}
+.ghfaq-icon{flex-shrink:0;width:22px;height:22px;position:relative;margin-top:2px;}
+.ghfaq-icon::before,.ghfaq-icon::after{content:'';position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:var(--cr,#8C0D0C);transition:transform .2s;}
+.ghfaq-icon::after{transform:rotate(90deg);}
+.ghfaq-q[aria-expanded="true"] .ghfaq-icon::after{transform:rotate(0deg);}
+.ghfaq-a{padding:0 2rem 1.25rem 0;}
+.ghfaq-a[hidden]{display:none;}
+.ghfaq-a p{font-size:1rem;color:var(--txt-2,#6A6A64);line-height:1.75;max-width:70ch;margin:0;}
+@media(max-width:640px){.ghfaq-a{padding-right:0;}.ghfaq-q{font-size:1rem;}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why build a software team in Nigeria?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The main reasons are engineering talent, fluent English, working hours that overlap with Europe, lower costs than the UK or US, a busy startup ecosystem, and closeness to African markets."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the time zone work for European and US clients?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nigeria is on West Africa Time, GMT+1, one hour ahead of the UK. That gives a full working-day overlap with Europe and some afternoon overlap with the US East Coast."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the downsides of building in Nigeria?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Power and internet reliability need backup planning, strong engineers receive competing offers so retention needs attention, and onboarding takes deliberate effort. We plan for each of these from the start."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can GreaterHeight help me build a team in Nigeria?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We can place engineers with your team or deliver your project end to end from Lagos. This lets you work with Nigerian talent without setting up your own subsidiary or managing local employment."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div id="scroll-progress" aria-hidden="true"></div>
@@ -943,15 +1005,25 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
     </div>
   </section>
 
+  <section class="gh-answer-sec">
+    <div class="gh-inner">
+      <div class="answer-box">
+        <p class="answer-box-label">In short</p>
+        <p>Companies build engineering teams in Nigeria for its engineering talent, English-language working environment, a time zone close to Europe, lower costs than the UK or US, an active startup ecosystem and proximity to African markets. There are trade-offs too, including power and internet reliability, retention and onboarding time.</p>
+      </div>
+    </div>
+  </section>
+
+
   <section class="section">
     <div class="wrap">
       <div class="stats-row reveal">
-        <div class="stat-box"><div class="stat-num">220M+</div><div class="stat-label">Population — Africa's Largest</div></div>
-        <div class="stat-box"><div class="stat-num">50K+</div><div class="stat-label">New Software Engineers Annually</div></div>
-        <div class="stat-box"><div class="stat-num">GMT+1</div><div class="stat-label">Compatible with European Working Hours</div></div>
-        <div class="stat-box"><div class="stat-num">#1</div><div class="stat-label">African Country for VC Investment in Tech</div></div>
-        <div class="stat-box"><div class="stat-num">40%</div><div class="stat-label">Typical Cost Saving vs UK / US Teams</div></div>
-        <div class="stat-box"><div class="stat-num">English</div><div class="stat-label">Official Language — Zero Translation Overhead</div></div>
+        <div class="stat-box"><div class="stat-num" style="font-size:1.3rem;line-height:1.25;">Most populous</div><div class="stat-label">African country by population</div></div>
+        <div class="stat-box"><div class="stat-num" style="font-size:1.3rem;line-height:1.25;">Deep</div><div class="stat-label">Engineering talent pool</div></div>
+        <div class="stat-box"><div class="stat-num" style="font-size:1.3rem;line-height:1.25;">GMT+1</div><div class="stat-label">Compatible with European Working Hours</div></div>
+        <div class="stat-box"><div class="stat-num" style="font-size:1.3rem;line-height:1.25;">Active</div><div class="stat-label">Startup ecosystem centred on Lagos</div></div>
+        <div class="stat-box"><div class="stat-num" style="font-size:1.3rem;line-height:1.25;">Lower cost</div><div class="stat-label">Than comparable UK and US teams</div></div>
+        <div class="stat-box"><div class="stat-num" style="font-size:1.3rem;line-height:1.25;">English</div><div class="stat-label">Official Language, No Translation Overhead</div></div>
       </div>
     </div>
   </section>
@@ -962,7 +1034,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
       <div class="why-grid reveal">
         <div class="why-item">
           <h3>1. Depth of Engineering Talent</h3>
-          <p>Nigeria produces over 50,000 software engineering graduates annually — a talent pool that is growing at over 20% per year. The University of Lagos, Covenant University, Obafemi Awolowo University, and dozens of private technology institutes produce engineering graduates at a scale that few African countries can match. The ecosystem is deepened by a thriving self-taught developer community and dozens of coding bootcamps producing industry-ready engineers.</p>
+          <p>Nigeria produces a large and growing number of software engineering graduates every year. The University of Lagos, Covenant University, Obafemi Awolowo University, and dozens of private technology institutes produce engineering graduates at a scale that few African countries can match. The ecosystem is deepened by a thriving self-taught developer community and dozens of coding bootcamps producing industry-ready engineers.</p>
         </div>
         <div class="why-item">
           <h3>2. English-Language Proficiency</h3>
@@ -974,11 +1046,11 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         </div>
         <div class="why-item">
           <h3>4. Cost-Effectiveness</h3>
-          <p>Comparable engineering talent in Nigeria costs 40–60% less than equivalent talent in the UK, US, or Western Europe — without the quality compromise that characterised offshore engineering 15 years ago. The gap is narrowing as the market matures, but it remains significant for companies looking to extend their engineering capacity without proportionally extending their cost base.</p>
+          <p>Engineering talent in Nigeria typically costs less than equivalent talent in the UK, US, or Western Europe — without the quality compromise that characterised offshore engineering 15 years ago. The gap is narrowing as the market matures, but it remains significant for companies looking to extend their engineering capacity without proportionally extending their cost base.</p>
         </div>
         <div class="why-item">
           <h3>5. A Thriving Technology Ecosystem</h3>
-          <p>Lagos is home to the most active technology startup ecosystem in Africa — with hundreds of funded startups, multiple co-working and incubation spaces, and a venture capital community that invested over $1 billion in Nigerian startups in recent years. This environment breeds engineers with startup experience: comfortable with ambiguity, ownership-oriented, and accustomed to building production systems under real-world constraints.</p>
+          <p>Lagos is home to one of the most active technology startup ecosystems in Africa — with hundreds of funded startups, multiple co-working and incubation spaces, and an active venture capital community. This environment breeds engineers with startup experience: comfortable with ambiguity, ownership-oriented, and accustomed to building production systems under real-world constraints.</p>
         </div>
         <div class="why-item">
           <h3>6. Market Proximity</h3>
@@ -1007,10 +1079,37 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         </div>
         <div class="card" style="margin-top:1rem;">
           <h3>Built Here, Trusted Globally</h3>
-          <p>Our track record of shipping production systems for clients in the UK, US, and across Africa demonstrates what Nigerian engineering teams can deliver when properly structured, managed, and supported.</p>
+          <p>Our track record of shipping production systems for clients in Nigeria and internationally demonstrates what Nigerian engineering teams can deliver when properly structured, managed, and supported.</p>
         </div>
       </div>
     </div>
+  </section>
+
+  <section class="gh-faq-sec" id="faq" aria-labelledby="faq-heading">
+    <div class="gh-inner">
+      <div class="ghfaq-wrap">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="ghfaq-list">
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-1" aria-expanded="false" aria-controls="faq-a-1"><span>Why build a software team in Nigeria?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1"><p>The main reasons are engineering talent, fluent English, working hours that overlap with Europe, lower costs than the UK or US, a busy startup ecosystem, and closeness to African markets.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2"><span>Does the time zone work for European and US clients?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2"><p>Nigeria is on West Africa Time, GMT+1, one hour ahead of the UK. That gives a full working-day overlap with Europe and some afternoon overlap with the US East Coast.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3"><span>What are the downsides of building in Nigeria?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3"><p>Power and internet reliability need backup planning, strong engineers receive competing offers so retention needs attention, and onboarding takes deliberate effort. We plan for each of these from the start.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4"><span>How can GreaterHeight help me build a team in Nigeria?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4"><p>We can place engineers with your team or deliver your project end to end from Lagos. This lets you work with Nigerian talent without setting up your own subsidiary or managing local employment.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>document.querySelectorAll('.ghfaq-q').forEach(function(b){var a=document.getElementById(b.getAttribute('aria-controls'));a.hidden=true;b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));a.hidden=o;});});</script>
   </section>
 
   <section class="cta-band reveal">

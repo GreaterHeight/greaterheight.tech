@@ -636,6 +636,68 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   ]
 }
 </script>
+<style id="gh-answer-faq">
+.answer-box{max-width:820px;margin:0 auto;padding:1.25rem 1.5rem;background:#fff;border:1px solid var(--border,#E8E4DC);border-left:4px solid var(--cr,#8C0D0C);border-radius:8px;font-family:inherit;}
+.answer-box-label{font-size:.85rem;font-weight:700;color:var(--cr,#8C0D0C);margin:0 0 .4rem;}
+.answer-box p:last-child{font-size:1.05rem;line-height:1.7;color:var(--txt,#2E2E2C);margin:0;}
+.gh-inner{max-width:880px;margin:0 auto;padding:0 24px;}
+.gh-answer-sec{padding:2.5rem 0 0;}
+.gh-faq-sec{padding:4rem 0;background:var(--bg-alt,#F7F3EC);}
+.ghfaq-wrap{max-width:820px;margin:0 auto;}
+.ghfaq-wrap h2{font-size:clamp(1.6rem,2.8vw,2.1rem);font-weight:700;color:var(--txt,#2E2E2C);line-height:1.2;margin:0 0 8px;}
+.ghfaq-list{margin-top:1.5rem;border-top:1px solid var(--border,#E8E4DC);}
+.ghfaq-item{border-bottom:1px solid var(--border,#E8E4DC);}
+.ghfaq-q{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;width:100%;padding:1.25rem 0;background:none;border:none;cursor:pointer;text-align:left;font-family:inherit;font-size:1.1rem;font-weight:700;color:var(--txt,#2E2E2C);line-height:1.4;}
+.ghfaq-q:hover{color:var(--cr,#8C0D0C);}
+.ghfaq-icon{flex-shrink:0;width:22px;height:22px;position:relative;margin-top:2px;}
+.ghfaq-icon::before,.ghfaq-icon::after{content:'';position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:var(--cr,#8C0D0C);transition:transform .2s;}
+.ghfaq-icon::after{transform:rotate(90deg);}
+.ghfaq-q[aria-expanded="true"] .ghfaq-icon::after{transform:rotate(0deg);}
+.ghfaq-a{padding:0 2rem 1.25rem 0;}
+.ghfaq-a[hidden]{display:none;}
+.ghfaq-a p{font-size:1rem;color:var(--txt-2,#6A6A64);line-height:1.75;max-width:70ch;margin:0;}
+@media(max-width:640px){.ghfaq-a{padding-right:0;}.ghfaq-q{font-size:1rem;}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Who founded GreaterHeight Technologies and when?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Segun Samuel founded GreaterHeight Technologies in Lagos in June 2010. The company began as a consultancy and has grown into a technology partner that designs, builds and supports software."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is GreaterHeight based?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We have offices in Lagos, Nigeria and Sheridan, Wyoming. Our engineering is led from Lagos, and the Where We Are page has addresses and contact details."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does GreaterHeight do?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We build custom software, mobile and web applications, data and cloud platforms and AI-augmented products. We also provide IT consulting, digital marketing and PR services, and run our own products such as DigitalSIWES and SearchArtisans."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I start working with GreaterHeight?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tell us what you need through the Start a Project page, or message us on WhatsApp. We will arrange a conversation to understand the problem, then recommend how to scope and deliver it."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div id="scroll-progress" aria-hidden="true"></div>
@@ -995,7 +1057,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
       <div class="hero-about-inner">
         <span class="eyebrow">Who We Are</span>
         <h1>Building Africa's<br><span class="hl">Premier</span> Technology Partner</h1>
-        <p class="hero-lead">Founded in Lagos in June 2010, GreaterHeight Technologies has grown from a boutique consultancy into a full-spectrum, AI-augmented engineering company. We serve clients across Nigeria, the United Kingdom, the United States, and the UAE, delivering software systems that run in production, at scale, without excuses.</p>
+        <p class="hero-lead">Founded in Lagos in June 2010, GreaterHeight Technologies has grown from a boutique consultancy into a full-spectrum, AI-augmented engineering company. We serve clients in Nigeria and internationally, delivering software systems that run in production, at scale, without excuses.</p>
         <div class="hero-cta-row">
           <a href="/who-we-are/company-overview/" class="btn-primary">Our Story</a>
           <a href="/contact/" class="btn-secondary">Work With Us</a>
@@ -1004,15 +1066,24 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
     </div>
   </section>
 
+  <section class="gh-answer-sec">
+    <div class="gh-inner">
+      <div class="answer-box">
+        <p class="answer-box-label">In short</p>
+        <p>GreaterHeight Technologies is a software engineering and IT consulting company founded in Lagos in June 2010 by Segun Samuel, with offices in Lagos and Sheridan, Wyoming. We build software, data and cloud systems and AI-augmented products, and advise businesses, organisations and governments on technology.</p>
+      </div>
+    </div>
+  </section>
+
+
   <section class="section">
     <div class="wrap">
       <div class="stats-row reveal">
-        <div class="stat-box"><div class="stat-num">15+</div><div class="stat-label">Years Delivering Excellence</div></div>
-        <div class="stat-box"><div class="stat-num">35+</div><div class="stat-label">Projects Delivered</div></div>
-        <div class="stat-box"><div class="stat-num">94%</div><div class="stat-label">On-Time Delivery Rate</div></div>
-        <div class="stat-box"><div class="stat-num">4</div><div class="stat-label">Continents Served</div></div>
-        <div class="stat-box"><div class="stat-num">4</div><div class="stat-label">Offices: Nigeria, UK, USA, UAE</div></div>
-        <div class="stat-box"><div class="stat-num">12+</div><div class="stat-label">Industries Served</div></div>
+        <div class="stat-box"><div class="stat-num" style="font-size:1.3rem;line-height:1.25;">15+</div><div class="stat-label">Years Delivering Excellence</div></div>
+        <div class="stat-box"><div class="stat-num" style="font-size:1.3rem;line-height:1.25;">Production-first</div><div class="stat-label">Software that runs in live use</div></div>
+        <div class="stat-box"><div class="stat-num" style="font-size:1.3rem;line-height:1.25;">Agreed</div><div class="stat-label">Delivery dates set in each statement of work</div></div>
+        <div class="stat-box"><div class="stat-num" style="font-size:1.3rem;line-height:1.25;">2</div><div class="stat-label">Offices: Lagos and Sheridan, Wyoming</div></div>
+        <div class="stat-box"><div class="stat-num" style="font-size:1.3rem;line-height:1.25;">Multi-sector</div><div class="stat-label">Industries served, from fintech to the public sector</div></div>
       </div>
     </div>
   </section>
@@ -1069,7 +1140,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
           <h2>Started with a conviction. Proven by 15 years of delivery.</h2>
           <p>In June 2010, Segun Samuel registered GreaterHeight Technologies in Lagos with a singular belief: that world-class software engineering could be built, delivered, and sustained from Africa. Not adapted. Not outsourced. Actually built here, to international standards, by Africans who understood the terrain.</p>
           <p>That belief was not abstract. It was tested immediately: by connectivity constraints, infrastructure gaps, clients who had been burned before, and a market that did not yet trust local technology partners to handle complex, mission-critical builds.</p>
-          <p>Fifteen years later, the conviction has been proven in production: in fintech systems processing millions of transactions daily, in healthcare platforms serving patients across Nigeria, in government systems that did not fail on go-live day. The name has changed from consultancy to full-spectrum technology partner. The conviction has not moved an inch.</p>
+          <p>Fifteen years later, the conviction has been proven in production: in fintech, healthcare and government systems running in production. The name has changed from consultancy to full-spectrum technology partner. The conviction has not moved an inch.</p>
           <a href="/who-we-are/company-overview/" class="btn-primary" style="margin-top:1.5rem;display:inline-block;">Read the Full Story</a>
         </div>
       </div>
@@ -1310,22 +1381,22 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
     <div class="wrap">
       <div class="section-intro reveal">
         <span class="section-kicker" style="color:var(--teal-glow);">Client Commitments</span>
-        <h2 style="color:var(--white);">What every GreaterHeight engagement guarantees</h2>
-        <p style="color:rgba(255,255,255,.65);">These are not aspirations. They are contractual commitments built into every engagement from day one.</p>
+        <h2 style="color:var(--white);">What you can expect from every engagement</h2>
+        <p style="color:rgba(255,255,255,.65);">These are the standards we work to, set out in the terms of each engagement.</p>
         <div class="rule"></div>
       </div>
       <div class="tech-groups reveal">
         <div class="tech-group">
           <div class="tech-group-name">Speed &amp; Responsiveness</div>
           <div style="display:flex;flex-direction:column;gap:.7rem;margin-top:.5rem;">
-            <div style="font-size:.88rem;color:rgba(255,255,255,.75);line-height:1.6;"><strong style="color:var(--mint);">Engineer profiles in 48 hours.</strong> From your first brief to shortlisted candidates, not weeks.</div>
-            <div style="font-size:.88rem;color:rgba(255,255,255,.75);line-height:1.6;"><strong style="color:var(--mint);">10-Day Replacement Guarantee.</strong> If an engineer is not right, we replace them within ten working days at no cost to you.</div>
+            <div style="font-size:.88rem;color:rgba(255,255,255,.75);line-height:1.6;"><strong style="color:var(--mint);">Engineer profiles shared quickly.</strong> From your first brief to shortlisted candidates, without long delays.</div>
+            <div style="font-size:.88rem;color:rgba(255,255,255,.75);line-height:1.6;"><strong style="color:var(--mint);">Replacement if the fit is wrong.</strong> If an engineer is not the right fit, we arrange a replacement, on terms agreed in your contract.</div>
           </div>
         </div>
         <div class="tech-group">
           <div class="tech-group-name">Quality &amp; Delivery</div>
           <div style="display:flex;flex-direction:column;gap:.7rem;margin-top:.5rem;">
-            <div style="font-size:.88rem;color:rgba(255,255,255,.75);line-height:1.6;"><strong style="color:var(--mint);">SLA-backed delivery.</strong> Our 94% on-time delivery rate is a contractual commitment, not a marketing claim.</div>
+            <div style="font-size:.88rem;color:rgba(255,255,255,.75);line-height:1.6;"><strong style="color:var(--mint);">Agreed delivery dates.</strong> Delivery dates are set in each statement of work.</div>
             <div style="font-size:.88rem;color:rgba(255,255,255,.75);line-height:1.6;"><strong style="color:var(--mint);">Weekly sprint demos.</strong> You see working software every sprint, with no black-box development.</div>
           </div>
         </div>
@@ -1338,6 +1409,33 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         </div>
       </div>
     </div>
+  </section>
+
+  <section class="gh-faq-sec" id="faq" aria-labelledby="faq-heading">
+    <div class="gh-inner">
+      <div class="ghfaq-wrap">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="ghfaq-list">
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-1" aria-expanded="false" aria-controls="faq-a-1"><span>Who founded GreaterHeight Technologies and when?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1"><p>Segun Samuel founded GreaterHeight Technologies in Lagos in June 2010. The company began as a consultancy and has grown into a technology partner that designs, builds and supports software.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2"><span>Where is GreaterHeight based?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2"><p>We have offices in Lagos, Nigeria and Sheridan, Wyoming. Our engineering is led from Lagos, and the Where We Are page has addresses and contact details.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3"><span>What does GreaterHeight do?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3"><p>We build custom software, mobile and web applications, data and cloud platforms and AI-augmented products. We also provide IT consulting, digital marketing and PR services, and run our own products such as DigitalSIWES and SearchArtisans.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4"><span>How do I start working with GreaterHeight?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4"><p>Tell us what you need through the Start a Project page, or message us on WhatsApp. We will arrange a conversation to understand the problem, then recommend how to scope and deliver it.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>document.querySelectorAll('.ghfaq-q').forEach(function(b){var a=document.getElementById(b.getAttribute('aria-controls'));a.hidden=true;b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));a.hidden=o;});});</script>
   </section>
 
   <section class="cta-band reveal">

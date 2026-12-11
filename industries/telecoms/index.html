@@ -651,6 +651,68 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   ]
 }
 </script>
+<style id="gh-answer-faq">
+.answer-box{max-width:820px;margin:0 auto;padding:1.25rem 1.5rem;background:#fff;border:1px solid var(--border,#E8E4DC);border-left:4px solid var(--cr,#8C0D0C);border-radius:8px;font-family:inherit;}
+.answer-box-label{font-size:.85rem;font-weight:700;color:var(--cr,#8C0D0C);margin:0 0 .4rem;}
+.answer-box p:last-child{font-size:1.05rem;line-height:1.7;color:var(--txt,#2E2E2C);margin:0;}
+.gh-inner{max-width:880px;margin:0 auto;padding:0 24px;}
+.gh-answer-sec{padding:2.5rem 0 0;}
+.gh-faq-sec{padding:4rem 0;background:var(--bg-alt,#F7F3EC);}
+.ghfaq-wrap{max-width:820px;margin:0 auto;}
+.ghfaq-wrap h2{font-size:clamp(1.6rem,2.8vw,2.1rem);font-weight:700;color:var(--txt,#2E2E2C);line-height:1.2;margin:0 0 8px;}
+.ghfaq-list{margin-top:1.5rem;border-top:1px solid var(--border,#E8E4DC);}
+.ghfaq-item{border-bottom:1px solid var(--border,#E8E4DC);}
+.ghfaq-q{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;width:100%;padding:1.25rem 0;background:none;border:none;cursor:pointer;text-align:left;font-family:inherit;font-size:1.1rem;font-weight:700;color:var(--txt,#2E2E2C);line-height:1.4;}
+.ghfaq-q:hover{color:var(--cr,#8C0D0C);}
+.ghfaq-icon{flex-shrink:0;width:22px;height:22px;position:relative;margin-top:2px;}
+.ghfaq-icon::before,.ghfaq-icon::after{content:'';position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:var(--cr,#8C0D0C);transition:transform .2s;}
+.ghfaq-icon::after{transform:rotate(90deg);}
+.ghfaq-q[aria-expanded="true"] .ghfaq-icon::after{transform:rotate(0deg);}
+.ghfaq-a{padding:0 2rem 1.25rem 0;}
+.ghfaq-a[hidden]{display:none;}
+.ghfaq-a p{font-size:1rem;color:var(--txt-2,#6A6A64);line-height:1.75;max-width:70ch;margin:0;}
+@media(max-width:640px){.ghfaq-a{padding-right:0;}.ghfaq-q{font-size:1rem;}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What do you build for telecoms operators?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Six capabilities: BSS and OSS integration, subscriber analytics, VAS platform development, network operations tooling, revenue assurance systems, and regulatory and NCC reporting."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you integrate with multi-vendor environments?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We work across billing, provisioning, network management and CRM systems from several vendors. Tell us your stack and we will confirm fit before work starts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you provide support for critical systems?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Support terms are agreed per engagement. Tell us your requirements, including out-of-hours cover, and we will propose what fits."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you help with NCC reporting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Regulatory and NCC reporting is one of our six capabilities."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div id="scroll-progress" aria-hidden="true"></div>
@@ -1008,7 +1070,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
       <div style="max-width:720px;padding:120px 0;">
         <span class="section-label">Industries &rsaquo; Telecommunications</span>
         <h1 id="hero-heading" style="font-size:clamp(2.2rem,5vw,3.4rem);font-weight:800;color:var(--white);line-height:1.15;margin:var(--sp-4) 0;">Engineering for the Networks<br><span style="color:var(--mint);">That Connect Africa</span></h1>
-        <p style="font-size:var(--ts-lg);color:rgba(255,255,255,.85);line-height:1.7;max-width:600px;margin-bottom:var(--sp-7);">From BSS/OSS integration to subscriber analytics and VAS platform development, we build and maintain the software systems that power Nigeria&#8217;s leading operators.</p>
+        <p style="font-size:var(--ts-lg);color:rgba(255,255,255,.85);line-height:1.7;max-width:600px;margin-bottom:var(--sp-7);">From BSS/OSS integration to subscriber analytics and VAS platform development, we build and maintain the software systems that power Nigeria&#8217;s operators.</p>
         <div class="cta-pair" style="justify-content:flex-start;">
           <a href="/contact/" class="btn-primary">Discuss Your Project</a>
           <a href="#services" class="btn-outline-white">Our Services</a>
@@ -1017,15 +1079,25 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
     </div>
   </section>
 
+  <section class="gh-answer-sec">
+    <div class="gh-inner">
+      <div class="answer-box">
+        <p class="answer-box-label">In short</p>
+        <p>GreaterHeight builds software for Nigerian telecoms operators: BSS and OSS integration, subscriber analytics, VAS platform development, network operations tooling, revenue assurance, and regulatory and NCC reporting. Systems are engineered for campaign spikes, bill runs and network events, and to give engineering teams visibility under pressure.</p>
+      </div>
+    </div>
+  </section>
+
+
   <!-- STATS BAND -->
   <div class="stats-band" aria-hidden="true">
     <div class="container">
       <div class="stats-row">
-        <div class="stat-item"><span class="stat-number">8<span class="stat-unit">+</span></span><span class="stat-label">Telecoms Engagements Delivered</span></div>
-        <div class="stat-item"><span class="stat-number">50M<span class="stat-unit">+</span></span><span class="stat-label">Subscribers Touched by Our Systems</span></div>
-        <div class="stat-item"><span class="stat-number">99.99<span class="stat-unit">%</span></span><span class="stat-label">Network Software Availability Target</span></div>
-        <div class="stat-item"><span class="stat-number">24/7</span><span class="stat-label">On-Call Support for Critical Systems</span></div>
-      </div>
+          <div class="stat-item"><span class="stat-number" style="font-size:1.5rem;color:var(--teal-glow);">BSS/OSS</span><span class="stat-label">Multi-vendor integration</span></div>
+          <div class="stat-item"><span class="stat-number" style="font-size:1.5rem;color:var(--teal-glow);">NCC</span><span class="stat-label">Regulatory reporting capability</span></div>
+          <div class="stat-item"><span class="stat-number" style="font-size:1.5rem;color:var(--teal-glow);">Operators</span><span class="stat-label">Nigerian networks served</span></div>
+          <div class="stat-item"><span class="stat-number" style="font-size:1.5rem;color:var(--teal-glow);">Resilient</span><span class="stat-label">Built for traffic spikes and bill runs</span></div>
+        </div>
     </div>
   </div>
 
@@ -1037,15 +1109,15 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
           <img src="/assets/images/industries/telecoms/story.jpg" alt="Telecoms infrastructure and operations centre" loading="lazy">
           <div class="img-overlay"></div>
           <div class="story-badge">
-            <div class="badge-num">8+</div>
-            <div class="badge-label">Operator Engagements</div>
+            <div class="badge-num" style="font-size:1.4rem;">Operators</div>
+              <div class="badge-label">Nigerian networks</div>
           </div>
         </div>
         <div class="story-content">
           <span class="section-label">Our Telecoms Approach</span>
           <h2 id="story-heading" class="section-title">Mission-Critical Software for Nigeria&#8217;s Networks</h2>
           <p>Telecoms software fails at the worst possible moment: during a campaign spike, a bill run, or a network event. The systems we build are engineered for the load profiles, failure modes, and integration landscapes specific to Nigerian operators, not imported from markets with different infrastructure realities.</p>
-          <p>We have worked with major Nigerian operators on BSS/OSS integration, subscriber analytics platforms, VAS system development, and operations tooling. That means we understand Huawei OSS environments, Amdocs BSS stacks, Nigecomsat and IHS infrastructure constraints, and the QoS expectations that NCC regulatory reporting demands.</p>
+          <p>We have worked with major Nigerian operators on BSS/OSS integration, subscriber analytics platforms, VAS system development, and operations tooling. That means we design for multi-vendor operator environments, shared infrastructure constraints, and the QoS expectations that NCC regulatory reporting demands.</p>
           <p>When we build telecoms software, we build it to stay up, and to give your engineering team the visibility they need when it comes under pressure.</p>
         </div>
       </div>
@@ -1063,7 +1135,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
           <div class="capability-num">01</div>
           <div class="capability-body">
             <h3>BSS/OSS Integration</h3>
-            <p>Orchestration across billing, provisioning, network management, and CRM systems from multiple vendors, including Huawei, Ericsson, and Amdocs environments common in Nigerian operators.</p>
+            <p>Orchestration across billing, provisioning, network management, and CRM systems from multiple vendors, as found in the multi-vendor environments common in Nigerian operators.</p>
           </div>
         </div>
         <div class="capability-card">
@@ -1133,8 +1205,8 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
           <p>Regulatory reporting requirements are built into data pipelines from the start, not retrofitted when an audit approaches. QoS measurement points are native, not instrumented separately.</p>
         </div>
         <div class="principle-card">
-          <h4>24/7 Support Engineering</h4>
-          <p>Critical telecoms systems cannot wait for business hours. Our support engagements are staffed for round-the-clock response with engineers who know the system, not a helpdesk that escalates.</p>
+          <h4>Support Engineering</h4>
+          <p>Critical telecoms systems cannot wait for business hours. Support terms, including out-of-hours cover, are agreed in each engagement.</p>
         </div>
       </div>
     </div>
@@ -1153,6 +1225,33 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   </section>
 
   <!-- CTA BAND -->
+  <section class="gh-faq-sec" id="faq" aria-labelledby="faq-heading">
+    <div class="gh-inner">
+      <div class="ghfaq-wrap">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="ghfaq-list">
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-1" aria-expanded="false" aria-controls="faq-a-1"><span>What do you build for telecoms operators?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1"><p>Six capabilities: BSS and OSS integration, subscriber analytics, VAS platform development, network operations tooling, revenue assurance systems, and regulatory and NCC reporting.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2"><span>Can you integrate with multi-vendor environments?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2"><p>Yes. We work across billing, provisioning, network management and CRM systems from several vendors. Tell us your stack and we will confirm fit before work starts.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3"><span>Do you provide support for critical systems?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3"><p>Support terms are agreed per engagement. Tell us your requirements, including out-of-hours cover, and we will propose what fits.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4"><span>Can you help with NCC reporting?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4"><p>Yes. Regulatory and NCC reporting is one of our six capabilities.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>document.querySelectorAll('.ghfaq-q').forEach(function(b){var a=document.getElementById(b.getAttribute('aria-controls'));a.hidden=true;b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));a.hidden=o;});});</script>
+  </section>
+
   <section class="cta-band reveal" aria-label="Contact us">
     <div class="container">
       <div class="cta-band-inner">

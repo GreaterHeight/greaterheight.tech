@@ -1021,6 +1021,68 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-area-inset-left,0px));padding-right:max(1.5rem,env(safe-area-inset-right,0px));}
 
     </style>
+<style id="gh-answer-faq">
+.answer-box{max-width:820px;margin:0 auto;padding:1.25rem 1.5rem;background:#fff;border:1px solid var(--border,#E8E4DC);border-left:4px solid var(--cr,#8C0D0C);border-radius:8px;font-family:inherit;}
+.answer-box-label{font-size:.85rem;font-weight:700;color:var(--cr,#8C0D0C);margin:0 0 .4rem;}
+.answer-box p:last-child{font-size:1.05rem;line-height:1.7;color:var(--txt,#2E2E2C);margin:0;}
+.gh-inner{max-width:880px;margin:0 auto;padding:0 24px;}
+.gh-answer-sec{padding:2.5rem 0 0;}
+.gh-faq-sec{padding:4rem 0;background:var(--bg-alt,#F7F3EC);}
+.ghfaq-wrap{max-width:820px;margin:0 auto;}
+.ghfaq-wrap h2{font-size:clamp(1.6rem,2.8vw,2.1rem);font-weight:700;color:var(--txt,#2E2E2C);line-height:1.2;margin:0 0 8px;}
+.ghfaq-list{margin-top:1.5rem;border-top:1px solid var(--border,#E8E4DC);}
+.ghfaq-item{border-bottom:1px solid var(--border,#E8E4DC);}
+.ghfaq-q{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;width:100%;padding:1.25rem 0;background:none;border:none;cursor:pointer;text-align:left;font-family:inherit;font-size:1.1rem;font-weight:700;color:var(--txt,#2E2E2C);line-height:1.4;}
+.ghfaq-q:hover{color:var(--cr,#8C0D0C);}
+.ghfaq-icon{flex-shrink:0;width:22px;height:22px;position:relative;margin-top:2px;}
+.ghfaq-icon::before,.ghfaq-icon::after{content:'';position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:var(--cr,#8C0D0C);transition:transform .2s;}
+.ghfaq-icon::after{transform:rotate(90deg);}
+.ghfaq-q[aria-expanded="true"] .ghfaq-icon::after{transform:rotate(0deg);}
+.ghfaq-a{padding:0 2rem 1.25rem 0;}
+.ghfaq-a[hidden]{display:none;}
+.ghfaq-a p{font-size:1rem;color:var(--txt-2,#6A6A64);line-height:1.75;max-width:70ch;margin:0;}
+@media(max-width:640px){.ghfaq-a{padding-right:0;}.ghfaq-q{font-size:1rem;}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is SearchArtisans?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is an online platform where Nigerian artisans create professional profiles and clients, businesses and organisations find them by trade and location."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does it cost artisans to join?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Artisans subscribe for ₦2,000 per year. The subscription gives access to a national client base, project leads and business support tools."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does an artisan profile include?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A profile shows trade category, service zone, a portfolio of work and client reviews, so a reputation can build and travel across Nigeria."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can SearchArtisans help artisans access loans?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "That is the aim. A verified record of work on the platform can give lenders evidence of income and reliability. Lending decisions remain with the financial institutions."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -1426,6 +1488,16 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
       </div>
     </section>
 
+  <section class="gh-answer-sec">
+    <div class="gh-inner">
+      <div class="answer-box">
+        <p class="answer-box-label">In short</p>
+        <p>SearchArtisans is a Nigerian directory and business platform for skilled tradespeople. Artisans subscribe for ₦2,000 a year to create a profile with their trade, service area, portfolio and client reviews, and clients can find them. Aggregated, anonymous platform data is intended to inform workforce planning and access to credit.</p>
+      </div>
+    </div>
+  </section>
+
+
     <!-- ── WHAT IT DOES ───────────────────────────────────────────── -->
     <section class="content-section bg-light" aria-labelledby="about-heading">
       <div class="container">
@@ -1437,7 +1509,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
           </div>
           <div>
             <h2>Building Nigeria&#8217;s Artisan Economy</h2>
-            <p>SearchArtisans creates value that extends far beyond the transaction. The platform aggregates the first real-time, nationwide data picture of Nigeria&#8217;s artisan workforce — how many, where, in which trades, earning what, and growing at what rate.</p>
+            <p>SearchArtisans creates value that extends far beyond the transaction. The platform aggregates a structured, nationwide data picture of Nigeria&#8217;s artisan workforce — how many, where, in which trades, earning what, and growing at what rate.</p>
             <p>This data intelligence has direct applications for government workforce planning, financial institutions designing credit products for self-employed tradespeople, and development organisations tracking vocational skills deployment across the country.</p>
           </div>
         </div>
@@ -1461,7 +1533,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
               <svg viewBox="0 0 48 48" width="40" height="40"><circle cx="24" cy="24" r="14" fill="none" stroke="var(--cr)" stroke-width="2.5"/><path d="M24 16v16M18 22h12M18 26h12" stroke="var(--cr)" stroke-width="2" stroke-linecap="round"/></svg>
             </div>
             <h3>Capital &amp; Loan Access</h3>
-            <p>A verified transaction history on SearchArtisans builds the financial track record that lending institutions need to extend credit to self-employed artisans — unlocking capital that is otherwise inaccessible.</p>
+            <p>A verified transaction history on SearchArtisans builds the financial track record that lending institutions need to extend credit to self-employed artisans, a record that lenders can consider.</p>
           </article>
           <article class="feature-card">
             <div class="feature-icon" aria-hidden="true">
@@ -1482,7 +1554,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
               <svg viewBox="0 0 48 48" width="40" height="40"><rect x="8" y="8" width="32" height="32" rx="3" fill="none" stroke="var(--cr)" stroke-width="2.5"/><path d="M16 32V24M24 32V18M32 32V22" stroke="var(--cr)" stroke-width="2.5" stroke-linecap="round"/></svg>
             </div>
             <h3>Vital Statistics &amp; Data Intelligence</h3>
-            <p>SearchArtisans is building the first structured national artisan census — a living database that grows more valuable with every registered trade and completed transaction.</p>
+            <p>SearchArtisans is building a structured national view of artisan work — a living database that grows more valuable with every registered trade and completed transaction.</p>
           </article>
           <article class="feature-card">
             <div class="feature-icon" aria-hidden="true">
@@ -1520,6 +1592,33 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
     </section>
 
     <!-- ── CTA ───────────────────────────────────────────────────────── -->
+  <section class="gh-faq-sec" id="faq" aria-labelledby="faq-heading">
+    <div class="gh-inner">
+      <div class="ghfaq-wrap">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="ghfaq-list">
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-1" aria-expanded="false" aria-controls="faq-a-1"><span>What is SearchArtisans?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1"><p>It is an online platform where Nigerian artisans create professional profiles and clients, businesses and organisations find them by trade and location.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2"><span>How much does it cost artisans to join?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2"><p>Artisans subscribe for ₦2,000 per year. The subscription gives access to a national client base, project leads and business support tools.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3"><span>What does an artisan profile include?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3"><p>A profile shows trade category, service zone, a portfolio of work and client reviews, so a reputation can build and travel across Nigeria.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4"><span>Can SearchArtisans help artisans access loans?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4"><p>That is the aim. A verified record of work on the platform can give lenders evidence of income and reliability. Lending decisions remain with the financial institutions.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>document.querySelectorAll('.ghfaq-q').forEach(function(b){var a=document.getElementById(b.getAttribute('aria-controls'));a.hidden=true;b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));a.hidden=o;});});</script>
+  </section>
+
     <section class="content-section cta-band" aria-labelledby="cta-heading">
       <div class="container">
         <div class="cta-band-inner">

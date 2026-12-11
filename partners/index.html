@@ -532,6 +532,68 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 .search-kbd-bar kbd{font-family:var(--font);border:1px solid var(--border,#E8E4DC);border-radius:4px;padding:.1rem .35rem;font-size:.68rem;}
 
 </style>
+<style id="gh-answer-faq">
+.answer-box{max-width:820px;margin:0 auto;padding:1.25rem 1.5rem;background:#fff;border:1px solid var(--border,#E8E4DC);border-left:4px solid var(--cr,#8C0D0C);border-radius:8px;font-family:inherit;}
+.answer-box-label{font-size:.85rem;font-weight:700;color:var(--cr,#8C0D0C);margin:0 0 .4rem;}
+.answer-box p:last-child{font-size:1.05rem;line-height:1.7;color:var(--txt,#2E2E2C);margin:0;}
+.gh-inner{max-width:880px;margin:0 auto;padding:0 24px;}
+.gh-answer-sec{padding:2.5rem 0 0;}
+.gh-faq-sec{padding:4rem 0;background:var(--bg-alt,#F7F3EC);}
+.ghfaq-wrap{max-width:820px;margin:0 auto;}
+.ghfaq-wrap h2{font-size:clamp(1.6rem,2.8vw,2.1rem);font-weight:700;color:var(--txt,#2E2E2C);line-height:1.2;margin:0 0 8px;}
+.ghfaq-list{margin-top:1.5rem;border-top:1px solid var(--border,#E8E4DC);}
+.ghfaq-item{border-bottom:1px solid var(--border,#E8E4DC);}
+.ghfaq-q{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;width:100%;padding:1.25rem 0;background:none;border:none;cursor:pointer;text-align:left;font-family:inherit;font-size:1.1rem;font-weight:700;color:var(--txt,#2E2E2C);line-height:1.4;}
+.ghfaq-q:hover{color:var(--cr,#8C0D0C);}
+.ghfaq-icon{flex-shrink:0;width:22px;height:22px;position:relative;margin-top:2px;}
+.ghfaq-icon::before,.ghfaq-icon::after{content:'';position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:var(--cr,#8C0D0C);transition:transform .2s;}
+.ghfaq-icon::after{transform:rotate(90deg);}
+.ghfaq-q[aria-expanded="true"] .ghfaq-icon::after{transform:rotate(0deg);}
+.ghfaq-a{padding:0 2rem 1.25rem 0;}
+.ghfaq-a[hidden]{display:none;}
+.ghfaq-a p{font-size:1rem;color:var(--txt-2,#6A6A64);line-height:1.75;max-width:70ch;margin:0;}
+@media(max-width:640px){.ghfaq-a{padding-right:0;}.ghfaq-q{font-size:1rem;}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Which sectors has GreaterHeight worked in?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We have worked in banking and financial services, telecoms, government and the public sector, education and examinations, global enterprise, and small and growing businesses."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I see examples of your work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The Case Studies page describes selected projects, and the Client Reviews page shows feedback from people we have worked with."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I become a GreaterHeight partner?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We offer strategic, affiliate and referral partnerships. Each has its own page under Who We Are, with what it involves and how to apply."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I start a conversation about a project?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use the Start a Conversation button on this page, or the Start a Project page. Tell us the problem you want solved and we will reply with next steps."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div id="scroll-progress" role="progressbar" aria-label="Page scroll progress" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
@@ -905,20 +967,30 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
     <h1 id="hero-heading">Built on trust.<br><strong>Sustained by results.</strong></h1>
     <p class="hero-lead">Across 15 years of delivery, GreaterHeight has served banks, telecoms, government agencies, educational institutions, and global enterprises. Our clients trust us because we earn it — project by project.</p>
     <div class="hero-stats">
-      <div class="hero-stat"><span class="hs-val">19<em>+</em></span><span class="hs-label">Active clients</span></div>
-      <div class="hero-stat"><span class="hs-val">12<em>+</em></span><span class="hs-label">Industries</span></div>
+      <div class="hero-stat"><span class="hs-val" style="font-size:1.3rem;">Many</span><span class="hs-label">Sectors served</span></div>
+      <div class="hero-stat"><span class="hs-val" style="font-size:1.3rem;">Public + private</span><span class="hs-label">Organisations</span></div>
       <div class="hero-stat"><span class="hs-val">15<em>+</em></span><span class="hs-label">Years of delivery</span></div>
-      <div class="hero-stat"><span class="hs-val">94%</span><span class="hs-label">On-time delivery rate</span></div>
+      <div class="hero-stat"><span class="hs-val" style="font-size:1.3rem;">Agreed</span><span class="hs-label">Delivery dates</span></div>
     </div>
   </div>
 </section>
+
+  <section class="gh-answer-sec">
+    <div class="gh-inner">
+      <div class="answer-box">
+        <p class="answer-box-label">In short</p>
+        <p>GreaterHeight has worked with organisations across banking and financial services, telecoms, government, education and examinations, global enterprise, and growing businesses. This page shows the sectors we serve. If you want to partner with us as a referrer, affiliate or strategic partner, there is a separate page.</p>
+      </div>
+    </div>
+  </section>
+
 
 <!-- LOGO WALL -->
 <section class="section" aria-labelledby="logo-wall-heading">
   <div class="wrap">
     <div class="sec-head centre reveal">
       <h2 id="logo-wall-heading">Organisations we <span class="hl">work with</span></h2>
-      <p>From Nigeria's largest telecoms to federal government agencies, our clients represent the full breadth of African and global enterprise.</p>
+      <p>From telecoms operators to government agencies, our clients represent the breadth of African and global enterprise.</p>
     </div>
     <div class="logo-wall reveal">
       <a href="#banking-fintech" class="logo-cell"><img src="/assets/images/logos/mtn.png"                       alt="MTN"                              loading="lazy"></a>
@@ -958,7 +1030,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
         </div>
         <h3>Banking &amp; Financial Services</h3>
-        <p>Core banking systems, payment infrastructure, digital onboarding, and BI dashboards for Nigeria's leading banks and fintech operators.</p>
+        <p>Core banking systems, payment infrastructure, digital onboarding, and BI dashboards for banks and fintech operators.</p>
         <ul class="sector-logos">
           <li><img src="/assets/images/logos/zenith-bank.png"  alt="Zenith Bank"  loading="lazy"></li>
           <li><img src="/assets/images/logos/fcmb.png"         alt="FCMB"         loading="lazy"></li>
@@ -974,7 +1046,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6l11 6 11-6M1 12l11 6 11-6"/></svg>
         </div>
         <h3>Telecoms &amp; Connectivity</h3>
-        <p>Customer self-service portals, internal tooling, data pipelines, and reporting platforms for Africa's largest mobile network operators.</p>
+        <p>Customer self-service portals, internal tooling, data pipelines, and reporting platforms for mobile network operators.</p>
         <ul class="sector-logos">
           <li><img src="/assets/images/logos/mtn.png" alt="MTN" loading="lazy"></li>
           <li><img src="/assets/images/logos/glo.png" alt="Glo" loading="lazy"></li>
@@ -1037,6 +1109,33 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 </section>
 
 <!-- CTA BAND -->
+  <section class="gh-faq-sec" id="faq" aria-labelledby="faq-heading">
+    <div class="gh-inner">
+      <div class="ghfaq-wrap">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="ghfaq-list">
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-1" aria-expanded="false" aria-controls="faq-a-1"><span>Which sectors has GreaterHeight worked in?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1"><p>We have worked in banking and financial services, telecoms, government and the public sector, education and examinations, global enterprise, and small and growing businesses.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2"><span>Can I see examples of your work?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2"><p>Yes. The Case Studies page describes selected projects, and the Client Reviews page shows feedback from people we have worked with.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3"><span>Can I become a GreaterHeight partner?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3"><p>Yes. We offer strategic, affiliate and referral partnerships. Each has its own page under Who We Are, with what it involves and how to apply.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4"><span>How do I start a conversation about a project?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4"><p>Use the Start a Conversation button on this page, or the Start a Project page. Tell us the problem you want solved and we will reply with next steps.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>document.querySelectorAll('.ghfaq-q').forEach(function(b){var a=document.getElementById(b.getAttribute('aria-controls'));a.hidden=true;b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));a.hidden=o;});});</script>
+  </section>
+
 <section class="cta-band" aria-labelledby="partner-cta-heading">
   <div class="cta-band-inner wrap">
     <div>

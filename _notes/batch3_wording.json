@@ -1,0 +1,615 @@
+{
+ "/about/": {
+  "answer": "GreaterHeight Technologies is a software engineering and IT consulting company founded in Lagos in June 2010 by Segun Samuel, with offices in Lagos and Sheridan, Wyoming. We build software, data and cloud systems and AI-augmented products, and advise businesses, organisations and governments on technology.",
+  "faqs": [
+   [
+    "Who founded GreaterHeight Technologies and when?",
+    "Segun Samuel founded GreaterHeight Technologies in Lagos in June 2010. The company began as a consultancy and has grown into a technology partner that designs, builds and supports software."
+   ],
+   [
+    "Where is GreaterHeight based?",
+    "We have offices in Lagos, Nigeria and Sheridan, Wyoming. Our engineering is led from Lagos, and the Where We Are page has addresses and contact details."
+   ],
+   [
+    "What does GreaterHeight do?",
+    "We build custom software, mobile and web applications, data and cloud platforms and AI-augmented products. We also provide IT consulting, digital marketing and PR services, and run our own products such as DigitalSIWES and SearchArtisans."
+   ],
+   [
+    "How do I start working with GreaterHeight?",
+    "Tell us what you need through the Start a Project page, or message us on WhatsApp. We will arrange a conversation to understand the problem, then recommend how to scope and deliver it."
+   ]
+  ]
+ },
+ "/how-we-do-it/": {
+  "answer": "Every GreaterHeight project follows six phases: discovery, architecture, development, quality assurance, deployment, and support and growth. Work runs in two-week Agile sprints with peer code review and automated testing, and clients get weekly written progress reports and a named project manager.",
+  "faqs": [
+   [
+    "What are the phases of a GreaterHeight project?",
+    "There are six: discovery, architecture, development, quality assurance, deployment, and support and growth. Discovery ends with a detailed statement of work before any code is written."
+   ],
+   [
+    "How long are your development sprints?",
+    "Development runs in two-week Agile sprints, with daily stand-ups and an end-of-sprint demo so you see working progress regularly."
+   ],
+   [
+    "How will I know where my project stands?",
+    "Each engagement has a named project manager. You receive a written progress report every Friday and have access to a live task board in Jira, Asana or the tool you prefer."
+   ],
+   [
+    "How do you protect quality?",
+    "No code ships without review by a second engineer. Automated tests and security scans run on every build, performance is tested before major releases, and structured user acceptance testing comes before go-live."
+   ]
+  ]
+ },
+ "/partners/": {
+  "answer": "GreaterHeight has worked with organisations across banking and financial services, telecoms, government, education and examinations, global enterprise, and growing businesses. This page shows the sectors we serve. If you want to partner with us as a referrer, affiliate or strategic partner, there is a separate page.",
+  "faqs": [
+   [
+    "Which sectors has GreaterHeight worked in?",
+    "We have worked in banking and financial services, telecoms, government and the public sector, education and examinations, global enterprise, and small and growing businesses."
+   ],
+   [
+    "Can I see examples of your work?",
+    "Yes. The Case Studies page describes selected projects, and the Client Reviews page shows feedback from people we have worked with."
+   ],
+   [
+    "Can I become a GreaterHeight partner?",
+    "Yes. We offer strategic, affiliate and referral partnerships. Each has its own page under Who We Are, with what it involves and how to apply."
+   ],
+   [
+    "How do I start a conversation about a project?",
+    "Use the Start a Conversation button on this page, or the Start a Project page. Tell us the problem you want solved and we will reply with next steps."
+   ]
+  ]
+ },
+ "/why-nigeria/": {
+  "answer": "Companies build engineering teams in Nigeria for its engineering talent, English-language working environment, a time zone close to Europe, lower costs than the UK or US, an active startup ecosystem and proximity to African markets. There are trade-offs too, including power and internet reliability, retention and onboarding time.",
+  "faqs": [
+   [
+    "Why build a software team in Nigeria?",
+    "The main reasons are engineering talent, fluent English, working hours that overlap with Europe, lower costs than the UK or US, a busy startup ecosystem, and closeness to African markets."
+   ],
+   [
+    "Does the time zone work for European and US clients?",
+    "Nigeria is on West Africa Time, GMT+1, one hour ahead of the UK. That gives a full working-day overlap with Europe and some afternoon overlap with the US East Coast."
+   ],
+   [
+    "What are the downsides of building in Nigeria?",
+    "Power and internet reliability need backup planning, strong engineers receive competing offers so retention needs attention, and onboarding takes deliberate effort. We plan for each of these from the start."
+   ],
+   [
+    "How can GreaterHeight help me build a team in Nigeria?",
+    "We can place engineers with your team or deliver your project end to end from Lagos. This lets you work with Nigerian talent without setting up your own subsidiary or managing local employment."
+   ]
+  ]
+ },
+ "/products/digitalsiwes/": {
+  "answer": "DigitalSIWES is a cloud platform that replaces paper log books and manual Industrial Training Fund submissions for Nigeria's student industrial attachment. It connects students, employers, institutions and the Industrial Training Fund, covering placement, weekly logs, supervisor sign-off, reporting and certificates, and is built for low-bandwidth connections.",
+  "faqs": [
+   [
+    "What is DigitalSIWES?",
+    "It is a cloud-based platform for managing the SIWES industrial training programme. It digitises placement search, weekly log books, supervisor review, ITF reports and claims, and certificates in one system."
+   ],
+   [
+    "Who uses DigitalSIWES?",
+    "Students, employers, institutions and the Industrial Training Fund each have their own tools. Students submit logs, employers review and endorse them, institutions monitor progress, and the ITF receives compliant reports."
+   ],
+   [
+    "Does it work on slow internet connections?",
+    "It is built to work on low-bandwidth connections and on any device, including phones, because it is designed for Nigerian infrastructure conditions."
+   ],
+   [
+    "How can my institution see a demo?",
+    "Use the Request a Demo button on this page. We will show you how each role in the platform works and discuss how it fits your SIWES process."
+   ]
+  ]
+ },
+ "/products/greaterheight-academy/": {
+  "answer": "GreaterHeight Academy runs practical technology training programmes taught by working engineers. Learning paths cover software development, cloud computing, data engineering and analytics, cybersecurity, and AI and machine learning, with corporate team training also available. Programmes are delivered in the classroom, live online, or as blended self-paced learning.",
+  "faqs": [
+   [
+    "What courses does GreaterHeight Academy offer?",
+    "Learning paths cover software development, cloud computing, data engineering and analytics, cybersecurity, and AI and machine learning. Corporate and team training is also available."
+   ],
+   [
+    "How are the programmes delivered?",
+    "You can learn in an instructor-led classroom, in live online sessions, or through a blended self-paced format, depending on the programme."
+   ],
+   [
+    "Who teaches the programmes?",
+    "Programmes are designed and taught by engineers and practitioners who have delivered production systems for clients, so training uses real problems and tools."
+   ],
+   [
+    "Will I get a certificate?",
+    "Yes. Academy certificates are issued through eCertMan, our digital credential platform, so employers can verify them online."
+   ]
+  ]
+ },
+ "/products/searchartisans/": {
+  "answer": "SearchArtisans is a Nigerian directory and business platform for skilled tradespeople. Artisans subscribe for ₦2,000 a year to create a profile with their trade, service area, portfolio and client reviews, and clients can find them. Aggregated, anonymous platform data is intended to inform workforce planning and access to credit.",
+  "faqs": [
+   [
+    "What is SearchArtisans?",
+    "It is an online platform where Nigerian artisans create professional profiles and clients, businesses and organisations find them by trade and location."
+   ],
+   [
+    "How much does it cost artisans to join?",
+    "Artisans subscribe for ₦2,000 per year. The subscription gives access to a national client base, project leads and business support tools."
+   ],
+   [
+    "What does an artisan profile include?",
+    "A profile shows trade category, service zone, a portfolio of work and client reviews, so a reputation can build and travel across Nigeria."
+   ],
+   [
+    "Can SearchArtisans help artisans access loans?",
+    "That is the aim. A verified record of work on the platform can give lenders evidence of income and reliability. Lending decisions remain with the financial institutions."
+   ]
+  ]
+ },
+ "/what-we-do/data/analytics-bi/": {
+  "answer": "GreaterHeight builds business intelligence platforms and data models so teams can answer questions without an analyst ticket each time. We work with Looker, Metabase, Apache Superset, Power BI and Tableau, build a dbt semantic layer, and test data quality in the pipeline.",
+  "faqs": []
+ },
+ "/what-we-do/enterprise/blockchain/": {
+  "answer": "GreaterHeight builds enterprise blockchain solutions for regulated African industries: smart contracts, private and consortium chains on Hyperledger Fabric, tokenisation, and payments. Every engagement starts by asking whether the problem needs a blockchain at all. If a conventional database solves it better, we say so.",
+  "faqs": [
+   [
+    "Do I actually need a blockchain?",
+    "Not always. We start every engagement by testing that question. If a database with strong access controls and audit logging solves your problem better, we will tell you."
+   ],
+   [
+    "Which blockchain platforms do you build on?",
+    "We build on Ethereum, Hyperledger Fabric and Solana. Most enterprise clients use private or consortium chains, and we use public chains where the use case needs them."
+   ],
+   [
+    "What can you build?",
+    "Smart contracts, enterprise blockchain networks, asset tokenisation systems, and cross-border payment and stablecoin integrations. Use cases include supply chain tracking, document verification and contract automation."
+   ],
+   [
+    "How do you handle regulation?",
+    "We design with Nigerian regulation in mind, including the Central Bank of Nigeria and SEC Nigeria frameworks, and we recommend you take legal advice on your specific model."
+   ]
+  ]
+ },
+ "/who-we-are/processes/delivery-models/": {
+  "answer": "GreaterHeight offers six commercial delivery models and six day-to-day engagement structures, and they can be combined. The commercial models are public-private partnership, offsite delivery, co-development, vendor financing, social responsibility and build-operate-transfer. We recommend the model that fits your situation, not the one that earns us most.",
+  "faqs": [
+   [
+    "What delivery models does GreaterHeight offer?",
+    "Six commercial models: public-private partnership, offsite delivery, co-development, vendor financing, social responsibility, and build-operate-transfer. Each splits risk, investment and ownership differently."
+   ],
+   [
+    "What is the difference between a delivery model and an engagement structure?",
+    "The delivery model sets the financial and ownership framework. The engagement structure sets how the team works day to day, such as a dedicated team, fixed-scope project, staff augmentation, managed services, advisory retainer or discovery sprint."
+   ],
+   [
+    "Can I combine models?",
+    "Yes. Many clients combine them, for example a dedicated product team on a monthly retainer alongside a fixed-scope data migration."
+   ],
+   [
+    "How do I choose the right model?",
+    "Describe your situation and constraints and we will recommend a fit and explain the trade-offs honestly. A discovery sprint is a good first step when requirements are unclear."
+   ]
+  ]
+ },
+ "/who-we-are/processes/pricing-models/": {
+  "answer": "GreaterHeight uses four pricing structures: time and materials, fixed price, monthly retainer and milestone-based. We match the structure to the type of work. Fixed-price work requires a completed discovery sprint first, so scope is understood before a price is committed.",
+  "faqs": [
+   [
+    "What pricing models do you offer?",
+    "Four: time and materials, fixed price, monthly retainer, and milestone-based. The right one depends on how well your requirements are defined and how likely they are to change."
+   ],
+   [
+    "When is a fixed price available?",
+    "Only after discovery. We do not sign a fixed-price contract on requirements we do not fully understand, so a discovery sprint comes first."
+   ],
+   [
+    "What is a discovery sprint?",
+    "It is a fixed-fee engagement of two to four weeks that de-risks a project before you commit to a build, by defining scope and producing a clearer estimate."
+   ],
+   [
+    "How do I get an estimate?",
+    "Use the Get an Estimate button on this page, tell us about the project, and we will recommend a structure and explain how the estimate is built."
+   ]
+  ]
+ },
+ "/who-we-serve/businesses/": {
+  "answer": "GreaterHeight builds software for startups, SMEs and enterprises, from first MVP to complex platforms. Services include custom web and mobile applications, MVP and product development, integrations, internal tools, and ongoing maintenance. Every engagement starts with the business problem and what success looks like.",
+  "faqs": [
+   [
+    "What kinds of businesses do you work with?",
+    "Startups moving from pre-revenue to Series A, fast-growing companies that have outgrown their systems, and enterprises with complex technology portfolios."
+   ],
+   [
+    "What software can you build for my business?",
+    "Web and mobile applications, MVPs, internal tools and workflow automation, API and third-party integrations, and post-launch maintenance and feature development."
+   ],
+   [
+    "Can you help if I only have an idea?",
+    "Yes. Our MVP process defines the scope around the one hypothesis you need to test, prototypes quickly, and builds a first version that can grow."
+   ],
+   [
+    "How do I get started?",
+    "Click Scope Your Project and describe the problem. We will start with a conversation about the outcome you need and the constraints you work within."
+   ]
+  ]
+ },
+ "/who-we-serve/individuals/": {
+  "answer": "GreaterHeight helps professionals, founders, coaches and creatives make their expertise easy to find and trust online. Services include the Personal Brand Platform, covering positioning, identity, an authority website and LinkedIn, plus stand-alone authority websites and content and publishing systems, so the right people can find you and trust you.",
+  "faqs": [
+   [
+    "Who is this for?",
+    "Independent professionals, consultants, founders and executives, coaches and educators, and creatives and specialists who want a clear and credible professional presence."
+   ],
+   [
+    "What is the Personal Brand Platform?",
+    "It is our flagship engagement for individuals. It covers positioning strategy, brand identity, an authority website, LinkedIn profile engineering and the content infrastructure to sustain visibility."
+   ],
+   [
+    "Can I just get a website?",
+    "Yes. An Authority Website is available on its own: a fast, mobile-first personal site with portfolio or testimonials, an enquiry flow and a CMS for your own updates."
+   ],
+   [
+    "How do I start?",
+    "Use the Start Your Project button and tell us about your work and goals. We will recommend the engagement that fits."
+   ]
+  ]
+ },
+ "/who-we-serve/nations/": {
+  "answer": "GreaterHeight builds digital services for governments and public bodies, including e-government portals, national data infrastructure, public financial management, health information, education technology and digital identity systems. We work alongside existing government IT teams, build on open standards and design systems that can be operated after handover.",
+  "faqs": [
+   [
+    "What public sector systems do you build?",
+    "Six areas: e-government portals, national data infrastructure, public financial management systems, health information systems, education technology platforms, and digital identity and verification."
+   ],
+   [
+    "Do you work with our existing IT teams?",
+    "Yes. We work alongside government IT teams rather than around them, and we document and structure systems so they remain operable and updatable after handover."
+   ],
+   [
+    "How do you approach security and accessibility?",
+    "Security by design and accessibility are requirements, not extras. We build to open standards and aim for interoperability with existing national systems."
+   ],
+   [
+    "How do we begin a government digital initiative with you?",
+    "Use the Discuss Your Initiative button. We usually recommend phased delivery, starting with a defined first phase, so progress and value can be shown early."
+   ]
+  ]
+ },
+ "/who-we-serve/organisations/": {
+  "answer": "GreaterHeight builds technology for NGOs, faith bodies, associations and institutions. Systems include membership management, fundraising and donor platforms, learning management, church and faith community platforms, and conference and event systems. They are designed to be run by non-technical staff and to be documented thoroughly for handover.",
+  "faqs": [
+   [
+    "What organisations do you work with?",
+    "NGOs, faith bodies, associations and institutions, including educational and training organisations."
+   ],
+   [
+    "What systems can you build for my organisation?",
+    "Membership management, fundraising and donor platforms, learning management systems, church and faith community platforms, and conference and event systems."
+   ],
+   [
+    "Can our non-technical staff manage the system?",
+    "That is the design goal. We build systems that non-technical staff can run, with thorough documentation so the next person in the role can take over."
+   ],
+   [
+    "Is there a cost to talk first?",
+    "The page offers a free initial consultation of up to 60 minutes. Use the Discuss Your Needs button to book it."
+   ]
+  ]
+ },
+ "/industries/agriculture/": {
+  "answer": "GreaterHeight builds agricultural technology for African conditions: farm management platforms and tools across the value chain, designed to work offline and for smallholder farmers. We design with farmers through a four-step process: understand the farmer, design for access, build and pilot, then deploy and train.",
+  "faqs": [
+   [
+    "What AgriTech do you build?",
+    "Platforms for every layer of the agricultural value chain, from farm management and crop planning to systems for aggregators, processors and exporters, with offline use built in."
+   ],
+   [
+    "Can your systems work without a reliable internet connection?",
+    "Yes. We design offline-first, because many farmers work in areas with poor connectivity, and we support feature phones where needed."
+   ],
+   [
+    "How do you design for smallholder farmers?",
+    "We start by understanding the farmer's reality, design for access, pilot with real users, then deploy and train. We build with farmers, not only for them."
+   ],
+   [
+    "Who is this service for?",
+    "Commercial farms, cooperatives, aggregators, processors, exporters and development programmes that need better data on what is grown, where and at what quality."
+   ]
+  ]
+ },
+ "/industries/automotive/": {
+  "answer": "GreaterHeight builds software for African automotive businesses: dealer management systems, fleet technology and digital marketplaces. We serve vehicle manufacturers and importers, franchise and independent dealers, and fleet operators and leasing companies, across six platform types, so dealers and fleets can compete as buyers move online.",
+  "faqs": [
+   [
+    "What do you build for automotive businesses?",
+    "Six platform types, including dealer management, fleet tracking and maintenance, parts and inventory, CRM and digital marketplace platforms."
+   ],
+   [
+    "Who do you work with in the sector?",
+    "Vehicle manufacturers and importers, franchise and independent dealers, and fleet operators and leasing companies."
+   ],
+   [
+    "Can you integrate with our existing dealer systems?",
+    "Yes. Integration with existing dealer management systems is part of our OEM and distributor work, alongside warranty, parts catalogue and CRM platforms."
+   ],
+   [
+    "Why does digital matter for dealers?",
+    "Buyers research and compare vehicles online before visiting a showroom, so dealers without strong digital infrastructure risk losing leads to those that have it."
+   ]
+  ]
+ },
+ "/industries/digital-marketing-agencies/": {
+  "answer": "GreaterHeight is a white-label technical partner for digital, PR, creative and marketing agencies. We build under your brand, use your project processes and sign your NDAs, so you can offer clients development, data and technology services without hiring a full in-house technical team.",
+  "faqs": [
+   [
+    "What does white-label mean here?",
+    "We deliver work under your brand, follow your project management process and sign your NDAs. Your clients deal with you, and we stay in the background."
+   ],
+   [
+    "Which agencies do you work with?",
+    "Full-service agencies, creative boutiques, PR firms, brand consultancies, media buying agencies, and SEO and performance agencies."
+   ],
+   [
+    "What technical work can you take on?",
+    "Six technical service areas, such as campaign sites, customer portals and analytics dashboards. The page lists the full set."
+   ],
+   [
+    "Is our client's information kept confidential?",
+    "Yes. We sign your NDAs and treat every engagement as confidential."
+   ]
+  ]
+ },
+ "/industries/education-elearning/": {
+  "answer": "GreaterHeight builds education technology for African conditions: learning management systems, virtual classrooms, assessment and examination systems, student information systems, certification management and learning analytics. Platforms are designed for variable bandwidth, shared devices and offline access, and serve schools, universities, training bodies and edtech companies.",
+  "faqs": [
+   [
+    "What education platforms do you build?",
+    "Six platform types: learning management systems, virtual classrooms, assessment and examination systems, student information systems, certification management, and learning analytics dashboards."
+   ],
+   [
+    "Do your platforms work with limited bandwidth?",
+    "They are designed for it. We build for variable bandwidth, shared devices and offline-first access, as the education environment requires."
+   ],
+   [
+    "Can you support digital certificates?",
+    "Yes. Certification management is one of our platform types, and our eCertMan platform issues verifiable digital credentials."
+   ],
+   [
+    "Who do you work with in education?",
+    "Institutions, training bodies and education companies across the sector. The page lists each segment."
+   ]
+  ]
+ },
+ "/industries/financial-technology/": {
+  "answer": "GreaterHeight builds financial technology for African markets: digital banking infrastructure, payment platforms, lending systems and compliance technology. We work with fintech startups and scale-ups, banks and microfinance institutions, and non-finance platforms adding financial services, with a focus on local regulation, identity and connectivity.",
+  "faqs": [
+   [
+    "What fintech systems do you build?",
+    "Six platform areas, including digital banking infrastructure, onboarding and KYC, payments, lending systems and compliance technology."
+   ],
+   [
+    "Who do you work with?",
+    "Startups and scale-ups, banks and microfinance institutions, and non-finance platforms that want to add financial products."
+   ],
+   [
+    "How do you handle regulation and compliance?",
+    "We design for local regulatory requirements, identity verification limits and existing payment infrastructure from the start. We recommend you take legal advice on licensing."
+   ],
+   [
+    "Can you build for low connectivity?",
+    "Yes. Connectivity determines whether a financial product reaches its customer, so we design for it."
+   ]
+  ]
+ },
+ "/industries/healthcare/": {
+  "answer": "GreaterHeight builds health technology for African clinical conditions: electronic medical records, telemedicine, hospital management, medical billing and insurance, patient portals, and health analytics and surveillance. Systems are designed for intermittent power, variable connectivity and clinical staff with little time for training.",
+  "faqs": [
+   [
+    "What healthcare systems do you build?",
+    "Six platform areas: electronic medical records, telemedicine, hospital management, medical billing and insurance, patient portals, and health analytics and surveillance."
+   ],
+   [
+    "Do your systems work with unreliable power and internet?",
+    "They are designed for it. We build for clinics and hospitals with intermittent power and variable connectivity."
+   ],
+   [
+    "How do you handle patient data?",
+    "We build to clinical and data standards, with access controls and privacy designed in. Your own legal and compliance advisers should confirm what applies to your organisation."
+   ],
+   [
+    "Who do you work with?",
+    "Hospitals, clinics, health networks, insurers and health technology companies."
+   ]
+  ]
+ },
+ "/industries/isvs-product-companies/": {
+  "answer": "GreaterHeight is an engineering partner for ISVs and product companies, from pre-MVP validation through post-MVP growth to enterprise-grade scale. We provide architecture leadership and development across six engineering disciplines, and build code designed to be maintained and extended as the product grows.",
+  "faqs": [
+   [
+    "What stages of a product do you support?",
+    "Pre-MVP and validation, post-MVP through Series B, and scale and enterprise-grade engineering."
+   ],
+   [
+    "Do you only provide developers?",
+    "No. We provide engineering leadership that thinks about architecture at every stage, not just development capacity."
+   ],
+   [
+    "How do you avoid technical debt?",
+    "By making architecture decisions with the long-term roadmap in mind, building code to be maintained and extended, and avoiding dead-end MVPs that force a rebuild."
+   ],
+   [
+    "Which technology stacks do you work in?",
+    "A range of modern stacks. Tell us yours and we will confirm fit before work starts."
+   ]
+  ]
+ },
+ "/industries/logistics/": {
+  "answer": "GreaterHeight builds logistics technology for African operating conditions: fleet management, route optimisation, warehouse management, order tracking, driver and rider apps, and dispatch analytics. Systems are designed around informal addresses, changing road conditions, and customers who expect real-time tracking on their phones, whether you run five vehicles or several hundred.",
+  "faqs": [
+   [
+    "What logistics systems do you build?",
+    "Six platform areas: fleet management, route optimisation, warehouse management, order tracking and visibility, driver and rider apps, and dispatch and operations analytics."
+   ],
+   [
+    "Why not use off-the-shelf logistics software?",
+    "Generic software often assumes address systems and road conditions that do not match African cities. We build for local reality, though a packaged product can be the right choice for some operations."
+   ],
+   [
+    "What size of fleet can you support?",
+    "From small fleets of five vehicles to fleets of several hundred."
+   ],
+   [
+    "Do you build driver and rider apps?",
+    "Yes. Driver and rider apps are one of the six platform areas, alongside dispatch and analytics."
+   ]
+  ]
+ },
+ "/industries/media-entertainment/": {
+  "answer": "GreaterHeight builds technology for African media and entertainment: streaming and video platforms, content management, rights and royalty systems, and distribution technology. We work with TV broadcasters, streaming platforms, production houses, record labels, event organisers and digital publishers, from content audit through platform design, build and launch.",
+  "faqs": [
+   [
+    "Who do you work with in media?",
+    "TV broadcasters, streaming platforms, production houses, record labels, event organisers and digital publishers."
+   ],
+   [
+    "What platforms do you build?",
+    "Streaming infrastructure, content management systems, rights platforms and distribution technology, built mobile-first for on-demand audiences."
+   ],
+   [
+    "How does a media project run?",
+    "Four steps: content audit, platform design, build and integrate, then launch and grow."
+   ],
+   [
+    "Can you help broadcasters move online?",
+    "Yes. We help broadcasters add catch-up platforms, live streaming, advertising management and audience data systems beyond the broadcast signal."
+   ]
+  ]
+ },
+ "/industries/oil-gas/": {
+  "answer": "GreaterHeight builds enterprise software and data systems for Nigeria's oil and gas sector: OT and IT integration, data engineering and analytics, HSE and compliance systems, asset and maintenance management, field operations software, and ERP integration and modernisation. We plan upgrades so active production is not disrupted.",
+  "faqs": [
+   [
+    "What do you build for oil and gas operators?",
+    "Six technology areas: OT and IT integration, data engineering and analytics, HSE and compliance systems, asset and maintenance management, field operations software, and ERP integration and modernisation."
+   ],
+   [
+    "Can you modernise systems without stopping production?",
+    "That is the central challenge, and we plan upgrades in stages so active operations are not disrupted."
+   ],
+   [
+    "Do you work in low-connectivity environments?",
+    "Yes. We design systems to operate where connectivity is limited, as in many field locations."
+   ],
+   [
+    "How do you keep OT and IT secure?",
+    "We connect SCADA, historian and sensor data to enterprise dashboards without compromising the security or reliability of either layer."
+   ]
+  ]
+ },
+ "/industries/public-sector/": {
+  "answer": "GreaterHeight builds technology for Nigerian federal, state and local government: citizen portals, e-government platforms, identity and registry systems, interoperability middleware, revenue and IGR systems, and data governance and analytics. We design for public procurement, data protection guidance and long-term operation by government teams.",
+  "faqs": [
+   [
+    "What government systems do you build?",
+    "Six capabilities: citizen portals, e-government platforms, identity and registry systems, interoperability middleware, revenue and IGR systems, and data governance and analytics."
+   ],
+   [
+    "Do you understand Nigerian public procurement and data rules?",
+    "We design with Bureau of Public Procurement processes and NITDA data guidelines in mind. Compliance remains the responsibility of the contracting body, and we recommend you confirm requirements with your own advisers."
+   ],
+   [
+    "Can citizens use the portals on low bandwidth or basic phones?",
+    "Yes. Portals are designed for low-bandwidth connections and for both feature phones and smartphones."
+   ],
+   [
+    "Why do government IT projects stall?",
+    "Often at the integration phase. We plan integration early, for example with Remita, so the system works for citizens and not only on paper."
+   ]
+  ]
+ },
+ "/industries/real-estate/": {
+  "answer": "GreaterHeight builds property technology for African real estate: listing platforms, facility and property management, real estate CRM, investment platforms, mortgage and finance technology, and smart building and IoT systems. Products are designed for mobile-first buyers, varied payment infrastructure and title systems that are still largely paper-based.",
+  "faqs": [
+   [
+    "What PropTech do you build?",
+    "Six categories: property listing platforms, facility and property management, real estate CRM, investment platforms, mortgage and finance technology, and smart building and IoT."
+   ],
+   [
+    "Who do you work with in real estate?",
+    "Agents, developers, property managers, investors and finance providers across the property ecosystem."
+   ],
+   [
+    "Can you build for local payment and title systems?",
+    "Yes. We design around local payment infrastructure and title registry realities rather than assuming Western systems."
+   ],
+   [
+    "Do you build investment platforms?",
+    "Yes. Real estate investment platforms are one of our six categories. We recommend you take legal advice on the regulation of any investment product."
+   ]
+  ]
+ },
+ "/industries/retail-ecommerce/": {
+  "answer": "GreaterHeight builds commerce platforms for African retailers: B2C marketplaces, B2B procurement platforms, direct-to-consumer storefronts, inventory and warehousing, payment and checkout infrastructure, and loyalty and retention systems. Platforms are designed for local payment methods, logistics and the way African customers shop.",
+  "faqs": [
+   [
+    "What commerce platforms do you build?",
+    "Six types: B2C marketplaces, B2B procurement platforms, direct-to-consumer storefronts, inventory and warehousing, payment and checkout infrastructure, and loyalty and retention systems."
+   ],
+   [
+    "Why not use an off-the-shelf store?",
+    "A packaged store is often the right start. We build custom when payment methods, logistics integrations or inventory workflows differ from what those tools assume."
+   ],
+   [
+    "Do you support mobile money and local payments?",
+    "Yes. Payment and checkout infrastructure is a core platform type, built around local payment methods."
+   ],
+   [
+    "Can you integrate delivery and logistics?",
+    "Yes. We integrate logistics providers so customers get tracking and delivery information in the shop."
+   ]
+  ]
+ },
+ "/industries/telecoms/": {
+  "answer": "GreaterHeight builds software for Nigerian telecoms operators: BSS and OSS integration, subscriber analytics, VAS platform development, network operations tooling, revenue assurance, and regulatory and NCC reporting. Systems are engineered for campaign spikes, bill runs and network events, and to give engineering teams visibility under pressure.",
+  "faqs": [
+   [
+    "What do you build for telecoms operators?",
+    "Six capabilities: BSS and OSS integration, subscriber analytics, VAS platform development, network operations tooling, revenue assurance systems, and regulatory and NCC reporting."
+   ],
+   [
+    "Can you integrate with multi-vendor environments?",
+    "Yes. We work across billing, provisioning, network management and CRM systems from several vendors. Tell us your stack and we will confirm fit before work starts."
+   ],
+   [
+    "Do you provide support for critical systems?",
+    "Support terms are agreed per engagement. Tell us your requirements, including out-of-hours cover, and we will propose what fits."
+   ],
+   [
+    "Can you help with NCC reporting?",
+    "Yes. Regulatory and NCC reporting is one of our six capabilities."
+   ]
+  ]
+ },
+ "/industries/travel-hospitality/": {
+  "answer": "GreaterHeight builds technology for African travel and hospitality: property management systems, channel management and OTA integration, booking engines, revenue management, guest communication, housekeeping and loyalty platforms. We serve hotels, resorts and lodges, airlines, tours and transfers, and events and activities, across the full guest lifecycle.",
+  "faqs": [
+   [
+    "What do you build for hotels and lodges?",
+    "Property management systems, channel management and OTA integration, online booking engines, revenue management, guest communication, housekeeping and facilities, and loyalty programmes."
+   ],
+   [
+    "Who do you work with?",
+    "Hotels, resorts and lodges; airlines, tours and transfers; and events and activities businesses."
+   ],
+   [
+    "Do you only serve large hotel chains?",
+    "No. We build for African operations of all sizes, from budget hotels to safari lodges, because European chain systems often do not fit local operations."
+   ],
+   [
+    "Can you integrate with booking sites?",
+    "Yes. Channel management and online travel agency integration is part of the hospitality platform set."
+   ]
+  ]
+ }
+}
