@@ -224,6 +224,8 @@ Run all from the repo root. Each script that changes files also has `--check` (c
 | Script | What it does | Run it when |
 |---|---|---|
 | `validate_articles.py` | Publish gate for every article: title, meta, canonical, H1, OG and Twitter tags, schema, images, sources, em dashes | Before every push that touches an article |
+| `validate_pages.py` | Publish gate for non-article pages: blocks on a missing title, description, canonical, OG image (file must exist) or FAQ where `_notes/keyword-map.csv` requires one; warns on description length, missing answer box and WebPage schema | Before every push that touches a non-article page |
+| `sync_webpage_schema.py` | Adds a WebPage node to the JSON-LD of non-article pages that lack one | After adding a page |
 | `page_inventory.py` | Classifies every HTML page; flags missing metadata, over-long alt text, stale search index, schema out of step | Before every push |
 | `ui_smoke_test.py` | Loads every real page in headless Chromium; checks overflow and JavaScript errors | After layout or script changes (needs Playwright) |
 | `build_og_cards.py`, `sync_og_images.py` | 1200x630 share cards for articles; points each article's social tags at the right file | After adding or re-heroing an article |
