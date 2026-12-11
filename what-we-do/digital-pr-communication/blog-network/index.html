@@ -339,6 +339,68 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   ]
 }
 </script>
+<style id="gh-answer-faq">
+.answer-box{max-width:820px;margin:0 auto;padding:1.25rem 1.5rem;background:#fff;border:1px solid var(--border,#E8E4DC);border-left:4px solid var(--cr,#8C0D0C);border-radius:8px;font-family:inherit;}
+.answer-box-label{font-size:.85rem;font-weight:700;color:var(--cr,#8C0D0C);margin:0 0 .4rem;}
+.answer-box p:last-child{font-size:1.05rem;line-height:1.7;color:var(--txt,#2E2E2C);margin:0;}
+.gh-inner{max-width:880px;margin:0 auto;padding:0 24px;}
+.gh-answer-sec{padding:2.5rem 0 0;}
+.gh-faq-sec{padding:4rem 0;background:var(--bg-alt,#F7F3EC);}
+.ghfaq-wrap{max-width:820px;margin:0 auto;}
+.ghfaq-wrap h2{font-size:clamp(1.6rem,2.8vw,2.1rem);font-weight:700;color:var(--txt,#2E2E2C);line-height:1.2;margin:0 0 8px;}
+.ghfaq-list{margin-top:1.5rem;border-top:1px solid var(--border,#E8E4DC);}
+.ghfaq-item{border-bottom:1px solid var(--border,#E8E4DC);}
+.ghfaq-q{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;width:100%;padding:1.25rem 0;background:none;border:none;cursor:pointer;text-align:left;font-family:inherit;font-size:1.1rem;font-weight:700;color:var(--txt,#2E2E2C);line-height:1.4;}
+.ghfaq-q:hover{color:var(--cr,#8C0D0C);}
+.ghfaq-icon{flex-shrink:0;width:22px;height:22px;position:relative;margin-top:2px;}
+.ghfaq-icon::before,.ghfaq-icon::after{content:'';position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:var(--cr,#8C0D0C);transition:transform .2s;}
+.ghfaq-icon::after{transform:rotate(90deg);}
+.ghfaq-q[aria-expanded="true"] .ghfaq-icon::after{transform:rotate(0deg);}
+.ghfaq-a{padding:0 2rem 1.25rem 0;}
+.ghfaq-a[hidden]{display:none;}
+.ghfaq-a p{font-size:1rem;color:var(--txt-2,#6A6A64);line-height:1.75;max-width:70ch;margin:0;}
+@media(max-width:640px){.ghfaq-a{padding-right:0;}.ghfaq-q{font-size:1rem;}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the GreaterHeight Blog Network?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is a curated network of more than 100 Nigerian, African and global micro-blog platforms. We publish your story on the platforms you choose, so your brand and message appear where people read and search."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does each package include and cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every package includes writing, SEO-optimised placement, published coverage and indexing tracking. Packages run from ₦75,000 for 10 platforms to ₦450,000 for 100 platforms, each as a one-time fee. The larger packages also include a full coverage report."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does GreaterHeight guarantee Google indexing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. We track whether each placement has been indexed by Google and report the status, but indexing is decided by Google and cannot be guaranteed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I have to write the content myself?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. You supply a brief or a draft, and our writers produce content tailored to each platform's audience and format at no extra charge."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -408,6 +470,15 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
       </div>
     </div>
   </div>
+
+  <section class="gh-answer-sec">
+    <div class="gh-inner">
+      <div class="answer-box">
+        <p class="answer-box-label">In short</p>
+        <p>The Blog Network publishes your story on a curated network of Nigerian, African and global blogs. You choose a package of 10 to 100 platforms, and our writers produce the content for each platform. Pricing is a fixed one-time fee, and we track whether each placement is indexed by Google.</p>
+      </div>
+    </div>
+  </section>
 
   <section>
     <div class="wrap">
@@ -544,6 +615,33 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         <div class="card reveal" style="transition-delay:.30s;"><div class="card-icon">🏢</div><div class="card-title">Organisations</div><p class="card-desc">NGOs, religious organisations, and civic bodies building an online presence to support fundraising, advocacy, and public communications.</p></div>
       </div>
     </div>
+  </section>
+
+  <section class="gh-faq-sec" id="faq" aria-labelledby="faq-heading">
+    <div class="gh-inner">
+      <div class="ghfaq-wrap">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="ghfaq-list">
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-1" aria-expanded="false" aria-controls="faq-a-1"><span>What is the GreaterHeight Blog Network?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1"><p>It is a curated network of more than 100 Nigerian, African and global micro-blog platforms. We publish your story on the platforms you choose, so your brand and message appear where people read and search.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2"><span>What does each package include and cost?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2"><p>Every package includes writing, SEO-optimised placement, published coverage and indexing tracking. Packages run from ₦75,000 for 10 platforms to ₦450,000 for 100 platforms, each as a one-time fee. The larger packages also include a full coverage report.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3"><span>Does GreaterHeight guarantee Google indexing?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3"><p>No. We track whether each placement has been indexed by Google and report the status, but indexing is decided by Google and cannot be guaranteed.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4"><span>Do I have to write the content myself?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4"><p>No. You supply a brief or a draft, and our writers produce content tailored to each platform's audience and format at no extra charge.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>document.querySelectorAll('.ghfaq-q').forEach(function(b){var a=document.getElementById(b.getAttribute('aria-controls'));a.hidden=true;b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));a.hidden=o;});});</script>
   </section>
 
   <div class="cta-band">

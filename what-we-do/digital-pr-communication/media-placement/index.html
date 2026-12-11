@@ -370,6 +370,68 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   ]
 }
 </script>
+<style id="gh-answer-faq">
+.answer-box{max-width:820px;margin:0 auto;padding:1.25rem 1.5rem;background:#fff;border:1px solid var(--border,#E8E4DC);border-left:4px solid var(--cr,#8C0D0C);border-radius:8px;font-family:inherit;}
+.answer-box-label{font-size:.85rem;font-weight:700;color:var(--cr,#8C0D0C);margin:0 0 .4rem;}
+.answer-box p:last-child{font-size:1.05rem;line-height:1.7;color:var(--txt,#2E2E2C);margin:0;}
+.gh-inner{max-width:880px;margin:0 auto;padding:0 24px;}
+.gh-answer-sec{padding:2.5rem 0 0;}
+.gh-faq-sec{padding:4rem 0;background:var(--bg-alt,#F7F3EC);}
+.ghfaq-wrap{max-width:820px;margin:0 auto;}
+.ghfaq-wrap h2{font-size:clamp(1.6rem,2.8vw,2.1rem);font-weight:700;color:var(--txt,#2E2E2C);line-height:1.2;margin:0 0 8px;}
+.ghfaq-list{margin-top:1.5rem;border-top:1px solid var(--border,#E8E4DC);}
+.ghfaq-item{border-bottom:1px solid var(--border,#E8E4DC);}
+.ghfaq-q{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;width:100%;padding:1.25rem 0;background:none;border:none;cursor:pointer;text-align:left;font-family:inherit;font-size:1.1rem;font-weight:700;color:var(--txt,#2E2E2C);line-height:1.4;}
+.ghfaq-q:hover{color:var(--cr,#8C0D0C);}
+.ghfaq-icon{flex-shrink:0;width:22px;height:22px;position:relative;margin-top:2px;}
+.ghfaq-icon::before,.ghfaq-icon::after{content:'';position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:var(--cr,#8C0D0C);transition:transform .2s;}
+.ghfaq-icon::after{transform:rotate(90deg);}
+.ghfaq-q[aria-expanded="true"] .ghfaq-icon::after{transform:rotate(0deg);}
+.ghfaq-a{padding:0 2rem 1.25rem 0;}
+.ghfaq-a[hidden]{display:none;}
+.ghfaq-a p{font-size:1rem;color:var(--txt-2,#6A6A64);line-height:1.75;max-width:70ch;margin:0;}
+@media(max-width:640px){.ghfaq-a{padding-right:0;}.ghfaq-q{font-size:1rem;}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How does media placement work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You browse the outlets and select the ones that suit your brand, budget and audience. You then register or log in, review the total and pay. Your content is submitted for publication, and you receive a coverage report."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which outlets can I choose from?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The catalogue has more than 105 outlets in five categories: Nigerian national news, tech outlets, lifestyle, African platforms, and music and entertainment."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does a placement cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Prices start from ₦20,000 per placement. The total depends on the outlets you select, and a running total is shown before you proceed to order."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need an account to order?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. A free account saves your selections and order history. There is no subscription, and you pay per placement by bank transfer or major card."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -420,11 +482,11 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
     <div class="media-hero-inner">
       <span class="eyebrow eyebrow-teal">Media Placement &amp; Pricing</span>
       <h1 class="reveal">Grow Your Brand's Visibility Across<br><strong>Top Media Outlets</strong></h1>
-      <p class="reveal" style="transition-delay:.08s;">Starting from ₦20,000, with Google-indexed placements on every order. Browse our full catalogue of 105+ verified media outlets across five categories.</p>
+      <p class="reveal" style="transition-delay:.08s;">Starting from ₦20,000, with Google indexing tracked on every order. Browse our full catalogue of 105+ verified media outlets across five categories.</p>
       <div class="stats-row" style="max-width:860px;margin:0 auto var(--sp-7);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);overflow:hidden;">
         <div class="stat-item"><div class="stat-num">105+</div><div class="stat-label">Media Outlets</div></div>
         <div class="stat-item"><div class="stat-num">5</div><div class="stat-label">Categories</div></div>
-        <div class="stat-item"><div class="stat-num">100%</div><div class="stat-label">Google Indexed</div></div>
+        <div class="stat-item"><div class="stat-num">Tracked</div><div class="stat-label">Google Indexing</div></div>
         <div class="stat-item"><div class="stat-num">₦20k</div><div class="stat-label">Starting From</div></div>
       </div>
       <div class="cta-btns reveal" style="transition-delay:.12s;">
@@ -433,6 +495,15 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
       </div>
     </div>
   </div>
+
+  <section class="gh-answer-sec">
+    <div class="gh-inner">
+      <div class="answer-box">
+        <p class="answer-box-label">In short</p>
+        <p>Media Placement lets you choose from more than 105 media outlets across five categories and order a placement online. Prices start from ₦20,000. You select your outlets, register or log in, review the total and pay, and your content is then submitted for publication to the outlets you chose.</p>
+      </div>
+    </div>
+  </section>
 
   <section id="selector">
     <div class="wrap selector-wrap">
@@ -491,9 +562,36 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         <div class="step reveal"><div class="step-num">1</div><div class="step-title">Browse Outlets</div><p class="step-desc">Use the platform selector above to explore our five outlet categories and select the platforms that match your brand, budget, and audience.</p></div>
         <div class="step reveal" style="transition-delay:.08s;"><div class="step-num">2</div><div class="step-title">Register or Log In</div><p class="step-desc">Create a free account or log in to your existing GreaterHeight account to save your selections and access your order history.</p></div>
         <div class="step reveal" style="transition-delay:.16s;"><div class="step-num">3</div><div class="step-title">Select &amp; Pay</div><p class="step-desc">Confirm your selected platforms, review the total, and complete your payment securely. We accept bank transfer and all major card payments.</p></div>
-        <div class="step reveal" style="transition-delay:.24s;"><div class="step-num">4</div><div class="step-title">Published &amp; Indexed</div><p class="step-desc">Your content is submitted, published, and confirmed as Google-indexed. You receive a coverage report within the outlet's delivery window.</p></div>
+        <div class="step reveal" style="transition-delay:.24s;"><div class="step-num">4</div><div class="step-title">Published &amp; Tracked</div><p class="step-desc">Your content is submitted and published. We track whether Google has indexed it, which Google decides and we cannot guarantee, and you receive a coverage report.</p></div>
       </div>
     </div>
+  </section>
+
+  <section class="gh-faq-sec" id="faq" aria-labelledby="faq-heading">
+    <div class="gh-inner">
+      <div class="ghfaq-wrap">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="ghfaq-list">
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-1" aria-expanded="false" aria-controls="faq-a-1"><span>How does media placement work?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1"><p>You browse the outlets and select the ones that suit your brand, budget and audience. You then register or log in, review the total and pay. Your content is submitted for publication, and you receive a coverage report.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2"><span>Which outlets can I choose from?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2"><p>The catalogue has more than 105 outlets in five categories: Nigerian national news, tech outlets, lifestyle, African platforms, and music and entertainment.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3"><span>How much does a placement cost?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3"><p>Prices start from ₦20,000 per placement. The total depends on the outlets you select, and a running total is shown before you proceed to order.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4"><span>Do I need an account to order?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4"><p>Yes. A free account saves your selections and order history. There is no subscription, and you pay per placement by bank transfer or major card.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>document.querySelectorAll('.ghfaq-q').forEach(function(b){var a=document.getElementById(b.getAttribute('aria-controls'));a.hidden=true;b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));a.hidden=o;});});</script>
   </section>
 
   <div class="cta-band">

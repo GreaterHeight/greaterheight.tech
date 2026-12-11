@@ -368,6 +368,68 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   ]
 }
 </script>
+<style id="gh-answer-faq">
+.answer-box{max-width:820px;margin:0 auto;padding:1.25rem 1.5rem;background:#fff;border:1px solid var(--border,#E8E4DC);border-left:4px solid var(--cr,#8C0D0C);border-radius:8px;font-family:inherit;}
+.answer-box-label{font-size:.85rem;font-weight:700;color:var(--cr,#8C0D0C);margin:0 0 .4rem;}
+.answer-box p:last-child{font-size:1.05rem;line-height:1.7;color:var(--txt,#2E2E2C);margin:0;}
+.gh-inner{max-width:880px;margin:0 auto;padding:0 24px;}
+.gh-answer-sec{padding:2.5rem 0 0;}
+.gh-faq-sec{padding:4rem 0;background:var(--bg-alt,#F7F3EC);}
+.ghfaq-wrap{max-width:820px;margin:0 auto;}
+.ghfaq-wrap h2{font-size:clamp(1.6rem,2.8vw,2.1rem);font-weight:700;color:var(--txt,#2E2E2C);line-height:1.2;margin:0 0 8px;}
+.ghfaq-list{margin-top:1.5rem;border-top:1px solid var(--border,#E8E4DC);}
+.ghfaq-item{border-bottom:1px solid var(--border,#E8E4DC);}
+.ghfaq-q{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;width:100%;padding:1.25rem 0;background:none;border:none;cursor:pointer;text-align:left;font-family:inherit;font-size:1.1rem;font-weight:700;color:var(--txt,#2E2E2C);line-height:1.4;}
+.ghfaq-q:hover{color:var(--cr,#8C0D0C);}
+.ghfaq-icon{flex-shrink:0;width:22px;height:22px;position:relative;margin-top:2px;}
+.ghfaq-icon::before,.ghfaq-icon::after{content:'';position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:var(--cr,#8C0D0C);transition:transform .2s;}
+.ghfaq-icon::after{transform:rotate(90deg);}
+.ghfaq-q[aria-expanded="true"] .ghfaq-icon::after{transform:rotate(0deg);}
+.ghfaq-a{padding:0 2rem 1.25rem 0;}
+.ghfaq-a[hidden]{display:none;}
+.ghfaq-a p{font-size:1rem;color:var(--txt-2,#6A6A64);line-height:1.75;max-width:70ch;margin:0;}
+@media(max-width:640px){.ghfaq-a{padding-right:0;}.ghfaq-q{font-size:1rem;}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is included in the Quarterly Retainer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It includes writing and editing, a monthly coverage plan with agreed outlets and placement targets, monthly analytics reports, and a dedicated account manager. Coverage in African regional outlets can be added alongside Nigerian national outlets."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is the retainer priced?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pricing is custom and based on your outlet mix and coverage volume. A 30-minute scoping call outlines a 12-week plan before you commit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who is the retainer right for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It suits founders, marketing leads, executives and brands with news to share at least once a month, and who can give consistent input over 12 weeks. If you want to test the channel first, one-off bundles are a better start."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is the retainer different from one-off bundles?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bundles are one-off placements. The retainer plans 12 weeks of stories, angles and outlets in advance, and one account manager who knows your brand handles the work from brief to report."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -440,7 +502,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         <div class="pain-item reveal" style="transition-delay:.08s;"><div class="pain-icon">!</div><p class="pain-text"><strong>Inconsistent presence</strong> — brands that only appear in media when launching something are forgotten between announcements. Journalists and audiences expect regular voices.</p></div>
         <div class="pain-item reveal" style="transition-delay:.12s;"><div class="pain-icon">!</div><p class="pain-text"><strong>No editorial relationships</strong> — one-off placements do not build the outlet relationships that lead to being called for comment, being featured in round-ups, or being profiled unprompted.</p></div>
         <div class="pain-item reveal" style="transition-delay:.16s;"><div class="pain-icon">!</div><p class="pain-text"><strong>Reactive rather than strategic</strong> — without a quarterly plan, PR becomes crisis management and launch support rather than a proactive brand-building tool.</p></div>
-        <div class="pain-item reveal" style="transition-delay:.20s;"><div class="pain-icon">!</div><p class="pain-text"><strong>No momentum</strong> — a single article reaches one audience once. Twelve articles over twelve weeks keep your brand visible and build a familiarity that rivals cannot easily replicate.</p></div>
+        <div class="pain-item reveal" style="transition-delay:.20s;"><div class="pain-icon">!</div><p class="pain-text"><strong>No momentum</strong> — a single article reaches one audience once. A steady programme of coverage over twelve weeks keeps your brand visible and build a familiarity that rivals cannot easily replicate.</p></div>
       </div>
     </div>
     <div class="solution-pane">
@@ -454,6 +516,15 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
       </div>
     </div>
   </div>
+
+  <section class="gh-answer-sec">
+    <div class="gh-inner">
+      <div class="answer-box">
+        <p class="answer-box-label">In short</p>
+        <p>The Quarterly Retainer is a 12-week media coverage programme for brands that want consistent visibility in Nigerian outlets. You get a dedicated account manager, a monthly coverage plan and monthly reports. Pricing is custom, based on your outlet mix and coverage volume, and starts with a scoping call.</p>
+      </div>
+    </div>
+  </section>
 
   <section>
     <div class="wrap">
@@ -494,7 +565,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         <div class="rule"></div>
       </div>
       <div class="inclusions-grid">
-        <div class="inclusion-item reveal"><div class="inclusion-icon">✍️</div><div><div class="inclusion-title">Quarterly Writing &amp; Editing</div><div class="inclusion-desc">All article writing, editing, and proofreading handled in-house. No outsourcing.</div></div></div>
+        <div class="inclusion-item reveal"><div class="inclusion-icon">✍️</div><div><div class="inclusion-title">Quarterly Writing &amp; Editing</div><div class="inclusion-desc">Article writing, editing, and proofreading are included.</div></div></div>
         <div class="inclusion-item reveal" style="transition-delay:.06s;"><div class="inclusion-icon">📰</div><div><div class="inclusion-title">Monthly Coverage Plan</div><div class="inclusion-desc">Agreed outlets and monthly placement targets for every month of the retainer period.</div></div></div>
         <div class="inclusion-item reveal" style="transition-delay:.12s;"><div class="inclusion-icon">📊</div><div><div class="inclusion-title">Analytics Reports</div><div class="inclusion-desc">Monthly performance reports with reach data and coverage tracking.</div></div></div>
         <div class="inclusion-item reveal" style="transition-delay:.18s;"><div class="inclusion-icon">🔗</div><div><div class="inclusion-title">Brand Visibility</div><div class="inclusion-desc">Each placement puts your name, story, and key messages in front of the outlet's readers.</div></div></div>
@@ -502,6 +573,33 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         <div class="inclusion-item reveal" style="transition-delay:.30s;"><div class="inclusion-icon">🌍</div><div><div class="inclusion-title">Pan-African Reach</div><div class="inclusion-desc">Optional coverage across Ghana, Kenya, South Africa, and other African markets.</div></div></div>
       </div>
     </div>
+  </section>
+
+  <section class="gh-faq-sec" id="faq" aria-labelledby="faq-heading">
+    <div class="gh-inner">
+      <div class="ghfaq-wrap">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="ghfaq-list">
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-1" aria-expanded="false" aria-controls="faq-a-1"><span>What is included in the Quarterly Retainer?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1"><p>It includes writing and editing, a monthly coverage plan with agreed outlets and placement targets, monthly analytics reports, and a dedicated account manager. Coverage in African regional outlets can be added alongside Nigerian national outlets.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2"><span>How is the retainer priced?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2"><p>Pricing is custom and based on your outlet mix and coverage volume. A 30-minute scoping call outlines a 12-week plan before you commit.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3"><span>Who is the retainer right for?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3"><p>It suits founders, marketing leads, executives and brands with news to share at least once a month, and who can give consistent input over 12 weeks. If you want to test the channel first, one-off bundles are a better start.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4"><span>How is the retainer different from one-off bundles?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4"><p>Bundles are one-off placements. The retainer plans 12 weeks of stories, angles and outlets in advance, and one account manager who knows your brand handles the work from brief to report.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>document.querySelectorAll('.ghfaq-q').forEach(function(b){var a=document.getElementById(b.getAttribute('aria-controls'));a.hidden=true;b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));a.hidden=o;});});</script>
   </section>
 
   <div class="cta-band">

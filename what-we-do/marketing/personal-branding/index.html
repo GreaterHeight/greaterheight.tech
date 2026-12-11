@@ -1112,6 +1112,68 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
 
     @media(max-width:600px){.process-step,.process-grid{min-width:0;overflow-wrap:anywhere;}}@media(max-width:380px){.process-grid{grid-template-columns:minmax(0,1fr);}}
 </style>
+<style id="gh-answer-faq">
+.answer-box{max-width:820px;margin:0 auto;padding:1.25rem 1.5rem;background:#fff;border:1px solid var(--border,#E8E4DC);border-left:4px solid var(--cr,#8C0D0C);border-radius:8px;font-family:inherit;}
+.answer-box-label{font-size:.85rem;font-weight:700;color:var(--cr,#8C0D0C);margin:0 0 .4rem;}
+.answer-box p:last-child{font-size:1.05rem;line-height:1.7;color:var(--txt,#2E2E2C);margin:0;}
+.gh-inner{max-width:880px;margin:0 auto;padding:0 24px;}
+.gh-answer-sec{padding:2.5rem 0 0;}
+.gh-faq-sec{padding:4rem 0;background:var(--bg-alt,#F7F3EC);}
+.ghfaq-wrap{max-width:820px;margin:0 auto;}
+.ghfaq-wrap h2{font-size:clamp(1.6rem,2.8vw,2.1rem);font-weight:700;color:var(--txt,#2E2E2C);line-height:1.2;margin:0 0 8px;}
+.ghfaq-list{margin-top:1.5rem;border-top:1px solid var(--border,#E8E4DC);}
+.ghfaq-item{border-bottom:1px solid var(--border,#E8E4DC);}
+.ghfaq-q{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;width:100%;padding:1.25rem 0;background:none;border:none;cursor:pointer;text-align:left;font-family:inherit;font-size:1.1rem;font-weight:700;color:var(--txt,#2E2E2C);line-height:1.4;}
+.ghfaq-q:hover{color:var(--cr,#8C0D0C);}
+.ghfaq-icon{flex-shrink:0;width:22px;height:22px;position:relative;margin-top:2px;}
+.ghfaq-icon::before,.ghfaq-icon::after{content:'';position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:var(--cr,#8C0D0C);transition:transform .2s;}
+.ghfaq-icon::after{transform:rotate(90deg);}
+.ghfaq-q[aria-expanded="true"] .ghfaq-icon::after{transform:rotate(0deg);}
+.ghfaq-a{padding:0 2rem 1.25rem 0;}
+.ghfaq-a[hidden]{display:none;}
+.ghfaq-a p{font-size:1rem;color:var(--txt-2,#6A6A64);line-height:1.75;max-width:70ch;margin:0;}
+@media(max-width:640px){.ghfaq-a{padding-right:0;}.ghfaq-q{font-size:1rem;}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Who is personal branding for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It suits professionals who already have genuine expertise and credibility, and a commercial reason to make it visible: founders and CEOs, management consultants and senior executives."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does the service include?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It includes personal brand strategy, LinkedIn profile optimisation, a LinkedIn content programme, thought leadership content, speaker positioning and an online presence audit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will the content sound like me?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We interview you, extract your ideas and write in your voice, and you review everything before it is published. Content is rooted in your real expertise and views, not positions you do not hold."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why focus on LinkedIn?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For founders, executives and professional service providers, LinkedIn is where buyers, peers, clients and the media go to assess credibility, so a strong profile and steady content matter most there."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -1502,7 +1564,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
           <div class="hero-meta" role="list">
             <div class="hero-meta-item" role="listitem"><span class="hero-meta-value">LI</span><span class="hero-meta-label">LinkedIn Specialists</span></div>
             <div class="hero-meta-item" role="listitem"><span class="hero-meta-value">B2B</span><span class="hero-meta-label">Executive Focus</span></div>
-            <div class="hero-meta-item" role="listitem"><span class="hero-meta-value">100%</span><span class="hero-meta-label">Authentic Voice</span></div>
+            <div class="hero-meta-item" role="listitem"><span class="hero-meta-value">Your</span><span class="hero-meta-label">Voice, Reviewed by You</span></div>
           </div>
         </div>
         <div class="hero-visual" aria-hidden="true">
@@ -1513,6 +1575,16 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
         </div>
       </div>
     </section>
+
+  <section class="gh-answer-sec">
+    <div class="gh-inner">
+      <div class="answer-box">
+        <p class="answer-box-label">In short</p>
+        <p>GreaterHeight's personal branding service helps founders, executives, consultants and senior professionals make their expertise visible, mainly through LinkedIn. We define your positioning, rebuild your profile, produce content in your own voice for your review, and support speaking and media opportunities.</p>
+      </div>
+    </div>
+  </section>
+
 
     <!-- PERSONA CARDS: who it's for -->
     <section class="section" aria-labelledby="personas-heading">
@@ -1551,8 +1623,8 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
             <img src="/assets/images/personal-branding/linkedin-profile.jpg" alt="LinkedIn profile optimisation session" loading="lazy" onerror="this.style.display='none'">
             <div class="img-overlay"></div>
             <div class="story-badge">
-              <div class="badge-num">1bn+</div>
-              <div class="badge-label">LinkedIn users</div>
+              <div class="badge-num" style="font-size:1.6rem;">LinkedIn</div>
+              <div class="badge-label">Where B2B authority is built</div>
             </div>
           </div>
           <div class="story-content reveal">
@@ -1677,6 +1749,33 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
     </section>
 
     <!-- CTA -->
+  <section class="gh-faq-sec" id="faq" aria-labelledby="faq-heading">
+    <div class="gh-inner">
+      <div class="ghfaq-wrap">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="ghfaq-list">
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-1" aria-expanded="false" aria-controls="faq-a-1"><span>Who is personal branding for?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1"><p>It suits professionals who already have genuine expertise and credibility, and a commercial reason to make it visible: founders and CEOs, management consultants and senior executives.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2"><span>What does the service include?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2"><p>It includes personal brand strategy, LinkedIn profile optimisation, a LinkedIn content programme, thought leadership content, speaker positioning and an online presence audit.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3"><span>Will the content sound like me?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3"><p>We interview you, extract your ideas and write in your voice, and you review everything before it is published. Content is rooted in your real expertise and views, not positions you do not hold.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4"><span>Why focus on LinkedIn?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4"><p>For founders, executives and professional service providers, LinkedIn is where buyers, peers, clients and the media go to assess credibility, so a strong profile and steady content matter most there.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>document.querySelectorAll('.ghfaq-q').forEach(function(b){var a=document.getElementById(b.getAttribute('aria-controls'));a.hidden=true;b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));a.hidden=o;});});</script>
+  </section>
+
     <section class="cta-band" aria-labelledby="cta-heading">
       <div class="cta-band-inner">
         <div>
