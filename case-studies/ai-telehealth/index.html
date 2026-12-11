@@ -649,25 +649,50 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
+  "@graph": [
     {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://greaterheight.tech/"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Case Studies",
+          "item": "https://greaterheight.tech/case-studies/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI Telehealth for Rural Diagnostics",
+          "item": "https://greaterheight.tech/case-studies/ai-telehealth/"
+        }
+      ],
+      "@id": "https://greaterheight.tech/case-studies/ai-telehealth/#breadcrumb"
     },
     {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Case Studies",
-      "item": "https://greaterheight.tech/case-studies/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "AI Telehealth for Rural Diagnostics",
-      "item": "https://greaterheight.tech/case-studies/ai-telehealth/"
+      "@type": "WebPage",
+      "@id": "https://greaterheight.tech/case-studies/ai-telehealth/#webpage",
+      "url": "https://greaterheight.tech/case-studies/ai-telehealth/",
+      "name": "AI Telehealth for Rural Diagnostics | GreaterHeight Lab",
+      "description": "A prototype clinical consultation and remote diagnostics platform for African healthcare: AI-augmented, offline-first, FHIR R4. Seeking a founding client.",
+      "inLanguage": "en-GB",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://greaterheight.tech/#website",
+        "name": "GreaterHeight Technologies",
+        "url": "https://greaterheight.tech/"
+      },
+      "publisher": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://greaterheight.tech/case-studies/ai-telehealth/#breadcrumb"
+      }
     }
   ]
 }

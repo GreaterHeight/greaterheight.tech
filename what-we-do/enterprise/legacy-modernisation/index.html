@@ -31,34 +31,82 @@
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://greaterheight.tech/#organization",
-        "name": "GreaterHeight Technologies Limited",
-        "url": "https://greaterheight.tech",
-        "logo": "https://greaterheight.tech/assets/images/logo/greaterheight-logo.png"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://greaterheight.tech/#organization",
+      "name": "GreaterHeight Technologies Limited",
+      "url": "https://greaterheight.tech",
+      "logo": "https://greaterheight.tech/assets/images/logo/greaterheight-logo.png"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What We Do",
+          "item": "https://greaterheight.tech/what-we-do/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Legacy System Modernisation",
+          "item": "https://greaterheight.tech/what-we-do/enterprise/legacy-modernisation/"
+        }
+      ],
+      "@id": "https://greaterheight.tech/what-we-do/enterprise/legacy-modernisation/#breadcrumb"
+    },
+    {
+      "@type": "Service",
+      "name": "Legacy System Modernisation",
+      "description": "Structured, phased modernisation of legacy software and infrastructure with minimal disruption to live operations.",
+      "provider": {
+        "@id": "https://greaterheight.tech/#organization"
       },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},
-          {"@type":"ListItem","position":2,"name":"What We Do","item":"https://greaterheight.tech/what-we-do/"},
-          {"@type":"ListItem","position":3,"name":"Legacy System Modernisation","item":"https://greaterheight.tech/what-we-do/enterprise/legacy-modernisation/"}
-        ]
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nigeria"
+        },
+        {
+          "@type": "Continent",
+          "name": "Africa"
+        }
+      ],
+      "url": "https://greaterheight.tech/what-we-do/enterprise/legacy-modernisation/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://greaterheight.tech/what-we-do/enterprise/legacy-modernisation/#webpage",
+      "url": "https://greaterheight.tech/what-we-do/enterprise/legacy-modernisation/",
+      "name": "Legacy System Modernisation",
+      "description": "Modernise legacy systems without halting operations. A structured, phased approach to replacing or re-architecting outdated software and infrastructure.",
+      "inLanguage": "en-GB",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://greaterheight.tech/#website",
+        "name": "GreaterHeight Technologies",
+        "url": "https://greaterheight.tech/"
       },
-      {
-        "@type": "Service",
-        "name": "Legacy System Modernisation",
-        "description": "Structured, phased modernisation of legacy software and infrastructure with minimal disruption to live operations.",
-        "provider": {"@id": "https://greaterheight.tech/#organization"},
-        "areaServed": [{"@type":"Country","name":"Nigeria"},{"@type":"Continent","name":"Africa"}],
-        "url": "https://greaterheight.tech/what-we-do/enterprise/legacy-modernisation/"
+      "publisher": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://greaterheight.tech/what-we-do/enterprise/legacy-modernisation/#breadcrumb"
       }
-    ]
-  }</script>
+    }
+  ]
+}
+</script>
 
   <style>
     :root {

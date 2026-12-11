@@ -30,18 +30,63 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      { "@type": "Organization", "@id": "https://greaterheight.tech/#organization", "name": "GreaterHeight Technologies Limited", "url": "https://greaterheight.tech", "logo": "https://greaterheight.tech/assets/images/logo/greaterheight-logo.png" },
-      { "@type": "BreadcrumbList", "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://greaterheight.tech/" },
-        { "@type": "ListItem", "position": 2, "name": "Legal", "item": "https://greaterheight.tech/legal/" },
-        { "@type": "ListItem", "position": 3, "name": "Privacy Policy", "item": "https://greaterheight.tech/legal/privacy-policy/" }
-      ]}
-    ]
-  }
-  </script>
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://greaterheight.tech/#organization",
+      "name": "GreaterHeight Technologies Limited",
+      "url": "https://greaterheight.tech",
+      "logo": "https://greaterheight.tech/assets/images/logo/greaterheight-logo.png"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Legal",
+          "item": "https://greaterheight.tech/legal/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Privacy Policy",
+          "item": "https://greaterheight.tech/legal/privacy-policy/"
+        }
+      ],
+      "@id": "https://greaterheight.tech/legal/privacy-policy/#breadcrumb"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://greaterheight.tech/legal/privacy-policy/#webpage",
+      "url": "https://greaterheight.tech/legal/privacy-policy/",
+      "name": "Privacy Policy",
+      "description": "GreaterHeight Technologies Privacy Policy — how we collect, use, and protect personal data on our websites and in the course of providing our services.",
+      "inLanguage": "en-GB",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://greaterheight.tech/#website",
+        "name": "GreaterHeight Technologies",
+        "url": "https://greaterheight.tech/"
+      },
+      "publisher": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://greaterheight.tech/legal/privacy-policy/#breadcrumb"
+      }
+    }
+  ]
+}
+</script>
   <style>
     :root{--forest:#0D3D28;--forest-deep:#003020;--teal:#005A3C;--teal-mid:#1A7A5E;--teal-glow:#1EB496;--mint:#97EFC9;--teal-lite:#EAF5F1;--teal-pale:#F4FBF8;--cr:#8C0D0C;--cr-mid:#B41414;--cr-lite:#F5EDED;--cr-pale:#FDF6F6;--wine:#6B0F1A;--cream:#FDFAF4;--light:#E8E4DC;--white:#FFFFFF;--gold:#C9A84C;--grad-hero:linear-gradient(135deg,#8C0D0C 0%,#B41414 40%,#CC3030 60%,#1EB496 100%);--grad-rule:linear-gradient(to right,#8C0D0C,#1EB496);--bg:#FDFAF4;--bg-alt:#F7F3EC;--bg-dark:#003020;--bg-card:#FFFFFF;--border:#E8E4DC;--txt:#2E2E2C;--txt-2:#6A6A64;--txt-3:#9A9A94;--font:"Lato",Arial,sans-serif;--r:12px;color-scheme:light;--sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-5:24px;--sp-6:32px;--sp-7:48px;--sp-8:64px;--sp-9:96px;--sp-10:128px;--ts-xs:0.75rem;--ts-sm:0.875rem;--ts-base:1rem;--ts-md:1.125rem;--ts-lg:1.25rem;--ts-xl:1.5rem;--ts-2xl:1.875rem;--ts-3xl:2.25rem;--ts-4xl:3rem;--ts-5xl:3.75rem;--sh-sm:0 1px 3px rgba(0,0,0,.06),0 1px 2px rgba(0,0,0,.04);--sh-md:0 4px 16px rgba(0,0,0,.07),0 2px 6px rgba(0,0,0,.04);--sh-lg:0 12px 40px rgba(0,0,0,.09),0 4px 12px rgba(0,0,0,.05);--ease-out:cubic-bezier(.16,1,.3,1);--dur-fast:220ms;--dur-med:380ms;--dur-slow:600ms;}
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}

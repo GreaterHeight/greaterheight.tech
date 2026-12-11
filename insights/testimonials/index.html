@@ -370,25 +370,50 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
+  "@graph": [
     {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://greaterheight.tech/"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Insights",
+          "item": "https://greaterheight.tech/insights/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Client Reviews & Testimonials",
+          "item": "https://greaterheight.tech/insights/testimonials/"
+        }
+      ],
+      "@id": "https://greaterheight.tech/insights/testimonials/#breadcrumb"
     },
     {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Insights",
-      "item": "https://greaterheight.tech/insights/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
+      "@type": "WebPage",
+      "@id": "https://greaterheight.tech/insights/testimonials/#webpage",
+      "url": "https://greaterheight.tech/insights/testimonials/",
       "name": "Client Reviews & Testimonials",
-      "item": "https://greaterheight.tech/insights/testimonials/"
+      "description": "Testimonials from clients in fintech, enterprise, startups, government and NGOs who worked with GreaterHeight on software, AI and digital transformation.",
+      "inLanguage": "en-GB",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://greaterheight.tech/#website",
+        "name": "GreaterHeight Technologies",
+        "url": "https://greaterheight.tech/"
+      },
+      "publisher": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://greaterheight.tech/insights/testimonials/#breadcrumb"
+      }
     }
   ]
 }

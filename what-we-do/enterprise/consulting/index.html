@@ -31,14 +31,71 @@
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {"@type":"Organization","@id":"https://greaterheight.tech/#organization","name":"GreaterHeight Technologies Limited","url":"https://greaterheight.tech"},
-      {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},{"@type":"ListItem","position":2,"name":"What We Do","item":"https://greaterheight.tech/what-we-do/"},{"@type":"ListItem","position":3,"name":"Business / Technology Consulting","item":"https://greaterheight.tech/what-we-do/enterprise/consulting/"}]},
-      {"@type":"Service","name":"Business and Technology Consulting","description":"Strategic advisory and technology consulting services including retainer advisory, project consulting, interim technology leadership, and due diligence.","provider":{"@id":"https://greaterheight.tech/#organization"},"url":"https://greaterheight.tech/what-we-do/enterprise/consulting/"}
-    ]
-  }</script>
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://greaterheight.tech/#organization",
+      "name": "GreaterHeight Technologies Limited",
+      "url": "https://greaterheight.tech"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What We Do",
+          "item": "https://greaterheight.tech/what-we-do/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Business / Technology Consulting",
+          "item": "https://greaterheight.tech/what-we-do/enterprise/consulting/"
+        }
+      ],
+      "@id": "https://greaterheight.tech/what-we-do/enterprise/consulting/#breadcrumb"
+    },
+    {
+      "@type": "Service",
+      "name": "Business and Technology Consulting",
+      "description": "Strategic advisory and technology consulting services including retainer advisory, project consulting, interim technology leadership, and due diligence.",
+      "provider": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "url": "https://greaterheight.tech/what-we-do/enterprise/consulting/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://greaterheight.tech/what-we-do/enterprise/consulting/#webpage",
+      "url": "https://greaterheight.tech/what-we-do/enterprise/consulting/",
+      "name": "Business & Technology Consulting",
+      "description": "Advisory-led technology consulting for Nigerian and African enterprises: strategic retainers, project consulting, interim CTO/CIO and technology due diligence.",
+      "inLanguage": "en-GB",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://greaterheight.tech/#website",
+        "name": "GreaterHeight Technologies",
+        "url": "https://greaterheight.tech/"
+      },
+      "publisher": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://greaterheight.tech/what-we-do/enterprise/consulting/#breadcrumb"
+      }
+    }
+  ]
+}
+</script>
 
   <style>
     :root {

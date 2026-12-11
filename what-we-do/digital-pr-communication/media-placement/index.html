@@ -316,31 +316,56 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
+  "@graph": [
     {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://greaterheight.tech/"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What We Do",
+          "item": "https://greaterheight.tech/what-we-do/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Digital PR & Communication",
+          "item": "https://greaterheight.tech/what-we-do/digital-pr-communication/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Media Placement & Pricing",
+          "item": "https://greaterheight.tech/what-we-do/digital-pr-communication/media-placement/"
+        }
+      ],
+      "@id": "https://greaterheight.tech/what-we-do/digital-pr-communication/media-placement/#breadcrumb"
     },
     {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "What We Do",
-      "item": "https://greaterheight.tech/what-we-do/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Digital PR & Communication",
-      "item": "https://greaterheight.tech/what-we-do/digital-pr-communication/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 4,
+      "@type": "WebPage",
+      "@id": "https://greaterheight.tech/what-we-do/digital-pr-communication/media-placement/#webpage",
+      "url": "https://greaterheight.tech/what-we-do/digital-pr-communication/media-placement/",
       "name": "Media Placement & Pricing",
-      "item": "https://greaterheight.tech/what-we-do/digital-pr-communication/media-placement/"
+      "description": "Browse 105+ Nigerian, African and global media outlets with transparent per-placement pricing. Choose your platforms and order. From ₦20,000, Google-indexed.",
+      "inLanguage": "en-GB",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://greaterheight.tech/#website",
+        "name": "GreaterHeight Technologies",
+        "url": "https://greaterheight.tech/"
+      },
+      "publisher": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://greaterheight.tech/what-we-do/digital-pr-communication/media-placement/#breadcrumb"
+      }
     }
   ]
 }

@@ -31,14 +31,71 @@
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {"@type":"Organization","@id":"https://greaterheight.tech/#organization","name":"GreaterHeight Technologies Limited","url":"https://greaterheight.tech"},
-      {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},{"@type":"ListItem","position":2,"name":"What We Do","item":"https://greaterheight.tech/what-we-do/"},{"@type":"ListItem","position":3,"name":"Internet of Things (IoT)","item":"https://greaterheight.tech/what-we-do/enterprise/iot/"}]},
-      {"@type":"Service","name":"Internet of Things (IoT)","description":"IoT strategy, architecture, and integration for enterprise organisations in Nigeria and Africa. Connected devices, edge computing, industrial monitoring, and real-time data platforms.","provider":{"@id":"https://greaterheight.tech/#organization"},"url":"https://greaterheight.tech/what-we-do/enterprise/iot/"}
-    ]
-  }</script>
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://greaterheight.tech/#organization",
+      "name": "GreaterHeight Technologies Limited",
+      "url": "https://greaterheight.tech"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What We Do",
+          "item": "https://greaterheight.tech/what-we-do/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Internet of Things (IoT)",
+          "item": "https://greaterheight.tech/what-we-do/enterprise/iot/"
+        }
+      ],
+      "@id": "https://greaterheight.tech/what-we-do/enterprise/iot/#breadcrumb"
+    },
+    {
+      "@type": "Service",
+      "name": "Internet of Things (IoT)",
+      "description": "IoT strategy, architecture, and integration for enterprise organisations in Nigeria and Africa. Connected devices, edge computing, industrial monitoring, and real-time data platforms.",
+      "provider": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "url": "https://greaterheight.tech/what-we-do/enterprise/iot/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://greaterheight.tech/what-we-do/enterprise/iot/#webpage",
+      "url": "https://greaterheight.tech/what-we-do/enterprise/iot/",
+      "name": "Internet of Things (IoT)",
+      "description": "IoT strategy, architecture and integration for Nigerian and African enterprises: connected devices, edge computing, industrial monitoring and real-time data.",
+      "inLanguage": "en-GB",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://greaterheight.tech/#website",
+        "name": "GreaterHeight Technologies",
+        "url": "https://greaterheight.tech/"
+      },
+      "publisher": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://greaterheight.tech/what-we-do/enterprise/iot/#breadcrumb"
+      }
+    }
+  ]
+}
+</script>
 
   <style>
     :root {

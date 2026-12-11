@@ -31,14 +31,71 @@
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {"@type":"Organization","@id":"https://greaterheight.tech/#organization","name":"GreaterHeight Technologies Limited","url":"https://greaterheight.tech"},
-      {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://greaterheight.tech/"},{"@type":"ListItem","position":2,"name":"What We Do","item":"https://greaterheight.tech/what-we-do/"},{"@type":"ListItem","position":3,"name":"Digital Transformation","item":"https://greaterheight.tech/what-we-do/enterprise/digital-transformation/"}]},
-      {"@type":"Service","name":"Digital Transformation","description":"Outcome-led digital transformation consulting and delivery for enterprise organisations.","provider":{"@id":"https://greaterheight.tech/#organization"},"url":"https://greaterheight.tech/what-we-do/enterprise/digital-transformation/"}
-    ]
-  }</script>
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://greaterheight.tech/#organization",
+      "name": "GreaterHeight Technologies Limited",
+      "url": "https://greaterheight.tech"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What We Do",
+          "item": "https://greaterheight.tech/what-we-do/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Digital Transformation",
+          "item": "https://greaterheight.tech/what-we-do/enterprise/digital-transformation/"
+        }
+      ],
+      "@id": "https://greaterheight.tech/what-we-do/enterprise/digital-transformation/#breadcrumb"
+    },
+    {
+      "@type": "Service",
+      "name": "Digital Transformation",
+      "description": "Outcome-led digital transformation consulting and delivery for enterprise organisations.",
+      "provider": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "url": "https://greaterheight.tech/what-we-do/enterprise/digital-transformation/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://greaterheight.tech/what-we-do/enterprise/digital-transformation/#webpage",
+      "url": "https://greaterheight.tech/what-we-do/enterprise/digital-transformation/",
+      "name": "Digital Transformation Services",
+      "description": "A disciplined, outcome-led approach to digital transformation that takes African and global enterprises from strategy to measurable operational change.",
+      "inLanguage": "en-GB",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://greaterheight.tech/#website",
+        "name": "GreaterHeight Technologies",
+        "url": "https://greaterheight.tech/"
+      },
+      "publisher": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://greaterheight.tech/what-we-do/enterprise/digital-transformation/#breadcrumb"
+      }
+    }
+  ]
+}
+</script>
 
   <style>
     :root {

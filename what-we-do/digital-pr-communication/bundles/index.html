@@ -345,31 +345,56 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
+  "@graph": [
     {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://greaterheight.tech/"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://greaterheight.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What We Do",
+          "item": "https://greaterheight.tech/what-we-do/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Digital PR & Communication",
+          "item": "https://greaterheight.tech/what-we-do/digital-pr-communication/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "PR Bundles",
+          "item": "https://greaterheight.tech/what-we-do/digital-pr-communication/bundles/"
+        }
+      ],
+      "@id": "https://greaterheight.tech/what-we-do/digital-pr-communication/bundles/#breadcrumb"
     },
     {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "What We Do",
-      "item": "https://greaterheight.tech/what-we-do/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Digital PR & Communication",
-      "item": "https://greaterheight.tech/what-we-do/digital-pr-communication/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 4,
+      "@type": "WebPage",
+      "@id": "https://greaterheight.tech/what-we-do/digital-pr-communication/bundles/#webpage",
+      "url": "https://greaterheight.tech/what-we-do/digital-pr-communication/bundles/",
       "name": "PR Bundles",
-      "item": "https://greaterheight.tech/what-we-do/digital-pr-communication/bundles/"
+      "description": "Four press release bundles: Basic ₦100k, Essential ₦200k, Authority ₦500k, Executive ₦1.1M. Writing, distribution, analytics and indexing tracking included.",
+      "inLanguage": "en-GB",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://greaterheight.tech/#website",
+        "name": "GreaterHeight Technologies",
+        "url": "https://greaterheight.tech/"
+      },
+      "publisher": {
+        "@id": "https://greaterheight.tech/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://greaterheight.tech/what-we-do/digital-pr-communication/bundles/#breadcrumb"
+      }
     }
   ]
 }
