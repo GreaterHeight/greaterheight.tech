@@ -554,6 +554,25 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 .stat-num{font-size:2.2rem;font-weight:900;color:var(--cr);line-height:1;}
 .stat-label{font-size:.78rem;color:var(--txt-3);margin-top:.4rem;line-height:1.4;}
 
+
+.answer-box{max-width:820px;margin:0 auto;padding:1.25rem 1.5rem;background:#fff;border:1px solid var(--border);border-left:4px solid var(--cr);border-radius:8px;}
+.answer-box-label{font-size:.85rem;font-weight:700;color:var(--cr);margin-bottom:.4rem;}
+.answer-box p:last-child{font-size:1.05rem;line-height:1.7;color:var(--txt);}
+.stat-num.stat-word{font-size:1.3rem;line-height:1.25;}
+.ghfaq-wrap{max-width:820px;margin:0 auto;}
+.ghfaq-wrap h2{font-size:clamp(1.6rem,2.8vw,2.1rem);font-weight:700;color:var(--txt);line-height:1.2;margin-bottom:8px;}
+.ghfaq-list{margin-top:1.5rem;border-top:1px solid var(--border);}
+.ghfaq-item{border-bottom:1px solid var(--border);}
+.ghfaq-q{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;width:100%;padding:1.25rem 0;background:none;border:none;cursor:pointer;text-align:left;font-family:var(--font);font-size:1.1rem;font-weight:700;color:var(--txt);line-height:1.4;}
+.ghfaq-q:hover{color:var(--cr);}
+.ghfaq-icon{flex-shrink:0;width:22px;height:22px;position:relative;margin-top:2px;}
+.ghfaq-icon::before,.ghfaq-icon::after{content:'';position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:var(--cr);transition:transform .2s;}
+.ghfaq-icon::after{transform:rotate(90deg);}
+.ghfaq-q[aria-expanded="true"] .ghfaq-icon::after{transform:rotate(0deg);}
+.ghfaq-a{padding:0 2rem 1.25rem 0;}
+.ghfaq-a[hidden]{display:none;}
+.ghfaq-a p{font-size:1rem;color:var(--txt-2);line-height:1.75;max-width:70ch;}
+@media(max-width:640px){.ghfaq-a{padding-right:0;}.ghfaq-q{font-size:1rem;}}
 </style>
 <script type="application/ld+json">
 {
@@ -577,6 +596,46 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
       "position": 3,
       "name": "IT Consulting",
       "item": "https://greaterheight.tech/services/it-consulting/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does IT consulting from GreaterHeight include?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The service covers architecture reviews of your existing stack, 12 to 36 month technology roadmaps, structured vendor selection, and CTO-as-a-Service for organisations without a full-time technology leader."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is CTO-as-a-Service?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "CTO-as-a-Service is a fractional CTO engagement for organisations that do not have a full-time technology leader. It can range from part of the week to full-time, depending on what the organisation needs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What will I receive at the end of an engagement?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Each engagement produces concrete outputs such as a report, a roadmap or a decision framework. Where you want to act on the recommendations, GreaterHeight engineers can carry out the work."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are your recommendations independent of vendors?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our advice is based on your needs and the trade-offs involved, and vendor selection is a structured evaluation of commercial terms, technical fit and long-term risk."
+      }
     }
   ]
 }
@@ -944,12 +1003,21 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
     </div>
   </section>
 
+  <section class="section" style="padding-bottom:0;">
+    <div class="wrap">
+      <div class="answer-box">
+        <p class="answer-box-label">In short</p>
+        <p>GreaterHeight's IT consulting helps CEOs, CTOs and boards make technology decisions, from architecture review and vendor selection to technology roadmaps and fractional CTO support. Our consultants have built production systems themselves, and every engagement ends with concrete deliverables, not just a presentation.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="section">
     <div class="wrap">
-      <div class="stats-row reveal"><div class="stat-box"><div class="stat-num">60+</div><div class="stat-label">Consulting Engagements Delivered</div></div>
-<div class="stat-box"><div class="stat-num">15+</div><div class="stat-label">Years Advising C-Suite Technology Leaders</div></div>
-<div class="stat-box"><div class="stat-num">8</div><div class="stat-label">Industry Verticals Covered</div></div>
-<div class="stat-box"><div class="stat-num">90-day</div><div class="stat-label">Quick-Start Roadmap Available</div></div></div>
+      <div class="stats-row reveal"><div class="stat-box"><div class="stat-num stat-word">Hands-on</div><div class="stat-label">Consultants who have built and run production systems</div></div>
+<div class="stat-box"><div class="stat-num">15+</div><div class="stat-label">Years of Technology Experience</div></div>
+<div class="stat-box"><div class="stat-num stat-word">Cross-sector</div><div class="stat-label">Experience across multiple industries</div></div>
+<div class="stat-box"><div class="stat-num stat-word">Quick-start</div><div class="stat-label">Roadmap option, scoped to your timeline</div></div></div>
     </div>
   </section>
 
@@ -961,7 +1029,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
       </div>
       <div>
         <ul style="list-style:none;padding:0;margin:0;"><li style="padding:.6rem 0;border-bottom:1px solid var(--border);"><strong style="color:var(--forest-deep);">Practitioner-led advice:</strong> <span style="color:var(--txt-2);">Our consultants have built what they advise on. No untested recommendations.</span></li>
-<li style="padding:.6rem 0;border-bottom:1px solid var(--border);"><strong style="color:var(--forest-deep);">Independent perspective:</strong> <span style="color:var(--txt-2);">We have no vendor relationships that bias our recommendations. Our only interest is your outcome.</span></li>
+<li style="padding:.6rem 0;border-bottom:1px solid var(--border);"><strong style="color:var(--forest-deep);">Needs-led advice:</strong> <span style="color:var(--txt-2);">Our advice is based on your needs and the trade-offs involved. Vendor selection is a structured evaluation of commercial terms, technical fit and long-term risk.</span></li>
 <li style="padding:.6rem 0;border-bottom:1px solid var(--border);"><strong style="color:var(--forest-deep);">Deliverable-focused:</strong> <span style="color:var(--txt-2);">Every engagement produces concrete outputs: a report, a roadmap, a decision framework — not just a presentation.</span></li>
 <li style="padding:.6rem 0;border-bottom:1px solid var(--border);"><strong style="color:var(--forest-deep);">Implementation-ready:</strong> <span style="color:var(--txt-2);">Our recommendations come with GreaterHeight engineers ready to execute — no handover gap.</span></li></ul>
       </div>
@@ -976,6 +1044,33 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 <div class="card reveal"><h3>Vendor Selection</h3><p>Structured evaluation of technology vendors, platforms, and tools — covering commercial terms, technical fit, and long-term risk.</p></div>
 <div class="card reveal"><h3>CTO-as-a-Service</h3><p>Fractional CTO engagement for organisations without a full-time technology leader — available from 1 day per week to full-time.</p></div></div>
     </div>
+  </section>
+
+  <section class="section section-alt" id="faq" aria-labelledby="faq-heading">
+    <div class="wrap">
+      <div class="ghfaq-wrap">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="ghfaq-list">
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-1" aria-expanded="false" aria-controls="faq-a-1"><span>What does IT consulting from GreaterHeight include?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1"><p>The service covers architecture reviews of your existing stack, 12 to 36 month technology roadmaps, structured vendor selection, and CTO-as-a-Service for organisations without a full-time technology leader.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2"><span>What is CTO-as-a-Service?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2"><p>CTO-as-a-Service is a fractional CTO engagement for organisations that do not have a full-time technology leader. It can range from part of the week to full-time, depending on what the organisation needs.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3"><span>What will I receive at the end of an engagement?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3"><p>Each engagement produces concrete outputs such as a report, a roadmap or a decision framework. Where you want to act on the recommendations, GreaterHeight engineers can carry out the work.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4"><span>Are your recommendations independent of vendors?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4"><p>Our advice is based on your needs and the trade-offs involved, and vendor selection is a structured evaluation of commercial terms, technical fit and long-term risk.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>document.querySelectorAll('.ghfaq-q').forEach(function(b){var a=document.getElementById(b.getAttribute('aria-controls'));a.hidden=true;b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));a.hidden=o;});});</script>
   </section>
 
   <section class="cta-band reveal">
