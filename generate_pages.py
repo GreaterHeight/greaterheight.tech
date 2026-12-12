@@ -375,7 +375,7 @@ about_html = """
   <section class="section">
     <div class="wrap two-col">
       <div class="reveal">
-        <h2>Rooted in Nigeria.<br>Trusted Globally.</h2>
+        <h2>Rooted in Nigeria.<br>Working Internationally.</h2>
         <p>GreaterHeight Technologies began in Lagos with a singular conviction: that world-class software engineering could be built, delivered, and sustained from Africa. Over 15 years later, that conviction has been proven — in production systems running in fintech, healthcare, telecoms, and the public sector.</p>
         <p>We are not an outsourcing vendor. We are a technology partner that embeds alongside your team, brings structured methodology, and exits only when you no longer need us.</p>
         <a href="/who-we-are/company-overview/" class="btn-primary" style="margin-top:1rem;display:inline-block;">Read Our Story</a>
@@ -2655,7 +2655,7 @@ wn_html = """
           <p>We serve as the bridge between global ambition and Nigerian execution. Our development centres give international clients access to Nigeria's talent pool without the complexity of setting up an independent subsidiary, navigating Nigerian employment law, or managing infrastructure from overseas.</p>
         </div>
         <div class="card" style="margin-top:1rem;">
-          <h3>Built Here, Trusted Globally</h3>
+          <h3>Built Here, Working Internationally</h3>
           <p>Our track record of shipping production systems for clients in the UK, US, and across Africa demonstrates what Nigerian engineering teams can deliver when properly structured, managed, and supported.</p>
         </div>
       </div>
