@@ -4,8 +4,9 @@
 
 Node: @id <url>#webpage, url, name (title without the site suffix), description (meta description, plain text),
 inLanguage en-GB, isPartOf the WebSite, publisher = the Organization (#organization), breadcrumb = the page's
-BreadcrumbList (given the @id <url>#breadcrumb). No image and no author yet: a clean (overlay-free) photo does
-not exist for most pages, and the visible author/updated line is not on the pages.
+BreadcrumbList (given the @id <url>#breadcrumb). Every page-level node also gets an `image` (the page's own
+og:image, the share card that exists on disk) and an `author` (the Organization: service and company pages are written
+by GreaterHeight; named bylines stay on articles). Existing values are never overwritten.
 Idempotent. Run: python3 tools/sync_webpage_schema.py [--check]
 """
 import glob, html, json, os, re, sys
@@ -24,6 +25,18 @@ def meta(h, name):
     m = (re.search(r'<meta[^>]*\bname="%s"[^>]*\bcontent="([^"]*)"' % name, h) or
          re.search(r'<meta[^>]*\bcontent="([^"]*)"[^>]*\bname="%s"' % name, h))
     return html.unescape(m.group(1)) if m else ''
+
+ORG_NODE = {'@type': 'Organization', 'name': 'GreaterHeight Technologies', 'url': SITE}
+def og_image(h):
+    m = (re.search(r'<meta[^>]*\bproperty="og:image"[^>]*\bcontent="([^"]*)"', h) or
+         re.search(r'<meta[^>]*\bcontent="([^"]*)"[^>]*\bproperty="og:image"', h))
+    return html.unescape(m.group(1)) if m else ''
+def fill(n, img):
+    """Add missing image/author to a page-level node. Returns True if it changed."""
+    ch = False
+    if img and 'image' not in n: n['image'] = img; ch = True
+    if 'author' not in n: n['author'] = dict(ORG_NODE); ch = True
+    return ch
 
 changed = []
 for f in sorted(glob.glob('**/*.html', recursive=True)):
@@ -45,6 +58,7 @@ for f in sorted(glob.glob('**/*.html', recursive=True)):
           'description': meta(h, 'description'), 'inLanguage': 'en-GB',
           'isPartOf': {'@type': 'WebSite', '@id': SITE + '/#website', 'name': 'GreaterHeight Technologies', 'url': SITE + '/'},
           'publisher': {'@id': ORG}}
+    fill(wp, og_image(h))
     # attach to the block that holds the BreadcrumbList (or the first block that parses)
     target = None
     for i, j in enumerate(parsed):
@@ -65,5 +79,28 @@ for f in sorted(glob.glob('**/*.html', recursive=True)):
     new = h[:m.start()] + m.group(1) + '\n' + json.dumps(j, ensure_ascii=False, indent=2) + '\n' + m.group(3) + h[m.end():]
     changed.append(f)
     if not CHECK: open(f, 'w', encoding='utf-8').write(new)
+
+# Second pass: page-level nodes that already existed (hand-written or added earlier) get the missing image/author.
+for f in sorted(glob.glob('**/*.html', recursive=True)):
+    if f.startswith(('_', 'tools/', 'node_modules/', 'assets/')) or f in ('offline.html', '404.html') or ARTICLE.match(f):
+        continue
+    h = open(f, encoding='utf-8').read()
+    if len(h) < 2500 and 'http-equiv="refresh"' in h.lower(): continue
+    img = og_image(h); out = h; shift = 0; touched = False
+    for m in list(LD.finditer(h)):
+        try: j = json.loads(m.group(2))
+        except Exception: continue
+        if not isinstance(j, dict): continue
+        nodes = j.get('@graph', [j])
+        ch = False
+        for n in nodes:
+            if isinstance(n, dict) and tys(n) & PAGE_TYPES and fill(n, img): ch = True
+        if ch:
+            blk = m.group(1) + '\n' + json.dumps(j, ensure_ascii=False, indent=2) + '\n' + m.group(3)
+            out = out[:m.start() + shift] + blk + out[m.end() + shift:]
+            shift += len(blk) - (m.end() - m.start()); touched = True
+    if touched:
+        if f not in changed: changed.append(f)
+        if not CHECK: open(f, 'w', encoding='utf-8').write(out)
 print(('would change' if CHECK else 'changed'), len(changed), 'files')
 sys.exit(1 if (CHECK and changed) else 0)
