@@ -3693,3 +3693,434 @@ Dimensions: 1200 × 800 px minimum, 3:2 landscape (inline figure)
 Placement: Inline figure in "The Hidden Cost of Slow Hiring", captioned "Illustrative image". Interim reuse of the existing image; replace with a real photograph.
 
 ---
+
+
+---
+
+# Page Share Cards: Hero Photos for OG Images (pages with no photo yet)
+
+Each page has a 1200 × 630 share card built by `tools/build_page_og_cards.py`. Until a page has a hero photo the card is a plain brand-colour field with the page title. Generate each image below, save it at the exact `Path:`, then run `python3 tools/build_page_og_cards.py` (it overlays the logo badge top-left and the title panel across the lower part of the frame). The page HTML does not need to change; the og:image file name stays the same. The six Legal pages keep the plain brand card on purpose. Pages whose own hero images already have prompts above (AI, Data, Marketing and About pages) need no new entry here: generate those images and the card picks them up.
+
+---
+
+## [case-studies/ai-telehealth/hero-bg.jpg]
+Page Name: /case-studies/ai-telehealth/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A Nigerian community nurse (woman, 30s, in a clean tunic) sits beside an elderly patient in a bright clinic room, holding a tablet to take notes while a blood pressure cuff sits on the table. Soft daylight from a side window. A scuffed linoleum floor and a handwritten appointment list pinned to the wall. A teal (#005A3C) scarf on the nurse. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/case-studies/ai-telehealth/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "AI Telehealth Platform for Rural Diagnostics". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [case-studies/fintech-platform/hero-bg.jpg]
+Page Name: /case-studies/fintech-platform/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. Three Nigerian product designers and an engineer review printed mobile payment screens spread over a table in a Lagos office, one holding a phone to test the flow. Overcast window light and overhead office light. A spilled paper cup ring and pencil sketches in the margins. A crimson (#8C0D0C) folder and a forest-green (#0D3D28) sweater. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/case-studies/fintech-platform/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Next-Generation Fintech Platform Designed for 2M+ Users". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [case-studies/julius-olugbade/hero-bg.jpg]
+Page Name: /case-studies/julius-olugbade/
+Prompt: Editorial documentary photograph, 85mm lens, full-frame DSLR. A Nigerian senior professional (man, late 50s, in a plain jacket) sits at his desk reviewing a printed biography draft, a pen in hand, certificates framed on the wall behind him slightly out of focus. Soft window daylight. A creased page corner and reading glasses folded on the page. A forest-green (#0D3D28) jacket and a crimson (#8C0D0C) pen. The subject is an invented person, not the client. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/case-studies/julius-olugbade/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "He Had Nearly Three Decades of Expertise. The Internet Didn't Know It.". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [case-studies/salon-booking/hero-bg.jpg]
+Page Name: /case-studies/salon-booking/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. Inside a busy Lagos hair salon at the reception counter: a Nigerian receptionist (woman, late 20s) looks at a tablet on the counter next to a paper appointment book still half in use, a stylist works at a chair in the background. Warm window daylight plus ordinary ceiling lights. Cracked laminate on the counter edge. A teal (#005A3C) salon apron. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/case-studies/salon-booking/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Real-Time Salon Booking & POS Platform". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [contact/hero-bg.jpg]
+Page Name: /contact/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A front-of-house moment in a Lagos office reception: a Nigerian client (man, 40s, in a smart shirt) is welcomed at the desk by a receptionist (woman, 30s) who hands him a visitor lanyard, an open visitor log on the desk. Daylight from a glass entrance plus ceiling lights. A slightly crooked potted plant by the door. Forest-green (#0D3D28) lanyard and a crimson (#8C0D0C) pen. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/contact/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Two Offices. One Team.". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [culture/hero-bg.jpg]
+Page Name: /culture/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A team lunch break on a Lagos office terrace: colleagues of mixed ages share jollof rice from foil containers at a long table, laughing, laptops pushed aside. Open shade daylight. A stained paper napkin and an unfinished crossword on the table. A forest-green (#0D3D28) cap and a teal (#005A3C) water bottle. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/culture/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Where Ambition Meets Meaningful Work". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [how-we-do-it/hero-bg.jpg]
+Page Name: /how-we-do-it/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A delivery lead (Nigerian woman, late 30s) stands at a kanban board of paper cards in a Lagos project room, moving one card from 'in review' to 'done' while two engineers watch. Fluorescent office light plus window daylight. Curling card corners and a smudged marker line on the board. Crimson (#8C0D0C) card tabs and a forest-green (#0D3D28) marker. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/how-we-do-it/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Process That Removes Risk From Every Engagement". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [home/hero-bg.jpg]
+Page Name: /home/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. Lagos at mid-morning seen from inside a modest technology office: three Nigerian colleagues, two men and a woman, stand around a printed system diagram taped to a glass partition, one pointing at a box with a marker. Overcast window light plus standard office overhead light. A half-peeled sticky note curls at the glass edge. A forest-green (#0D3D28) lanyard on one colleague, a teal (#005A3C) mug on the ledge. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/home/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "We Engineer the Technology Behind Lasting Businesses.". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [industries/hero-bg.jpg]
+Page Name: /industries/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A Nigerian consultant walks through an open-plan floor with a hard hat tucked under one arm, passing a warehouse worker and a bank teller in the background of a mixed-use building, a sector mix in one frame. Overcast daylight through large windows. A scuffed floor marking tape line. A forest-green (#0D3D28) shirt and teal (#005A3C) safety vest in the background. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/industries/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "We Know Your Industry". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [insights/events/hero-bg.jpg]
+Page Name: /insights/events/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A small professional meetup in a Lagos conference room: about twenty attendees in rows, a speaker (Nigerian man, 40s) gesturing at a plain projector slide, a registration table with name tags at the back. Ceiling lights plus daylight from tall windows. Stacked chairs against one wall and a taped extension cable across the floor. Forest-green (#0D3D28) name-tag lanyards. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/insights/events/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Stay Informed. Stay Ahead.". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [insights/hero-bg.jpg]
+Page Name: /insights/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A Nigerian analyst (woman, early 30s) reads a printed report at a library-style table, a stack of marked-up papers and a notebook beside her, a bookshelf behind. Soft window light. A paperclip chain and a highlighter missing its cap. A crimson (#8C0D0C) highlighter and a forest-green (#0D3D28) notebook. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/insights/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Insights". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [insights/videos/hero-bg.jpg]
+Page Name: /insights/videos/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A Nigerian engineer (man, mid-30s) sits on a stool in front of a plain wall while a camera operator adjusts a camera on a tripod, a reflector and a laptop with a printed shot list on a nearby chair. Window light softened by a sheer curtain. Gaffer tape on the floor and a half-empty water bottle. A teal (#005A3C) shirt. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/insights/videos/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Learn From Our Engineers and Strategists". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [partners/hero-bg.jpg]
+Page Name: /partners/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. Two Nigerian professionals, a man and a woman, shake hands across a meeting table in a Lagos office, a signed paper agreement and two pens between them, colleagues seated behind. Window daylight. A coffee cup with a rim stain and a slightly rumpled document corner. A crimson (#8C0D0C) folder and a forest-green (#0D3D28) blazer. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/partners/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Built on trust. Sustained by results.". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [products/digitalsiwes/hero-bg.jpg]
+Page Name: /products/digitalsiwes/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A university student (Nigerian man, early 20s) in a lab coat logs his weekly work in a notebook while his industry supervisor (woman, 40s) reviews it at a workshop desk, a stamped logbook open between them. Daylight from a workshop door. Oil smudge on the logbook cover. A forest-green (#0D3D28) lab coat trim and a crimson (#8C0D0C) stamp pad. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/products/digitalsiwes/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "DigitalSIWES". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [products/greaterheight-academy/hero-bg.jpg]
+Page Name: /products/greaterheight-academy/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A Nigerian instructor (woman, late 30s) coaches four trainees at a computer lab with rows of laptops, pointing to code on one screen with a pen. Fluorescent overhead light plus window daylight. A taped cable run along the floor and a worn whiteboard with ghosted marker lines. A teal (#005A3C) lanyard. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/products/greaterheight-academy/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "GreaterHeight Academy". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [products/hero-bg.jpg]
+Page Name: /products/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A product team lays out printed screens of three different apps along a long table in a Lagos studio, an engineer holding a phone showing one of them, a manager marking a screen with a pen. Overcast window light plus overhead office light. Pencil shavings and a roll of masking tape. A forest-green (#0D3D28) folder and a teal (#005A3C) sticky-note pad. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/products/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Software Products Built for the African Market". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [products/searchartisans/hero-bg.jpg]
+Page Name: /products/searchartisans/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A Nigerian electrician (man, 40s) in work overalls stands at the doorway of his small workshop and holds up a phone to a customer, tools hung on a pegboard behind him. Open-door daylight. Fine dust on the workbench and a tape measure hanging from his belt. A forest-green (#0D3D28) toolbox and crimson (#8C0D0C) tape on a handle. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/products/searchartisans/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "SearchArtisans". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [services/ai-engineering/hero-bg.jpg]
+Page Name: /services/ai-engineering/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. An ML engineer (Nigerian woman, early 30s) and a data engineer (man, late 20s) sit side by side reviewing a printed model evaluation table with handwritten notes in the margins, a laptop open to a plain terminal. Window daylight. A coffee ring on the printed table. A forest-green (#0D3D28) sweater and a teal (#005A3C) mug. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/services/ai-engineering/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Production-Ready AI Engineering, Embedded in Your Team". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [services/hero-bg.jpg]
+Page Name: /services/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A Nigerian engagement manager (man, 40s) at a table in a Lagos office draws a simple six-box diagram on a notepad for a client, two laptops closed to give the conversation space. Window light. A tea bag tag hanging from a mug and a crossed-out line in the diagram. A crimson (#8C0D0C) pen and a teal (#005A3C) mug. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/services/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "How We Engage: Six Engagement Structures". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [services/it-consulting/hero-bg.jpg]
+Page Name: /services/it-consulting/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A Nigerian technology consultant (man, early 50s, grey at the temples) sits across a boardroom table from two executives, a printed roadmap on a single sheet between them, a pen resting on it. Daylight from large windows. A water glass with condensation ring on the table. A crimson (#8C0D0C) tie and forest-green (#0D3D28) folder. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/services/it-consulting/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Technology Strategy That Leads to Better Decisions". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [what-we-do/ai/hero-bg.jpg]
+Page Name: /what-we-do/ai/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A Nigerian data scientist (woman, early 30s) at a standing desk reviewing a printed chart of model errors, circling clusters in red pen while a colleague (man) looks on, a plain laptop beside them. Daylight from a side window. A bent paper clip and a margin full of handwriting. A crimson (#8C0D0C) pen and a forest-green (#0D3D28) cardigan. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/what-we-do/ai/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "AI Systems That Perform in the Real World". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [what-we-do/data/hero-bg.jpg]
+Page Name: /what-we-do/data/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. Two Nigerian data engineers stand in front of a whiteboard drawn with data flow boxes and arrows, one holding a marker, the other taking notes on a printed copy. Window light plus office overhead light. Dry marker smears where a box was erased. A teal (#005A3C) marker cap and forest-green (#0D3D28) lanyard. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/what-we-do/data/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Data Infrastructure That Answers Real Business Questions". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [what-we-do/digital-pr-communication/blog-network/hero-bg.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog-network/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A content editor (Nigerian man, early 30s) reviews a printed content calendar pinned on a wall, a second editor (woman) beside him adding a sticky note. Overhead office light plus window daylight. A peeling sticky note and a ruled grid drawn by hand. A teal (#005A3C) sticky note and a crimson (#8C0D0C) marker. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/what-we-do/digital-pr-communication/blog-network/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Get Published on 100+ Sites". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [what-we-do/digital-pr-communication/bundles/hero-bg.jpg]
+Page Name: /what-we-do/digital-pr-communication/bundles/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A top-down view of a desk where four paper folders of increasing thickness sit in a row, a calculator and a pen beside them, a Nigerian hand placing a loose page into the thickest folder. Window light from above-left. A rubber band around the thinnest folder and a pencil mark on the desk. Forest-green (#0D3D28) and crimson (#8C0D0C) folder tabs. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/what-we-do/digital-pr-communication/bundles/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Simple, Clear Bundles. No Hidden Fees.". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [pr/hero.jpg]
+Page Name: /what-we-do/digital-pr-communication/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A PR consultant (Nigerian woman, mid-30s) at a desk marks up a printed press release with a pen, a stack of newspapers with their mastheads folded away beside her and a phone face-down. Daylight from a window. A coffee ring on a newspaper corner. A crimson (#8C0D0C) pen and a forest-green (#0D3D28) blazer. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/pr/hero.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Your Brand's Story, Published Where It Matters Most". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [what-we-do/digital-pr-communication/media-placement/hero-bg.jpg]
+Page Name: /what-we-do/digital-pr-communication/media-placement/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A Nigerian media planner (woman, late 30s) at a desk compares several printed newspaper pages side by side, tracing a column with a pen, a highlighter and a ruler beside the pages. Daylight from a side window. A tiny tear along one page fold. A teal (#005A3C) highlighter and a forest-green (#0D3D28) cardigan. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/what-we-do/digital-pr-communication/media-placement/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Grow Your Brand's Visibility Across Top Media Outlets". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [what-we-do/digital-pr-communication/quarterly-retainer/hero-bg.jpg]
+Page Name: /what-we-do/digital-pr-communication/quarterly-retainer/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A quarterly planning session: a Nigerian account director (man, 40s) and a client (woman, 40s) at a table with a wall calendar showing four labelled blocks behind them and a notebook between them. Window daylight. Dog-eared pages in the notebook and a circled date on the calendar. A crimson (#8C0D0C) pen and a forest-green (#0D3D28) folder. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/what-we-do/digital-pr-communication/quarterly-retainer/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Stay in the News. Every Quarter.". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [what-we-do/digital-pr-communication/thought-leadership/hero-bg.jpg]
+Page Name: /what-we-do/digital-pr-communication/thought-leadership/
+Prompt: Editorial documentary photograph, 85mm lens, full-frame DSLR. A Nigerian executive (man, mid-50s, in a plain suit) reads a printed draft of an opinion article at a desk by a window, a pen in hand and several margin notes visible. Soft overcast window light. A reading-glasses case and a creased page corner. A crimson (#8C0D0C) pen and a forest-green (#0D3D28) tie. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/what-we-do/digital-pr-communication/thought-leadership/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Don't Just Report the News. Lead the Conversation.". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [what-we-do/engineering/hero-bg.jpg]
+Page Name: /what-we-do/engineering/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. Two Nigerian developers pair at one desk in a Lagos office, one typing, the other reading a printed pull request on paper with a highlighter. Window light plus overhead office light. A coffee ring on the printout and a worn keyboard keycap. A teal (#005A3C) mug and a forest-green (#0D3D28) hoodie. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/what-we-do/engineering/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Software Built to Perform, Maintained to Last". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [what-we-do/enterprise/blockchain/hero-bg.jpg]
+Page Name: /what-we-do/enterprise/blockchain/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A Nigerian solutions architect (man, mid-30s) explains a hand-drawn diagram of linked blocks on a notepad to a compliance officer (woman, 40s) in a quiet office, a regulations binder open nearby. Daylight from a window. A pencil sharpened to a stub and a faded binder tab. A teal (#005A3C) binder and a crimson (#8C0D0C) pen. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/what-we-do/enterprise/blockchain/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Blockchain Solutions for Regulated African Industries". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [what-we-do/enterprise/hero-bg.jpg]
+Page Name: /what-we-do/enterprise/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A boardroom workshop in Lagos: eight executives and technologists around a long table with printed process maps spread across it, a facilitator (Nigerian woman, 40s) standing to point at one. Window daylight plus ceiling lights. A water jug with a ring on the table and a taped corner on a map. A forest-green (#0D3D28) folder and a crimson (#8C0D0C) marker. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/what-we-do/enterprise/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Enterprise-Scale Technology for Complex Organisations". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [what-we-do/hero-bg.jpg]
+Page Name: /what-we-do/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. The wide view of a Lagos engineering floor: developers at desks in clusters, a team lead walking between them with a laptop, a whiteboard with an architecture sketch in the foreground. Mixed window and overhead light. Cable bundles under desks and a taped printout on a pillar. Forest-green (#0D3D28) partition panels and a teal (#005A3C) mug. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/what-we-do/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Engineering & Digital Solutions Built to Perform". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [what-we-do/marketing/cro/hero-bg.jpg]
+Page Name: /what-we-do/marketing/cro/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A UX researcher (Nigerian woman, early 30s) watches a participant (man, 30s) try an online checkout on a phone, taking handwritten notes on a clipboard, a printed task list on the table. Window daylight. A crossed-out line on the task list and a half-finished glass of water. A teal (#005A3C) clipboard and a crimson (#8C0D0C) pen. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/what-we-do/marketing/cro/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Turn More Visitors Into Customers". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [what-we-do/marketing/display/hero-bg.jpg]
+Page Name: /what-we-do/marketing/display/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A designer (Nigerian man, late 20s) at a desk lays out printed banner ad proofs in different sizes, comparing them side by side, a colour swatch book open beside them. Window light. A craft-knife cut mark on the desk mat. A crimson (#8C0D0C) proof and forest-green (#0D3D28) swatch. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/what-we-do/marketing/display/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Display Campaigns That Build Brand and Drive Results". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [what-we-do/marketing/hero-bg.jpg]
+Page Name: /what-we-do/marketing/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A Nigerian marketing team (three people) stands at a wall of printed campaign mock-ups in a Lagos studio, one adjusting a poster with tape, another noting numbers on a clipboard. Window light plus ceiling lights. A scratched tape roll and a pencil behind an ear. A crimson (#8C0D0C) poster accent and forest-green (#0D3D28) clipboard. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/what-we-do/marketing/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Digital Marketing That Drives Measurable Results". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [what-we-do/marketing/lead-gen/hero-bg.jpg]
+Page Name: /what-we-do/marketing/lead-gen/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A business development manager (Nigerian man, late 30s) and an analyst (woman, 30s) review a printed pipeline sheet with names crossed out and ticked, a phone and a notebook on the desk. Overcast window light. A coffee ring and a torn sticky note edge. A forest-green (#0D3D28) folder and a teal (#005A3C) pen. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/what-we-do/marketing/lead-gen/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Qualified Leads for Your Enterprise Sales Pipeline". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [what-we-do/marketing/online-reputation/hero-bg.jpg]
+Page Name: /what-we-do/marketing/online-reputation/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A Nigerian brand manager (woman, mid-30s) at a desk reads a printed list of customer reviews, circling two in red, a phone face down beside her. Daylight from a side window. A crumpled sticky note and a worn pen cap. A crimson (#8C0D0C) pen and a forest-green (#0D3D28) jacket. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/what-we-do/marketing/online-reputation/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Protect and Build Your Brand's Online Reputation". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [what-we-do/marketing/pr/hero-bg.jpg]
+Page Name: /what-we-do/marketing/pr/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A press conference setup in a small Lagos room: a Nigerian spokesperson (woman, 40s) at a table with a handful of reporters taking notes in the foreground, the microphones without branding. Ceiling lights plus window daylight. A taped cable and a water bottle label peeled halfway. Forest-green (#0D3D28) tablecloth and a crimson (#8C0D0C) notepad. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/what-we-do/marketing/pr/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Earn Media Coverage That Builds Authority". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [who-we-are/company-overview/hero-bg.jpg]
+Page Name: /who-we-are/company-overview/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. The exterior of a modest office building in Lagos at morning, staff arriving on foot at the entrance, one holding takeaway breakfast, a security guard at the gate. Overcast daylight. A cracked paving edge and a handwritten notice at the gate. A forest-green (#0D3D28) umbrella and a teal (#005A3C) bag. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/who-we-are/company-overview/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Built in Lagos. Working Internationally.". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [who-we-are/core-purpose-mission/hero-bg.jpg]
+Page Name: /who-we-are/core-purpose-mission/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A Nigerian founder (man, early 50s) stands by a window in his office reading a handwritten page of notes, a notebook and a pen on the sill beside him, a city view blurred behind. Soft overcast window light. A coffee ring on the sill and a tilted blind slat. A forest-green (#0D3D28) shirt and crimson (#8C0D0C) notebook. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/who-we-are/core-purpose-mission/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "We exist to help you succeed.". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [who-we-are/current-openings/hero-bg.jpg]
+Page Name: /who-we-are/current-openings/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A Nigerian hiring manager (woman, late 30s) holds a printed job description while a candidate (man, mid-20s) listens across a plain interview table, a notepad and two glasses of water between them. Window daylight. A small crease in the printed page. A teal (#005A3C) folder and a crimson (#8C0D0C) pen. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/who-we-are/current-openings/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Join a team that builds things.". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [who-we-are/hero-bg.jpg]
+Page Name: /who-we-are/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A Nigerian leadership team of four stands around a table in a Lagos office reviewing a single large printed plan, one pointing at a section, a window behind them. Daylight from the window plus overhead light. A coffee ring on the plan edge and a taped corner. A forest-green (#0D3D28) blazer and crimson (#8C0D0C) folder. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/who-we-are/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Founded on Purpose. Built by Craft.". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [who-we-are/our-infrastructure/hero-bg.jpg]
+Page Name: /who-we-are/our-infrastructure/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A Nigerian systems engineer (man, mid-30s) crouches beside a labelled network rack in a plain server room, checking a printed cable map on a clipboard, a tidy loom of cables behind him. Overhead fluorescent light only. A hand-written label peeling at one corner and dust on the floor. A teal (#005A3C) cable tie group and a forest-green (#0D3D28) clipboard. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/who-we-are/our-infrastructure/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "The tools we trust with our clients' most important work.". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [who-we-are/our-team/hero-bg.jpg]
+Page Name: /who-we-are/our-team/
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A team of six Nigerian colleagues standing and sitting in a relaxed row in a Lagos office corridor after a meeting, laptops under arms, one mid-laugh. Window daylight from the corridor end. A scuffed wall near the floor and a half-open door. Forest-green (#0D3D28) and crimson (#8C0D0C) clothing accents, no posed corporate smiles. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/who-we-are/our-team/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Built by people who care about getting it right.". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [who-we-are/processes/hero-bg.jpg]
+Page Name: /who-we-are/processes/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A project room wall covered by a hand-drawn process flow of paper cards and string, a Nigerian project manager (woman, 40s) adjusting a card while an engineer watches with arms folded. Fluorescent office light plus daylight. Curling card corners and a thread of red string slightly slack. A crimson (#8C0D0C) string and a forest-green (#0D3D28) card. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/who-we-are/processes/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Our Processes". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [who-we-serve/hero-bg.jpg]
+Page Name: /who-we-serve/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. Four Nigerian people from different walks of life seated at the same long table in a bright room: a student with a laptop, a shop owner with a ledger, a civil servant with a folder, a founder with a tablet. Daylight from large windows. A worn ledger spine and a scratched table. Forest-green (#0D3D28) and teal (#005A3C) clothing accents. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/who-we-serve/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Technology Built for Your Context". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+
+---
+
+## [why-nigeria/hero-bg.jpg]
+Page Name: /why-nigeria/
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. Young Nigerian engineers working at a shared workspace in Lagos with a street view through large windows, a power strip with extension cables on the floor and a laptop power bank on the desk. Overcast daylight. A smudged window and a handwritten Wi-Fi password on a note. A forest-green (#0D3D28) shirt and a teal (#005A3C) mug. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Compose with the subject in the middle two-thirds and keep the top-left corner and the lower 40% of the frame calm, because the share card places the logo and the page title there.
+Path: /assets/images/why-nigeria/hero-bg.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
+Placement: Share-card photo for "Nigeria: Africa's Technology Engineering Hub". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
+

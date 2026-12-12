@@ -239,6 +239,9 @@ Run all from the repo root. Each script that changes files also has `--check` (c
 | `sync_discovery_files.py` | Adds new pages to `sitemap.xml`, `llms.txt`, `llms-full.txt` (redirect stubs are skipped) | After adding a page |
 | `apply_meta.py` | Applies a {path: {title, description}} map | Bulk metadata edits |
 
+**Page share cards (12 Dec 2026):** `build_page_og_cards.py` now also uses the first existing image a page references with `hero` in its file name, and the home page's `assets/images/home/hero-bg.jpg`. 64 of 133 page cards show a photo; the rest are plain brand fields. `Image-prompts.md` ends with a section of 47 prompts for pages that have no hero photo yet (save each at its `Path:` and re-run the card builder). Pages whose own hero prompts already exist (AI, Data, Marketing, About) need only their image generated. Legal pages keep the plain card.
+
+
 ## 17. Site facts register (single source of truth)
 
 When any page repeats one of these, it must match. Change it here first, then on the site.

@@ -78,12 +78,17 @@ def h1_text(s):
     return t
 
 
-def hero_photo(path):
-    d = os.path.dirname(path)
+def hero_photo(path, s=''):
+    """The page's hero photo: the conventional assets/images/<page>/hero-bg.jpg or hero.jpg, else the first existing
+    image the page itself references with 'hero' in its file name (screenshots are skipped)."""
+    d = os.path.dirname(path) or 'home'  # the home page's photo lives in assets/images/home/
     for name in ('hero-bg.jpg', 'hero.jpg'):
         c = f'assets/images/{d}/{name}'
-        if d and os.path.exists(c):
+        if os.path.exists(c):
             return c
+    for ref in dict.fromkeys(re.findall(r'/assets/images/[^\s"\')]+?\.(?:jpg|jpeg|png)', s)):
+        if 'hero' in os.path.basename(ref).lower() and 'screenshot' not in ref and os.path.exists('.' + ref):
+            return ref.lstrip('/')
     return None
 
 
@@ -118,7 +123,7 @@ def fit(draw, title, maxlines, sizes):
 
 def build(path, s, logo):
     title = h1_text(s)
-    photo = hero_photo(path)
+    photo = hero_photo(path, s)
     base = (cover(Image.open(photo).convert('RGB')) if photo else brand_field()).convert('RGBA')
     d = ImageDraw.Draw(base)
     if photo:
