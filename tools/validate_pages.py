@@ -111,7 +111,12 @@ for f, h in pages:
         if not faq_nodes: e.append('FAQPage JSON-LD missing')
     if faq_nodes:
         q = [plain(x.get('name', '')) for n in faq_nodes for x in n.get('mainEntity', [])]
-        vis = [plain(x) for x in re.findall(r'class="faq-q[^"]*"[^>]*>(.*?)</(?:div|button|h\d)>', h, re.S)]
+        try:
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            from sync_faq_schema import visible_faq
+            vis = [plain(q) for q, _ in visible_faq(h)]
+        except Exception:
+            vis = [plain(x) for x in re.findall(r'class="faq-q[^"]*"[^>]*>(.*?)</(?:div|button|h\d)>', h, re.S)]
         if vis and sorted(q) != sorted(vis): w.append(f'FAQ JSON-LD ({len(q)}) differs from visible FAQ ({len(vis)})')
         if any('<' in x.get('acceptedAnswer', {}).get('text', '') for n in faq_nodes for x in n.get('mainEntity', [])):
             w.append('HTML inside FAQ JSON-LD text')

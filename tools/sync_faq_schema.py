@@ -87,39 +87,45 @@ def rewrite(s, m, j, it, want):
         return s[:m.start()].rstrip(' \t') + s[m.end():].lstrip('\n')
     return s[:m.start()] + head + '\n' + dump(want) + '\n' + tail + s[m.end():]
 
-out_of_step = []
-removed = {}
-for f in sorted(glob.glob('**/index.html', recursive=True)) + ['index.html']:
-    if f.startswith(('node_modules', '_')) or 'http-equiv="refresh"' in open(f, encoding='utf-8', errors='ignore').read(3000):
-        continue
-    s = open(f, encoding='utf-8').read()
-    m, j, old = find_faq_ld(s)
-    pairs = visible_faq(s)
-    new = None
-    if pairs:
-        want = faq_block(pairs)
-        cur = dict(old) if old else None
-        cmp_want = dict(want); 
-        if cur is not None: cur.pop('@context', None); cmp_want.pop('@context', None)
-        if cur != cmp_want:
+def main():
+    global CHECK
+    out_of_step = []
+    removed = {}
+    for f in sorted(glob.glob('**/index.html', recursive=True)) + ['index.html']:
+        if f.startswith(('node_modules', '_')) or 'http-equiv="refresh"' in open(f, encoding='utf-8', errors='ignore').read(3000):
+            continue
+        s = open(f, encoding='utf-8').read()
+        m, j, old = find_faq_ld(s)
+        pairs = visible_faq(s)
+        new = None
+        if pairs:
+            want = faq_block(pairs)
+            cur = dict(old) if old else None
+            cmp_want = dict(want); 
+            if cur is not None: cur.pop('@context', None); cmp_want.pop('@context', None)
+            if cur != cmp_want:
+                out_of_step.append(f)
+                if m: new = rewrite(s, m, j, old, want)
+                else:
+                    i = s.rfind('</head>')
+                    new = s[:i] + '<script type="application/ld+json">\n' + dump(want) + '\n</script>\n' + s[i:]
+        elif m:
             out_of_step.append(f)
-            if m: new = rewrite(s, m, j, old, want)
-            else:
-                i = s.rfind('</head>')
-                new = s[:i] + '<script type="application/ld+json">\n' + dump(want) + '\n</script>\n' + s[i:]
-    elif m:
-        out_of_step.append(f)
-        removed[f] = [(q['name'], q['acceptedAnswer']['text']) for q in old.get('mainEntity', [])]
-        new = rewrite(s, m, j, old, None)
-    if new is not None and not CHECK:
-        open(f, 'w', encoding='utf-8').write(new)
+            removed[f] = [(q['name'], q['acceptedAnswer']['text']) for q in old.get('mainEntity', [])]
+            new = rewrite(s, m, j, old, None)
+        if new is not None and not CHECK:
+            open(f, 'w', encoding='utf-8').write(new)
 
-if removed and not CHECK:
-    os.makedirs('_notes', exist_ok=True)
-    p = '_notes/faq-markup-removed.json'
-    prev = json.load(open(p)) if os.path.isfile(p) else {}
-    prev.update({k: [{'q': q, 'a': a} for q, a in v] for k, v in removed.items()})
-    json.dump(prev, open(p, 'w'), ensure_ascii=False, indent=1)
-print(('would change' if CHECK else 'changed'), len(out_of_step), 'pages;', len(removed), 'had markup without a visible FAQ')
-for f in out_of_step: print(' ', f)
-sys.exit(1 if (CHECK and out_of_step) else 0)
+    if removed and not CHECK:
+        os.makedirs('_notes', exist_ok=True)
+        p = '_notes/faq-markup-removed.json'
+        prev = json.load(open(p)) if os.path.isfile(p) else {}
+        prev.update({k: [{'q': q, 'a': a} for q, a in v] for k, v in removed.items()})
+        json.dump(prev, open(p, 'w'), ensure_ascii=False, indent=1)
+    print(('would change' if CHECK else 'changed'), len(out_of_step), 'pages;', len(removed), 'had markup without a visible FAQ')
+    for f in out_of_step: print(' ', f)
+    sys.exit(1 if (CHECK and out_of_step) else 0)
+
+
+if __name__ == '__main__':
+    main()
