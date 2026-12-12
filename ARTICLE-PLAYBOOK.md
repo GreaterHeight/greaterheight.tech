@@ -186,7 +186,7 @@ On every publish: add the article to `sitemap.xml` (with `lastmod`), `llms.txt` 
 3. **Two crisis articles (fixed 10 Dec 2026):** `crisis-reputation-72-hour` and `crisis-reputation-first-24-hours` now have Sources blocks (NDPC and the Nigeria Data Protection Act breach clock, US CDC crisis communication guidance, Google and WhatsApp help pages) and a methodology note that says the timings and severity thresholds are our own framework. The invented statistics (72%, 3x, "48 hrs" and "72 hrs" tiles), the 6 to 18 month and 20 to 40 minute figures and the "consistently report" claim were removed or reworded.
 4. **Insights listing thumbnails** still use the old 420 x 210 placeholder images in `/assets/images/blog/` instead of the new hero images.
 5. **Summary box variants (fixed 10 Dec 2026):** every article now uses the short version box.
-6. **Dates (fixed 10 Dec 2026):** the owner confirmed the first-of-the-month 2025 dates on the older Insights articles are real, so the listing cards were changed to match each article's `datePublished` and the lists are sorted newest first. The 11 Digital PR cards that differed by 1 to 7 days were also aligned to their article pages; the owner has not separately confirmed those dates. Rule from now on: `data-date` equals `datePublished`.
+6. **Dates (fixed 10 Dec 2026):** the owner confirmed the first-of-the-month 2025 dates on the older Insights articles are real, so the listing cards were changed to match each article's `datePublished` and the lists are sorted newest first. The 11 Digital PR cards that differed by 1 to 7 days were also aligned to their article pages; the owner has not given real publication dates for them, so the page dates stand. On 12 Dec 2026 the sitemap `lastmod` was brought in line with `dateModified` for the seven rebuilt articles (`tools/sync_discovery_files.py` now does this on every run) and the two crisis articles gained a visible "Updated 10 December 2026" line. Rule from now on: `data-date` equals `datePublished`.
 7. **Em dashes and one spelling slip: fixed on 10 December.** The 18 prose em dashes in 7 articles were replaced, and "license" as a noun in `fintech-nigeria-software-teams` is now "licence". The shared mega-menu call to action still contains one dash entity (`&#8212;`) on every page, which the validator does not count as article prose.
 8. **Internal files (partly fixed 10 Dec 2026):** `ARTICLE-PLAYBOOK.md`, `Image-prompts.md`, `tools/`, `*.py` and `_notes/` are excluded from the website build in `_config.yml`, so they are not served at greaterheight.tech. The GitHub repository is public, so anyone can still read them on GitHub. Only a private repository (GitHub Pages on a private repo needs a paid plan) makes them truly private.
 
@@ -194,7 +194,7 @@ On every publish: add the article to `sitemap.xml` (with `lastmod`), `llms.txt` 
 
 1. **Summary box:** keep the short version box (bullets) as the house standard and require a direct-answer opening sentence, or add the 2 to 3 sentence "In short..." paragraph above it as well. The original brief asked for the paragraph; every article now uses the bullets.
 2. **URLs:** `/articles/<slug>` was not adopted, to avoid breaking existing links. Revisit only with a redirect plan.
-3. **Real publication dates:** resolved for the nine older Insights articles (owner: real). The 11 Digital PR articles whose card and page dates differed now use the page dates; confirm them if they matter for press or citations.
+3. **Real publication dates:** resolved for the nine older Insights articles (owner: real). The 11 Digital PR articles whose card and page dates differed now use the page dates; they are consistent across page, schema, card and sitemap, but are not backed by records. Replace them if real publication dates are ever needed for press or citations.
 4. **Cadence:** a sustainable rhythm (suggested: 2 articles a month per section, alternating service clusters) is a recommendation, not a commitment yet.
 
 ## 14. Topic strategy: write to support the services
@@ -276,3 +276,11 @@ For the 10 December 2026 rebuilds (the three Insights articles rebuilt from `/in
 3. Run `python3 _notes/rebuild/build.py <slug>` to produce the page from the RAG reference template (table of contents, word count, read time, schema, breadcrumbs, related cards).
 4. Replace the old URL with a redirect stub, update home and listing cards, then run the section 8 tool sequence.
 Note: `_notes/` is excluded from the site build but visible in the public repository.
+
+## 20. Legal and data-protection wording (12 Dec 2026)
+
+- Nigeria's data-protection law is the Nigeria Data Protection Act 2023 (NDPA), regulated by the Nigeria Data Protection Commission (NDPC). The older NDPR stopped applying when the 2025 implementation directive (GAID) took effect on 19 September 2025. Do not cite the NDPR as current, and do not write "NDPR-compliant". Use "designed around" or "informed by" the NDPA.
+- The Privacy Policy and the GDPR notice now carry a short "Nigerian Data Protection Law" section. A Nigerian data-protection lawyer should review both pages before the firm relies on them.
+- Client geography: write "clients in Nigeria and internationally" unless a country is confirmed in writing. Offices: Lagos and Sheridan, Wyoming only.
+- Named testimonials need the person's written permission, kept on file. Without it, describe the audience ("Fintech and technology startups") and do not use a quote, stars or a name.
+- Prices on Digital PR pages are guide prices in naira, confirmed in the quote before work starts.

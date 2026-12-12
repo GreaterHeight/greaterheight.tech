@@ -1,6 +1,6 @@
 # GreaterHeight Technologies — Full Content Index
 
-> GreaterHeight Technologies Limited is a Lagos-based IT consulting and software development firm founded in June 2010 by Segun Samuel. The company operates from Lagos, Nigeria, with client engagements across Africa, the UK, USA, and Dubai. The firm sits where technology and business strategy are one: software and data engineering, analytics, AI, consulting, cloud, and digital PR and authority, the full technology and business stack in one team.
+> GreaterHeight Technologies Limited is a Lagos-based IT consulting and software development firm founded in June 2010 by Segun Samuel. The company operates from Lagos, Nigeria and Sheridan, Wyoming (USA), and serves clients in Nigeria and internationally. The firm sits where technology and business strategy are one: software and data engineering, analytics, AI, consulting, cloud, and digital PR and authority, the full technology and business stack in one team.
 
 > Core client segments: Individuals, Businesses, Organisations, Nations (IBON framework).
 
@@ -82,7 +82,7 @@
 - [GreaterHeight Academy](https://greaterheight.tech/products/greaterheight-academy/): Structured technology training programmes covering software development, cloud computing, data science, digital marketing, and IT fundamentals.
 
 ## About
-- [Company Overview](https://greaterheight.tech/who-we-are/company-overview/): Founded 2010 in Lagos by Segun Samuel. Serves clients in Nigeria, Africa, UK, USA, and Dubai.
+- [Company Overview](https://greaterheight.tech/who-we-are/company-overview/): Founded 2010 in Lagos by Segun Samuel. Serves clients in Nigeria and internationally.
 - [Core Purpose & Mission](https://greaterheight.tech/who-we-are/core-purpose-mission/): Mission to raise the bar of technology in Africa and contribute to national development through technology.
 - [Our Values](https://greaterheight.tech/who-we-are/our-values/)
 - [Our Approach](https://greaterheight.tech/who-we-are/our-approach/)

@@ -41,6 +41,16 @@ def prio(u, a):
     if a: return '0.6', 'monthly'
     if u.startswith('/legal/'): return '0.3', 'yearly'
     return ('0.8', 'monthly') if u.count('/') <= 3 else ('0.7', 'monthly')
+# refresh lastmod on listed pages when the page's own dateModified is newer
+def _bump(m):
+    loc, old = m.group(1), m.group(2)
+    u = re.sub(r'^https?://[^/]+', '', loc) or '/'
+    pg = pages.get(u)
+    if pg and pg['date'] != TODAY and pg['date'] > old:
+        return m.group(0).replace(old, pg['date'])
+    return m.group(0)
+sm0 = sm
+sm = re.sub(r'<loc>([^<]+)</loc>\s*<lastmod>(\d{4}-\d{2}-\d{2})</lastmod>', _bump, sm)
 add = ''
 n = 0
 for u, p in pages.items():
@@ -48,7 +58,7 @@ for u, p in pages.items():
     pr, cf = prio(u, p['article'])
     add += f'  <url>\n    <loc>{BASE}{u}</loc>\n    <lastmod>{p["date"]}</lastmod>\n    <changefreq>{cf}</changefreq>\n    <priority>{pr}</priority>\n  </url>\n'
     n += 1
-if n: open('sitemap.xml', 'w', encoding='utf-8').write(sm.replace('</urlset>', add + '</urlset>'))
+if n or sm != sm0: open('sitemap.xml', 'w', encoding='utf-8').write(sm.replace('</urlset>', add + '</urlset>'))
 print('sitemap: added', n)
 
 # ---------- llms ----------
