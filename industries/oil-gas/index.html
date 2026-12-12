@@ -713,6 +713,24 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   ]
 }
 </script>
+<style id="gh-container-fix">
+:root{--sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-5:24px;--sp-6:32px;--sp-7:48px;--sp-8:64px;--sp-9:96px;--sp-10:128px;--ts-xs:.75rem;--ts-sm:.875rem;--ts-base:1rem;--ts-md:1.125rem;--ts-lg:1.25rem;--ts-xl:1.5rem;--ts-2xl:1.875rem;--ts-3xl:2.25rem;--ts-4xl:3rem;--ts-5xl:3.75rem;--dur-med:380ms;--sh-lg:0 12px 40px rgba(0,0,0,.09),0 4px 12px rgba(0,0,0,.05);}
+.container{max-width:1400px;margin:0 auto;padding:0 var(--sp-6,2rem);}
+.page-hero.photo-hero{text-align:left;}
+.cta-band{background:var(--forest) !important;padding:96px 0 !important;position:relative;overflow:hidden;}.cta-band::before{display:none !important;}.cta-band-inner{max-width:900px;margin:0 auto;text-align:center;padding:0 var(--sp-6);position:relative;z-index:1;display:block !important;}
+.cta-band-inner h2{font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:700;color:var(--white);margin-bottom:var(--sp-5);text-align:center;max-width:none;}
+.cta-band-inner p{font-size:var(--ts-base);color:rgba(255,255,255,.75);line-height:1.75;margin-bottom:var(--sp-7);}
+.cta-pair{display:flex;gap:var(--sp-4);justify-content:center;flex-wrap:wrap;}
+.btn-primary{display:inline-block;padding:.9rem 2.2rem;background:var(--cr);color:var(--white);border-radius:999px;font-weight:700;font-size:var(--ts-sm);text-decoration:none;transition:background var(--dur-fast,220ms);}
+.btn-primary:hover{background:var(--cr-mid,#6e0a09);}
+.btn-outline-white{display:inline-block;padding:.9rem 2.2rem;border:2px solid rgba(255,255,255,.4);color:var(--white);border-radius:999px;font-weight:600;font-size:var(--ts-sm);text-decoration:none;transition:border-color var(--dur-fast,220ms);}
+.btn-outline-white:hover{border-color:rgba(255,255,255,.8);}
+@media(max-width:640px){.container{padding:0 1.25rem;}.page-hero.photo-hero div[style*="padding:120px 0"]{padding:72px 0!important;}}
+@media(max-width:760px){.capability-grid{grid-template-columns:1fr;}}
+@media(max-width:900px){.story-grid,.stage-grid{grid-template-columns:minmax(0,1fr);}.story-grid>*{min-width:0;}.story-image{aspect-ratio:auto;width:100%;}}
+@media(max-width:768px){.pillar-grid,.persona-grid,.persona-grid.cols-3,.persona-grid.cols-4,.mission-grid,.principles-grid{grid-template-columns:minmax(0,1fr);}.process-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:540px){.process-grid{grid-template-columns:1fr;}}
+</style>
 </head>
 <body>
 <div id="scroll-progress" aria-hidden="true"></div>
