@@ -1215,7 +1215,9 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
 .bar{height:8px;background:#ECEAE4;border-radius:99px;overflow:hidden;margin-top:6px;min-width:120px;}
 .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--teal-glow));border-radius:99px;}
 .bar.warn i{background:linear-gradient(90deg,var(--cr),var(--cr-mid));}
-.demo-cohort{flex:1;}
+.demo-cohort{flex:1;min-width:0;}
+.demo-cohort+.chip{min-width:7.5rem;text-align:center;}
+.bar{min-width:0!important;}
 .demo-caption{text-align:center;margin-top:1.5rem;font-size:.8rem;color:var(--txt-3);}
 .state-block{margin-top:1.5rem;}
 .state-label{font-size:.78rem;font-weight:700;color:var(--txt-2);margin-bottom:.5rem;}
@@ -1670,13 +1672,13 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
   <main id="main-content">
     <section class="product-hero" aria-labelledby="hero-heading">
       <div class="product-hero-bg">
-        <img src="../../assets/images/products/digitalsiwes/digitalsiwes-hero.jpg" alt="A university SIWES coordinator and a student reviewing a placement record together in a Lagos office" width="1920" height="1080" loading="eager" onerror="this.onerror=function(){this.style.visibility='hidden'};this.src='../../assets/images/products/digitalsiwes/hero-bg.jpg'">
+        <img src="../../assets/images/products/digitalsiwes/digitalsiwes-hero.jpg" alt="A Nigerian trainee and supervisor reviewing a placement record" width="1920" height="1080" loading="eager" onerror="this.onerror=function(){this.style.visibility='hidden'};this.src='../../assets/images/products/digitalsiwes/hero-bg.jpg'">
       </div>
       <div class="product-hero-overlay"></div>
       <div class="product-hero-content">
         <div class="hero-eyebrow">Products &amp; Solutions</div>
         <h1 id="hero-heading" class="reveal">Industrial training, managed<br>from placement to certificate.</h1>
-        <p class="product-hero-lead reveal" style="transition-delay:.08s;">DigitalSIWES brings students, employers, supervisors, institutions and the Industrial Training Fund onto one platform. Placement, weekly logs, supervisor sign-off, ITF records and certificates sit in one traceable record, and it keeps working on low-bandwidth connections.</p>
+        <p class="product-hero-lead reveal" style="transition-delay:.08s;">DigitalSIWES connects students, employers, supervisors and institutions on one platform, and prepares the records the Industrial Training Fund needs. Placement, weekly logs, supervisor sign-off, reporting and certificates sit in one traceable record, and it keeps working on low-bandwidth connections.</p>
         <div class="hero-cta-row reveal" style="transition-delay:.16s;">
           <a href="/contact/" class="btn-hero-primary">Request a Demo</a>
           <a href="#platform-features" class="btn-hero-ghost">Explore Platform Features</a>
@@ -1820,8 +1822,8 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
             <div class="hiw-step reveal" style="transition-delay:0.32s;">
               <div class="hiw-step-num" aria-hidden="true">5</div>
               <div class="hiw-step-body">
-                <h3>Records go to the ITF and the certificate is issued</h3>
-                <p>The institution approves completion, regulatory records and allowance claim packages are prepared and tracked, and an authorised certificate with a unique QR reference is issued for anyone to verify.</p>
+                <h3>Records are prepared for the ITF and the certificate is issued</h3>
+                <p>The institution approves completion, regulatory records and allowance claim packages are prepared and tracked, and a completion certificate with its issuing authority and a unique QR reference is issued for anyone to verify.</p>
               </div>
             </div>
           </div>
@@ -1881,7 +1883,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
           <article class="feature-card reveal" style="transition-delay:0.16s;">
             <div class="feature-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14.5L7 21l5-3 5 3-1.5-6.5"/></svg></div>
             <h3>Certificates and verification</h3>
-            <p>Eligible students receive a certificate with a unique number and QR code. Employers and recruiters can verify it publicly, and revoked or superseded certificates are shown as such.</p>
+            <p>Each certificate names its issuing authority and carries a unique number and QR code. Employers and recruiters can verify it publicly, and revoked or superseded certificates are shown as such.</p>
           </article>
         </div>
       </div>
@@ -1947,7 +1949,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
             <div class="section-label reveal">Institutions and Regulators</div>
             <h2 id="reg-heading" class="section-title reveal" style="transition-delay:.08s;">Prepare regulatory records from verified data, and track them to the end.</h2>
             <p class="reveal" style="transition-delay:.16s;">SIWES units spend weeks compiling master lists, placement lists and reports by hand. DigitalSIWES builds them from validated student, placement and logbook records, runs checks before submission and keeps the package, its reference and its outcome together.</p>
-            <p class="reveal" style="transition-delay:.22s;">The platform is deliberate about authority. It prepares, validates, routes and tracks regulatory records. Decisions to accept a submission, approve a claim or release a payment stay with the ITF and the institution, and the platform never presents one stage as another.</p>
+            <p class="reveal" style="transition-delay:.22s;">The platform is deliberate about authority. It prepares, validates, routes and tracks regulatory records. Decisions to accept a submission, approve a claim or release a payment stay with the ITF and the institution, and the platform never presents one stage as another. How a package reaches the ITF (file export, an approved portal workflow or manual recording of the submission) depends on what the ITF permits.</p>
             <div class="state-block reveal" style="transition-delay:.28s;">
               <div class="state-label">Submission stages</div>
               <div class="state-flow"><span>Prepared</span><span class="arrow">›</span><span>Approved internally</span><span class="arrow">›</span><span>Submitted</span><span class="arrow">›</span><span>Acknowledged</span><span class="arrow">›</span><span>Accepted</span></div>
@@ -2047,7 +2049,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
           <div class="who-card reveal" style="transition-delay:0.08s;">
             <h3>Industrial Training Fund and regulators</h3>
             <p>Authorised users receive structured, validated records and programme participation data, within the authority and data-sharing agreements that apply.</p>
-            <div class="who-examples"><strong>Typical tasks:</strong> Review submissions, track participation, give feedback</div>
+            <div class="who-examples"><strong>Typical tasks:</strong> Where authorised: review submissions and track participation</div>
           </div>
         </div>
       </div>
@@ -2072,7 +2074,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
           </div>
           <div class="outcome-card reveal">
             <div class="outcome-num" style="font-size:1.75rem;">Verifiable</div>
-            <p>Certificates carry a unique number and QR code that employers can check without calling the institution.</p>
+            <p>Certificates carry an issuer, a unique number and a QR code that employers can check without calling the institution.</p>
           </div>
           <div class="outcome-card reveal" style="transition-delay:0.08s;">
             <div class="outcome-num" style="font-size:1.75rem;">Connected</div>

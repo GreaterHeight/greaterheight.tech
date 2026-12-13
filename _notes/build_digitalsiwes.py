@@ -43,7 +43,9 @@ EXTRA = r"""
 .bar{height:8px;background:#ECEAE4;border-radius:99px;overflow:hidden;margin-top:6px;min-width:120px;}
 .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--teal-glow));border-radius:99px;}
 .bar.warn i{background:linear-gradient(90deg,var(--cr),var(--cr-mid));}
-.demo-cohort{flex:1;}
+.demo-cohort{flex:1;min-width:0;}
+.demo-cohort+.chip{min-width:7.5rem;text-align:center;}
+.bar{min-width:0!important;}
 .demo-caption{text-align:center;margin-top:1.5rem;font-size:.8rem;color:var(--txt-3);}
 .state-block{margin-top:1.5rem;}
 .state-label{font-size:.78rem;font-weight:700;color:var(--txt-2);margin-bottom:.5rem;}
@@ -119,7 +121,7 @@ steps = [
  ('Students find placements and employers confirm them', 'Students search verified opportunities, apply and receive offers. The institution validates each placement against eligibility, discipline and employer checks, and the placement agreement is completed before attachment begins.'),
  ('Students record the work and supervisors review it', 'Daily and weekly entries, attendance and supporting evidence are captured on any device, including offline. The industry supervisor reviews and approves, and every approval is stored with its time and history.'),
  ('Visits, assessments and competencies are completed', 'Academic supervisors plan and record workplace visits. Assessments are scored against configured rubrics, and coordinators see late logbooks or missed visits early enough to act.'),
- ('Records go to the ITF and the certificate is issued', 'The institution approves completion, regulatory records and allowance claim packages are prepared and tracked, and an authorised certificate with a unique QR reference is issued for anyone to verify.'),
+ ('Records are prepared for the ITF and the certificate is issued', 'The institution approves completion, regulatory records and allowance claim packages are prepared and tracked, and a completion certificate with its issuing authority and a unique QR reference is issued for anyone to verify.'),
 ]
 caps = [
  ('search', 'Placement marketplace', 'Verified employers publish opportunities with discipline, duration, location and capacity. Students search, compare and save, and capacity is reserved while an offer is open to prevent overbooking.'),
@@ -130,7 +132,7 @@ caps = [
  ('star', 'Assessment and competency', 'Pre-, mid- and post-placement assessments from students, employers and academic supervisors, scored against configurable rubrics with moderation and appeals.'),
  ('folder', 'Documents and forms', 'A governed repository and form builder for placement forms, reports and evidence, with versioning, approval routing and PDF output. Scanned documents are read by OCR but stay unverified until a person confirms them.'),
  ('chart', 'ITF reporting and claims', 'Master lists, placement lists and submission packages are compiled from verified records. Every claim moves through clear states: prepared, submitted, acknowledged, approved and paid.'),
- ('award', 'Certificates and verification', 'Eligible students receive a certificate with a unique number and QR code. Employers and recruiters can verify it publicly, and revoked or superseded certificates are shown as such.'),
+ ('award', 'Certificates and verification', 'Each certificate names its issuing authority and carries a unique number and QR code. Employers and recruiters can verify it publicly, and revoked or superseded certificates are shown as such.'),
 ]
 security = [
  ('Role-based, scoped access', 'Permissions follow the user\'s role and are limited to an organisation, programme or department. Privileged access can expire, and access can be withdrawn immediately.'),
@@ -143,13 +145,13 @@ who = [
  ('Students', 'Find placements, apply, record daily work, follow approvals and claim status, and download a verifiable completion certificate.', 'Search opportunities, accept offers, submit entries, view assessments'),
  ('Employers', 'Publish opportunities, review applicants, issue offers, assign supervisors, approve logbook entries and complete assessments. Endorsement letters are generated digitally.', 'Post placements, shortlist, approve logs, endorse'),
  ('Institutions', 'Monitor every placement, logbook, visit and assessment from one view, export compliance data for accreditation and prepare regulatory submissions.', 'Configure cohorts, validate placements, track compliance'),
- ('Industrial Training Fund and regulators', 'Authorised users receive structured, validated records and programme participation data, within the authority and data-sharing agreements that apply.', 'Review submissions, track participation, give feedback'),
+ ('Industrial Training Fund and regulators', 'Authorised users receive structured, validated records and programme participation data, within the authority and data-sharing agreements that apply.', 'Where authorised: review submissions and track participation'),
 ]
 outcomes = [
  ('Paperless', 'Placement, logbooks, approvals and forms live in one system, replacing paper logbooks and manual transcription.'),
  ('Traceable', 'Every entry, approval and status change has an author, a time and a history.'),
  ('Early warning', 'Coordinators see late logbooks, stalled placements and missed visits while there is still time to act.'),
- ('Verifiable', 'Certificates carry a unique number and QR code that employers can check without calling the institution.'),
+ ('Verifiable', 'Certificates carry an issuer, a unique number and a QR code that employers can check without calling the institution.'),
  ('Connected', 'Students, employers, institutions and supervisors work from the same record instead of passing documents between them.'),
  ('Configurable', 'Rules, templates and workflows adapt to each institution and programme rather than forcing one process on all.'),
 ]
@@ -177,13 +179,13 @@ A('''<nav class="breadcrumb-bar" aria-label="Breadcrumb">
 # HERO
 A(f'''    <section class="product-hero" aria-labelledby="hero-heading">
       <div class="product-hero-bg">
-        <img src="{IMG}digitalsiwes-hero.jpg" alt="A university SIWES coordinator and a student reviewing a placement record together in a Lagos office" width="1920" height="1080" loading="eager" onerror="this.onerror=function(){{this.style.visibility='hidden'}};this.src='{IMG}hero-bg.jpg'">
+        <img src="{IMG}digitalsiwes-hero.jpg" alt="A Nigerian trainee and supervisor reviewing a placement record" width="1920" height="1080" loading="eager" onerror="this.onerror=function(){{this.style.visibility='hidden'}};this.src='{IMG}hero-bg.jpg'">
       </div>
       <div class="product-hero-overlay"></div>
       <div class="product-hero-content">
         <div class="hero-eyebrow">Products &amp; Solutions</div>
         <h1 id="hero-heading" class="reveal">Industrial training, managed<br>from placement to certificate.</h1>
-        <p class="product-hero-lead reveal" style="transition-delay:.08s;">DigitalSIWES brings students, employers, supervisors, institutions and the Industrial Training Fund onto one platform. Placement, weekly logs, supervisor sign-off, ITF records and certificates sit in one traceable record, and it keeps working on low-bandwidth connections.</p>
+        <p class="product-hero-lead reveal" style="transition-delay:.08s;">DigitalSIWES connects students, employers, supervisors and institutions on one platform, and prepares the records the Industrial Training Fund needs. Placement, weekly logs, supervisor sign-off, reporting and certificates sit in one traceable record, and it keeps working on low-bandwidth connections.</p>
         <div class="hero-cta-row reveal" style="transition-delay:.16s;">
           <a href="/contact/" class="btn-hero-primary">Request a Demo</a>
           <a href="#platform-features" class="btn-hero-ghost">Explore Platform Features</a>
@@ -357,7 +359,7 @@ A(f'''    <section class="split-section bg-alt" aria-labelledby="reg-heading">
             <div class="section-label reveal">Institutions and Regulators</div>
             <h2 id="reg-heading" class="section-title reveal" style="transition-delay:.08s;">Prepare regulatory records from verified data, and track them to the end.</h2>
             <p class="reveal" style="transition-delay:.16s;">SIWES units spend weeks compiling master lists, placement lists and reports by hand. DigitalSIWES builds them from validated student, placement and logbook records, runs checks before submission and keeps the package, its reference and its outcome together.</p>
-            <p class="reveal" style="transition-delay:.22s;">The platform is deliberate about authority. It prepares, validates, routes and tracks regulatory records. Decisions to accept a submission, approve a claim or release a payment stay with the ITF and the institution, and the platform never presents one stage as another.</p>
+            <p class="reveal" style="transition-delay:.22s;">The platform is deliberate about authority. It prepares, validates, routes and tracks regulatory records. Decisions to accept a submission, approve a claim or release a payment stay with the ITF and the institution, and the platform never presents one stage as another. How a package reaches the ITF (file export, an approved portal workflow or manual recording of the submission) depends on what the ITF permits.</p>
             <div class="state-block reveal" style="transition-delay:.28s;">
               <div class="state-label">Submission stages</div>
               <div class="state-flow"><span>Prepared</span><span class="arrow">›</span><span>Approved internally</span><span class="arrow">›</span><span>Submitted</span><span class="arrow">›</span><span>Acknowledged</span><span class="arrow">›</span><span>Accepted</span></div>
