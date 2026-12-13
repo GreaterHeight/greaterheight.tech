@@ -5,7 +5,7 @@ Run from the repo root:  python3 tools/build_page_og_cards.py
 Output: /assets/images/og/pages/<page-slug>.jpg   (slug = URL path with "/" -> "-", home = "home")
 Then run:  python3 tools/sync_page_social_tags.py
 
-Layout matches the article cards (tools/build_og_cards.py): logo badge top-left, forest panel
+Layout matches the article cards (tools/build_og_cards.py): forest panel
 with the page's H1 and the domain. Pages that have a conventional hero photo
 (assets/images/<path>/hero-bg.jpg or hero.jpg) use it behind the panel; the rest get a
 brand-colour field. Needs Pillow and the Carlito font. Safe to re-run.
@@ -129,7 +129,7 @@ def build(path, s, logo):
     if photo:
         tf, lines, size = fit(d, title, 3, (54, 50, 46, 42, 38, 34))
     else:  # brand field: no photo to share the space, so the type can be much larger
-        avail = H - 150 - 34 - 40 - 12 - 56  # room for the title lines below the logo
+        avail = H - 120 - 34 - 40 - 12 - 56  # room for the title lines (no logo on cards)
         for size in (84, 78, 72, 66, 60, 54, 50, 46, 42):
             tf = font(True, size)
             lines = wrap(d, title, tf, W - 112)
@@ -139,7 +139,7 @@ def build(path, s, logo):
     section = SECTIONS.get(path.split('/')[0]) if '/' in path else None
     label_h = 40 if section else 0
     ph = 34 + label_h + len(lines) * lh + 12 + 28 + 28
-    top = H - ph if photo else max(150, 120 + (H - 120 - ph) // 2)  # photo: panel at the bottom; field: centred under the logo
+    top = H - ph if photo else max(60, (H - ph) // 2)  # photo: panel at the bottom; field: centred
     if photo:
         base.alpha_composite(Image.new('RGBA', (W, ph), FOREST + (245,)), (0, top))
     d = ImageDraw.Draw(base)
@@ -154,12 +154,6 @@ def build(path, s, logo):
         d.text((56, y), ln, font=tf, fill=(255, 255, 255))
         y += lh
     d.text((56, y + 12), 'greaterheight.tech', font=font(True, 26), fill=MINT)
-    lw = 250
-    lg = logo.resize((lw, round(logo.height * lw / logo.width)), Image.LANCZOS)
-    pill = Image.new('RGBA', (lw + 44, lg.height + 28), (0, 0, 0, 0))
-    ImageDraw.Draw(pill).rounded_rectangle([0, 0, pill.width - 1, pill.height - 1], radius=18, fill=CREAM + (240,))
-    pill.alpha_composite(lg, (22, 14))
-    base.alpha_composite(pill, (36, 32))
     out = f'assets/images/og/pages/{slug_for(path)}.jpg'
     base.convert('RGB').save(out, quality=86, optimize=True)
     return out, title, len(lines), size, bool(photo)

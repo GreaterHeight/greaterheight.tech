@@ -57,11 +57,5 @@ for f in FILES:
     for ln in lines:
         d.text((56, y), ln, font=tf, fill=(255, 255, 255)); y += lh
     d.text((56, y + 12), 'greaterheight.tech', font=font(True, 26), fill=MINT)
-    # logo badge (transparent logo on a cream pill)
-    lw = 250; lg = logo.resize((lw, round(logo.height * lw / logo.width)), Image.LANCZOS)
-    pill = Image.new('RGBA', (lw + 44, lg.height + 28), (0, 0, 0, 0))
-    ImageDraw.Draw(pill).rounded_rectangle([0, 0, pill.width - 1, pill.height - 1], radius=18, fill=CREAM + (240,))
-    pill.alpha_composite(lg, (22, 14))
-    base.alpha_composite(pill, (36, 32))
     base.convert('RGB').save(f'assets/images/og/{slug}.jpg', quality=88, optimize=True)
     print('built', slug, f'({len(lines)} lines, {size}px)')

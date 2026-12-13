@@ -124,7 +124,7 @@ Placement: [where it appears]
 
 Write the prompt entry before generating, and check there is not already an entry for the same path (duplicates were removed once already). Body images: 800 x 450, 16:9, same rules.
 
-**The share card:** `tools/build_og_cards.py` builds `/assets/images/og/<slug>.jpg` from the hero, the transparent logo on a cream badge, the article title and the crimson-to-teal rule. The default card `/assets/images/og/default-og.jpg` is used only when a hero is missing.
+**The share card:** `tools/build_og_cards.py` builds `/assets/images/og/<slug>.jpg` from the hero, the article title and the crimson-to-teal rule. The default card `/assets/images/og/default-og.jpg` is used only when a hero is missing.
 
 ## 8. Authoring workflow (end to end)
 
@@ -239,7 +239,7 @@ Run all from the repo root. Each script that changes files also has `--check` (c
 | `sync_discovery_files.py` | Adds new pages to `sitemap.xml`, `llms.txt`, `llms-full.txt` (redirect stubs are skipped) | After adding a page |
 | `apply_meta.py` | Applies a {path: {title, description}} map | Bulk metadata edits |
 
-**Page share cards (12 Dec 2026):** `build_page_og_cards.py` now also uses the first existing image a page references with `hero` in its file name, and the home page's `assets/images/home/hero-bg.jpg`. 64 of 133 page cards show a photo; the rest are plain brand fields. `Image-prompts.md` ends with a section of 47 prompts for pages that have no hero photo yet (save each at its `Path:` and re-run the card builder). Pages whose own hero prompts already exist (AI, Data, Marketing, About) need only their image generated. Legal pages keep the plain card.
+**Page share cards (12 Dec 2026; logo badge removed 13 Dec 2026, cards carry no logo):** `build_page_og_cards.py` now also uses the first existing image a page references with `hero` in its file name, and the home page's `assets/images/home/hero-bg.jpg`. 64 of 133 page cards show a photo; the rest are plain brand fields. `Image-prompts.md` ends with a section of 47 prompts for pages that have no hero photo yet (save each at its `Path:` and re-run the card builder). Pages whose own hero prompts already exist (AI, Data, Marketing, About) need only their image generated. Legal pages keep the plain card.
 
 
 ## 17. Site facts register (single source of truth)
