@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#003020">
   <title>DigitalSIWES | GreaterHeight Technologies</title>
-  <meta name="description" content="DigitalSIWES is GreaterHeight's cloud platform for Nigeria's Student Industrial Work Experience Scheme, connecting students, employers, supervisors and the ITF.">
+  <meta name="description" content="DigitalSIWES is GreaterHeight's cloud platform for managing SIWES, from placement and digital logbooks to supervisor review, ITF records and certificates.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://greaterheight.tech/products/digitalsiwes/">
 <link rel="manifest" href="/site.webmanifest">
@@ -14,18 +14,18 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://greaterheight.tech/products/digitalsiwes/">
   <meta property="og:title" content="DigitalSIWES | GreaterHeight Technologies">
-  <meta property="og:description" content="DigitalSIWES is GreaterHeight's cloud platform for Nigeria's Student Industrial Work Experience Scheme, connecting students, employers, supervisors and the ITF.">
+  <meta property="og:description" content="DigitalSIWES is GreaterHeight's cloud platform for managing SIWES, from placement and digital logbooks to supervisor review, ITF records and certificates.">
   <meta property="og:image" content="https://greaterheight.tech/assets/images/og/pages/products-digitalsiwes.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="GreaterHeight Technologies: DigitalSIWES">
+  <meta property="og:image:alt" content="GreaterHeight Technologies: Industrial training, managed from placement to certificate.">
   <meta property="og:site_name" content="GreaterHeight Technologies">
   <meta property="og:locale" content="en_GB">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="DigitalSIWES | GreaterHeight Technologies">
-  <meta name="twitter:description" content="DigitalSIWES is GreaterHeight's cloud platform for Nigeria's Student Industrial Work Experience Scheme, connecting students, employers, supervisors and the ITF.">
+  <meta name="twitter:description" content="DigitalSIWES is GreaterHeight's cloud platform for managing SIWES, from placement and digital logbooks to supervisor review, ITF records and certificates.">
   <meta name="twitter:image" content="https://greaterheight.tech/assets/images/og/pages/products-digitalsiwes.jpg">
-  <meta name="twitter:image:alt" content="GreaterHeight Technologies: DigitalSIWES">
+  <meta name="twitter:image:alt" content="GreaterHeight Technologies: Industrial training, managed from placement to certificate.">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="../../assets/images/logo/favicon.png">
@@ -100,7 +100,7 @@
       "@id": "https://greaterheight.tech/products/digitalsiwes/#webpage",
       "url": "https://greaterheight.tech/products/digitalsiwes/",
       "name": "DigitalSIWES",
-      "description": "DigitalSIWES is GreaterHeight's cloud platform for Nigeria's Student Industrial Work Experience Scheme, connecting students, employers, supervisors and the ITF.",
+      "description": "DigitalSIWES is GreaterHeight's cloud platform for managing SIWES, from placement and digital logbooks to supervisor review, ITF records and certificates.",
       "inLanguage": "en-GB",
       "isPartOf": {
         "@type": "WebSite",
@@ -1026,7 +1026,210 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 @media(max-width:540px){.footer-offices-inner{grid-template-columns:1fr 1fr;}.footer-grid{grid-template-columns:1fr;}.footer-copyright-inner{flex-direction:column;text-align:center;}}
 footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-area-inset-left,0px));padding-right:max(1.5rem,env(safe-area-inset-right,0px));}
 
-    </style>
+/* ============================================================
+   eCertMan PAGE — PREMIUM SECTIONS
+============================================================ */
+
+/* PRODUCT HERO */
+.product-hero{position:relative;min-height:580px;display:flex;align-items:center;overflow:hidden;background:var(--forest-deep);}
+.product-hero-bg{position:absolute;inset:0;z-index:0;}
+.product-hero-bg img{width:100%;height:100%;object-fit:cover;display:block;}
+.product-hero-overlay{position:absolute;inset:0;background:linear-gradient(105deg,rgba(13,61,40,.93) 0%,rgba(13,61,40,.78) 48%,rgba(107,15,26,.65) 100%);z-index:1;}
+.product-hero-content{position:relative;z-index:2;max-width:1240px;margin:0 auto;padding:5rem max(1.5rem,env(safe-area-inset-left,0px));}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.68rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--mint);margin-bottom:1.5rem;}
+.hero-eyebrow::before{content:'';display:block;width:24px;height:2px;background:var(--mint);}
+.product-hero h1{font-size:clamp(2.2rem,5vw,3.75rem);font-weight:700;color:var(--white);line-height:1.1;letter-spacing:-.03em;max-width:760px;margin-bottom:1.5rem;}
+.product-hero-lead{font-size:1.0625rem;color:rgba(255,255,255,.8);line-height:1.75;max-width:600px;margin-bottom:2.5rem;}
+.hero-cta-row{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;margin-bottom:3rem;}
+.btn-hero-primary{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;background:var(--cr);color:var(--white);border-radius:8px;font-size:.875rem;font-weight:700;transition:background .2s,transform .2s,box-shadow .2s;}
+.btn-hero-primary:hover{background:var(--cr-mid);transform:translateY(-2px);box-shadow:0 8px 24px rgba(140,13,12,.35);}
+.btn-hero-ghost{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border:2px solid rgba(255,255,255,.45);color:var(--white);border-radius:8px;font-size:.875rem;font-weight:700;transition:border-color .2s,background .2s;}
+.btn-hero-ghost:hover{border-color:rgba(255,255,255,.8);background:rgba(255,255,255,.08);}
+.hero-stats-row{display:flex;gap:2.5rem;flex-wrap:wrap;}
+.hero-stat{border-left:2px solid rgba(151,239,201,.4);padding-left:1rem;}
+.hero-stat-num{font-size:1.75rem;font-weight:700;color:var(--mint);line-height:1;}
+.hero-stat-label{font-size:.72rem;color:rgba(255,255,255,.65);text-transform:uppercase;letter-spacing:.07em;margin-top:3px;}
+
+/* AUDIENCE SECTION */
+.audience-section{padding:5rem 0;}
+.audience-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem;}
+.audience-card{background:var(--white);border:1px solid var(--border);border-radius:16px;padding:2rem;position:relative;overflow:hidden;transition:box-shadow .3s,transform .3s,border-color .3s;}
+.audience-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--grad-rule);}
+.audience-card:hover{box-shadow:var(--sh-lg);transform:translateY(-4px);border-color:var(--teal-glow);}
+.audience-icon{width:52px;height:52px;border-radius:14px;background:var(--teal-pale);display:flex;align-items:center;justify-content:center;margin-bottom:1.25rem;}
+.audience-icon svg{width:26px;height:26px;stroke:var(--teal);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+.audience-card h3{font-size:1.0625rem;font-weight:700;color:var(--txt);margin-bottom:.625rem;}
+.audience-card p{font-size:.875rem;color:var(--txt-2);line-height:1.75;margin-bottom:1rem;}
+.audience-examples{display:flex;flex-wrap:wrap;gap:.4rem;}
+.audience-pill{font-size:.68rem;font-weight:700;letter-spacing:.04em;background:var(--cr-pale);color:var(--cr);border-radius:20px;padding:3px 10px;}
+
+/* SPLIT SECTION */
+.split-section{padding:5rem 0;}
+.split-section.bg-alt{background:var(--bg-alt);}
+.split-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;}
+.split-image{border-radius:20px;overflow:hidden;box-shadow:var(--sh-lg);aspect-ratio:4/3;background:linear-gradient(135deg,var(--forest) 0%,var(--teal-mid) 100%);position:relative;}
+.split-image img{width:100%;height:100%;object-fit:cover;display:block;}
+.split-content p{font-size:1rem;color:var(--txt-2);line-height:1.8;margin-bottom:1rem;}
+.split-content p strong{color:var(--txt);}
+.split-content p:last-child{margin-bottom:0;}
+
+/* HOW IT WORKS */
+.hiw-section{padding:5rem 0;background:var(--bg-alt);}
+.hiw-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;margin-top:3rem;}
+.hiw-steps{display:flex;flex-direction:column;gap:2rem;}
+.hiw-step{display:flex;gap:1.5rem;align-items:flex-start;}
+.hiw-step-num{flex-shrink:0;width:44px;height:44px;border-radius:50%;background:var(--cr);color:var(--white);display:flex;align-items:center;justify-content:center;font-size:.875rem;font-weight:700;line-height:1;}
+.hiw-step-body h3{font-size:1rem;font-weight:700;color:var(--txt);margin-bottom:.4rem;}
+.hiw-step-body p{font-size:.875rem;color:var(--txt-2);line-height:1.75;}
+.hiw-image{border-radius:20px;overflow:hidden;box-shadow:var(--sh-lg);aspect-ratio:4/5;background:linear-gradient(135deg,var(--teal) 0%,var(--forest) 100%);position:relative;}
+.hiw-image img{width:100%;height:100%;object-fit:cover;display:block;}
+
+/* FEATURES GRID */
+.features-section{padding:5rem 0;}
+.features-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem;}
+.feature-card{background:var(--white);border:1px solid var(--border);border-radius:16px;padding:2rem;transition:box-shadow .3s,transform .3s,border-color .3s;}
+.feature-card:hover{box-shadow:var(--sh-lg);transform:translateY(-4px);border-color:var(--cr-mid);}
+.feature-icon{width:52px;height:52px;border-radius:14px;background:var(--cr-pale);display:flex;align-items:center;justify-content:center;margin-bottom:1.25rem;}
+.feature-card h3{font-size:1rem;font-weight:700;color:var(--txt);margin-bottom:.5rem;}
+.feature-card p{font-size:.875rem;color:var(--txt-2);line-height:1.75;}
+
+/* STATS BAND */
+.stats-band{background:var(--forest-deep);padding:4rem 0;}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;}
+.stat-item{text-align:center;}
+.stat-num{font-size:clamp(2rem,4vw,3rem);font-weight:700;color:var(--mint);line-height:1;margin-bottom:.5rem;}
+.stat-label{font-size:.78rem;color:rgba(255,255,255,.65);letter-spacing:.04em;line-height:1.5;}
+
+/* SECURITY SECTION */
+.security-section{padding:5rem 0;}
+.security-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;}
+.security-image{border-radius:20px;overflow:hidden;box-shadow:var(--sh-lg);aspect-ratio:4/3;background:linear-gradient(135deg,var(--forest) 0%,var(--wine) 100%);position:relative;}
+.security-image img{width:100%;height:100%;object-fit:cover;display:block;}
+.security-items{display:flex;flex-direction:column;gap:1.5rem;}
+.security-item{display:flex;gap:1rem;align-items:flex-start;}
+.security-check{flex-shrink:0;width:36px;height:36px;border-radius:50%;background:var(--teal-pale);display:flex;align-items:center;justify-content:center;}
+.security-check svg{width:16px;height:16px;stroke:var(--teal);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;}
+.security-item h3{font-size:.9375rem;font-weight:700;color:var(--txt);margin-bottom:.25rem;}
+.security-item p{font-size:.875rem;color:var(--txt-2);line-height:1.65;}
+
+/* WHO IT'S FOR */
+.who-section{padding:5rem 0;background:var(--teal-pale);}
+.who-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;margin-top:3rem;}
+.who-card{background:var(--white);border:1px solid var(--border);border-radius:16px;padding:2rem;transition:box-shadow .3s,border-color .3s;}
+.who-card:hover{box-shadow:var(--sh-md);border-color:var(--teal-glow);}
+.who-card h3{font-size:1.0625rem;font-weight:700;color:var(--txt);margin-bottom:.625rem;}
+.who-card p{font-size:.875rem;color:var(--txt-2);line-height:1.75;margin-bottom:1rem;}
+.who-examples{font-size:.8rem;color:var(--txt-3);border-top:1px solid var(--border);padding-top:.75rem;line-height:1.65;}
+.who-examples strong{color:var(--txt-2);font-weight:600;}
+
+/* OUTCOMES */
+.outcomes-section{padding:5rem 0;background:var(--bg-alt);}
+.outcomes-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem;}
+.outcome-card{background:var(--white);border:1px solid var(--border);border-radius:16px;padding:2rem;text-align:center;transition:box-shadow .3s,transform .3s;}
+.outcome-card:hover{box-shadow:var(--sh-md);transform:translateY(-3px);}
+.outcome-num{font-size:2.5rem;font-weight:700;color:var(--cr);line-height:1;margin-bottom:.5rem;}
+.outcome-card h3{font-size:.9375rem;font-weight:700;color:var(--txt);margin-bottom:.5rem;}
+.outcome-card p{font-size:.8125rem;color:var(--txt-2);line-height:1.65;}
+
+/* FAQ */
+.faq-section{padding:5rem 0;}
+.faq-list{margin-top:3rem;display:flex;flex-direction:column;gap:.75rem;}
+.faq-item{background:var(--white);border:1px solid var(--border);border-radius:12px;overflow:hidden;}
+.faq-q{width:100%;text-align:left;padding:1.25rem 1.5rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:var(--font);font-size:.9375rem;font-weight:600;color:var(--txt);background:none;border:none;cursor:pointer;transition:background .15s;}
+.faq-q:hover{background:var(--bg-alt);}
+.faq-q svg{flex-shrink:0;width:18px;height:18px;stroke:var(--cr);fill:none;stroke-width:2.5;stroke-linecap:round;transition:transform .2s;}
+.faq-item.open .faq-q svg{transform:rotate(45deg);}
+.faq-a{font-size:.875rem;color:var(--txt-2);line-height:1.8;padding:0 1.5rem 1.25rem;display:none;}
+.faq-item.open .faq-a{display:block;}
+
+/* CLOSING CTA */
+.closing-cta{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--forest-deep) 0%,var(--forest) 45%,var(--wine) 100%);padding:7rem 0;}
+.closing-cta-bg{position:absolute;inset:0;z-index:0;}
+.closing-cta-bg img{width:100%;height:100%;object-fit:cover;opacity:.18;}
+.closing-cta-content{position:relative;z-index:1;text-align:center;max-width:720px;margin:0 auto;padding:0 max(1.5rem,env(safe-area-inset-left,0px));}
+.closing-cta h2{font-size:clamp(1.75rem,3.5vw,2.75rem);font-weight:700;color:var(--white);line-height:1.2;margin-bottom:1.25rem;}
+.closing-cta p{font-size:1.0625rem;color:rgba(255,255,255,.75);line-height:1.75;margin-bottom:2.5rem;}
+.closing-cta-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;}
+.closing-cta .section-label{justify-content:center;color:var(--mint);}
+.closing-cta .section-label::before{background:var(--mint);}
+
+/* PROXY COLLECTION */
+.proxy-steps{display:flex;flex-direction:column;gap:1.25rem;margin-top:1.5rem;}
+.proxy-step{display:flex;gap:1rem;align-items:flex-start;font-size:.875rem;color:var(--txt-2);line-height:1.75;}
+.proxy-num{flex-shrink:0;width:28px;height:28px;border-radius:50%;background:var(--cr);color:var(--white);display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:700;line-height:1;margin-top:.1rem;}
+.proxy-step strong{color:var(--txt);}
+
+/* SCHEDULER */
+.scheduler-section{padding:5rem 0;background:var(--teal-pale);}
+.scheduler-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;margin-top:3rem;}
+.scheduler-card{background:var(--white);border:1px solid var(--border);border-radius:16px;padding:2rem;transition:box-shadow .3s,transform .3s,border-color .3s;}
+.scheduler-card:hover{box-shadow:var(--sh-lg);transform:translateY(-4px);border-color:var(--teal-glow);}
+.scheduler-icon{width:52px;height:52px;border-radius:14px;background:rgba(0,90,60,.08);display:flex;align-items:center;justify-content:center;margin-bottom:1.25rem;}
+.scheduler-card h3{font-size:1rem;font-weight:700;color:var(--txt);margin-bottom:.5rem;}
+.scheduler-card p{font-size:.875rem;color:var(--txt-2);line-height:1.75;}
+
+/* ECERTMAN RESPONSIVE */
+@media(max-width:1024px){
+  .split-grid,.security-grid{grid-template-columns:1fr;gap:3rem;}
+  .split-grid .split-image{order:-1;}
+  .security-grid .security-image{order:1;}
+  .hiw-grid{grid-template-columns:1fr;gap:3rem;}
+  .audience-grid{grid-template-columns:1fr 1fr;}
+  .features-grid{grid-template-columns:1fr 1fr;}
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+  .outcomes-grid{grid-template-columns:1fr 1fr;}
+  .who-grid{grid-template-columns:1fr;}
+}
+@media(max-width:640px){
+  .audience-grid,.features-grid,.outcomes-grid,.scheduler-grid{grid-template-columns:1fr;}
+  .product-hero{min-height:auto;}
+  .product-hero-content{padding:4rem 1.25rem;}
+  .hero-stats-row{gap:1.25rem;}
+  .hero-stat{padding-left:.75rem;}
+  .hero-cta-row{flex-direction:column;align-items:flex-start;}
+  .closing-cta-btns{flex-direction:column;align-items:center;}
+}
+
+    
+/* DIGITALSIWES PAGE EXTRAS */
+.ds-img{background:linear-gradient(135deg,var(--forest) 0%,var(--wine) 100%);}
+.hero-chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:2.25rem;}
+.hero-chip{border:1px solid rgba(151,239,201,.4);color:rgba(255,255,255,.9);font-size:.78rem;font-weight:700;padding:.45rem .9rem;border-radius:999px;background:rgba(255,255,255,.07);}
+.demo-section{padding:5rem 0;background:var(--bg-alt);}
+.demo-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:3rem;align-items:start;}
+.demo-card{background:var(--white);border:1px solid var(--border);border-radius:20px;box-shadow:var(--sh-lg);overflow:hidden;}
+.demo-bar{display:flex;align-items:center;gap:.5rem;padding:.85rem 1.25rem;background:var(--forest-deep);color:var(--white);font-size:.8rem;font-weight:700;}
+.demo-dot{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.35);}
+.demo-dot:nth-child(2){background:rgba(151,239,201,.6);}
+.demo-title{margin-left:.5rem;}
+.demo-row{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.9rem 1.25rem;border-top:1px solid var(--border);font-size:.875rem;color:var(--txt);}
+.demo-row small{display:block;color:var(--txt-3);font-size:.75rem;margin-top:2px;}
+.demo-row:first-of-type{border-top:0;}
+.chip{flex-shrink:0;font-size:.7rem;font-weight:700;padding:.28rem .7rem;border-radius:999px;white-space:nowrap;}
+.chip-draft{background:#EEEEEA;color:#55554F;}
+.chip-queued{background:#FFF3D6;color:#7A5200;}
+.chip-sent{background:var(--teal-pale);color:var(--teal);border:1px solid rgba(0,90,60,.18);}
+.chip-ok{background:#E3F6EC;color:var(--forest);}
+.chip-fix{background:var(--cr-pale);color:var(--cr);border:1px solid rgba(140,13,12,.2);}
+.demo-note{padding:.9rem 1.25rem;background:var(--teal-pale);font-size:.78rem;color:var(--txt-2);line-height:1.6;border-top:1px solid var(--border);}
+.bar{height:8px;background:#ECEAE4;border-radius:99px;overflow:hidden;margin-top:6px;min-width:120px;}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--teal-glow));border-radius:99px;}
+.bar.warn i{background:linear-gradient(90deg,var(--cr),var(--cr-mid));}
+.demo-cohort{flex:1;}
+.demo-caption{text-align:center;margin-top:1.5rem;font-size:.8rem;color:var(--txt-3);}
+.state-block{margin-top:1.5rem;}
+.state-label{font-size:.78rem;font-weight:700;color:var(--txt-2);margin-bottom:.5rem;}
+.state-flow{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;}
+.state-flow span{font-size:.78rem;font-weight:700;padding:.35rem .75rem;border-radius:999px;background:var(--teal-pale);color:var(--forest);border:1px solid rgba(0,90,60,.18);}
+.state-flow span+span::before{content:'';}
+.state-flow .arrow{background:none;border:0;padding:0;color:var(--cr);font-weight:700;}
+.check-list{list-style:none;margin:1.25rem 0 0;padding:0;display:flex;flex-direction:column;gap:.75rem;}
+.check-list li{position:relative;padding-left:1.9rem;font-size:.92rem;color:var(--txt-2);line-height:1.6;}
+.check-list li::before{content:'';position:absolute;left:0;top:.35rem;width:1.05rem;height:1.05rem;border-radius:50%;background:var(--teal-pale);border:2px solid var(--teal-glow);}
+.check-list li::after{content:'';position:absolute;left:.36rem;top:.55rem;width:.3rem;height:.55rem;border:solid var(--teal);border-width:0 2px 2px 0;transform:rotate(45deg);}
+@media(max-width:900px){.demo-grid{grid-template-columns:1fr;}}
+@media(max-width:480px){.demo-row{flex-wrap:wrap;}.hero-chip{font-size:.72rem;}}
+</style>
 <style id="gh-answer-faq">
 .answer-box{max-width:820px;margin:0 auto;padding:1.25rem 1.5rem;background:#fff;border:1px solid var(--border,#E8E4DC);border-left:4px solid var(--cr,#8C0D0C);border-radius:8px;font-family:inherit;}
 .answer-box-label{font-size:.85rem;font-weight:700;color:var(--cr,#8C0D0C);margin:0 0 .4rem;}
@@ -1464,32 +1667,25 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
     </div>
   </nav>
 
-  <!-- ============================================================
-       MAIN CONTENT
-  ============================================================ -->
   <main id="main-content">
-
-    <!-- ── HERO ─────────────────────────────────────────────────── -->
-    <section class="page-hero" aria-labelledby="hero-heading">
-      <div class="container">
-        <div class="page-hero-inner">
-          <div class="page-hero-content">
-            <span class="page-hero-eyebrow">Products &amp; Solutions</span>
-            <h1 id="hero-heading">DigitalSIWES</h1>
-            <p class="page-hero-lead">Nigeria's industrial training, reimagined for the digital age. DigitalSIWES replaces paper log books and manual ITF submissions with a single cloud platform that connects students, employers, institutions, and the Industrial Training Fund.</p>
-            <div class="hero-ctas">
-              <a href="/contact/" class="btn btn-primary">Request a Demo</a>
-              <a href="#features" class="btn btn-ghost">Explore Features</a>
-            </div>
-          </div>
-          <div class="page-hero-visual">
-            <div class="hero-product-badge">
-              <svg viewBox="0 0 80 80" aria-hidden="true" width="80" height="80">
-                <rect width="80" height="80" rx="20" fill="var(--forest)"/>
-                <text x="40" y="50" text-anchor="middle" fill="var(--cream)" font-size="28" font-weight="700" font-family="sans-serif">DS</text>
-              </svg>
-            </div>
-          </div>
+    <section class="product-hero" aria-labelledby="hero-heading">
+      <div class="product-hero-bg">
+        <img src="../../assets/images/products/digitalsiwes/digitalsiwes-hero.jpg" alt="A university SIWES coordinator and a student reviewing a placement record together in a Lagos office" width="1920" height="1080" loading="eager" onerror="this.onerror=function(){this.style.visibility='hidden'};this.src='../../assets/images/products/digitalsiwes/hero-bg.jpg'">
+      </div>
+      <div class="product-hero-overlay"></div>
+      <div class="product-hero-content">
+        <div class="hero-eyebrow">Products &amp; Solutions</div>
+        <h1 id="hero-heading" class="reveal">Industrial training, managed<br>from placement to certificate.</h1>
+        <p class="product-hero-lead reveal" style="transition-delay:.08s;">DigitalSIWES brings students, employers, supervisors, institutions and the Industrial Training Fund onto one platform. Placement, weekly logs, supervisor sign-off, ITF records and certificates sit in one traceable record, and it keeps working on low-bandwidth connections.</p>
+        <div class="hero-cta-row reveal" style="transition-delay:.16s;">
+          <a href="/contact/" class="btn-hero-primary">Request a Demo</a>
+          <a href="#platform-features" class="btn-hero-ghost">Explore Platform Features</a>
+        </div>
+        <div class="hero-chips reveal" style="transition-delay:.24s;">
+          <span class="hero-chip">Offline-ready logbook</span>
+          <span class="hero-chip">Role-based workspaces</span>
+          <span class="hero-chip">Verifiable certificates</span>
+          <span class="hero-chip">Built for Nigerian conditions</span>
         </div>
       </div>
     </section>
@@ -1503,123 +1699,393 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
     </div>
   </section>
 
-
-    <!-- ── PROBLEM / SOLUTION ───────────────────────────────────────── -->
-    <section class="content-section bg-light" aria-labelledby="problem-heading">
-      <div class="container">
-        <div class="two-col-prose">
-          <div>
-            <h2 id="problem-heading">The SIWES Challenge</h2>
-            <p>Every year, hundreds of thousands of Nigerian students begin their mandatory industrial attachment — only to encounter a process built on paper log books, manual signing, and slow postal submissions to the Industrial Training Fund. Supervisors lose logs. Students miss deadlines. Institutions struggle to track placements across dozens of employers.</p>
-            <p>The result: a critically important national programme that trains the next generation of Nigerian engineers, scientists, and technologists operates on infrastructure designed for another era.</p>
+    <section class="audience-section" aria-labelledby="audience-heading">
+      <div class="wrap">
+        <div class="section-label reveal">Platform</div>
+        <h2 id="audience-heading" class="section-title reveal" style="transition-delay:.08s;">One platform for everyone who makes industrial training work.</h2>
+        <p class="section-lead reveal" style="transition-delay:.16s;">SIWES depends on several parties agreeing on one record: the student, the employer, the supervisors, the institution and the regulator. DigitalSIWES gives each a workspace built for their part of the job, on a shared and governed data foundation.</p>
+        <div class="audience-grid">
+          <div class="audience-card reveal">
+            <div class="audience-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V9l8-5 8 5v12"/><path d="M9 21v-6h6v6M9 11h.01M15 11h.01"/></svg></div>
+            <h3>Institutions and SIWES units</h3>
+            <p>Tertiary institutions run cohorts, validate placements, assign supervisors and monitor logbook completion, visits and assessments from one coordinator workspace. Compliance records and regulatory packages are prepared from verified data instead of being retyped.</p>
+            <div class="audience-examples"><span class="audience-pill">Cohorts</span><span class="audience-pill">Master lists</span><span class="audience-pill">Visits</span><span class="audience-pill">Compliance</span></div>
           </div>
-          <div>
-            <h2>Our Solution</h2>
-            <p>DigitalSIWES is a cloud-native platform built specifically for the SIWES ecosystem. It digitises every stage — from placement search and employer matching, through weekly supervisor logs and midpoint visits, to ITF allowance claims and final certificate generation — replacing fragmented paper workflows with a single, traceable system.</p>
-            <p>Built to work on low-bandwidth connections and accessible on any device, DigitalSIWES is designed for the realities of Nigerian infrastructure.</p>
+          <div class="audience-card reveal" style="transition-delay:0.08s;">
+            <div class="audience-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></div>
+            <h3>Employers and host organisations</h3>
+            <p>Host organisations publish placements, review applications, issue offers, assign industry supervisors and approve logbook entries. A verified employer profile gives students and institutions confidence in where the training takes place.</p>
+            <div class="audience-examples"><span class="audience-pill">Opportunities</span><span class="audience-pill">Offers</span><span class="audience-pill">Supervisors</span><span class="audience-pill">Endorsements</span></div>
+          </div>
+          <div class="audience-card reveal" style="transition-delay:0.16s;">
+            <div class="audience-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.4 2.7 3 6 3s6-1.6 6-3v-4.5"/></svg></div>
+            <h3>Students and supervisors</h3>
+            <p>Students find placements, record daily work, follow their approvals and keep their completion record. Industry and academic supervisors review entries, record visits and complete assessments without chasing paper.</p>
+            <div class="audience-examples"><span class="audience-pill">Logbook</span><span class="audience-pill">Attendance</span><span class="audience-pill">Assessment</span><span class="audience-pill">Certificate</span></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ── FEATURES ─────────────────────────────────────────────────── -->
-    <section class="content-section" id="features" aria-labelledby="features-heading">
-      <div class="container">
-        <h2 id="features-heading" class="section-heading">Platform Features</h2>
-        <p class="section-intro">DigitalSIWES covers every role in the SIWES lifecycle with purpose-built tools for each stakeholder.</p>
-        <div class="feature-grid grid-3">
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="40" height="40"><circle cx="24" cy="16" r="8" fill="none" stroke="var(--teal-glow)" stroke-width="2.5"/><path d="M8 40c0-8.8 7.2-16 16-16s16 7.2 16 16" fill="none" stroke="var(--teal-glow)" stroke-width="2.5"/></svg>
+    <section class="split-section bg-alt" aria-labelledby="problem-heading">
+      <div class="wrap">
+        <div class="split-grid">
+          <div class="split-image ds-img reveal">
+            <img src="../../assets/images/products/digitalsiwes/digitalsiwes-problem.jpg" alt="SIWES coordinator at a university office desk surrounded by stacks of paper logbooks and printed placement lists" width="800" height="600" loading="lazy" onerror="this.style.visibility='hidden'">
+          </div>
+          <div class="split-content">
+            <div class="section-label reveal">The Problem</div>
+            <h2 id="problem-heading" class="section-title reveal" style="transition-delay:.08s;">A national training scheme should not depend on a paper logbook.</h2>
+            <p class="reveal" style="transition-delay:.16s;">Every session, large cohorts of students enter industrial attachment under a process built on paper logbooks, handwritten signatures and manual submissions. Paper logbooks can be lost, filled in after the fact or signed without being read. Coordinators cannot see who is placed, who is active and who has stalled until it is too late to help.</p>
+            <p class="reveal" style="transition-delay:.22s;">The cost is not only administrative. When records cannot be trusted, the learning the scheme exists to produce is hard to demonstrate, and the credential at the end carries less weight with employers.</p>
+            <p class="reveal" style="transition-delay:.28s;"><strong>DigitalSIWES replaces the paper trail with one governed record.</strong> Each entry carries its own history: who wrote it, when the server received it, who reviewed it and what they decided.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background:var(--teal-pale);padding:5rem 0;" aria-labelledby="principles-heading">
+      <div class="wrap">
+        <div class="section-label reveal">Design Principles</div>
+        <h2 id="principles-heading" class="section-title reveal" style="transition-delay:.08s;">Six principles behind every workflow.</h2>
+        <div class="audience-grid" style="margin-top:2.5rem;">
+          <div class="audience-card reveal">
+            <div class="audience-icon" style="background:var(--cr-pale);"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div>
+            <h3>Evidence before assertion</h3>
+            <p>Approvals, attendance and submissions carry traceable evidence. An offline entry is never shown as received or approved until the server and a supervisor have confirmed it.</p>
+          </div>
+          <div class="audience-card reveal" style="transition-delay:0.08s;">
+            <div class="audience-icon" style="background:var(--cr-pale);"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
+            <h3>Role-appropriate access</h3>
+            <p>Users see only the records and actions their role allows, scoped to their institution, programme or organisation.</p>
+          </div>
+          <div class="audience-card reveal" style="transition-delay:0.16s;">
+            <div class="audience-icon" style="background:var(--cr-pale);"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10.5 10.5 0 0 1 14 0M8.5 16a5.5 5.5 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/></svg></div>
+            <h3>Offline-aware by design</h3>
+            <p>Core student workflows tolerate poor connectivity. Drafts are saved on the device and synchronised when a connection returns.</p>
+          </div>
+          <div class="audience-card reveal">
+            <div class="audience-icon" style="background:var(--cr-pale);"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6 1.3 0 2.5.4 3.5 1.1M15 17l2 2 4-4"/></svg></div>
+            <h3>Human accountability</h3>
+            <p>The platform prepares, validates and routes. People decide. Eligibility exceptions, assessments and certificates are approved by authorised staff.</p>
+          </div>
+          <div class="audience-card reveal" style="transition-delay:0.08s;">
+            <div class="audience-icon" style="background:var(--cr-pale);"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></div>
+            <h3>Configurable rules</h3>
+            <p>Programme, institution and regulatory requirements are settings with effective dates, not assumptions hard-coded into the software.</p>
+          </div>
+          <div class="audience-card reveal" style="transition-delay:0.16s;">
+            <div class="audience-icon" style="background:var(--cr-pale);"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 7.5-2"/></svg></div>
+            <h3>Records never held hostage</h3>
+            <p>A student's records and credentials stay accessible and verifiable, whatever the state of an institution's subscription.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="hiw-section" id="platform-features" aria-labelledby="hiw-heading">
+      <div class="wrap">
+        <div class="section-label reveal">Process</div>
+        <h2 id="hiw-heading" class="section-title reveal" style="transition-delay:.08s;">From eligibility to certificate in five governed steps.</h2>
+        <div class="hiw-grid">
+          <div class="hiw-steps">
+            <div class="hiw-step reveal">
+              <div class="hiw-step-num" aria-hidden="true">1</div>
+              <div class="hiw-step-body">
+                <h3>The institution configures the programme</h3>
+                <p>The SIWES unit sets up the session, cohorts, eligibility rules, logbook templates and required forms for each department. Students are imported or registered, checked against institutional records and confirmed as eligible.</p>
+              </div>
             </div>
-            <h3>Student Portal</h3>
-            <p>Students register, search verified employers, upload their application, track placement status, and submit weekly log entries — all from a mobile-friendly dashboard.</p>
+            <div class="hiw-step reveal" style="transition-delay:0.08s;">
+              <div class="hiw-step-num" aria-hidden="true">2</div>
+              <div class="hiw-step-body">
+                <h3>Students find placements and employers confirm them</h3>
+                <p>Students search verified opportunities, apply and receive offers. The institution validates each placement against eligibility, discipline and employer checks, and the placement agreement is completed before attachment begins.</p>
+              </div>
+            </div>
+            <div class="hiw-step reveal" style="transition-delay:0.16s;">
+              <div class="hiw-step-num" aria-hidden="true">3</div>
+              <div class="hiw-step-body">
+                <h3>Students record the work and supervisors review it</h3>
+                <p>Daily and weekly entries, attendance and supporting evidence are captured on any device, including offline. The industry supervisor reviews and approves, and every approval is stored with its time and history.</p>
+              </div>
+            </div>
+            <div class="hiw-step reveal" style="transition-delay:0.24s;">
+              <div class="hiw-step-num" aria-hidden="true">4</div>
+              <div class="hiw-step-body">
+                <h3>Visits, assessments and competencies are completed</h3>
+                <p>Academic supervisors plan and record workplace visits. Assessments are scored against configured rubrics, and coordinators see late logbooks or missed visits early enough to act.</p>
+              </div>
+            </div>
+            <div class="hiw-step reveal" style="transition-delay:0.32s;">
+              <div class="hiw-step-num" aria-hidden="true">5</div>
+              <div class="hiw-step-body">
+                <h3>Records go to the ITF and the certificate is issued</h3>
+                <p>The institution approves completion, regulatory records and allowance claim packages are prepared and tracked, and an authorised certificate with a unique QR reference is issued for anyone to verify.</p>
+              </div>
+            </div>
+          </div>
+          <div class="hiw-image ds-img reveal" style="transition-delay:.12s;">
+            <img src="../../assets/images/products/digitalsiwes/digitalsiwes-process.jpg" alt="Engineering student on a work placement writing a logbook entry on a phone beside a workshop bench" width="600" height="750" loading="lazy" onerror="this.style.visibility='hidden'">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features-section" aria-labelledby="features-heading">
+      <div class="wrap">
+        <div class="section-label reveal">Capabilities</div>
+        <h2 id="features-heading" class="section-title reveal" style="transition-delay:.08s;">Everything a SIWES office, employer and student needs in one platform.</h2>
+        <p class="section-lead reveal" style="transition-delay:.16s;">Nine integrated capabilities cover the lifecycle from placement discovery to credential verification, each with its own history and permissions.</p>
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg></div>
+            <h3>Placement marketplace</h3>
+            <p>Verified employers publish opportunities with discipline, duration, location and capacity. Students search, compare and save, and capacity is reserved while an offer is open to prevent overbooking.</p>
           </article>
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="40" height="40"><rect x="8" y="14" width="32" height="24" rx="3" fill="none" stroke="var(--teal-glow)" stroke-width="2.5"/><path d="M16 10v8M32 10v8" stroke="var(--teal-glow)" stroke-width="2.5"/><path d="M8 22h32" stroke="var(--teal-glow)" stroke-width="2"/></svg>
-            </div>
-            <h3>Employer Dashboard</h3>
-            <p>Employers list available placements, review and approve student applications, assign supervisors, review weekly logs, and issue digital endorsements — reducing administrative overhead.</p>
+          <article class="feature-card reveal" style="transition-delay:0.08s;">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/></svg></div>
+            <h3>Applications, offers and agreements</h3>
+            <p>Applications, interviews, offers and acceptance run in one tracked flow. Institutions validate each placement, and the agreement is versioned, signed and archived.</p>
           </article>
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="40" height="40"><path d="M12 36V20l12-10 12 10v16" fill="none" stroke="var(--teal-glow)" stroke-width="2.5"/><rect x="18" y="28" width="12" height="8" rx="1" fill="none" stroke="var(--teal-glow)" stroke-width="2"/></svg>
-            </div>
-            <h3>Institution Management</h3>
-            <p>Departments and SIWES coordinators monitor all students in placement, track log completion rates, receive supervisor visit reports, and generate compliance reports for accreditation purposes.</p>
+          <article class="feature-card reveal" style="transition-delay:0.16s;">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11M9 8h6"/></svg></div>
+            <h3>Digital logbook</h3>
+            <p>Structured daily and weekly entries with photographs and documents, supervisor review, correction requests and full version history. Entries can be drafted offline and queued for upload.</p>
           </article>
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="40" height="40"><path d="M24 8v32M8 24h32" stroke="var(--teal-glow)" stroke-width="2.5" stroke-linecap="round"/><circle cx="24" cy="24" r="14" fill="none" stroke="var(--teal-glow)" stroke-width="2"/></svg>
-            </div>
-            <h3>ITF Reporting &amp; Claims</h3>
-            <p>Automated generation of reports formatted for ITF submission, and allowance claim submissions. Verified log data feeds directly into the forms the ITF requires, eliminating manual transcription and reducing processing time.</p>
+          <article class="feature-card reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div>
+            <h3>Supervision and workplace visits</h3>
+            <p>Assign supervisors, balance workloads, schedule and record visits, and escalate welfare or training concerns. Virtual supervision is supported where a visit is not possible.</p>
           </article>
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="40" height="40"><path d="M14 24h20M14 32h14" stroke="var(--teal-glow)" stroke-width="2.5" stroke-linecap="round"/><rect x="8" y="10" width="32" height="28" rx="3" fill="none" stroke="var(--teal-glow)" stroke-width="2.5"/></svg>
-            </div>
-            <h3>Digital Log Book</h3>
-            <p>Students submit structured weekly reports; supervisors review and countersign digitally. Geo-tagged check-ins and time-stamped entries provide an auditable record of each log entry.</p>
+          <article class="feature-card reveal" style="transition-delay:0.08s;">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <h3>Attendance and timesheets</h3>
+            <p>Daily attendance, hours and leave with supervisor approval. Location evidence is optional and explicit, and it is treated as supporting evidence, never as proof on its own.</p>
           </article>
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="40" height="40"><path d="M24 8l4 8 9 1.3-6.5 6.3 1.5 9L24 28l-8 4.6 1.5-9L11 17.3 20 16z" fill="none" stroke="var(--teal-glow)" stroke-width="2.5" stroke-linejoin="round"/><path d="M16 36l4 4 8-10" stroke="var(--teal-glow)" stroke-width="2.5" stroke-linecap="round"/></svg>
-            </div>
-            <h3>e-Certificate Generation</h3>
-            <p>On completion, students receive a tamper-proof digital SIWES certificate with a unique verification QR code. Employers and future recruiters can verify authenticity instantly through the public verification portal.</p>
+          <article class="feature-card reveal" style="transition-delay:0.16s;">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/></svg></div>
+            <h3>Assessment and competency</h3>
+            <p>Pre-, mid- and post-placement assessments from students, employers and academic supervisors, scored against configurable rubrics with moderation and appeals.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
+            <h3>Documents and forms</h3>
+            <p>A governed repository and form builder for placement forms, reports and evidence, with versioning, approval routing and PDF output. Scanned documents are read by OCR but stay unverified until a person confirms them.</p>
+          </article>
+          <article class="feature-card reveal" style="transition-delay:0.08s;">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16v-5M13 16V8M18 16v-8"/></svg></div>
+            <h3>ITF reporting and claims</h3>
+            <p>Master lists, placement lists and submission packages are compiled from verified records. Every claim moves through clear states: prepared, submitted, acknowledged, approved and paid.</p>
+          </article>
+          <article class="feature-card reveal" style="transition-delay:0.16s;">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14.5L7 21l5-3 5 3-1.5-6.5"/></svg></div>
+            <h3>Certificates and verification</h3>
+            <p>Eligible students receive a certificate with a unique number and QR code. Employers and recruiters can verify it publicly, and revoked or superseded certificates are shown as such.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ── STAKEHOLDERS ──────────────────────────────────────────────── -->
-    <section class="content-section bg-light" aria-labelledby="stake-heading">
-      <div class="container">
-        <h2 id="stake-heading" class="section-heading">Built for Every Stakeholder</h2>
-        <div class="stakeholder-grid grid-4">
-          <div class="stakeholder-card">
+    <section class="demo-section" aria-labelledby="demo-heading">
+      <div class="wrap">
+        <div class="section-label reveal">Inside the Platform</div>
+        <h2 id="demo-heading" class="section-title reveal" style="transition-delay:.08s;">See where every student stands, without chasing anyone.</h2>
+        <p class="section-lead reveal" style="transition-delay:.16s;">Students see the true state of each entry. Coordinators see the state of the whole cohort. Both read from the same record.</p>
+        <div class="demo-grid">
+          <figure class="demo-card reveal" aria-label="Illustration of a student logbook week">
+            <div class="demo-bar"><span class="demo-dot"></span><span class="demo-dot"></span><span class="demo-dot"></span><span class="demo-title">Student logbook, week 6</span></div>
+            <div class="demo-row"><div>Monday<small>Site inspection and fault logging</small></div><span class="chip chip-draft">Draft</span></div>
+            <div class="demo-row"><div>Tuesday<small>Saved on device, waiting for a connection</small></div><span class="chip chip-queued">Queued offline</span></div>
+            <div class="demo-row"><div>Wednesday<small>Received by the server</small></div><span class="chip chip-sent">Submitted</span></div>
+            <div class="demo-row"><div>Thursday<small>Reviewed by the industry supervisor</small></div><span class="chip chip-ok">Approved</span></div>
+            <div class="demo-row"><div>Friday<small>Supervisor asked for more detail</small></div><span class="chip chip-fix">Correction requested</span></div>
+            <div class="demo-note">Each entry shows exactly where it is: on the device, received by the server, or approved by a supervisor.</div>
+          </figure>
+          <figure class="demo-card reveal" style="transition-delay:.08s;" aria-label="Illustration of a coordinator cohort view">
+            <div class="demo-bar"><span class="demo-dot"></span><span class="demo-dot"></span><span class="demo-dot"></span><span class="demo-title">Coordinator cohort view</span></div>
+            <div class="demo-row"><div class="demo-cohort">Computer Science<small>Placements confirmed</small><div class="bar"><i style="width:88%"></i></div></div><span class="chip chip-ok">On track</span></div>
+            <div class="demo-row"><div class="demo-cohort">Civil Engineering<small>Logbooks on time</small><div class="bar"><i style="width:72%"></i></div></div><span class="chip chip-ok">On track</span></div>
+            <div class="demo-row"><div class="demo-cohort">Accounting<small>Supervisor visits completed</small><div class="bar warn"><i style="width:34%"></i></div></div><span class="chip chip-fix">Needs attention</span></div>
+            <div class="demo-row"><div class="demo-cohort">Mass Communication<small>Assessments submitted</small><div class="bar"><i style="width:61%"></i></div></div><span class="chip chip-sent">In progress</span></div>
+            <div class="demo-note">Early-warning views point coordinators to the departments and students who need help first.</div>
+          </figure>
+        </div>
+        <p class="demo-caption reveal">Illustrative interface with sample data, shown to explain how the platform presents information.</p>
+      </div>
+    </section>
+
+    <section class="split-section" aria-labelledby="offline-heading">
+      <div class="wrap">
+        <div class="split-grid">
+          <div class="split-content">
+            <div class="section-label reveal">Built for Nigerian Conditions</div>
+            <h2 id="offline-heading" class="section-title reveal" style="transition-delay:.08s;">Works when the network does not.</h2>
+            <p class="reveal" style="transition-delay:.16s;">Students on attachment are not always near stable connectivity or power. DigitalSIWES is designed as an offline-aware web app: the logbook loads without a connection, drafts are saved on the device, and photographs and documents wait in an upload queue.</p>
+            <p class="reveal" style="transition-delay:.22s;">When a connection returns, entries synchronise with a unique operation reference, so a retry never creates a duplicate. If two edits clash, the conflict is shown and resolved, not silently overwritten.</p>
+            <ul class="check-list reveal" style="transition-delay:.28s;">
+              <li>Drafts survive an app restart and save frequently, so a power cut costs little.</li>
+              <li>Resumable uploads for photographs and supporting documents.</li>
+              <li>A clear sync status on every entry, so local and confirmed states are never confused.</li>
+              <li>Server time is authoritative. The device time is kept as separate evidence.</li>
+            </ul>
+          </div>
+          <div class="split-image ds-img reveal" style="transition-delay:.08s;">
+            <img src="../../assets/images/products/digitalsiwes/digitalsiwes-offline.jpg" alt="Industry supervisor reviewing a trainee's logbook entry on a basic smartphone inside a small workshop" width="800" height="600" loading="lazy" onerror="this.style.visibility='hidden'">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="split-section bg-alt" aria-labelledby="reg-heading">
+      <div class="wrap">
+        <div class="split-grid">
+          <div class="split-image ds-img reveal">
+            <img src="../../assets/images/products/digitalsiwes/digitalsiwes-institution.jpg" alt="SIWES unit staff at a university reviewing a cohort placement list on a laptop and a printed master list" width="800" height="600" loading="lazy" onerror="this.style.visibility='hidden'">
+          </div>
+          <div class="split-content">
+            <div class="section-label reveal">Institutions and Regulators</div>
+            <h2 id="reg-heading" class="section-title reveal" style="transition-delay:.08s;">Prepare regulatory records from verified data, and track them to the end.</h2>
+            <p class="reveal" style="transition-delay:.16s;">SIWES units spend weeks compiling master lists, placement lists and reports by hand. DigitalSIWES builds them from validated student, placement and logbook records, runs checks before submission and keeps the package, its reference and its outcome together.</p>
+            <p class="reveal" style="transition-delay:.22s;">The platform is deliberate about authority. It prepares, validates, routes and tracks regulatory records. Decisions to accept a submission, approve a claim or release a payment stay with the ITF and the institution, and the platform never presents one stage as another.</p>
+            <div class="state-block reveal" style="transition-delay:.28s;">
+              <div class="state-label">Submission stages</div>
+              <div class="state-flow"><span>Prepared</span><span class="arrow">›</span><span>Approved internally</span><span class="arrow">›</span><span>Submitted</span><span class="arrow">›</span><span>Acknowledged</span><span class="arrow">›</span><span>Accepted</span></div>
+            </div>
+            <div class="state-block reveal" style="transition-delay:.32s;">
+              <div class="state-label">Allowance claim stages</div>
+              <div class="state-flow"><span>Prepared</span><span class="arrow">›</span><span>Submitted</span><span class="arrow">›</span><span>Acknowledged</span><span class="arrow">›</span><span>Approved</span><span class="arrow">›</span><span>Paid</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-band" aria-label="Platform scope">
+      <div class="wrap">
+        <div class="stats-grid">
+          <div class="stat-item reveal"><div class="stat-num">4</div><div class="stat-label">Stakeholder groups working from one shared record</div></div>
+          <div class="stat-item reveal" style="transition-delay:.08s;"><div class="stat-num">5</div><div class="stat-label">Allowance claim stages tracked separately, from prepared to paid</div></div>
+          <div class="stat-item reveal" style="transition-delay:.16s;"><div class="stat-num">6</div><div class="stat-label">Capabilities: manage, verify, monitor, develop, connect and protect</div></div>
+          <div class="stat-item reveal" style="transition-delay:.24s;"><div class="stat-num">9</div><div class="stat-label">Integrated capability areas from placement to certificate</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="security-section" aria-labelledby="security-heading">
+      <div class="wrap">
+        <div class="security-grid">
+          <div>
+            <div class="section-label reveal">Security &amp; Trust</div>
+            <h2 id="security-heading" class="section-title reveal" style="transition-delay:.08s;">Security and privacy designed for student records.</h2>
+            <div class="security-items">
+              <div class="security-item reveal" style="transition-delay:0.12s;">
+                <div class="security-check"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div>
+                <div>
+                  <h3>Role-based, scoped access</h3>
+                  <p>Permissions follow the user's role and are limited to an organisation, programme or department. Privileged access can expire, and access can be withdrawn immediately.</p>
+                </div>
+              </div>
+              <div class="security-item reveal" style="transition-delay:0.18s;">
+                <div class="security-check"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div>
+                <div>
+                  <h3>Encryption and secure storage</h3>
+                  <p>Data is encrypted in transit and at rest. Uploaded files are validated and scanned before they are stored.</p>
+                </div>
+              </div>
+              <div class="security-item reveal" style="transition-delay:0.24s;">
+                <div class="security-check"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div>
+                <div>
+                  <h3>Tamper-evident audit trail</h3>
+                  <p>Sign-ins, approvals, edits, exports and administrative actions are recorded with time and actor, so any decision can be traced.</p>
+                </div>
+              </div>
+              <div class="security-item reveal" style="transition-delay:0.30s;">
+                <div class="security-check"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div>
+                <div>
+                  <h3>Privacy by design</h3>
+                  <p>The platform collects only what a legitimate purpose needs and is designed with the Nigeria Data Protection Act 2023 in mind. Compliance in a given deployment depends on its configuration and on legal review.</p>
+                </div>
+              </div>
+              <div class="security-item reveal" style="transition-delay:0.36s;">
+                <div class="security-check"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div>
+                <div>
+                  <h3>Integrity checks that inform people</h3>
+                  <p>Duplicate content, late entries and backdated entries are flagged for human review. A flag never sanctions anyone automatically.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="security-image ds-img reveal" style="transition-delay:.08s;">
+            <img src="../../assets/images/products/digitalsiwes/digitalsiwes-security.jpg" alt="Platform administrator reviewing user access permissions and an audit log on a monitor in an office" width="800" height="600" loading="lazy" onerror="this.style.visibility='hidden'">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="who-section" aria-labelledby="who-heading">
+      <div class="wrap">
+        <div class="section-label reveal">Who Uses DigitalSIWES</div>
+        <h2 id="who-heading" class="section-title reveal" style="transition-delay:.08s;">Built for every stakeholder in industrial training.</h2>
+        <p class="section-lead reveal" style="transition-delay:.16s;">Each role gets a focused workspace and sees only what it needs, so the platform stays simple for a first-time student and complete for a SIWES director.</p>
+        <div class="who-grid">
+          <div class="who-card reveal">
             <h3>Students</h3>
-            <ul class="plain-list">
-              <li>Find and apply for placements in minutes</li>
-              <li>Submit logs from any mobile device</li>
-              <li>Track allowance claim status</li>
-              <li>Download verified completion certificate</li>
-            </ul>
+            <p>Find placements, apply, record daily work, follow approvals and claim status, and download a verifiable completion certificate.</p>
+            <div class="who-examples"><strong>Typical tasks:</strong> Search opportunities, accept offers, submit entries, view assessments</div>
           </div>
-          <div class="stakeholder-card">
+          <div class="who-card reveal" style="transition-delay:0.08s;">
             <h3>Employers</h3>
-            <ul class="plain-list">
-              <li>Post placement opportunities to verified students</li>
-              <li>Review and approve applications</li>
-              <li>Assign industry supervisors</li>
-              <li>Generate endorsement letters digitally</li>
-            </ul>
+            <p>Publish opportunities, review applicants, issue offers, assign supervisors, approve logbook entries and complete assessments. Endorsement letters are generated digitally.</p>
+            <div class="who-examples"><strong>Typical tasks:</strong> Post placements, shortlist, approve logs, endorse</div>
           </div>
-          <div class="stakeholder-card">
+          <div class="who-card reveal">
             <h3>Institutions</h3>
-            <ul class="plain-list">
-              <li>Monitor all student placements in real time</li>
-              <li>Track log completion and supervisor visits</li>
-              <li>Export compliance data for accreditation</li>
-              <li>Automate placement record-keeping</li>
-            </ul>
+            <p>Monitor every placement, logbook, visit and assessment from one view, export compliance data for accreditation and prepare regulatory submissions.</p>
+            <div class="who-examples"><strong>Typical tasks:</strong> Configure cohorts, validate placements, track compliance</div>
           </div>
-          <div class="stakeholder-card">
-            <h3>Industrial Training Fund</h3>
-            <ul class="plain-list">
-              <li>Receive structured, validated submissions</li>
-              <li>Reduce fraudulent log book entries</li>
-              <li>Generate national participation data</li>
-              <li>Accelerate allowance processing</li>
-            </ul>
+          <div class="who-card reveal" style="transition-delay:0.08s;">
+            <h3>Industrial Training Fund and regulators</h3>
+            <p>Authorised users receive structured, validated records and programme participation data, within the authority and data-sharing agreements that apply.</p>
+            <div class="who-examples"><strong>Typical tasks:</strong> Review submissions, track participation, give feedback</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ── CTA ───────────────────────────────────────────────────────── -->
+    <section class="outcomes-section" aria-labelledby="outcomes-heading">
+      <div class="wrap">
+        <div class="section-label reveal">What Changes</div>
+        <h2 id="outcomes-heading" class="section-title reveal" style="transition-delay:.08s;">What changes for the people who run and take part in SIWES.</h2>
+        <div class="outcomes-grid">
+          <div class="outcome-card reveal">
+            <div class="outcome-num" style="font-size:1.75rem;">Paperless</div>
+            <p>Placement, logbooks, approvals and forms live in one system, replacing paper logbooks and manual transcription.</p>
+          </div>
+          <div class="outcome-card reveal" style="transition-delay:0.08s;">
+            <div class="outcome-num" style="font-size:1.75rem;">Traceable</div>
+            <p>Every entry, approval and status change has an author, a time and a history.</p>
+          </div>
+          <div class="outcome-card reveal" style="transition-delay:0.16s;">
+            <div class="outcome-num" style="font-size:1.75rem;">Early warning</div>
+            <p>Coordinators see late logbooks, stalled placements and missed visits while there is still time to act.</p>
+          </div>
+          <div class="outcome-card reveal">
+            <div class="outcome-num" style="font-size:1.75rem;">Verifiable</div>
+            <p>Certificates carry a unique number and QR code that employers can check without calling the institution.</p>
+          </div>
+          <div class="outcome-card reveal" style="transition-delay:0.08s;">
+            <div class="outcome-num" style="font-size:1.75rem;">Connected</div>
+            <p>Students, employers, institutions and supervisors work from the same record instead of passing documents between them.</p>
+          </div>
+          <div class="outcome-card reveal" style="transition-delay:0.16s;">
+            <div class="outcome-num" style="font-size:1.75rem;">Configurable</div>
+            <p>Rules, templates and workflows adapt to each institution and programme rather than forcing one process on all.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
   <section class="gh-faq-sec" id="faq" aria-labelledby="faq-heading">
     <div class="gh-inner">
       <div class="ghfaq-wrap">
@@ -1647,21 +2113,20 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
     <script>document.querySelectorAll('.ghfaq-q').forEach(function(b){var a=document.getElementById(b.getAttribute('aria-controls'));a.hidden=true;b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));a.hidden=o;});});</script>
   </section>
 
-    <section class="content-section cta-band" aria-labelledby="cta-heading">
-      <div class="container">
-        <div class="cta-band-inner">
-          <div>
-            <h2 id="cta-heading">Ready to modernise your SIWES administration?</h2>
-            <p>Whether you are a university department, polytechnic SIWES office, or employer seeking to streamline industrial training, our team will walk you through the platform and tailor it to your institution's workflow.</p>
-          </div>
-          <div class="cta-band-actions">
-            <a href="/contact/" class="btn btn-primary">Request a Demo</a>
-            <a href="/contact/" class="btn btn-ghost">Contact Us</a>
-          </div>
+    <section class="closing-cta" aria-labelledby="closing-cta-heading">
+      <div class="closing-cta-bg">
+        <img src="../../assets/images/products/digitalsiwes/digitalsiwes-closing.jpg" alt="SIWES coordinator, employer representative and student agreeing a placement around a meeting table" width="1920" height="900" loading="lazy" onerror="this.style.visibility='hidden'">
+      </div>
+      <div class="closing-cta-content">
+        <div class="section-label reveal">Get Started</div>
+        <h2 id="closing-cta-heading" class="reveal" style="transition-delay:.08s;">Bring your SIWES office onto one traceable record.</h2>
+        <p class="reveal" style="transition-delay:.16s;">Whether you coordinate SIWES for a university, polytechnic or college, or host students as an employer, our team will walk you through each role in the platform and discuss how it fits your process.</p>
+        <div class="closing-cta-btns reveal" style="transition-delay:.24s;">
+          <a href="/contact/" class="btn-hero-primary">Request a Demo</a>
+          <a href="/contact/" class="btn-hero-ghost">Talk to Our Team</a>
         </div>
       </div>
     </section>
-  </main>
   </main>
 
   <!-- ============================================================

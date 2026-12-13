@@ -4124,3 +4124,73 @@ Path: /assets/images/why-nigeria/hero-bg.jpg
 Dimensions: 1200 × 630 px minimum, 1.91:1 landscape (og:image and twitter:image)
 Placement: Share-card photo for "Nigeria: Africa's Technology Engineering Hub". Saved at this path, it is picked up by `tools/build_page_og_cards.py` as the card background (page cards use a plain brand field until it exists). Illustrative image: replace with a real photograph of the team or work where possible.
 
+
+
+---
+
+## DigitalSIWES Product Page: Section Images
+
+Images for the rebuilt /products/digitalsiwes/ page. Save each file at its Path and it appears on the page automatically; until then the page shows a branded gradient.
+
+---
+
+## [products/digitalsiwes/digitalsiwes-hero.jpg]
+Page Name: /products/digitalsiwes/ (Hero)
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A Nigerian university SIWES coordinator (woman, 40s, smart-casual) and a final-year student (young man, plain shirt) sit side by side at an office desk reviewing a placement record on a laptop, the student pointing at the screen. A stack of old paper logbooks with rubber bands sits at the edge of the desk, unused. Overcast daylight from a large window on the left, with ordinary office overhead light behind. A scuffed desk edge and a mug ring on a folder. Forest-green (#0D3D28) cardigan and a teal (#005A3C) lanyard appear naturally. Professional commercial photography, candid, natural colour, no colour grade, no lens flare. No visible logos, brand names or legible text on screens. Keep the left 45% of the frame calm and uncluttered because the headline sits there.
+Path: /assets/images/products/digitalsiwes/digitalsiwes-hero.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Full-bleed hero of the DigitalSIWES page, behind a forest-to-wine gradient overlay. The page loads this file first and falls back to hero-bg.jpg until it exists.
+
+---
+
+## [products/digitalsiwes/digitalsiwes-problem.jpg]
+Page Name: /products/digitalsiwes/ (Problem section)
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A SIWES unit officer (Nigerian man, 50s, shirt and tie loosened) at a crowded university office desk, surrounded by stacks of paper logbooks, a printed placement list and a rubber stamp, checking a signature page with a pen in hand. Window daylight from the right and a fluorescent tube above. Curling logbook corners, a dusty ceiling fan, and a faded sticky note on the monitor. A green folder and a crimson (#8C0D0C) stamp pad appear naturally. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text.
+Path: /assets/images/products/digitalsiwes/digitalsiwes-problem.jpg
+Dimensions: 800 × 600 px minimum, 4:3 landscape
+Placement: Left image of the "A national training scheme should not depend on a paper logbook" section.
+
+---
+
+## [products/digitalsiwes/digitalsiwes-process.jpg]
+Page Name: /products/digitalsiwes/ (Process section)
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A Nigerian engineering student (young woman, 20s, safety boots and a plain polo shirt) standing beside a workshop bench, writing a logbook entry on a smartphone, a half-assembled electrical panel and a coil of cable visible behind her. Daylight from an open roller door and a single fluorescent tube overhead. Oil-smudged bench, a cracked phone case and dust on the floor. A forest-green (#0D3D28) polo and a teal (#005A3C) tool box appear naturally. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Portrait composition with the subject in the middle two-thirds.
+Path: /assets/images/products/digitalsiwes/digitalsiwes-process.jpg
+Dimensions: 600 × 750 px minimum, 4:5 portrait
+Placement: Tall image beside the five-step process in the "From eligibility to certificate" section.
+
+---
+
+## [products/digitalsiwes/digitalsiwes-offline.jpg]
+Page Name: /products/digitalsiwes/ (Offline section)
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. An industry supervisor (Nigerian man, 40s, work shirt with rolled sleeves) in a small workshop reviewing a trainee's logbook entry on a basic Android smartphone, the trainee standing beside him. A power bank connected to the phone by cable, and a generator-powered lamp. Natural daylight from a doorway on the left plus a bare bulb overhead. Scuffed workbench, a rolled-up extension cable and a scratched phone screen. A forest-green (#0D3D28) overall and a teal (#005A3C) bucket appear naturally. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text on the screen.
+Path: /assets/images/products/digitalsiwes/digitalsiwes-offline.jpg
+Dimensions: 800 × 600 px minimum, 4:3 landscape
+Placement: Right image of the "Works when the network does not" section.
+
+---
+
+## [products/digitalsiwes/digitalsiwes-institution.jpg]
+Page Name: /products/digitalsiwes/ (Institution section)
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. Two SIWES unit staff (Nigerian woman, 30s, and man, 50s) in a university administrative office, reviewing a cohort placement list on a laptop while a printed master list with highlighter marks lies beside it. Overcast window light from the left with office overhead light. A tangle of laptop cables, a half-open filing cabinet and a worn desk edge. A forest-green (#0D3D28) file box and a crimson (#8C0D0C) highlighter appear naturally. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text.
+Path: /assets/images/products/digitalsiwes/digitalsiwes-institution.jpg
+Dimensions: 800 × 600 px minimum, 4:3 landscape
+Placement: Left image of the "Prepare regulatory records from verified data" section.
+
+---
+
+## [products/digitalsiwes/digitalsiwes-security.jpg]
+Page Name: /products/digitalsiwes/ (Security section)
+Prompt: Editorial documentary photograph, 85mm lens, full-frame DSLR, shallow depth of field. A platform administrator (Nigerian man, 30s, plain shirt and lanyard) at a desk in a modest Lagos office, reviewing a table of user permissions on a monitor, one hand resting on a mouse. Soft overcast window light and ordinary office overhead light, no dramatic lighting. A used notebook, a mug and a slightly crooked monitor stand. A forest-green (#0D3D28) notebook cover and a teal (#005A3C) mug appear naturally. Professional commercial photography, candid, natural colour, no colour grade, no glowing screens. No visible logos, brand names or legible text on screens.
+Path: /assets/images/products/digitalsiwes/digitalsiwes-security.jpg
+Dimensions: 800 × 600 px minimum, 4:3 landscape
+Placement: Right image of the "Security and privacy designed for student records" section.
+
+---
+
+## [products/digitalsiwes/digitalsiwes-closing.jpg]
+Page Name: /products/digitalsiwes/ (Closing CTA)
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A SIWES coordinator (Nigerian woman, 40s), an employer representative (man, 50s, in a short-sleeved shirt) and a student (young woman, 20s) around a meeting table in a host company office, signing a placement agreement, a laptop open between them. Daylight from a window behind them plus fluorescent office light. A paper cup, a visible pen cap and a slightly crumpled folder. A forest-green (#0D3D28) folder and a teal (#005A3C) lanyard appear naturally. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Wide composition with an uncluttered upper half because the image is shown at low opacity behind text.
+Path: /assets/images/products/digitalsiwes/digitalsiwes-closing.jpg
+Dimensions: 1920 × 900 px minimum, roughly 2.1:1 wide landscape
+Placement: Faded background of the closing call-to-action band on the DigitalSIWES page.
