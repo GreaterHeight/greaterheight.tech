@@ -4525,3 +4525,41 @@ Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A delivery
 Path: /assets/images/who-we-are/processes/processes-hero.jpg
 Dimensions: 1920 × 1080 px minimum, 16:9 landscape
 Placement: Full-bleed hero background of the Processes hub, behind a forest-to-wine gradient overlay with the headline, subheadline and two call-to-action buttons on top. Decorative image (empty alt). The page loads this file first and falls back to /assets/images/who-we-are/processes/hero-bg.jpg until it exists.
+
+---
+
+## Page: Missing images found by the site scan (14 Dec 2026)
+
+## [hero/career-opportunities.jpg]
+Page Name: /who-we-are/current-openings/ (Story image)
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A welcoming, professional workspace in a Lagos software consultancy, mid-morning. Three colleagues of different ages (a Nigerian woman in her 30s, a Nigerian man in his 40s and a younger Nigerian graduate in his early 20s) stand around a standing desk looking at a laptop together and talking, one of them gesturing as they explain something. Open-plan office with large windows, soft overcast daylight, indoor plants and a plain whiteboard with no legible writing in the background. Friendly, relaxed, energetic mood. A forest-green (#0D3D28) notebook, a teal (#005A3C) plant pot and a crimson (#8C0D0C) mug appear naturally. Professional commercial photography, candid, natural colour, no colour grade, no lens flare. No visible logos, brand names or legible text.
+Path: /assets/images/hero/career-opportunities.jpg
+Dimensions: 1200 × 900 px minimum, 4:3 landscape
+Placement: Story image beside the careers copy, with a "Hiring" badge overlaid at the bottom.
+
+---
+
+## [pr/blog-network.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog-network/ (Hero background)
+Prompt: Editorial photograph, 35mm lens. Overhead three-quarter view of a modern Lagos office desk where a Nigerian content strategist (woman, 30s) reviews several published articles across a laptop and a tablet, with a notebook of hand-drawn boxes and arrows connecting them (no legible text). A phone beside the laptop shows a blurred news feed. Warm window light, shallow depth of field, calm and organised. A forest-green (#0D3D28) notebook cover and a teal (#005A3C) mug appear naturally. Keep the right 40% of the frame darker and uncluttered because the page overlays a dark gradient there. No visible logos, brand names or legible text on screens or paper.
+Path: /assets/images/pr/blog-network.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Full-bleed hero background behind a dark-green gradient overlay (shown at about 60% opacity).
+
+---
+
+## [pr/quarterly-retainer.jpg]
+Page Name: /what-we-do/digital-pr-communication/quarterly-retainer/ (Hero background)
+Prompt: Editorial documentary photograph, 35mm lens. A small PR team of three Nigerian professionals (two women and one man, 30s and 40s, smart business attire) gathered in a Lagos meeting room, reviewing media coverage results on a large wall display showing abstract charts with no legible labels. One person points at the display while another takes notes. Large windows with soft daylight, a long table with laptops and printed one-page summaries. Focused, collaborative mood. A forest-green (#0D3D28) folder and a crimson (#8C0D0C) pen appear naturally. Keep the left 45% of the frame calm because a headline sits there. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text.
+Path: /assets/images/pr/quarterly-retainer.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Full-bleed hero background behind a dark-green gradient overlay (shown at about 60% opacity).
+
+---
+
+## [pr/thought-leadership.jpg]
+Page Name: /what-we-do/digital-pr-communication/thought-leadership/ (Hero background)
+Prompt: Editorial documentary photograph, 85mm lens, shallow depth of field. A confident Nigerian business executive (woman, 40s, tailored forest-green jacket) speaking at a lectern during a press briefing in a Lagos conference room, mid-sentence, with several journalists out of focus in the foreground holding notebooks and phones. Warm stage lighting, a plain backdrop with no logos or legible text. Composed, credible, calm mood. Place the speaker in the right 50% of the frame and keep the left 45% calm because a headline sits there. A teal (#005A3C) backdrop panel and a crimson (#8C0D0C) pen on the lectern appear naturally. Professional commercial photography, natural colour, no colour grade. No visible logos, brand names or legible text.
+Path: /assets/images/pr/thought-leadership.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Full-bleed hero background behind a dark-green gradient overlay (shown at about 60% opacity).
