@@ -51,7 +51,7 @@
 
 - [Products Overview](https://greaterheight.tech/products/)
 - [DigitalSiWes](https://greaterheight.tech/products/digitalsiwes/): Digital management platform for the Nigerian SIWES programme.
-- [SearchArtisans](https://greaterheight.tech/products/searchartisans/): Local business search and discovery platform.
+- [SearchArtisans](https://greaterheight.tech/products/searchartisans/): GreaterHeight Lab prototype (complete, seeking a founding client): Nigerian artisan marketplace and business platform.
 - [eCertMan](https://greaterheight.tech/products/ecertman/): Digital certificate management system.
 - [GreaterHeight Academy](https://greaterheight.tech/products/greaterheight-academy/): Practitioner-led technology training in data, Python, Azure cloud, SQL, DevOps and AI.
 

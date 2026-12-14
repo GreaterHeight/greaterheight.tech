@@ -4352,3 +4352,154 @@ Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A group of
 Path: /assets/images/products/searchartisans/searchartisans-closing.jpg
 Dimensions: 1920 × 900 px minimum, roughly 2.1:1 wide landscape
 Placement: Faded background of the closing call-to-action band on the SearchArtisans page.
+
+
+---
+
+## SearchArtisans Prototype Screens: Capture List
+
+The SearchArtisans page shows illustrative renderings of these screens. Capture the real prototype screen, save it at the Path below, and it replaces the rendering automatically. Use sample data only: no real names, phone numbers, photos of real people, payment details or amount figures. Crop out browser bookmarks, tabs and the address bar of your own machine.
+
+---
+
+## [products/searchartisans/screens/search-results.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for search results at searchartisan.com/search. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/search-results.png
+Dimensions: 1440 × 900 px minimum, 16:10 desktop browser capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/artisan-profile.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for artisan profile at searchartisan.com/artisan/adewale-o. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/artisan-profile.png
+Dimensions: 1440 × 900 px minimum, 16:10 desktop browser capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/quote-compare.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for quote compare at searchartisan.com/requests/4821. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/quote-compare.png
+Dimensions: 1440 × 900 px minimum, 16:10 desktop browser capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/job-evidence.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for job evidence at searchartisan.com/jobs/4821. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/job-evidence.png
+Dimensions: 720 × 1560 px minimum, 9:19.5 portrait phone capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/artisan-workspace.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for artisan workspace at searchartisan.com/workspace. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/artisan-workspace.png
+Dimensions: 1440 × 900 px minimum, 16:10 desktop browser capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/payments-ledger.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for payments ledger at searchartisan.com/payments. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/payments-ledger.png
+Dimensions: 1440 × 900 px minimum, 16:10 desktop browser capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/dispute-case.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for dispute case at searchartisan.com/support/cases/219. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/dispute-case.png
+Dimensions: 1440 × 900 px minimum, 16:10 desktop browser capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/ussd.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for ussd at USSD session. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/ussd.png
+Dimensions: 720 × 1560 px minimum, 9:19.5 portrait phone capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/agent-console.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for agent console at Field agent app. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/agent-console.png
+Dimensions: 720 × 1560 px minimum, 9:19.5 portrait phone capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/safeguarding.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for safeguarding at searchartisan.com/admin/safeguarding (restricted). Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/safeguarding.png
+Dimensions: 1440 × 900 px minimum, 16:10 desktop browser capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/enterprise-maintenance.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for enterprise maintenance at searchartisan.com/enterprise/sites. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/enterprise-maintenance.png
+Dimensions: 1440 × 900 px minimum, 16:10 desktop browser capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/programme-console.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for programme console at searchartisan.com/programmes/cohort-1. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/programme-console.png
+Dimensions: 1440 × 900 px minimum, 16:10 desktop browser capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/credentials.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for credentials at searchartisan.com/learning/placements. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/credentials.png
+Dimensions: 1440 × 900 px minimum, 16:10 desktop browser capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/insights.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for insights at searchartisan.com/insights. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/insights.png
+Dimensions: 1440 × 900 px minimum, 16:10 desktop browser capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/identity-resolution.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for identity resolution at searchartisan.com/admin/registry. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/identity-resolution.png
+Dimensions: 1440 × 900 px minimum, 16:10 desktop browser capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/mandate.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for mandate at searchartisan.com/contributions. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/mandate.png
+Dimensions: 720 × 1560 px minimum, 9:19.5 portrait phone capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.

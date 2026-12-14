@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#003020">
   <title>SearchArtisans | GreaterHeight Technologies</title>
-  <meta name="description" content="SearchArtisans is GreaterHeight's Nigerian artisan directory and business platform, connecting skilled tradespeople with clients through profiles and reviews.">
+  <meta name="description" content="SearchArtisans is a GreaterHeight Lab prototype: a complete Nigerian artisan marketplace and business platform with safeguards, ready for a founding client.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://greaterheight.tech/products/searchartisans/">
 <link rel="manifest" href="/site.webmanifest">
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://greaterheight.tech/products/searchartisans/">
   <meta property="og:title" content="SearchArtisans | GreaterHeight Technologies">
-  <meta property="og:description" content="SearchArtisans is GreaterHeight's Nigerian artisan directory and business platform, connecting skilled tradespeople with clients through profiles and reviews.">
+  <meta property="og:description" content="SearchArtisans is a GreaterHeight Lab prototype: a complete Nigerian artisan marketplace and business platform with safeguards, ready for a founding client.">
   <meta property="og:image" content="https://greaterheight.tech/assets/images/og/pages/products-searchartisans.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -23,7 +23,7 @@
   <meta property="og:locale" content="en_GB">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="SearchArtisans | GreaterHeight Technologies">
-  <meta name="twitter:description" content="SearchArtisans is GreaterHeight's Nigerian artisan directory and business platform, connecting skilled tradespeople with clients through profiles and reviews.">
+  <meta name="twitter:description" content="SearchArtisans is a GreaterHeight Lab prototype: a complete Nigerian artisan marketplace and business platform with safeguards, ready for a founding client.">
   <meta name="twitter:image" content="https://greaterheight.tech/assets/images/og/pages/products-searchartisans.jpg">
   <meta name="twitter:image:alt" content="GreaterHeight Technologies: Find, hire and grow with Nigeria's skilled tradespeople.">
 
@@ -100,7 +100,7 @@
       "@id": "https://greaterheight.tech/products/searchartisans/#webpage",
       "url": "https://greaterheight.tech/products/searchartisans/",
       "name": "SearchArtisans",
-      "description": "SearchArtisans is GreaterHeight's Nigerian artisan directory and business platform, connecting skilled tradespeople with clients through profiles and reviews.",
+      "description": "SearchArtisans is a GreaterHeight Lab prototype: a complete Nigerian artisan marketplace and business platform with safeguards, ready for a founding client.",
       "inLanguage": "en-GB",
       "isPartOf": {
         "@type": "WebSite",
@@ -1232,7 +1232,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
 @media(max-width:900px){.demo-grid{grid-template-columns:1fr;}}
 @media(max-width:480px){.demo-row{flex-wrap:wrap;}.hero-chip{font-size:.72rem;}}
 
-/* SEARCHARTISANS EXTRAS */
+/* SEARCHARTISANS LAB PAGE EXTRAS */
 .btn-solid{display:inline-block;background:var(--cr);color:#fff;font-weight:700;font-size:.9rem;padding:.8rem 1.5rem;border-radius:10px;text-decoration:none;}
 .btn-solid:hover{background:var(--wine);}
 .btn-outline{display:inline-block;border:1.5px solid var(--forest);color:var(--forest);font-weight:700;font-size:.9rem;padding:.8rem 1.5rem;border-radius:10px;text-decoration:none;}
@@ -1240,6 +1240,86 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
 .link-row{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem;}
 .note-box{margin-top:2rem;padding:1.1rem 1.4rem;border-left:4px solid var(--cr);background:var(--cr-pale);border-radius:0 12px 12px 0;font-size:.9rem;line-height:1.7;color:var(--txt-2);}
 .stage-tag{display:inline-block;font-size:.72rem;font-weight:700;color:var(--forest);background:var(--teal-pale);border:1px solid rgba(0,90,60,.18);border-radius:999px;padding:.25rem .7rem;margin-bottom:.9rem;}
+.lab-badge{display:inline-flex;align-items:center;gap:7px;background:var(--cr);color:#fff;border-radius:20px;padding:4px 12px;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.8rem;}
+.lab-status{display:inline-flex;align-items:center;gap:7px;background:rgba(151,239,201,.12);border:1px solid rgba(151,239,201,.3);color:var(--mint);border-radius:20px;padding:4px 14px;font-size:.72rem;font-weight:600;margin:0 0 1.4rem .5rem;}
+.lab-status-dot{width:7px;height:7px;border-radius:50%;background:var(--mint);display:inline-block;animation:sa-blink 2.5s ease-in-out infinite;}
+@keyframes sa-blink{0%,100%{opacity:1;}50%{opacity:.35;}}
+@media(prefers-reduced-motion:reduce){.lab-status-dot{animation:none;}}
+/* screens */
+.shot{margin:0;}
+.shot-frame{background:var(--white);border:1px solid var(--border);border-radius:16px;box-shadow:var(--sh-lg);overflow:hidden;}
+.shot-chrome{display:flex;align-items:center;gap:.4rem;padding:.6rem .9rem;background:var(--forest-deep);}
+.shot-chrome i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.35);display:block;}
+.shot-chrome i:nth-child(2){background:rgba(151,239,201,.6);}
+.shot-url{margin-left:.6rem;font-size:.68rem;color:rgba(255,255,255,.75);background:rgba(255,255,255,.1);border-radius:6px;padding:.15rem .6rem;}
+.shot-screen{position:relative;background:#fff;overflow:hidden;}
+.shot-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top left;background:#fff;}
+.shot-phone .shot-frame{max-width:270px;margin:0 auto;border:7px solid #1c1c1c;border-radius:32px;background:#1c1c1c;box-shadow:0 24px 60px rgba(0,0,0,.28);}
+.shot-phone .shot-screen{border-radius:22px;}
+.shot-phone-bar{display:flex;justify-content:space-between;padding:.35rem .9rem;font-size:.6rem;color:rgba(255,255,255,.75);background:#1c1c1c;}
+.shot figcaption{margin-top:.9rem;font-size:.78rem;color:var(--txt-3);text-align:center;}
+.mk{padding:.9rem;font-size:.7rem;color:var(--txt);display:flex;flex-direction:column;gap:.5rem;line-height:1.4;}
+.mk b{font-weight:700;color:var(--forest-deep);}
+.mk-h{font-size:.82rem;font-weight:700;color:var(--forest-deep);}
+.mk-muted{color:var(--txt-3);font-size:.64rem;}
+.mk-search{display:flex;gap:.4rem;}
+.mk-input{flex:1;border:1px solid var(--border);border-radius:8px;padding:.4rem .6rem;color:var(--txt-3);background:#fff;}
+.mk-btn{background:var(--cr);color:#fff;border-radius:8px;padding:.4rem .8rem;font-weight:700;}
+.mk-card{border:1px solid var(--border);border-radius:10px;padding:.6rem .7rem;display:flex;gap:.6rem;align-items:center;justify-content:space-between;background:#fff;}
+.mk-card>div:first-child{min-width:0;}
+.mk-card small{display:block;color:var(--txt-3);font-size:.62rem;}
+.mk-avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--teal-glow));flex-shrink:0;}
+.mk-grid2{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;}
+.mk-grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;}
+.mk-tile{aspect-ratio:4/3;border-radius:8px;background:linear-gradient(135deg,#cfe9dc,#e9d4d2);}
+.mk-tile:nth-child(2n){background:linear-gradient(135deg,#d7ece3,#c9dfd2);}
+.mk-kpi{border:1px solid var(--border);border-radius:10px;padding:.5rem .6rem;background:var(--teal-pale);}
+.mk-kpi b{display:block;font-size:.9rem;}
+.mk-bar{height:6px;background:#ECEAE4;border-radius:99px;overflow:hidden;margin-top:4px;}
+.mk-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--teal-glow));}
+.mk-alert{border-left:3px solid var(--cr);background:var(--cr-pale);padding:.4rem .6rem;border-radius:0 8px 8px 0;color:var(--wine);font-weight:600;}
+.mk-ok{border-left:3px solid var(--teal);background:var(--teal-pale);padding:.4rem .6rem;border-radius:0 8px 8px 0;color:var(--forest);font-weight:600;}
+.mk .chip{font-size:.58rem;padding:.16rem .5rem;min-width:0;}
+.mk-ussd{background:#0b1d14;color:#bff3d9;font-family:ui-monospace,Menlo,Consolas,monospace;padding:.9rem;font-size:.7rem;line-height:1.55;min-height:240px;white-space:pre-line;}
+.mk-ussd .reply{color:#fff;border-top:1px dashed rgba(151,239,201,.35);margin-top:.5rem;padding-top:.4rem;}
+.shot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem 1.75rem;margin-top:3rem;align-items:start;}
+.shot-cap-title{font-size:.95rem;font-weight:700;color:var(--forest-deep);margin-top:1rem;text-align:left;}
+.shot-cap-text{font-size:.82rem;color:var(--txt-2);line-height:1.6;margin-top:.3rem;text-align:left;}
+.shot-split{display:grid;grid-template-columns:1fr 1.15fr;gap:3.5rem;align-items:center;}
+.shot-split.flip{grid-template-columns:1.15fr 1fr;}
+.shot-split.flip .shot-text{order:2;}
+.shot-block{padding:4.5rem 0;}
+.shot-block.alt{background:var(--bg-alt);}
+/* feature architecture accordions */
+.fa-list{margin-top:2.5rem;display:flex;flex-direction:column;gap:.8rem;}
+.fa{border:1px solid var(--border);border-radius:14px;background:#fff;overflow:hidden;}
+.fa summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:1rem;padding:1.1rem 1.4rem;}
+.fa summary::-webkit-details-marker{display:none;}
+.fa summary h3{font-size:1.02rem;margin:0;color:var(--forest-deep);}
+.fa summary p{margin:.15rem 0 0;font-size:.82rem;color:var(--txt-3);}
+.fa-ic{flex-shrink:0;width:42px;height:42px;border-radius:12px;background:var(--cr-pale);display:flex;align-items:center;justify-content:center;}
+.fa-caret{margin-left:auto;width:10px;height:10px;border-right:2px solid var(--cr);border-bottom:2px solid var(--cr);transform:rotate(45deg);transition:transform .2s;flex-shrink:0;}
+.fa[open] .fa-caret{transform:rotate(-135deg);}
+.fa[open] summary{border-bottom:1px solid var(--border);}
+.fa ul{list-style:none;margin:0;padding:1.2rem 1.4rem 1.4rem;display:grid;grid-template-columns:1fr 1fr;gap:.55rem 2rem;}
+.fa li{position:relative;padding-left:1.25rem;font-size:.86rem;line-height:1.6;color:var(--txt-2);}
+.fa li::before{content:'';position:absolute;left:0;top:.62rem;width:6px;height:6px;border-radius:50%;background:var(--teal-glow);}
+.fa summary:focus-visible{outline:2px solid var(--cr);outline-offset:-2px;}
+.ctx-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;}
+.ctx{border:1px solid var(--border);border-radius:12px;padding:1rem 1.1rem;background:#fff;}
+.ctx h3{font-size:.92rem;margin:0 0 .3rem;color:var(--forest-deep);}
+.ctx p{margin:0 0 .5rem;font-size:.8rem;color:var(--txt-2);line-height:1.55;}
+.ctx small{font-size:.7rem;color:var(--txt-3);}
+.pill-cloud{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1.25rem;}
+.pill-cloud span{font-size:.74rem;font-weight:600;color:var(--forest);background:var(--teal-pale);border:1px solid rgba(0,90,60,.18);border-radius:999px;padding:.3rem .75rem;}
+.pill-cloud.warn span{color:var(--wine);background:var(--cr-pale);border-color:rgba(140,13,12,.18);}
+.sub-h{font-size:1.05rem;font-weight:700;color:var(--forest-deep);margin:2.25rem 0 .2rem;}
+.gate-list{list-style:none;margin:1.25rem 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.6rem 2rem;}
+.gate-list li{position:relative;padding-left:1.9rem;font-size:.88rem;line-height:1.6;color:var(--txt-2);}
+.gate-list li::before{content:'';position:absolute;left:0;top:.3rem;width:1.05rem;height:1.05rem;border-radius:4px;border:2px solid var(--teal-glow);background:var(--teal-pale);}
+@media(max-width:1000px){.shot-grid{grid-template-columns:1fr 1fr;}.ctx-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:860px){.shot-split,.shot-split.flip{grid-template-columns:1fr;gap:2rem;}.shot-split.flip .shot-text{order:0;}.fa ul,.gate-list{grid-template-columns:1fr;}}
+@media(max-width:620px){.shot-grid,.ctx-grid{grid-template-columns:1fr;}.shot-block{padding:3.5rem 0;}}
 </style>
 <style id="gh-answer-faq">
 .answer-box{max-width:820px;margin:0 auto;padding:1.25rem 1.5rem;background:#fff;border:1px solid var(--border,#E8E4DC);border-left:4px solid var(--cr,#8C0D0C);border-radius:8px;font-family:inherit;}
@@ -1278,10 +1358,10 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
     },
     {
       "@type": "Question",
-      "name": "How much does it cost artisans to join?",
+      "name": "How do artisans join, and is there a fee?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Artisans subscribe for ₦2,000 per year. The subscription gives access to a national client base, project leads and business support tools."
+        "text": "Artisans join through an annual subscription. The subscription gives access to a national client base, project leads and business support tools. Current terms are available from our team."
       }
     },
     {
@@ -1685,17 +1765,17 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
       </div>
       <div class="product-hero-overlay"></div>
       <div class="product-hero-content">
-        <div class="hero-eyebrow">Products &amp; Solutions</div>
+        <div><span class="lab-badge">GreaterHeight Lab &middot; Workforce &amp; Marketplaces</span><span class="lab-status"><span class="lab-status-dot"></span> Prototype Complete &middot; Seeking Founding Client</span></div>
         <h1 id="hero-heading" class="reveal">Find, hire and grow with Nigeria's skilled tradespeople.</h1>
-        <p class="product-hero-lead reveal" style="transition-delay:.08s;">SearchArtisans is a Nigerian directory and business platform that connects skilled tradespeople with homes, businesses and organisations, and is building the trusted work records that help artisans get found, win work and reach finance.</p>
+        <p class="product-hero-lead reveal" style="transition-delay:.08s;">SearchArtisans is a Nigerian directory and business platform that connects skilled tradespeople with homes, businesses and organisations, and is building the trusted work records that help artisans get found, win work and reach finance. The prototype is complete and ready for a founding client.</p>
         <div class="hero-cta-row reveal" style="transition-delay:.16s;">
-          <a class="btn-hero-primary" href="https://searchartisan.com" target="_blank" rel="noopener" aria-label="Visit searchartisan.com (opens searchartisan.com in a new tab)">Visit searchartisan.com</a>
-          <a href="#platform" class="btn-hero-ghost">See How It Works</a>
+          <a href="/contact/" class="btn-hero-primary">Become a Founding Client</a>
+          <a href="#screens" class="btn-hero-ghost">View Prototype Screens</a>
         </div>
         <div class="hero-chips reveal" style="transition-delay:.24s;">
           <span class="hero-chip">Scoped verification</span>
-          <span class="hero-chip">Built for low-bandwidth access</span>
-          <span class="hero-chip">Privacy by design</span>
+          <span class="hero-chip">Seven access channels</span>
+          <span class="hero-chip">Safeguarding built in</span>
           <span class="hero-chip">Pilot-led rollout</span>
         </div>
       </div>
@@ -1705,10 +1785,28 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
     <div class="gh-inner">
       <div class="answer-box">
         <p class="answer-box-label">In short</p>
-        <p>SearchArtisans is a Nigerian directory and business platform for skilled tradespeople. Artisans subscribe for ₦2,000 a year to create a profile with their trade, service area, portfolio and client reviews, and clients can find them. Aggregated, anonymous platform data is intended to inform workforce planning and access to credit.</p>
+        <p>SearchArtisans is a Nigerian directory and business platform for skilled tradespeople. Artisans subscribe annually to create a profile with their trade, service area, portfolio and client reviews, and clients can find them. Aggregated, anonymous platform data is intended to inform workforce planning and access to credit.</p>
       </div>
     </div>
   </section>
+
+    <section class="split-section bg-alt" aria-labelledby="more-heading">
+      <div class="wrap">
+        <div class="split-grid">
+          <div class="split-image ds-img reveal">
+            <img src="../../assets/images/products/searchartisans/searchartisans-artisan.jpg" alt="Nigerian carpenter showing a finished wardrobe to a client in a Lagos home while the client looks at photos on a phone" width="800" height="600" loading="lazy" onerror="this.style.visibility='hidden'">
+          </div>
+          <div class="split-content">
+            <div class="section-label reveal">What Our Team Prototyped</div>
+            <h2 id="more-heading" class="section-title reveal" style="transition-delay:.08s;">Skilled work is everywhere. Trusted records of it are not.</h2>
+            <p class="reveal" style="transition-delay:.16s;">Most artisans in Nigeria are found by word of mouth, and their reputation stops where their network ends. Clients take a risk each time they hire, because there is no portable record of who did what, how well, and for whom.</p>
+            <p class="reveal" style="transition-delay:.22s;">Our Lab team has built a complete prototype that gives each artisan a structured profile, runs the whole job from request to review, and records trust, safety and money events in a way that can be audited. Aggregated, anonymous data can later inform workforce planning and access to credit.</p>
+            <p class="reveal" style="transition-delay:.28s;"><strong>We are looking for a founding client</strong> to shape the first pilot with us: an organisation that wants to prove the model in a defined area and trade mix before it scales.</p>
+            <div class="link-row reveal" style="transition-delay:.32s;"><a class="btn-solid" href="/contact/">Talk to our team</a><a class="btn-outline" href="https://searchartisan.com" target="_blank" rel="noopener" aria-label="Visit searchartisan.com (opens searchartisan.com in a new tab)">Visit searchartisan.com</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <section class="audience-section" aria-labelledby="audience-heading">
       <div class="wrap">
@@ -1719,7 +1817,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
           <div class="audience-card reveal">
             <div class="audience-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 6.5a4 4 0 0 0 5 5L10 21l-4-4 9.5-9.5z"/><path d="M13 5l2-2 6 6-2 2"/></svg></div>
             <h3>Artisans</h3>
-            <p>Plumbers, electricians, carpenters, tailors, mechanics and builders get a professional profile with their trade, service area, portfolio and client reviews, so a reputation builds and travels beyond word of mouth.</p>
+            <p>Plumbers, electricians, carpenters, tailors, mechanics and builders get a professional profile with trade, service area, portfolio and client reviews, so a reputation builds beyond word of mouth.</p>
           </div>
           <div class="audience-card reveal" style="transition-delay:0.08s;">
             <div class="audience-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10M10 20v-6h4v6"/></svg></div>
@@ -1729,7 +1827,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
           <div class="audience-card reveal" style="transition-delay:0.16s;">
             <div class="audience-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></div>
             <h3>Developers and construction firms</h3>
-            <p>Source specialist tradespeople for projects, with profiles and records that make it easier to shortlist and compare.</p>
+            <p>Source specialist tradespeople for projects, with profiles and records that make shortlisting and comparison easier.</p>
           </div>
           <div class="audience-card reveal">
             <div class="audience-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V9l8-5 8 5v12"/><path d="M9 21v-6h6v6M9 11h.01M15 11h.01"/></svg></div>
@@ -1739,7 +1837,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
           <div class="audience-card reveal" style="transition-delay:0.08s;">
             <div class="audience-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></div>
             <h3>Government and development agencies</h3>
-            <p>Understand artisan supply, trades and regional spread through aggregated, anonymised platform insight that informs workforce and programme planning.</p>
+            <p>Deliver programmes and understand artisan supply through aggregated, anonymised insight, with decision and audit controls built in.</p>
           </div>
           <div class="audience-card reveal" style="transition-delay:0.16s;">
             <div class="audience-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M3 10h18M16 15h2"/></svg></div>
@@ -1750,288 +1848,342 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
       </div>
     </section>
 
-    <section class="split-section bg-alt" aria-labelledby="more-heading">
+    <section class="demo-section" id="screens" aria-labelledby="screens-heading" style="padding-bottom:1rem;">
+      <div class="wrap">
+        <div class="section-label reveal">Prototype Screens</div>
+        <h2 id="screens-heading" class="section-title reveal" style="transition-delay:.08s;">See the platform, screen by screen.</h2>
+        <p class="section-lead reveal" style="transition-delay:.16s;">Follow a job from search to settlement, then look beyond the marketplace at the controls that make a national artisan platform safe to run. Screens show sample data.</p>
+      </div>
+    </section>
+
+<section class="shot-block alt" aria-label="Discovery"><div class="wrap"><div class="shot-split"><div class="shot-text"><div class="section-label reveal">Discovery</div><h2 class="section-title reveal" style="transition-delay:.08s;">Find the right artisan by trade, place and trust.</h2><p class="reveal" style="transition-delay:.14s;">Clients search by trade and location, filter by availability and language, and see at a glance which checks each artisan has passed.</p><p class="reveal" style="transition-delay:.14s;">Results never collapse everything into a single "verified" tick. A client sees what was checked, and what was not.</p><ul class="check-list reveal" style="transition-delay:.2s;"><li>Search and matching by trade, location and availability</li><li>Language and team-size filters</li><li>Assurance levels shown on every result</li></ul></div><figure class="shot shot-web reveal"><div class="shot-frame"><div class="shot-chrome"><i></i><i></i><i></i><span class="shot-url">searchartisan.com/search</span></div><div class="shot-screen"><div class="mk">
+<div class="mk-search"><div class="mk-input">Plumber</div><div class="mk-input">Ikeja, Lagos</div><div class="mk-btn">Search</div></div>
+<div class="mk-muted">Filters: availability this week · assurance levels · language · team size</div>
+<div class="mk-card"><div class="mk-avatar"></div><div style="flex:1;"><b>Adewale O. · Plumber</b><small>Ikeja · responds within a day · 38 completed jobs</small></div><span class="chip chip-ok">Identity checked</span></div>
+<div class="mk-card"><div class="mk-avatar"></div><div style="flex:1;"><b>Okafor Plumbing Services</b><small>Maryland · team of 4 · business registered</small></div><span class="chip chip-sent">Business in review</span></div>
+<div class="mk-card"><div class="mk-avatar"></div><div style="flex:1;"><b>Funmi A. · Plumber and tiler</b><small>Ojodu · Yoruba, English, Pidgin</small></div><span class="chip chip-draft">Phone verified</span></div>
+</div><img class="shot-img" src="../../assets/images/products/searchartisans/screens/search-results.png" alt="Search results screen listing plumbers in Ikeja with their verification levels" loading="lazy" onerror="this.remove()"></div></div><figcaption>Illustrative screen, sample data</figcaption></figure></div></div></section>
+
+<section class="shot-block" aria-label="Profiles and verification"><div class="wrap"><div class="shot-split flip"><figure class="shot shot-web reveal"><div class="shot-frame"><div class="shot-chrome"><i></i><i></i><i></i><span class="shot-url">searchartisan.com/artisan/adewale-o</span></div><div class="shot-screen"><div class="mk">
+<div class="mk-card"><div class="mk-avatar"></div><div style="flex:1;"><b>Adewale O.</b><small>Plumber · Ikeja, Lagos · member since 2026</small></div><div class="mk-btn">Request a quote</div></div>
+<div class="mk-h">Verification, level by level</div>
+<div class="mk-grid2"><div class="mk-ok">Phone: checked</div><div class="mk-ok">Identity: checked</div><div class="mk-card" style="padding:.35rem .6rem;">Business: not applicable</div><div class="mk-card" style="padding:.35rem .6rem;">Competence: not assessed</div></div>
+<div class="mk-h">Portfolio</div><div class="mk-grid3"><div class="mk-tile"></div><div class="mk-tile"></div><div class="mk-tile"></div></div>
+<div class="mk-muted">Reviews are linked to completed jobs only.</div>
+</div><img class="shot-img" src="../../assets/images/products/searchartisans/screens/artisan-profile.png" alt="Artisan profile screen with separate verification levels, portfolio and reviews" loading="lazy" onerror="this.remove()"></div></div><figcaption>Illustrative screen, sample data</figcaption></figure><div class="shot-text"><div class="section-label reveal">Profiles and verification</div><h2 class="section-title reveal" style="transition-delay:.08s;">A profile that shows what was checked and what was not.</h2><p class="reveal" style="transition-delay:.14s;">Every check records who performed it, the source, the date, the method, its scope and its limits. A phone check does not imply an identity check, and neither implies competence.</p><ul class="check-list reveal" style="transition-delay:.2s;"><li>Six separate verification levels</li><li>Portfolio of work and reviews linked to completed jobs</li><li>Provenance preserved through corrections and merges</li></ul></div></div></div></section>
+
+<section class="shot-block alt" aria-label="Requests and quotes"><div class="wrap"><div class="shot-split"><div class="shot-text"><div class="section-label reveal">Requests and quotes</div><h2 class="section-title reveal" style="transition-delay:.08s;">Describe the job once. Compare quotes on the same scope.</h2><p class="reveal" style="transition-delay:.14s;">Clients post one request with photos and scope. Artisans reply with quotes against that scope, and the accepted quote becomes a booking and a work order.</p><p class="reveal" style="transition-delay:.14s;">Substitutions, subcontracting and cancellations follow stated rules, with customer notice and approval.</p><ul class="check-list reveal" style="transition-delay:.2s;"><li>Quotes compared on scope, timing and track record</li><li>Booking and work order created from the accepted quote</li><li>Cancellation windows and no-response handling</li></ul></div><figure class="shot shot-web reveal"><div class="shot-frame"><div class="shot-chrome"><i></i><i></i><i></i><span class="shot-url">searchartisan.com/requests/4821</span></div><div class="shot-screen"><div class="mk">
+<div class="mk-card"><div><b>Request: kitchen sink repair</b><small>Ikeja · posted today · scope and photos attached</small></div><span class="chip chip-sent">3 quotes</span></div>
+<div class="mk-grid3">
+<div class="mk-kpi"><b>Quote A</b>Includes parts<br>Visit Thursday<div class="mk-muted">Rated 4.8</div></div>
+<div class="mk-kpi"><b>Quote B</b>Labour only<br>Visit Friday<div class="mk-muted">Rated 4.5</div></div>
+<div class="mk-kpi"><b>Quote C</b>Includes parts<br>Visit Saturday<div class="mk-muted">New member</div></div></div>
+<div class="mk-ok">Accepting a quote creates the booking and a work order with the agreed scope.</div>
+</div><img class="shot-img" src="../../assets/images/products/searchartisans/screens/quote-compare.png" alt="Request screen comparing three artisan quotes side by side" loading="lazy" onerror="this.remove()"></div></div><figcaption>Illustrative screen, sample data</figcaption></figure></div></div></section>
+
+<section class="shot-block" aria-label="Work and evidence"><div class="wrap"><div class="shot-split flip"><figure class="shot shot-phone reveal"><div class="shot-frame"><div class="shot-phone-bar"><span>9:41</span><span>●●●</span></div><div class="shot-screen"><div class="mk">
+<div class="mk-h">Work order 4821</div>
+<div class="mk-card"><div style="flex:1;"><b>Arrival confirmed</b><small>Both parties confirmed</small></div><span class="chip chip-ok">Done</span></div>
+<div class="mk-card"><div style="flex:1;"><b>Work in progress</b><small>Evidence added</small></div><span class="chip chip-queued">Active</span></div>
+<div class="mk-h">Evidence</div><div class="mk-grid3"><div class="mk-tile"></div><div class="mk-tile"></div><div class="mk-tile"></div></div>
+<div class="mk-card"><div style="flex:1;"><b>Completion</b><small>Client confirmation next</small></div><span class="chip chip-draft">Next</span></div>
+</div><img class="shot-img" src="../../assets/images/products/searchartisans/screens/job-evidence.png" alt="Phone screen of a work order showing arrival confirmation, evidence photos and completion" loading="lazy" onerror="this.remove()"></div></div><figcaption>Illustrative screen, sample data</figcaption></figure><div class="shot-text"><div class="section-label reveal">Work and evidence</div><h2 class="section-title reveal" style="transition-delay:.08s;">The job record becomes the evidence.</h2><p class="reveal" style="transition-delay:.14s;">Arrival confirmation, photographs and completion sit on the work order. That record supports payment, reviews and, when needed, a dispute.</p><ul class="check-list reveal" style="transition-delay:.2s;"><li>Arrival and completion confirmation by both parties</li><li>Change orders and reassignment when an artisan becomes unavailable</li><li>Evidence rules for visibility, retention and appeal</li></ul></div></div></div></section>
+
+<section class="shot-block alt" aria-label="Business tools"><div class="wrap"><div class="shot-split"><div class="shot-text"><div class="section-label reveal">Business tools</div><h2 class="section-title reveal" style="transition-delay:.08s;">A workspace that helps artisans run the business.</h2><p class="reveal" style="transition-delay:.14s;">Beyond being found, artisans need to schedule, track customers and manage a team. The workspace keeps these in one place so the work record builds naturally.</p><ul class="check-list reveal" style="transition-delay:.2s;"><li>Services, scheduling and dispatch</li><li>Customer records, expenses and equipment</li><li>Team members and subcontractors</li></ul></div><figure class="shot shot-web reveal"><div class="shot-frame"><div class="shot-chrome"><i></i><i></i><i></i><span class="shot-url">searchartisan.com/workspace</span></div><div class="shot-screen"><div class="mk">
+<div class="mk-grid3"><div class="mk-kpi"><b>6</b>Jobs this week</div><div class="mk-kpi"><b>3</b>Quotes awaiting reply</div><div class="mk-kpi"><b>2</b>Team members on site</div></div>
+<div class="mk-h">Today</div>
+<div class="mk-card"><div style="flex:1;"><b>Kitchen sink repair · Ikeja</b><small>Assigned to Tunde · 10:00</small></div><span class="chip chip-ok">Booked</span></div>
+<div class="mk-card"><div style="flex:1;"><b>Bathroom pipe replacement · Maryland</b><small>Awaiting customer reply</small></div><span class="chip chip-queued">Quoted</span></div>
+<div class="mk-grid2"><div class="mk-card"><div><b>Customers</b><small>Records and notes</small></div></div><div class="mk-card"><div><b>Equipment</b><small>Service dates</small></div></div></div>
+</div><img class="shot-img" src="../../assets/images/products/searchartisans/screens/artisan-workspace.png" alt="Artisan workspace dashboard showing jobs, quotes, team and customer records" loading="lazy" onerror="this.remove()"></div></div><figcaption>Illustrative screen, sample data</figcaption></figure></div></div></section>
+
+<section class="shot-block" aria-label="Payments and ledger"><div class="wrap"><div class="shot-split flip"><figure class="shot shot-web reveal"><div class="shot-frame"><div class="shot-chrome"><i></i><i></i><i></i><span class="shot-url">searchartisan.com/payments</span></div><div class="shot-screen"><div class="mk">
+<div class="mk-h">Job 4821: payment events</div>
+<div class="mk-card"><div style="flex:1;"><b>Payment initiated</b><small>Via payment provider</small></div><span class="chip chip-sent">Initiated</span></div>
+<div class="mk-card"><div style="flex:1;"><b>Provider confirmation received</b><small>Matched to ledger entry</small></div><span class="chip chip-ok">Reconciled</span></div>
+<div class="mk-card"><div style="flex:1;"><b>Fee recorded</b><small>Platform ledger</small></div><span class="chip chip-ok">Recorded</span></div>
+<div class="mk-card"><div style="flex:1;"><b>Payout to artisan</b><small>Provider settles to saved destination</small></div><span class="chip chip-queued">Pending</span></div>
+<div class="mk-ok">Funds are held and settled by the regulated provider. The platform keeps the auditable record.</div>
+</div><img class="shot-img" src="../../assets/images/products/searchartisans/screens/payments-ledger.png" alt="Payments screen showing ledger events reconciled with a payment provider" loading="lazy" onerror="this.remove()"></div></div><figcaption>Illustrative screen, sample data</figcaption></figure><div class="shot-text"><div class="section-label reveal">Payments and ledger</div><h2 class="section-title reveal" style="transition-delay:.08s;">Money events that reconcile, with funds held by regulated providers.</h2><p class="reveal" style="transition-delay:.14s;">The platform records every payment event, fee, refund and payout in an auditable ledger. Funds are held and settled by the regulated provider.</p><ul class="check-list reveal" style="transition-delay:.2s;"><li>Reconciliation against provider events</li><li>Step-up checks before a payout destination changes</li><li>Refund, chargeback and failed-payment handling</li></ul></div></div></div></section>
+
+<section class="shot-block alt" aria-label="Complaints and disputes"><div class="wrap"><div class="shot-split"><div class="shot-text"><div class="section-label reveal">Complaints and disputes</div><h2 class="section-title reveal" style="transition-delay:.08s;">When something goes wrong, the process is visible.</h2><p class="reveal" style="transition-delay:.14s;">Disputes follow defined states with an evidence window, reasoned decisions and an appeal route. Restricted evidence is visible only to authorised reviewers.</p><ul class="check-list reveal" style="transition-delay:.2s;"><li>Reviewer decisions with recorded reasons</li><li>Appeal for both parties</li><li>Evidence admissibility, retention and visibility rules</li></ul></div><figure class="shot shot-web reveal"><div class="shot-frame"><div class="shot-chrome"><i></i><i></i><i></i><span class="shot-url">searchartisan.com/support/cases/219</span></div><div class="shot-screen"><div class="mk">
+<div class="mk-card"><div><b>Dispute 219: scope not completed</b><small>Opened by client · evidence window open</small></div><span class="chip chip-queued">Under review</span></div>
+<div class="mk-h">Timeline</div>
+<div class="mk-card"><div style="flex:1;"><b>Client raised the issue</b><small>Photos attached</small></div><span class="chip chip-draft">Logged</span></div>
+<div class="mk-card"><div style="flex:1;"><b>Artisan responded</b><small>Completion photos attached</small></div><span class="chip chip-draft">Logged</span></div>
+<div class="mk-card"><div style="flex:1;"><b>Reviewer decision</b><small>Reasons recorded</small></div><span class="chip chip-sent">Pending</span></div>
+<div class="mk-ok">Either party can appeal. Restricted evidence is visible only to authorised reviewers.</div>
+</div><img class="shot-img" src="../../assets/images/products/searchartisans/screens/dispute-case.png" alt="Dispute case screen with timeline, evidence and appeal option" loading="lazy" onerror="this.remove()"></div></div><figcaption>Illustrative screen, sample data</figcaption></figure></div></div></section>
+
+    <section class="demo-section" aria-labelledby="beyond-heading" style="background:var(--white);">
+      <div class="wrap">
+        <div class="section-label reveal">Beyond the Marketplace</div>
+        <h2 id="beyond-heading" class="section-title reveal" style="transition-delay:.08s;">The controls behind a platform people can trust.</h2>
+        <p class="section-lead reveal" style="transition-delay:.16s;">Assisted access, safeguarding, public programmes, enterprise maintenance, credentials and insights each have their own screens and their own rules.</p>
+        <div class="shot-grid">
+<div><figure class="shot shot-phone reveal"><div class="shot-frame"><div class="shot-phone-bar"><span>9:41</span><span>●●●</span></div><div class="shot-screen"><div class="mk-ussd">SearchArtisans
+1. Register as artisan
+2. My jobs
+3. Confirm job complete
+4. Language
+5. Get help
+
+<span class="reply">Reply: 3</span>
+Job 4821: client says work is complete.
+1. Confirm
+2. Raise an issue</div><img class="shot-img" src="../../assets/images/products/searchartisans/screens/ussd.png" alt="USSD menu on a basic phone for registration, job status and confirmations" loading="lazy" onerror="this.remove()"></div></div><figcaption>Illustrative screen, sample data</figcaption></figure><div class="shot-cap-title">USSD for simple, confirmed actions</div><div class="shot-cap-text">USSD starts registration, checks status and confirms simple actions. It is not used for portfolios or long forms.</div></div>
+<div><figure class="shot shot-phone reveal"><div class="shot-frame"><div class="shot-phone-bar"><span>9:41</span><span>●●●</span></div><div class="shot-screen"><div class="mk">
+<div class="mk-alert">Acting on behalf of: Emeka T. (tailor)<br>Agent: A. Bello, ID visible to the user</div>
+<div class="mk-card"><div style="flex:1;"><b>Update service area</b><small>Needs the user to confirm</small></div><span class="chip chip-queued">Awaiting user</span></div>
+<div class="mk-muted">Agents never collect passwords, PINs, one-time codes or payment credentials.</div>
+<div class="mk-card"><div style="flex:1;"><b>Step 2: user confirmation</b><small>Code sent to the user, read out by the user</small></div><span class="chip chip-draft">Next</span></div>
+</div><img class="shot-img" src="../../assets/images/products/searchartisans/screens/agent-console.png" alt="Field agent screen showing acting on behalf of a user with required confirmation" loading="lazy" onerror="this.remove()"></div></div><figcaption>Illustrative screen, sample data</figcaption></figure><div class="shot-cap-title">Agent actions the user must confirm</div><div class="shot-cap-text">Assisted actions show who is acting, require the user to confirm, and are logged and reconciled.</div></div>
+<div><figure class="shot shot-phone reveal"><div class="shot-frame"><div class="shot-phone-bar"><span>9:41</span><span>●●●</span></div><div class="shot-screen"><div class="mk">
+<div class="mk-h">Contribution instruction</div>
+<div class="mk-card"><div style="flex:1;"><b>Recipient</b><small>Approved provider</small></div><span class="chip chip-ok">Authorised</span></div>
+<div class="mk-card"><div style="flex:1;"><b>Amount and frequency</b><small>Chosen and confirmed by you</small></div><span class="chip chip-draft">Yours</span></div>
+<div class="mk-card"><div style="flex:1;"><b>Start and stop</b><small>Change or cancel at any time</small></div><span class="chip chip-draft">Yours</span></div>
+<div class="mk-ok">Nothing is deducted without your valid instruction and an approved provider.</div>
+</div><img class="shot-img" src="../../assets/images/products/searchartisans/screens/mandate.png" alt="Phone screen for a revocable contribution instruction with recipient and cancellation" loading="lazy" onerror="this.remove()"></div></div><figcaption>Illustrative screen, sample data</figcaption></figure><div class="shot-cap-title">Contributions the artisan controls</div><div class="shot-cap-text">Specific, informed and revocable instructions, visible to the artisan, with history and fees shown.</div></div>
+<div><figure class="shot shot-web reveal"><div class="shot-frame"><div class="shot-chrome"><i></i><i></i><i></i><span class="shot-url">searchartisan.com/admin/safeguarding (restricted)</span></div><div class="shot-screen"><div class="mk">
+<div class="mk-alert">Restricted case. Access is limited, logged and reviewed.</div>
+<div class="mk-card"><div><b>Concern raised: placement conditions</b><small>Programme learner · reporter identity protected</small></div><span class="chip chip-queued">Triage</span></div>
+<div class="mk-grid2"><div class="mk-card"><div><b>Referral</b><small>Protocol step 2</small></div></div><div class="mk-card"><div><b>Independent review</b><small>Required for serious cases</small></div></div></div>
+<div class="mk-ok">Anti-retaliation protection applies to the reporter.</div>
+</div><img class="shot-img" src="../../assets/images/products/searchartisans/screens/safeguarding.png" alt="Restricted safeguarding case screen with triage, referral and review steps" loading="lazy" onerror="this.remove()"></div></div><figcaption>Illustrative screen, sample data</figcaption></figure><div class="shot-cap-title">Safeguarding as its own restricted workflow</div><div class="shot-cap-text">Intake, triage, confidentiality, referral and independent review, with protection against retaliation.</div></div>
+<div><figure class="shot shot-web reveal"><div class="shot-frame"><div class="shot-chrome"><i></i><i></i><i></i><span class="shot-url">searchartisan.com/enterprise/sites</span></div><div class="shot-screen"><div class="mk">
+<div class="mk-h">Site: Ikeja branch · Asset register</div>
+<div class="mk-card"><div style="flex:1;"><b>Generator set · Building A</b><small>Preventive service plan · warranty on file</small></div><span class="chip chip-ok">On plan</span></div>
+<div class="mk-card"><div style="flex:1;"><b>Air conditioning unit · Floor 2</b><small>Planned inspection due</small></div><span class="chip chip-queued">Due</span></div>
+<div class="mk-card"><div style="flex:1;"><b>Water pump · Basement</b><small>Breakdown reported · SLA clock running</small></div><span class="chip chip-fix">SLA active</span></div>
+<div class="mk-muted">SLA clock pauses only for recorded reasons, such as waiting for site access.</div>
+</div><img class="shot-img" src="../../assets/images/products/searchartisans/screens/enterprise-maintenance.png" alt="Enterprise maintenance screen with asset register, service plans and SLA clock" loading="lazy" onerror="this.remove()"></div></div><figcaption>Illustrative screen, sample data</figcaption></figure><div class="shot-cap-title">Maintenance managed as a contract</div><div class="shot-cap-text">Asset registers, planned maintenance, SLA clocks, contractor access and change approvals across many sites.</div></div>
+<div><figure class="shot shot-web reveal"><div class="shot-frame"><div class="shot-chrome"><i></i><i></i><i></i><span class="shot-url">searchartisan.com/programmes/cohort-1</span></div><div class="shot-screen"><div class="mk">
+<div class="mk-h">Programme: Skills cohort · Criteria version 2</div>
+<div class="mk-grid3"><div class="mk-kpi"><b>Intake</b>Applications received</div><div class="mk-kpi"><b>Screening</b>Eligibility rules applied</div><div class="mk-kpi"><b>Selection</b>Reviewers declared conflicts</div></div>
+<div class="mk-card"><div style="flex:1;"><b>Decision recorded with reasons</b><small>Applicant notified</small></div><span class="chip chip-ok">Recorded</span></div>
+<div class="mk-card"><div style="flex:1;"><b>Appeal received</b><small>Independent reviewer assigned</small></div><span class="chip chip-queued">Open</span></div>
+<div class="mk-ok">Intake, screening, selection, approval and payment reconciliation are separate roles.</div>
+</div><img class="shot-img" src="../../assets/images/products/searchartisans/screens/programme-console.png" alt="Government programme console with eligibility criteria version, decisions and appeals" loading="lazy" onerror="this.remove()"></div></div><figcaption>Illustrative screen, sample data</figcaption></figure><div class="shot-cap-title">Programmes with decisions that can be traced</div><div class="shot-cap-text">Versioned criteria, conflict declarations, decision reasons, appeals and disbursement reconciliation.</div></div>
+<div><figure class="shot shot-web reveal"><div class="shot-frame"><div class="shot-chrome"><i></i><i></i><i></i><span class="shot-url">searchartisan.com/learning/placements</span></div><div class="shot-screen"><div class="mk">
+<div class="mk-h">Apprentice placement · Learning agreement v2</div>
+<div class="mk-card"><div style="flex:1;"><b>Host workplace suitability</b><small>Checked before placement</small></div><span class="chip chip-ok">Passed</span></div>
+<div class="mk-card"><div style="flex:1;"><b>Supervisor eligibility and capacity</b><small>Recorded</small></div><span class="chip chip-ok">Passed</span></div>
+<div class="mk-card"><div style="flex:1;"><b>Assessment</b><small>Independent assessor assigned</small></div><span class="chip chip-sent">In progress</span></div>
+<div class="mk-card"><div style="flex:1;"><b>Credential reference</b><small>Issuer confirmation required</small></div><span class="chip chip-draft">Not issued</span></div>
+<div class="mk-muted">Credentials name the authorised issuer. The platform does not confer qualifications.</div>
+</div><img class="shot-img" src="../../assets/images/products/searchartisans/screens/credentials.png" alt="Learning placement screen with suitability checks, assessment and issuer-confirmed credential" loading="lazy" onerror="this.remove()"></div></div><figcaption>Illustrative screen, sample data</figcaption></figure><div class="shot-cap-title">Apprenticeship with safeguards and issuers</div><div class="shot-cap-text">Placement suitability, versioned learning agreements, independent assessment and issuer-confirmed credentials.</div></div>
+<div><figure class="shot shot-web reveal"><div class="shot-frame"><div class="shot-chrome"><i></i><i></i><i></i><span class="shot-url">searchartisan.com/insights</span></div><div class="shot-screen"><div class="mk">
+<div class="mk-h">National Artisan Insights · Dataset card</div>
+<div class="mk-grid2"><div class="mk-kpi"><b>Platform estimate</b>Dataset type</div><div class="mk-kpi"><b>Method noted</b>Collection method</div></div>
+<div class="mk-card"><div><b>Coverage</b><small>Population, trades and areas covered, with exclusions stated</small></div></div>
+<div class="mk-card"><div><b>Quality</b><small>Missingness, sample size and suppression rules</small></div></div>
+<div class="mk-card"><div><b>Limits</b><small>Known biases and how representative it is</small></div></div>
+</div><img class="shot-img" src="../../assets/images/products/searchartisans/screens/insights.png" alt="Dataset card showing coverage, quality and limits for a published insight" loading="lazy" onerror="this.remove()"></div></div><figcaption>Illustrative screen, sample data</figcaption></figure><div class="shot-cap-title">Insights that state their limits</div><div class="shot-cap-text">Every dataset carries coverage, method, quality and representativeness notes before it is published.</div></div>
+<div><figure class="shot shot-web reveal"><div class="shot-frame"><div class="shot-chrome"><i></i><i></i><i></i><span class="shot-url">searchartisan.com/admin/registry</span></div><div class="shot-screen"><div class="mk">
+<div class="mk-h">Identity resolution case</div>
+<div class="mk-grid2"><div class="mk-card"><div><b>Record A</b><small>Phone ending 41</small></div></div><div class="mk-card"><div><b>Record B</b><small>Phone ending 87</small></div></div></div>
+<div class="mk-card"><div><b>Match confidence</b><small>Manual review required in this band</small></div><span class="chip chip-queued">Review</span></div>
+<div class="mk-ok">History and prior identifiers are preserved. The person can challenge a false match.</div>
+</div><img class="shot-img" src="../../assets/images/products/searchartisans/screens/identity-resolution.png" alt="Registry screen for duplicate review with match confidence and challenge route" loading="lazy" onerror="this.remove()"></div></div><figcaption>Illustrative screen, sample data</figcaption></figure><div class="shot-cap-title">Duplicate review and correction</div><div class="shot-cap-text">Duplicate detection bands, manual review, appeal routes and preserved provenance through merges.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="split-section bg-alt" aria-labelledby="access-heading">
       <div class="wrap">
         <div class="split-grid">
           <div class="split-image ds-img reveal">
-            <img src="../../assets/images/products/searchartisans/searchartisans-artisan.jpg" alt="Nigerian carpenter showing a finished wardrobe to a client in a Lagos home while the client looks at photos on a phone" width="800" height="600" loading="lazy" onerror="this.style.visibility='hidden'">
+            <img src="../../assets/images/products/searchartisans/searchartisans-channels.jpg" alt="Field agent helping a tailor register on a tablet outside a market stall while the tailor reviews the details" width="800" height="600" loading="lazy" onerror="this.style.visibility='hidden'">
           </div>
-          <div class="split-content">
-            <div class="section-label reveal">More Than a Directory</div>
-            <h2 id="more-heading" class="section-title reveal" style="transition-delay:.08s;">Skilled work is everywhere. Trusted records of it are not.</h2>
-            <p class="reveal" style="transition-delay:.16s;">Most artisans in Nigeria are found by word of mouth, and their reputation stops where their network ends. Clients take a risk each time they hire, because there is no portable record of who did what, how well, and for whom.</p>
-            <p class="reveal" style="transition-delay:.22s;">SearchArtisans gives each artisan a structured profile that goes beyond a name and phone number: trade category, service zone, a portfolio of work and client reviews. Artisans subscribe for ₦2,000 a year for a national client base, project leads and business support tools.</p>
-            <p class="reveal" style="transition-delay:.28s;"><strong>Over time, the same records become more useful.</strong> A history of completed work can support access to credit, and aggregated, anonymous data can inform workforce planning.</p>
-            <div class="link-row reveal" style="transition-delay:.32s;"><a class="btn-solid" href="https://searchartisan.com" target="_blank" rel="noopener" aria-label="Visit searchartisan.com (opens searchartisan.com in a new tab)">Visit searchartisan.com</a></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="hiw-section" id="platform" aria-labelledby="hiw-heading">
-      <div class="wrap">
-        <div class="section-label reveal">The Job Lifecycle</div>
-        <h2 id="hiw-heading" class="section-title reveal" style="transition-delay:.08s;">One reliable loop from first search to settled job.</h2>
-        <p class="section-lead reveal" style="transition-delay:.16s;">SearchArtisans is designed around a single transaction loop, with explicit rules for what happens when something goes wrong. Which parts are available at any time depends on the release stage described below.</p>
-        <div class="hiw-grid">
-          <div class="hiw-steps">
-            <div class="hiw-step reveal">
-              <div class="hiw-step-num" aria-hidden="true">1</div>
-              <div class="hiw-step-body">
-                <h3>Discover</h3>
-                <p>A client searches by trade and location and compares artisan profiles, work samples and reviews.</p>
-              </div>
-            </div>
-            <div class="hiw-step reveal" style="transition-delay:0.08s;">
-              <div class="hiw-step-num" aria-hidden="true">2</div>
-              <div class="hiw-step-body">
-                <h3>Request and quote</h3>
-                <p>The client describes the job. Interested artisans respond with quotes, and the client chooses.</p>
-              </div>
-            </div>
-            <div class="hiw-step reveal" style="transition-delay:0.16s;">
-              <div class="hiw-step-num" aria-hidden="true">3</div>
-              <div class="hiw-step-body">
-                <h3>Book and plan</h3>
-                <p>The accepted quote becomes a booking and a work order, with a scope both sides can see.</p>
-              </div>
-            </div>
-            <div class="hiw-step reveal" style="transition-delay:0.24s;">
-              <div class="hiw-step-num" aria-hidden="true">4</div>
-              <div class="hiw-step-body">
-                <h3>Deliver and evidence</h3>
-                <p>The artisan completes the work and records evidence. The client confirms, or raises an issue.</p>
-              </div>
-            </div>
-            <div class="hiw-step reveal" style="transition-delay:0.32s;">
-              <div class="hiw-step-num" aria-hidden="true">5</div>
-              <div class="hiw-step-body">
-                <h3>Pay, review and resolve</h3>
-                <p>Payment is recorded, the client reviews the job, and any disagreement follows a defined dispute route.</p>
-              </div>
-            </div>
-          </div>
-          <div class="hiw-image ds-img reveal" style="transition-delay:.12s;">
-            <img src="../../assets/images/products/searchartisans/searchartisans-process.jpg" alt="Plumber photographing a completed pipe repair under a kitchen sink with a phone to attach to a job record" width="600" height="750" loading="lazy" onerror="this.style.visibility='hidden'">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="features-section" aria-labelledby="features-heading">
-      <div class="wrap">
-        <div class="section-label reveal">Capabilities</div>
-        <h2 id="features-heading" class="section-title reveal" style="transition-delay:.08s;">Nine capability areas, built on shared identity, job and evidence records.</h2>
-        <p class="section-lead reveal" style="transition-delay:.16s;">Each capability draws on the same trusted records instead of keeping its own copy, which keeps profiles, jobs and payments consistent. Some capabilities are live today, others are in design or pilot. See the delivery approach below for how each is introduced.</p>
-        <div class="features-grid">
-          <article class="feature-card reveal">
-            <div class="feature-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg></div>
-            <h3>Discovery and profiles</h3>
-            <p>Search by trade, service area and availability. Profiles carry trade categories, a portfolio of work and client reviews.</p>
-          </article>
-          <article class="feature-card reveal" style="transition-delay:0.08s;">
-            <div class="feature-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.4 8.2-8 9-4.6-.8-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
-            <h3>Scoped verification</h3>
-            <p>Phone, identity, business, association, qualification and competence checks are recorded separately, each with its source, date and limits.</p>
-          </article>
-          <article class="feature-card reveal" style="transition-delay:0.16s;">
-            <div class="feature-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/></svg></div>
-            <h3>Requests, quotes and bookings</h3>
-            <p>Clients describe the job, artisans respond with quotes, and an accepted quote becomes a booking both sides can track.</p>
-          </article>
-          <article class="feature-card reveal">
-            <div class="feature-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
-            <h3>Work orders and evidence</h3>
-            <p>Photographs, notes and completion confirmation are attached to the job, creating a record that supports payment, reviews and disputes.</p>
-          </article>
-          <article class="feature-card reveal" style="transition-delay:0.08s;">
-            <div class="feature-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M3 10h18M16 15h2"/></svg></div>
-            <h3>Payments and ledger</h3>
-            <p>Platform money events are recorded in an auditable ledger. Regulated payment providers hold and settle funds, not SearchArtisans.</p>
-          </article>
-          <article class="feature-card reveal" style="transition-delay:0.16s;">
-            <div class="feature-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/></svg></div>
-            <h3>Reviews, complaints and disputes</h3>
-            <p>Reviews are tied to completed jobs. Complaints and disputes follow defined steps, with evidence rules and a route to appeal.</p>
-          </article>
-          <article class="feature-card reveal">
-            <div class="feature-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></div>
-            <h3>Business tools for artisans</h3>
-            <p>Services and pricing, customer records, scheduling, team members, expenses and equipment, kept in one workspace.</p>
-          </article>
-          <article class="feature-card reveal" style="transition-delay:0.08s;">
-            <div class="feature-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/></svg></div>
-            <h3>Assisted access</h3>
-            <p>Mobile web that works on low-end phones and weak networks, backed by assisted channels for people who cannot rely on a smartphone.</p>
-          </article>
-          <article class="feature-card reveal" style="transition-delay:0.16s;">
-            <div class="feature-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V9l8-5 8 5v12"/><path d="M9 21v-6h6v6M9 11h.01M15 11h.01"/></svg></div>
-            <h3>Enterprise and multi-site work</h3>
-            <p>Organisations manage sites, contracts, service levels and recurring maintenance across many locations.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="demo-section" aria-labelledby="demo-heading">
-      <div class="wrap">
-        <div class="section-label reveal">Inside the Platform</div>
-        <h2 id="demo-heading" class="section-title reveal" style="transition-delay:.08s;">Trust you can read, not a badge you have to take on faith.</h2>
-        <p class="section-lead reveal" style="transition-delay:.16s;">A client sees exactly which checks an artisan has passed and which they have not. A job shows exactly where it stands.</p>
-        <div class="demo-grid">
-          <figure class="demo-card reveal"><div class="demo-bar"><span class="demo-dot"></span><span class="demo-dot"></span><span class="demo-dot"></span><span class="demo-title">Artisan profile: verification levels</span></div><div class="demo-row"><div>Phone number<small>Confirmed by one-time code</small></div><span class="chip chip-ok">Checked</span></div><div class="demo-row"><div>Identity<small>Document and source recorded</small></div><span class="chip chip-ok">Checked</span></div><div class="demo-row"><div>Business<small>Registration evidence on file</small></div><span class="chip chip-sent">In review</span></div><div class="demo-row"><div>Association<small>Membership not yet confirmed</small></div><span class="chip chip-draft">Not checked</span></div><div class="demo-row"><div>Qualification<small>Issuer confirmation pending</small></div><span class="chip chip-queued">Pending</span></div><div class="demo-row"><div>Competence<small>No assessment recorded</small></div><span class="chip chip-draft">Not checked</span></div></figure>
-          <figure class="demo-card reveal"><div class="demo-bar"><span class="demo-dot"></span><span class="demo-dot"></span><span class="demo-dot"></span><span class="demo-title">Job tracker</span></div><div class="demo-row"><div>Request received<small>Kitchen sink repair, Ikeja</small></div><span class="chip chip-sent">Open</span></div><div class="demo-row"><div>Quote accepted<small>Scope and price agreed</small></div><span class="chip chip-ok">Agreed</span></div><div class="demo-row"><div>Booked<small>Visit confirmed by both sides</small></div><span class="chip chip-ok">Confirmed</span></div><div class="demo-row"><div>Work completed<small>Photos added by the artisan</small></div><span class="chip chip-queued">Awaiting client</span></div><div class="demo-row"><div>Client confirmation<small>Payment recorded through the payment provider</small></div><span class="chip chip-draft">Next</span></div></figure>
-        </div>
-        <p class="demo-caption reveal">Illustrative interface with sample data, shown to explain how information is presented.</p>
-      </div>
-    </section>
-
-    <section class="split-section" aria-labelledby="access-heading">
-      <div class="wrap">
-        <div class="split-grid">
           <div class="split-content">
             <div class="section-label reveal">Assisted Access</div>
             <h2 id="access-heading" class="section-title reveal" style="transition-delay:.08s;">Designed for people who cannot count on a smartphone.</h2>
-            <p class="reveal" style="transition-delay:.16s;">A national platform cannot assume smartphone ownership, cheap data or constant connectivity. SearchArtisans is designed around a mobile web experience that works on low-end phones, supported by USSD, voice, WhatsApp, a contact centre and field agents.</p>
-            <p class="reveal" style="transition-delay:.22s;">Each channel does what it does well. USSD starts registration and confirms simple actions. It is not used for rich portfolios or long forms. Assistance is useful only when it is accountable, so the design sets firm controls.</p>
-            <ul class="check-list reveal" style="transition-delay:.28s;">
-              <li>Every consequential action taken for a user by an agent or call-centre officer needs the user's own confirmation.</li>
-              <li>Agents show a visible identity and never collect passwords, PINs, one-time codes or payment credentials.</li>
-              <li>Agent devices can be registered, time-limited and revoked remotely, and captured records are reconciled daily.</li>
-              <li>Recovery routes exist for lost phones, SIM swaps and reassigned numbers, and users can dispute actions they did not authorise.</li>
-            </ul>
-          </div>
-          <div class="split-image ds-img reveal" style="transition-delay:.08s;">
-            <img src="../../assets/images/products/searchartisans/searchartisans-channels.jpg" alt="Field agent helping a tailor register on a tablet outside a market stall while the tailor reviews the details" width="800" height="600" loading="lazy" onerror="this.style.visibility='hidden'">
+            <p class="reveal" style="transition-delay:.16s;">A national platform cannot assume smartphone ownership, cheap data or constant connectivity. Each channel does what it does well, and no channel pretends to do everything. USSD starts registration and confirms simple actions. It is not used for rich portfolios or long forms.</p>
+            <p class="reveal" style="transition-delay:.22s;">Assistance is useful only when it is accountable. Every consequential action taken for a user needs that user's confirmation, and agents are identifiable, time-limited and reconciled daily.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="stats-band" aria-label="Platform at a glance">
+    <section class="stats-band" aria-label="Platform scope">
       <div class="wrap">
         <div class="stats-grid">
-          <div class="stat-item reveal"><div class="stat-num">₦2,000</div><div class="stat-label">Annual artisan subscription for a profile and national visibility</div></div>
-          <div class="stat-item reveal" style="transition-delay:.08s;"><div class="stat-num">₦333</div><div class="stat-label">Referral reward when a referred artisan subscribes</div></div>
-          <div class="stat-item reveal" style="transition-delay:.16s;"><div class="stat-num">6</div><div class="stat-label">Verification levels in the design, shown separately and never merged</div></div>
-          <div class="stat-item reveal" style="transition-delay:.24s;"><div class="stat-num">6</div><div class="stat-label">Access channels in the platform design, each with defined limits</div></div>
+          <div class="stat-item reveal"><div class="stat-num">13</div><div class="stat-label">Bounded contexts, each with named ownership of its records</div></div>
+          <div class="stat-item reveal" style="transition-delay:.08s;"><div class="stat-num">6</div><div class="stat-label">Verification levels, shown separately and never merged</div></div>
+          <div class="stat-item reveal" style="transition-delay:.16s;"><div class="stat-num">17</div><div class="stat-label">Abuse cases in the threat-model scope</div></div>
+          <div class="stat-item reveal" style="transition-delay:.24s;"><div class="stat-num">12</div><div class="stat-label">Exit gates before a pilot is widened</div></div>
         </div>
       </div>
     </section>
 
-    <section class="security-section" aria-labelledby="trust-heading">
+    <section class="features-section" id="features" aria-labelledby="fa-heading">
       <div class="wrap">
-        <div class="security-grid">
-          <div>
-            <div class="section-label reveal">Trust, Safety and Safeguarding</div>
-            <h2 id="trust-heading" class="section-title reveal" style="transition-delay:.08s;">Trust is built from evidence and accountability.</h2>
-            <div class="security-items">
-              <div class="security-item reveal" style="transition-delay:0.12s;">
-                <div class="security-check"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div>
-                <div>
-                  <h3>Evidence before badges</h3>
-                  <p>A single "verified" badge never stands in for every check. Each level of assurance shows who checked what, when, and what the check does not cover.</p>
-                </div>
-              </div>
-              <div class="security-item reveal" style="transition-delay:0.18s;">
-                <div class="security-check"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div>
-                <div>
-                  <h3>Recovery as strong as sign-in</h3>
-                  <p>Lost phones, SIM swaps and number changes are handled through stepped-up checks, so a stolen number cannot become a stolen profile.</p>
-                </div>
-              </div>
-              <div class="security-item reveal" style="transition-delay:0.24s;">
-                <div class="security-check"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div>
-                <div>
-                  <h3>Scam and arrival controls</h3>
-                  <p>Job arrival confirmation, scam reporting and complaint handling help protect clients and artisans from fake requests and fake providers.</p>
-                </div>
-              </div>
-              <div class="security-item reveal" style="transition-delay:0.30s;">
-                <div class="security-check"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div>
-                <div>
-                  <h3>Safeguarding by design</h3>
-                  <p>Where minors or apprentices are involved, programmes need age rules, guardian consent, workplace suitability checks and a confidential route to raise concerns.</p>
-                </div>
-              </div>
-              <div class="security-item reveal" style="transition-delay:0.36s;">
-                <div class="security-check"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div>
-                <div>
-                  <h3>Accountable staff access</h3>
-                  <p>Sensitive actions require specific permissions, are logged, and are reviewed. Access to identity and safeguarding evidence is restricted.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="security-image ds-img reveal" style="transition-delay:.08s;">
-            <img src="../../assets/images/products/searchartisans/searchartisans-trust.jpg" alt="Support team member at a desk in a Lagos office reviewing a verification case on a monitor while on a call" width="800" height="600" loading="lazy" onerror="this.style.visibility='hidden'">
-          </div>
+        <div class="section-label reveal">Platform Feature Architecture</div>
+        <h2 id="fa-heading" class="section-title reveal" style="transition-delay:.08s;">Twelve capability groups, specified end to end.</h2>
+        <p class="section-lead reveal" style="transition-delay:.16s;">The full scope of the platform, grouped by capability. Open a group to see what it covers.</p>
+        <div class="fa-list">
+          <details class="fa" open>
+            <summary><span class="fa-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg></span><div><h3>Marketplace and job lifecycle</h3><p>Discovery to dispute on one transaction loop</p></div><span class="fa-caret" aria-hidden="true"></span></summary>
+            <ul><li>Search and matching by trade, location and availability</li><li>Job requests, leads and quotes against a shared scope</li><li>Bookings and work orders with agreed scope and change orders</li><li>Execution evidence: arrival confirmation, photographs, notes and completion</li><li>Payment, refund and payout events tied to the job</li><li>Reviews linked to completed jobs only</li><li>Complaints and disputes with defined steps, evidence rules and appeal</li><li>One canonical state machine for lead, request, quote, booking, work order, payment, refund, payout, complaint and dispute</li><li>Rules for who can trigger each transition, including customer confirmation, provider confirmation, staff approval or dual control</li><li>Timeouts, expiry, retries, cancellation windows, no-response handling and abandoned workflows</li><li>Handling of disagreement over arrival, scope, completion, quality or payment</li><li>Reassignment when an artisan is suspended, unavailable, unreachable or replaced</li><li>Team-member substitution and subcontracting with customer notice and approval</li><li>Clear fee and protection rules if a customer books outside the platform after discovery</li></ul>
+          </details>
+          <details class="fa">
+            <summary><span class="fa-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.4 8.2-8 9-4.6-.8-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><div><h3>Artisan identity, registry and verification</h3><p>A person record separate from profile, business and membership</p></div><span class="fa-caret" aria-hidden="true"></span></summary>
+            <ul><li>A canonical person record, kept distinct from artisan profile, business, membership and public listing</li><li>Six verification levels: phone, identity, business, association, qualification and competence</li><li>For every check: who performed it, source, date, method, confidence, scope, expiry and limitations</li><li>Duplicate detection with confidence bands and manual review</li><li>A route for people to challenge a false match, merged record or mistaken suspension</li><li>Provenance and prior identifiers preserved through corrections and merges</li><li>Record lifecycle states: provisional, active, restricted, dormant, deceased, duplicate-linked, disputed, suspended, revoked and archived</li><li>Public-profile visibility kept separate from internal registry retention</li><li>Reactivation and status restoration processes</li><li>A named data steward, with rules on who may create, correct, link, merge, freeze, export and disclose records</li><li>A governance model for the registry that is decided before national identity connectors are built</li></ul>
+          </details>
+          <details class="fa">
+            <summary><span class="fa-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><div><h3>Trust, safety and safeguarding</h3><p>Controls for clients, artisans, learners and apprentices</p></div><span class="fa-caret" aria-hidden="true"></span></summary>
+            <ul><li>Arrival verification, scam reporting and fake-request controls</li><li>Safety escalation and complaint handling</li><li>Guarantors, references and character certificates used only where proportionate, with alternatives and appeal, never as universal barriers</li><li>Age eligibility rules for each account and programme type</li><li>Guardian consent and verification where the law requires it</li><li>Detection and prevention of hazardous or prohibited work involving minors</li><li>Workplace suitability assessment and supervisor eligibility, capacity and conduct requirements</li><li>Restrictions on inappropriate one-to-one communication between adults and minors</li><li>Safeguarding incident intake, triage, confidentiality, escalation and referral</li><li>Anti-exploitation controls covering coercion, unpaid productive labour, withheld documents, harassment and unsafe accommodation</li><li>Protection against retaliation, independent review of serious cases and restricted access to sensitive evidence</li><li>A documented mandatory-reporting and referral protocol where it applies</li></ul>
+          </details>
+          <details class="fa">
+            <summary><span class="fa-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/></svg></span><div><h3>Assisted access and field agents</h3><p>Seven channels, each with defined capabilities and limits</p></div><span class="fa-caret" aria-hidden="true"></span></summary>
+            <ul><li>USSD for registration, language choice, status checks and simple confirmations</li><li>Voice (IVR) for guided help, status, reminders and call-backs, with caller authentication</li><li>WhatsApp for guided conversations, notifications and evidence, with account-takeover safeguards</li><li>Contact centre for assisted completion and exception handling, with attributable and auditable agent actions</li><li>Field agents and service desks for onboarding, document capture and assisted recovery</li><li>Mobile web and PWA for the full core marketplace and artisan workspace on low-end devices and unstable networks</li><li>Optional native app for advanced workflows, never a prerequisite for essential services</li><li>User confirmation of every consequential assisted action, with visible agent identity and "acting on behalf of" state</li><li>Agents never collect passwords, PINs, one-time codes or payment credentials</li><li>Agent device registration, access expiry and remote revocation</li><li>Daily reconciliation of agent-captured records, random quality checks and independent call-backs</li><li>An agent complaint and whistleblowing channel, outage and failover procedures, and a route to dispute unauthorised actions</li></ul>
+          </details>
+          <details class="fa">
+            <summary><span class="fa-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M3 10h18M16 15h2"/></svg></span><div><h3>Payments, finance and economic inclusion</h3><p>Platform ledger, regulated partners</p></div><span class="fa-caret" aria-hidden="true"></span></summary>
+            <ul><li>Payment provider abstraction and an auditable platform ledger</li><li>Refunds, fees, settlement and payouts, with platform ledger entries kept apart from provider-held balances</li><li>Referrals to pensions, insurance, credit and equipment finance through regulated partners</li><li>Open banking only where participant status, approvals and customer permission allow</li><li>A financial role classification for every journey: directory, referral channel, technical provider, data recipient, payment facilitator, agent or intermediary</li><li>Partner authorisation records covering licence, permitted products, territories and review dates</li><li>No product is activated only because a partner record exists</li><li>Contribution instructions that are specific, informed and revocable, showing amount, frequency, recipient, fees, start and stop dates and history</li><li>Explicit confirmation before any contribution instruction changes</li><li>Handling of failed deductions, reversals, refunds and provider disputes</li><li>A platform score never presented as a lender's credit decision</li><li>Data-sharing scope, purpose, duration, recipient, onward sharing and withdrawal defined for each journey</li></ul>
+          </details>
+          <details class="fa">
+            <summary><span class="fa-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M6 21h12M5 7h14M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/></svg></span><div><h3>Government and public programmes</h3><p>Public money and public benefit, with oversight</p></div><span class="fa-caret" aria-hidden="true"></span></summary>
+            <ul><li>Programme sponsor, fund owner, delivery owner and accountable approving authority</li><li>Versioned eligibility criteria and selection methodology</li><li>Conflict-of-interest declarations for reviewers and programme staff</li><li>Separation of intake, eligibility screening, selection, approval and payment reconciliation</li><li>Decision reasons and applicant appeal</li><li>An audit trail for criteria changes and exceptions</li><li>Beneficiary identity and duplicate-benefit checks for a lawful purpose</li><li>Procurement and vendor selection controls</li><li>Disbursement reconciliation against approved beneficiaries and milestones</li><li>Fraud allegation, whistleblowing and investigation workflow</li><li>Public reporting that separates inputs, outputs, outcomes and impact</li><li>Programme closure, record retention and independent evaluation</li></ul>
+          </details>
+          <details class="fa">
+            <summary><span class="fa-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V9l8-5 8 5v12"/><path d="M9 21v-6h6v6M9 11h.01M15 11h.01"/></svg></span><div><h3>Enterprise maintenance and assets</h3><p>Maintenance as a contract, not a pile of jobs</p></div><span class="fa-caret" aria-hidden="true"></span></summary>
+            <ul><li>A customer-owned asset register with site, building, room, equipment and component identifiers</li><li>Asset condition, warranty, service history and criticality</li><li>Preventive maintenance plans and service intervals</li><li>Inspection forms and statutory inspection evidence where relevant</li><li>Service-level clocks with defined start, stop and pause reasons</li><li>Planned and unplanned work, and parts and materials reservation, use and returns</li><li>Contractor access permits and site safety induction</li><li>Change control and variation approvals</li><li>Recurring invoice and contract billing rules</li><li>Contract renewal, expiry and exit</li><li>Vendor substitution and continuity</li></ul>
+          </details>
+          <details class="fa">
+            <summary><span class="fa-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.4 2.7 3 6 3s6-1.6 6-3v-4.5"/></svg></span><div><h3>Learning, apprenticeship and credentials</h3><p>Work-based learning with safeguards and issuers</p></div><span class="fa-caret" aria-hidden="true"></span></summary>
+            <ul><li>Learner age and eligibility rules for each pathway</li><li>Host-workplace suitability and supervisor capacity checks</li><li>Versioned learning agreements with sign-off</li><li>Stipend, allowance and expense rules where they apply</li><li>Safeguarding and grievance response times</li><li>Evidence ownership, consent, portability and retention rules</li><li>Assessor independence and conflict-of-interest controls</li><li>Recognition of prior learning for artisans with informal learning histories</li><li>Credential records that name the authorised issuer and verification source</li><li>Handling for credential correction, suspension and revocation</li><li>Learner withdrawal, transfer and placement-failure processes</li><li>Outcome follow-up with consent and retention controls</li></ul>
+          </details>
+          <details class="fa">
+            <summary><span class="fa-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16v-5M13 16V8M18 16v-8"/></svg></span><div><h3>National Artisan Insights and open data</h3><p>Platform insight, labelled as such</p></div><span class="fa-caret" aria-hidden="true"></span></summary>
+            <ul><li>Datasets labelled as platform insight, not official statistics, unless a formal partnership justifies more</li><li>Disclosure of population covered, exclusions, collection method and source systems</li><li>Period covered, last refresh, geographic and trade coverage</li><li>Missingness, data-quality indicators, sample size and suppression rules</li><li>Definitions, calculation method, known biases and limits to representativeness</li><li>Dataset versioning, reproducibility and publication rollback</li><li>Indicative price guidance based on enough comparable observations, designed to avoid price coordination</li></ul>
+          </details>
+          <details class="fa">
+            <summary><span class="fa-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><div><h3>Privacy, security and account protection</h3><p>Evidence of operation, not only a list of controls</p></div><span class="fa-caret" aria-hidden="true"></span></summary>
+            <ul><li>A record for each processing activity: purpose, lawful basis, data categories, recipients, retention, transfers and security controls</li><li>A lawful basis decided for each purpose, with consent used where it is the right basis and withdrawable</li><li>Data protection impact assessment decisions and a data-subject request process</li><li>Protection against SIM swap, number reassignment, lost devices and account takeover</li><li>Account recovery that is never weaker than sign-in, with step-up checks and cooling-off for sensitive changes</li><li>Notification to the previous contact channel where safe, and revocation of sessions after compromise</li><li>Just-in-time privileged access with approval and expiry, and break-glass access with immediate alerting and review</li><li>Separation of duties for verification, payout, refund, dispute, programme selection and assessment</li><li>Restricted access to safeguarding and identity evidence, export monitoring and periodic access recertification</li><li>Staff and agent offboarding with immediate access revocation</li></ul>
+          </details>
+          <details class="fa">
+            <summary><span class="fa-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 5.5a3 3 0 0 1 0 5.8M18 14.4c2 .7 3.4 2.6 3.4 5.6"/></svg></span><div><h3>Governance, continuity and operations</h3><p>Accountable people, not only admin screens</p></div><span class="fa-caret" aria-hidden="true"></span></summary>
+            <ul><li>Public-interest governance and independent oversight, defined with clear authority and limits</li><li>Clear roles for data controllers, processors and registry operation</li><li>Continuity, escrow, step-in and exit arrangements</li><li>A conflict-of-interest and gifts policy, and a whistleblowing and anti-retaliation policy</li><li>A safeguarding policy and referral protocol</li><li>A public reporting and transparency standard</li><li>A policy and control register with owner, approver, version and evidence</li><li>Accountable teams and service levels for registry stewardship, verification, support, trust and safety, safeguarding and financial operations</li><li>Accountable teams for partners, data protection, security operations, programmes, learning, data quality and continuity</li><li>Regulatory change monitoring with applicability reviews and evidence owners</li></ul>
+          </details>
+          <details class="fa">
+            <summary><span class="fa-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></span><div><h3>Architecture and integration standards</h3><p>Built to be operated and audited</p></div><span class="fa-caret" aria-hidden="true"></span></summary>
+            <ul><li>Thirteen bounded contexts with explicit ownership, interfaces and data rules</li><li>A named system of record for each core entity, with no duplicate masters</li><li>A tenant model with data isolation and controlled cross-tenant and operator access</li><li>Person, login account, organisation, membership, profile, credential and verification assertion kept separate</li><li>Event standards: naming, schema versioning, idempotency, ordering, replay and dead-letter handling</li><li>API standards: authentication, scopes, pagination, rate limits, errors, versioning, deprecation and partner certification</li><li>Separate transactional, search, media, audit and analytics stores with retention ownership</li><li>Security architecture: trust boundaries, secrets, encryption, key management, threat modelling and testing</li><li>Resilience: service objectives, recovery objectives, failover, backup restoration and degraded-mode behaviour</li><li>A workload model for artisans, sessions, searches, jobs, payments, media, messaging and batch loads before any scale claim is made</li></ul>
+          </details>
         </div>
       </div>
     </section>
 
-    <section class="split-section bg-alt" aria-labelledby="fin-heading">
+    <section class="split-section" aria-labelledby="fin-heading">
       <div class="wrap">
         <div class="split-grid">
-          <div class="split-image ds-img reveal">
-            <img src="../../assets/images/products/searchartisans/searchartisans-finance.jpg" alt="Artisan and a financial institution officer reviewing a printed work history at a desk in a bank branch office" width="800" height="600" loading="lazy" onerror="this.style.visibility='hidden'">
-          </div>
           <div class="split-content">
             <div class="section-label reveal">Capital and Financial Access</div>
             <h2 id="fin-heading" class="section-title reveal" style="transition-delay:.08s;">A work history that can open doors to finance.</h2>
-            <p class="reveal" style="transition-delay:.16s;">Self-employed artisans are often invisible to lenders because they have no formal record. SearchArtisans builds one, with the artisan's consent, and keeps the lines between platform and regulated provider clear.</p>
-            <ul class="check-list reveal" style="transition-delay:.22s;">
-              <li><strong>A record that can support credit.</strong> Completed jobs, payments and reviews form a work history an artisan can choose to share with a lender. The lender makes the decision.</li>
-              <li><strong>Partner-led financial products.</strong> Insurance, equipment finance and savings are offered through regulated partners. A product is switched on only after the partner's authority and the platform's role are confirmed.</li>
-              <li><strong>Contributions the artisan controls.</strong> Any recurring contribution is a specific, informed instruction with amount, frequency and recipient shown, and it can be changed or stopped by the artisan.</li>
-              <li><strong>Scores are not credit decisions.</strong> A platform reputation score is never presented as a lender's credit decision.</li>
-            </ul>
+            <p class="reveal" style="transition-delay:.16s;">Self-employed artisans are often invisible to lenders because they have no formal record. SearchArtisans builds one, with the artisan's consent, and keeps the lines between platform and regulated provider clear. Lending decisions stay with the lender, and a platform score is never presented as a credit decision.</p>
+            <p class="reveal" style="transition-delay:.22s;">Financial journeys are activated one at a time, only after the provider's authority and the platform's role have been confirmed.</p>
+          </div>
+          <div class="split-image ds-img reveal" style="transition-delay:.08s;">
+            <img src="../../assets/images/products/searchartisans/searchartisans-finance.jpg" alt="Artisan and a financial institution officer reviewing a printed work history at a desk in a bank branch office" width="800" height="600" loading="lazy" onerror="this.style.visibility='hidden'">
           </div>
         </div>
       </div>
     </section>
 
-    <section class="audience-section" aria-labelledby="inst-heading">
+    <section class="split-section bg-alt" aria-labelledby="trust-heading">
       <div class="wrap">
-        <div class="section-label reveal">Institutions and Programmes</div>
-        <h2 id="inst-heading" class="section-title reveal" style="transition-delay:.08s;">Public programmes, enterprise contracts and training, with the controls each one needs.</h2>
-        <p class="section-lead reveal" style="transition-delay:.16s;">Institutional work carries higher stakes than a single job. The platform treats money, identity, safety and public benefit as areas that need explicit rules.</p>
-        <div class="audience-grid">
-          <div class="audience-card reveal">
-            <div class="audience-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M6 21h12M5 7h14M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/></svg></div>
-            <h3>Government and public programmes</h3>
-            <p>Programmes need versioned eligibility rules, conflict-of-interest checks, recorded decision reasons, an appeal route and disbursement reconciliation. Digitising a programme supports fairness, but does not guarantee it, which is why oversight stays with the sponsor.</p>
+        <div class="split-grid">
+          <div class="split-image ds-img reveal">
+            <img src="../../assets/images/products/searchartisans/searchartisans-trust.jpg" alt="Support team member at a desk in a Lagos office reviewing a verification case on a monitor while on a call" width="800" height="600" loading="lazy" onerror="this.style.visibility='hidden'">
           </div>
-          <div class="audience-card reveal" style="transition-delay:0.08s;">
-            <div class="audience-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V9l8-5 8 5v12"/><path d="M9 21v-6h6v6M9 11h.01M15 11h.01"/></svg></div>
-            <h3>Enterprise maintenance</h3>
-            <p>Asset registers, site hierarchies, planned maintenance, service-level clocks, contractor access and change approvals turn many separate jobs into one managed contract.</p>
-          </div>
-          <div class="audience-card reveal" style="transition-delay:0.16s;">
-            <div class="audience-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.4 2.7 3 6 3s6-1.6 6-3v-4.5"/></svg></div>
-            <h3>Learning and credentials</h3>
-            <p>Apprenticeship and work-based learning need learner eligibility rules, supervisor checks, assessor independence and credential records that name the authorised issuer. SearchArtisans does not itself confer a qualification.</p>
+          <div class="split-content">
+            <div class="section-label reveal">Trust and Operations</div>
+            <h2 id="trust-heading" class="section-title reveal" style="transition-delay:.08s;">A feature is complete when a team owns it.</h2>
+            <p class="reveal" style="transition-delay:.16s;">An admin screen does not make a service. Each capability needs an accountable team, a process, an authority, training, a service level, an escalation path and an evidence trail. That standard applies to verification, support, safeguarding, finance, partners and security alike.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="split-section" aria-labelledby="insight-heading">
+    <section class="audience-section" aria-labelledby="arch-heading">
+      <div class="wrap">
+        <div class="section-label reveal">Architecture</div>
+        <h2 id="arch-heading" class="section-title reveal" style="transition-delay:.08s;">Thirteen bounded contexts, one owner for every record.</h2>
+        <p class="section-lead reveal" style="transition-delay:.16s;">Each context owns its records and exposes interfaces. A context can start as a module in one deployable application, and it keeps explicit ownership, interfaces and data rules from day one. Data is shared by reference and event, never by duplicate masters.</p>
+        <div class="ctx-grid">
+          <div class="ctx reveal"><h3>Identity and Access</h3><p>Authentication, person identity, recovery, roles, memberships and sessions</p></div>
+          <div class="ctx reveal"><h3>Artisan Registry and Trust</h3><p>Artisan and business records, verification assertions and identity resolution</p></div>
+          <div class="ctx reveal"><h3>Discovery and Marketplace</h3><p>Search, matching, requests, leads, quotes and bookings</p></div>
+          <div class="ctx reveal"><h3>Work Management</h3><p>Work orders, assignments, evidence, change orders and completion</p></div>
+          <div class="ctx reveal"><h3>Payments and Ledger</h3><p>Payment intents, provider events, ledger, refunds, fees, settlement and payouts</p></div>
+          <div class="ctx reveal"><h3>Business Operations</h3><p>Artisan CRM, services, team, expenses and equipment</p></div>
+          <div class="ctx reveal"><h3>Enterprise Contracts</h3><p>Sites, contracts, SLAs, assets and maintenance plans</p></div>
+          <div class="ctx reveal"><h3>Learning and Credentials</h3><p>Programmes, cohorts, logbooks, assessments and credential references</p></div>
+          <div class="ctx reveal"><h3>Government Programmes</h3><p>Sponsors, eligibility, selection, beneficiaries and disbursement oversight</p></div>
+          <div class="ctx reveal"><h3>Partner and Channel Operations</h3><p>Integrations, field agents, outlets and channel sessions</p></div>
+          <div class="ctx reveal"><h3>Support, Safety and Redress</h3><p>Complaints, disputes, safeguarding, fraud reports and appeals</p></div>
+          <div class="ctx reveal"><h3>Data and Intelligence</h3><p>Metrics, datasets, lineage, disclosure controls and reporting</p></div>
+          <div class="ctx reveal"><h3>Governance and Compliance</h3><p>Policy, obligations, consent, impact assessments, audit and retention</p></div>
+        </div>
+        <h3 class="sub-h reveal">Twenty core objects with owner, lifecycle, provenance and retention</h3>
+        <div class="pill-cloud reveal"><span>Identity assertion</span><span>Identity resolution case</span><span>Account recovery case</span><span>Access grant and delegation</span><span>Agent action</span><span>Safeguarding case</span><span>Workplace risk assessment</span><span>Consent receipt</span><span>Data disclosure request</span><span>Regulatory obligation</span><span>Partner authorisation</span><span>Contribution mandate</span><span>Financial product offer</span><span>Asset and location</span><span>Maintenance plan and SLA clock</span><span>Programme decision</span><span>Published metric and dataset version</span><span>Policy version and control evidence</span><span>Incident and post-mortem</span><span>Channel capability</span></div>
+      </div>
+    </section>
+
+    <section class="demo-section" aria-labelledby="ready-heading">
+      <div class="wrap">
+        <div class="section-label reveal">Integration and Security</div>
+        <h2 id="ready-heading" class="section-title reveal" style="transition-delay:.08s;">Nothing is shown as available until it is actually authorised.</h2>
+        <p class="section-lead reveal" style="transition-delay:.16s;">Every external integration carries a readiness record covering purpose, legal basis, partner authority, access, data fields, consent, limits, failure handling, reconciliation, exit plan and a named owner.</p>
+        <div class="demo-grid">
+          <figure class="demo-card reveal"><div class="demo-bar"><span class="demo-dot"></span><span class="demo-dot"></span><span class="demo-dot"></span><span class="demo-title">Integration readiness levels</span></div>
+<div class="demo-row"><div>R0 Concept<small>Opportunity only, no confirmed partner or access</small></div><span class="chip chip-draft">R0</span></div><div class="demo-row"><div>R1 Partner identified<small>Institution identified, no agreement or access</small></div><span class="chip chip-draft">R1</span></div><div class="demo-row"><div>R2 Agreement in progress<small>Legal and commercial terms under discussion</small></div><span class="chip chip-queued">R2</span></div><div class="demo-row"><div>R3 Sandbox access<small>Documentation and test credentials available</small></div><span class="chip chip-sent">R3</span></div><div class="demo-row"><div>R4 Production authorised<small>Signed agreement, approvals and credentials confirmed</small></div><span class="chip chip-ok">R4</span></div><div class="demo-row"><div>R5 Operationally proven<small>Monitoring, reconciliation and support tested in production</small></div><span class="chip chip-ok">R5</span></div><div class="demo-note">A feature that depends on R0 to R2 is never presented as available for launch.</div></figure>
+          <div class="reveal" style="transition-delay:.08s;">
+            <h3 class="sub-h" style="margin-top:0;">Abuse cases the threat model covers</h3>
+            <p style="font-size:.88rem;color:var(--txt-2);line-height:1.6;margin:.3rem 0 0;">For each: actor, asset, attack path, prevention, detection, response, owner and residual risk.</p>
+            <div class="pill-cloud warn"><span>Fake artisan and impersonation</span><span>Fake customer and malicious request</span><span>Agent collusion and fabricated registration</span><span>SIM swap and account takeover</span><span>Fake payment alerts</span><span>Payout destination substitution</span><span>Refund and chargeback abuse</span><span>Review manipulation</span><span>Identity-document theft</span><span>Insider browsing and data export</span><span>Malicious uploads</span><span>API credential compromise</span><span>Partner webhook replay or spoofing</span><span>Programme beneficiary manipulation</span><span>Credential forgery</span><span>Safeguarding report retaliation</span><span>Price manipulation and coordinated behaviour</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="outcomes-section" aria-labelledby="reg-heading">
+      <div class="wrap">
+        <div class="section-label reveal">Regulatory Dependencies</div>
+        <h2 id="reg-heading" class="section-title reveal" style="transition-delay:.08s;">We plan around the rules, and we do not assume them away.</h2>
+        <p class="section-lead reveal" style="transition-delay:.16s;">These are design dependencies, not legal conclusions. Each is confirmed with competent Nigerian counsel and with the relevant authority before the related feature is switched on, and again whenever the product, partner model or law changes.</p>
+        <div class="outcomes-grid">
+          <div class="outcome-card reveal">
+            <div class="outcome-num" style="font-size:1.4rem;">Data protection</div>
+            <p>Whether SearchArtisans must register as a data controller or processor of major importance depends on a documented applicability assessment of its actual processing, with Nigerian privacy counsel review.</p>
+          </div>
+          <div class="outcome-card reveal" style="transition-delay:0.08s;">
+            <div class="outcome-num" style="font-size:1.4rem;">Open banking</div>
+            <p>Any use is conditional on the right participant role, registration or accreditation, customer permissions, API availability and current central bank requirements.</p>
+          </div>
+          <div class="outcome-card reveal" style="transition-delay:0.16s;">
+            <div class="outcome-num" style="font-size:1.4rem;">Identity verification</div>
+            <p>National identity verification is a formal integration and authorisation dependency, with written request and approval before credentials are issued.</p>
+          </div>
+          <div class="outcome-card reveal">
+            <div class="outcome-num" style="font-size:1.4rem;">Digital lending</div>
+            <p>The role of every lending partner, intermediary and ancillary provider is assessed before a lending journey is activated.</p>
+          </div>
+        </div>
+        <h3 class="sub-h reveal">Governance work products the platform depends on</h3>
+        <div class="pill-cloud reveal"><span>National platform governance and stewardship framework</span><span>Public-interest charter</span><span>Data ownership and controller matrix</span><span>Data disclosure policy</span><span>Continuity, escrow and exit agreement</span><span>Independent oversight terms of reference</span><span>Conflict-of-interest and gifts policy</span><span>Whistleblowing and anti-retaliation policy</span><span>Safeguarding policy and referral protocol</span><span>Public reporting and transparency standard</span></div>
+      </div>
+    </section>
+
+    <section class="split-section bg-alt" aria-labelledby="insight-heading">
       <div class="wrap">
         <div class="split-grid">
           <div class="split-content">
             <div class="section-label reveal">National Artisan Insights</div>
             <h2 id="insight-heading" class="section-title reveal" style="transition-delay:.08s;">Workforce insight that says what it is, and what it is not.</h2>
-            <p class="reveal" style="transition-delay:.16s;">Aggregated, anonymous platform data can show where artisans work, in which trades, and how demand is moving. That is valuable to planners, lenders and development organisations. It is also a platform estimate, not a census, so every published dataset states its limits.</p>
-            <p class="reveal" style="transition-delay:.22s;">Each dataset is accompanied by:</p>
-            <ul class="check-list reveal" style="transition-delay:.28s;">
-              <li>The population covered, and who is not covered</li>
-              <li>How the data was collected, and the period it describes</li>
-              <li>Geographic and trade coverage, and known gaps</li>
-              <li>Definitions, calculation method and any suppression of small groups</li>
-              <li>Known biases and limits to how representative it is</li>
-              <li>Whether a figure is a platform estimate, a commissioned study or an official statistic</li>
-            </ul>
+            <p class="reveal" style="transition-delay:.16s;">Aggregated, anonymous platform data can show where artisans work, in which trades, and how demand is moving. It is a platform estimate, not a census, so every published dataset states who is covered, how it was collected, what is missing and where it may be biased.</p>
+            <p class="reveal" style="transition-delay:.22s;">Price guidance is indicative, based on enough comparable observations, and designed so that it cannot be mistaken for price control.</p>
           </div>
           <div class="split-image ds-img reveal" style="transition-delay:.08s;">
             <img src="../../assets/images/products/searchartisans/searchartisans-insights.jpg" alt="Workforce analyst reviewing a regional map of trades and registrations on a monitor in an office" width="800" height="600" loading="lazy" onerror="this.style.visibility='hidden'">
@@ -2040,7 +2192,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
       </div>
     </section>
 
-    <section class="split-section bg-alt" aria-labelledby="community-heading">
+    <section class="split-section" aria-labelledby="community-heading">
       <div class="wrap">
         <div class="split-grid">
           <div class="split-image ds-img reveal">
@@ -2049,9 +2201,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
           <div class="split-content">
             <div class="section-label reveal">Growth Through Community</div>
             <h2 id="community-heading" class="section-title reveal" style="transition-delay:.08s;">Every artisan can help the next one join.</h2>
-            <p class="reveal" style="transition-delay:.16s;">Growth on SearchArtisans is community-driven. When an artisan refers a colleague who subscribes, the referrer earns ₦333, about one sixth of the ₦2,000 annual subscription.</p>
-            <p class="reveal" style="transition-delay:.22s;">Trade associations, vocational training centres and community leaders can become formal referral partners, earning commissions on the artisans they bring onto the platform.</p>
-            <div class="link-row reveal" style="transition-delay:.28s;"><a class="btn-solid" href="/contact/">Become a referral partner</a></div>
+            <p class="reveal" style="transition-delay:.16s;">Growth on SearchArtisans is community-driven. Every registered artisan can refer colleagues, and referral rewards recognise the artisans who bring others onto the platform. Trade associations, vocational training centres and community leaders can become formal referral partners.</p>
           </div>
         </div>
       </div>
@@ -2061,71 +2211,126 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
       <div class="wrap">
         <div class="section-label reveal">Our Delivery Approach</div>
         <h2 id="stages-heading" class="section-title reveal" style="transition-delay:.08s;">Proved in controlled pilots before it is scaled.</h2>
-        <p class="section-lead reveal" style="transition-delay:.16s;">A platform that touches identity, money and public programmes has to earn each next step. Capabilities move from pilot to wider rollout once security, support, reconciliation and recovery have been tested, and any feature that depends on a partner licence, regulator approval or technical access is switched on only when that access is confirmed.</p>
+        <p class="section-lead reveal" style="transition-delay:.16s;">A platform that touches identity, money and public programmes has to earn each next step. Security, privacy, observability, tenant isolation and data governance are designed from the first stage, and any feature that depends on a partner licence, regulator approval or technical access is switched on only when that access is confirmed.</p>
         <div class="features-grid">
           <article class="feature-card reveal">
-            <span class="stage-tag">Stage 1</span>
+            <span class="stage-tag">Stage 0</span>
             <h3>Foundation</h3>
-            <p>Identity, organisation and permissions models, core job states, privacy roles and security design, agreed before broad build.</p>
+            <p>Domain register, bounded contexts, identity and tenant model, core state machines, privacy roles, threat model and integration inventory, agreed before broad build.</p>
           </article>
           <article class="feature-card reveal" style="transition-delay:0.08s;">
-            <span class="stage-tag">Stage 2</span>
+            <span class="stage-tag">Stage 1</span>
             <h3>Controlled marketplace pilot</h3>
-            <p>Onboarding, search, profiles with scoped verification, requests, quotes, bookings, evidence, reviews and support, proven in a defined area and trade mix.</p>
+            <p>Onboarding, taxonomy, search, profiles with scoped verification, requests, quotes, bookings, evidence, one approved payment mode, reviews, support, recovery and basic trust and safety.</p>
           </article>
           <article class="feature-card reveal" style="transition-delay:0.16s;">
-            <span class="stage-tag">Stage 3</span>
+            <span class="stage-tag">Stage 2</span>
             <h3>Artisan business and reliability</h3>
-            <p>Team and scheduling tools, payout and reconciliation operations, field-agent controls and tested recovery.</p>
+            <p>Team and scheduling tools, reconciliation and payout operations, field-agent controls, low-bandwidth workflows, load testing, restoration tests and incident drills.</p>
           </article>
           <article class="feature-card reveal">
-            <span class="stage-tag">Stage 4</span>
+            <span class="stage-tag">Stage 3</span>
             <h3>Institutional and enterprise pilots</h3>
-            <p>Enterprise contracts, sites and assets, and selected programme pilots with decision and appeal workflows.</p>
+            <p>Enterprise contracts, sites and assets, selected programme pilots with decision and appeal workflows, partner portal and certified integrations.</p>
           </article>
           <article class="feature-card reveal" style="transition-delay:0.08s;">
-            <span class="stage-tag">Stage 5</span>
-            <h3>Learning, credentials and registry</h3>
-            <p>Approved training providers, safeguarding and workplace suitability controls, issuer-confirmed credentials and registry stewardship.</p>
+            <span class="stage-tag">Stage 4</span>
+            <h3>Learning and credential ecosystem</h3>
+            <p>Approved training providers, apprenticeship and work-based learning pilots, safeguarding and suitability controls, assessment, recognition of prior learning and issuer-confirmed credentials.</p>
           </article>
           <article class="feature-card reveal" style="transition-delay:0.16s;">
+            <span class="stage-tag">Stage 5</span>
+            <h3>National registry and public-interest services</h3>
+            <p>Expanded identity resolution and stewardship, formal governance and custodian arrangements, data coverage reporting, approved government integrations and governed open datasets.</p>
+          </article>
+          <article class="feature-card reveal">
             <span class="stage-tag">Stage 6</span>
             <h3>Financial inclusion and advanced services</h3>
-            <p>Regulated partner referrals, contribution mandates and open banking, only where participant status and approvals permit.</p>
+            <p>Regulated partner referrals, contribution mandates, open banking where permitted, credit and equipment finance referrals, diaspora projects and disaster mobilisation.</p>
           </article>
         </div>
+        <h3 class="sub-h reveal">Twelve exit gates before a pilot is widened</h3>
+        <ul class="gate-list reveal"><li>Critical user journeys pass end-to-end testing</li><li>No unresolved critical security findings</li><li>Payment and ledger reconciliation is proven</li><li>Identity and verification errors have measured handling and appeal paths</li><li>Support meets agreed response targets</li><li>Dispute and safety escalation are staffed and tested</li><li>Backup restoration and incident response have been exercised</li><li>Load and failure tests meet agreed service objectives</li><li>Data protection notices, records and processor arrangements are approved</li><li>Partner integrations have production authority and operational support</li><li>Users can export or recover their records under approved policy</li><li>Pilot metrics show repeat usage, not only registrations</li></ul>
         <div class="note-box reveal">This sequence describes how the platform is being approached. It is not a commitment that any capability is available today or by a particular date. Availability depends on pilot results and on approvals from partners and regulators.</div>
       </div>
     </section>
 
-    <section class="outcomes-section" aria-labelledby="why-heading">
+    <section class="audience-section" aria-labelledby="fit-heading">
       <div class="wrap">
-        <div class="section-label reveal">Why GreaterHeight</div>
-        <h2 id="why-heading" class="section-title reveal" style="transition-delay:.08s;">The principles behind the platform.</h2>
-        <div class="outcomes-grid">
-          <div class="outcome-card reveal">
-            <div class="outcome-num" style="font-size:1.5rem;">Honest about limits</div>
-            <p>The platform states what each check covers and what it does not, and labels estimates as estimates.</p>
+        <div class="section-label reveal">Founding Client</div>
+        <h2 id="fit-heading" class="section-title reveal" style="transition-delay:.08s;">Who we want to build the first pilot with.</h2>
+        <p class="section-lead reveal" style="transition-delay:.16s;">A founding client shapes the first release and the decisions behind it. These organisations are the best fit.</p>
+        <div class="audience-grid">
+          <div class="audience-card reveal">
+            <div class="audience-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M6 21h12M5 7h14M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/></svg></div>
+            <h3>A programme sponsor</h3>
+            <p>A government body, development agency or donor that wants a controlled pilot for artisan programmes with audit and appeal built in.</p>
           </div>
-          <div class="outcome-card reveal" style="transition-delay:0.08s;">
-            <div class="outcome-num" style="font-size:1.5rem;">Privacy by design</div>
-            <p>Purpose, lawful basis and retention are decided for each use of data. Consent is used where it is the right basis, and it can be withdrawn.</p>
+          <div class="audience-card reveal" style="transition-delay:0.08s;">
+            <div class="audience-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V9l8-5 8 5v12"/><path d="M9 21v-6h6v6M9 11h.01M15 11h.01"/></svg></div>
+            <h3>An enterprise or facilities operator</h3>
+            <p>An organisation with many sites that wants asset-based maintenance delivered through verified artisans.</p>
           </div>
-          <div class="outcome-card reveal" style="transition-delay:0.16s;">
-            <div class="outcome-num" style="font-size:1.5rem;">Money handled properly</div>
-            <p>An auditable ledger records platform money events. Regulated providers hold funds and make financial decisions.</p>
+          <div class="audience-card reveal" style="transition-delay:0.16s;">
+            <div class="audience-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M3 10h18M16 15h2"/></svg></div>
+            <h3>A financial or insurance partner</h3>
+            <p>A regulated provider that wants consented, evidence-based access to self-employed tradespeople.</p>
           </div>
-          <div class="outcome-card reveal">
-            <div class="outcome-num" style="font-size:1.5rem;">Built for how artisans work</div>
-            <p>Low-end phones, weak networks, local languages and assisted channels are design inputs, not extras.</p>
+          <div class="audience-card reveal" style="transition-delay:0.24s;">
+            <div class="audience-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--cr)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 5.5a3 3 0 0 1 0 5.8M18 14.4c2 .7 3.4 2.6 3.4 5.6"/></svg></div>
+            <h3>A trade association or training network</h3>
+            <p>A body that can onboard artisans, run assisted channels and anchor apprenticeship pilots.</p>
           </div>
-          <div class="outcome-card reveal" style="transition-delay:0.08s;">
-            <div class="outcome-num" style="font-size:1.5rem;">Accountable operations</div>
-            <p>Each service has an owner, a process and an escalation path, because a screen alone is not a service.</p>
+        </div>
+        <h3 class="sub-h reveal" style="margin-top:3rem;">Decisions we settle together before build</h3>
+        <div class="ctx-grid">
+          <div class="ctx reveal"><h3>Pilot scope</h3><p>Which geography, trade mix and customer segment prove the transaction loop first.</p></div>
+          <div class="ctx reveal"><h3>Transaction model</h3><p>Whether the platform mediates the job and payment, or tracks the job while payment is made directly.</p></div>
+          <div class="ctx reveal"><h3>Verification minimums</h3><p>The minimum assurance for publishing a profile and for each higher-risk trade.</p></div>
+          <div class="ctx reveal"><h3>Channels and funding</h3><p>Which channels are launch-critical, and who funds their running costs.</p></div>
+          <div class="ctx reveal"><h3>Roles and authority</h3><p>Who is controller, who operates the registry and who owns programme decisions and funds.</p></div>
+          <div class="ctx reveal"><h3>Partners and access</h3><p>Which integrations have production access, and which financial roles are out of scope.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="hiw-section" aria-labelledby="hiw-heading">
+      <div class="wrap">
+        <div class="section-label reveal">How an Engagement Works</div>
+        <h2 id="hiw-heading" class="section-title reveal" style="transition-delay:.08s;">From first conversation to a proven pilot.</h2>
+        <div class="hiw-grid">
+          <div class="hiw-steps">
+            <div class="hiw-step reveal">
+              <div class="hiw-step-num" aria-hidden="true">1</div>
+              <div class="hiw-step-body">
+                <h3>Scope the pilot</h3>
+                <p>We agree the geography, trades, segment, success measures and the partners that are in or out of scope for the first release.</p>
+              </div>
+            </div>
+            <div class="hiw-step reveal" style="transition-delay:0.08s;">
+              <div class="hiw-step-num" aria-hidden="true">2</div>
+              <div class="hiw-step-body">
+                <h3>Confirm roles and approvals</h3>
+                <p>Controller and operator roles, partner authorisations and the integrations needed for the pilot are confirmed before any feature depends on them.</p>
+              </div>
+            </div>
+            <div class="hiw-step reveal" style="transition-delay:0.16s;">
+              <div class="hiw-step-num" aria-hidden="true">3</div>
+              <div class="hiw-step-body">
+                <h3>Run the controlled pilot</h3>
+                <p>The core loop runs with real artisans and clients, with support, safety and reconciliation staffed and observed.</p>
+              </div>
+            </div>
+            <div class="hiw-step reveal" style="transition-delay:0.24s;">
+              <div class="hiw-step-num" aria-hidden="true">4</div>
+              <div class="hiw-step-body">
+                <h3>Pass the gates, then widen</h3>
+                <p>Wider rollout follows only when the exit gates have been met, and capabilities are added in the staged order.</p>
+              </div>
+            </div>
           </div>
-          <div class="outcome-card reveal" style="transition-delay:0.16s;">
-            <div class="outcome-num" style="font-size:1.5rem;">Proved before scaled</div>
-            <p>Capabilities move from pilot to wider rollout only when security, support, reconciliation and recovery have been tested.</p>
+          <div class="hiw-image ds-img reveal" style="transition-delay:.12s;">
+            <img src="../../assets/images/products/searchartisans/searchartisans-process.jpg" alt="Plumber photographing a completed pipe repair under a kitchen sink with a phone to attach to a job record" width="600" height="750" loading="lazy" onerror="this.style.visibility='hidden'">
           </div>
         </div>
       </div>
@@ -2141,8 +2346,8 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
             <div class="ghfaq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1"><p>It is an online platform where Nigerian artisans create professional profiles and clients, businesses and organisations find them by trade and location.</p></div>
           </div>
           <div class="ghfaq-item">
-            <button class="ghfaq-q" type="button" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2"><span>How much does it cost artisans to join?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
-            <div class="ghfaq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2"><p>Artisans subscribe for ₦2,000 per year. The subscription gives access to a national client base, project leads and business support tools.</p></div>
+            <button class="ghfaq-q" type="button" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2"><span>How do artisans join, and is there a fee?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2"><p>Artisans join through an annual subscription. The subscription gives access to a national client base, project leads and business support tools. Current terms are available from our team.</p></div>
           </div>
           <div class="ghfaq-item">
             <button class="ghfaq-q" type="button" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3"><span>What does an artisan profile include?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
@@ -2164,11 +2369,11 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
       </div>
       <div class="closing-cta-content">
         <div class="section-label reveal">Get Started</div>
-        <h2 id="closing-cta-heading" class="reveal" style="transition-delay:.08s;">Join the SearchArtisans community.</h2>
-        <p class="reveal" style="transition-delay:.16s;">Register as an artisan, post a job, or partner with the platform at searchartisan.com. Organisations that want access to artisan workforce insight, or want to integrate SearchArtisans into their services, can speak to our team.</p>
+        <h2 id="closing-cta-heading" class="reveal" style="transition-delay:.08s;">This platform is ready for a founding client.</h2>
+        <p class="reveal" style="transition-delay:.16s;">The prototype is complete. If you want to shape the first pilot, bring a programme, an enterprise portfolio or a partner network to the conversation. Artisans and clients can register at searchartisan.com.</p>
         <div class="closing-cta-btns reveal" style="transition-delay:.24s;">
-          <a class="btn-hero-primary" href="https://searchartisan.com" target="_blank" rel="noopener" aria-label="Visit searchartisan.com (opens searchartisan.com in a new tab)">Visit searchartisan.com</a>
-          <a href="/contact/" class="btn-hero-ghost">Partner with Us</a>
+          <a href="/contact/" class="btn-hero-primary">Become a Founding Client</a>
+          <a class="btn-hero-ghost" href="https://searchartisan.com" target="_blank" rel="noopener" aria-label="Visit searchartisan.com (opens searchartisan.com in a new tab)">Visit searchartisan.com</a>
         </div>
       </div>
     </section>
