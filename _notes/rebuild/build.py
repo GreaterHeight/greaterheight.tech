@@ -37,7 +37,7 @@ def md2html(src):
                 pass
             if cmd.startswith('img '):
                 path, alt, cap = [x.strip() for x in cmd[4:].split('|', 2)]
-                out.append(f'<figure class="inline-img">\n  <img src="{path}" alt="{html.escape(alt, quote=True)}" loading="lazy" width="800" height="450">\n  <figcaption>{inline(cap)}</figcaption>\n</figure>\n'); continue
+                out.append(f'<figure class="inline-img">\n  <img src="{path}" alt="{html.escape(alt, quote=True)}" loading="lazy" width="800" height="450" onerror="this.closest(\'figure\').style.display=\'none\'">\n  <figcaption>{inline(cap)}</figcaption>\n</figure>\n'); continue
             if cmd.startswith('meta-row'):
                 out.append('<!--META-ROW-->\n'); continue
             while i < n and lines[i].strip() != '::end': blk.append(lines[i]); i += 1
@@ -211,6 +211,7 @@ crumb = f'''  <!-- BREADCRUMB -->
         height="600"
         loading="eager"
         class="article-hero-img"
+        onerror="this.onerror=null;this.src='/assets/images/insights/insights-hero.jpg'"
       >
     </div>
   </div>

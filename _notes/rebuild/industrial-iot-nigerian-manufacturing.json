@@ -1,0 +1,47 @@
+{
+ "title": "Industrial IoT for Nigerian Manufacturing | GreaterHeight",
+ "h1": "Industrial IoT for Nigerian Manufacturing: Applications, Challenges and a Pilot Plan",
+ "description": "How industrial IoT works in Nigerian factories: practical uses, challenges such as power and connectivity, and a step-by-step plan for a measured pilot.",
+ "subtitle": "What connected machines can and cannot do for a Nigerian plant, how to design around unreliable power and networks, and how to run a pilot you can measure.",
+ "published": "2026-12-14",
+ "hero": "/assets/images/insights/iot-manufacturing-thumb.jpg",
+ "hero_alt": "A factory floor in Lagos with a sensor on a motor and a tablet showing machine status",
+ "cat_slug": "digital-transformation",
+ "cat_label": "Digital Transformation",
+ "tags": [
+  "Industrial IoT",
+  "Manufacturing",
+  "Nigeria",
+  "Maintenance",
+  "Operational Technology"
+ ],
+ "cta_h": "Planning a Factory Pilot?",
+ "cta_p": "GreaterHeight Technologies offers IoT development services for Nigerian manufacturers and can discuss your equipment and operating requirements.",
+ "related": [
+  {
+   "url": "/insights/blog/african-infrastructure/",
+   "img": "/assets/images/insights/african-infrastructure-thumb.jpg",
+   "title": "Africa's Digital Infrastructure in 2026",
+   "cat": "Cloud & Infrastructure",
+   "blurb": "Power, connectivity and data-centre capacity: what technology leaders should plan around.",
+   "date": "10 Dec 2026"
+  },
+  {
+   "url": "/insights/blog/legacy-systems-nigerian-enterprises/",
+   "img": "/assets/images/blog/legacy-systems-thumb.jpg",
+   "title": "How Legacy Systems Are Holding Back Nigerian Enterprises",
+   "cat": "Digital Transformation",
+   "blurb": "The hidden costs of outdated core systems and a realistic path forward.",
+   "date": "1 Aug 2025"
+  },
+  {
+   "url": "/insights/blog/data-engineering-african-enterprises/",
+   "img": "/assets/images/blog/data-engineering-thumb.jpg",
+   "title": "Data Engineering for African Enterprises",
+   "cat": "Data",
+   "blurb": "Fragmented systems and inconsistent standards, and how to make operational data usable.",
+   "date": "1 Jul 2025"
+  }
+ ],
+ "methodology": "This guide draws on published standards and specifications, linked in the sources list, and on general industrial engineering practice. The packaging-line scenario is invented for illustration and does not describe a GreaterHeight client or a completed deployment. No cost, saving or downtime figures are given, because they depend on the plant. GreaterHeight Technologies offers IoT development services, and the partner checklist is meant to be applied to any provider. This article is not engineering, safety or legal advice."
+}

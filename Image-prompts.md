@@ -4563,3 +4563,60 @@ Prompt: Editorial documentary photograph, 85mm lens, shallow depth of field. A c
 Path: /assets/images/pr/thought-leadership.jpg
 Dimensions: 1920 × 1080 px minimum, 16:9 landscape
 Placement: Full-bleed hero background behind a dark-green gradient overlay (shown at about 60% opacity).
+
+
+---
+
+# Article Images: Three Cost and Operations Guides (14 December 2026)
+
+## [insights/iot-manufacturing-thumb.jpg]
+Page Name: /insights/blog/industrial-iot-nigerian-manufacturing/ (Article hero and social card)
+Prompt: Editorial documentary photograph, 35mm lens. Inside a mid-sized Nigerian food-processing plant, a maintenance technician (man, 30s, hard hat and high-visibility vest) holds a tablet beside a conveyor motor with a small sensor fitted to its housing, while a packaging line runs softly out of focus behind him. Warm industrial light through high windows, clean stainless-steel surfaces, calm and competent mood. A forest-green (#0D3D28) cable tie and a teal (#005A3C) tablet case appear naturally. Keep the lower third of the frame uncluttered. No visible logos, brand names or legible text on screens, boxes or signs.
+Path: /assets/images/insights/iot-manufacturing-thumb.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape
+Placement: Article hero image and source for the social share card.
+
+---
+
+## [insights/iot-packaging-line.jpg]
+Page Name: /insights/blog/industrial-iot-nigerian-manufacturing/ (Inline figure)
+Prompt: Clean explanatory illustration in a flat editorial style. A side view of a packaging line with a conveyor, one highlighted motor with a small sensor, a compact gateway box beside it, and a simple dashboard card showing a line graph and one amber alert dot. Palette: forest green (#0D3D28), teal (#005A3C), warm off-white background, one crimson (#8C0D0C) accent for the alert. No text, numbers, logos or labels.
+Path: /assets/images/insights/iot-packaging-line.jpg
+Dimensions: 1600 × 900 px minimum, 16:9 landscape
+Placement: Inline figure in "An illustrative example: a packaging line in Ikeja", captioned "Illustrative image".
+
+---
+
+## [insights/software-cost-thumb.jpg]
+Page Name: /insights/blog/custom-software-development-cost-nigeria/ (Article hero and social card)
+Prompt: Editorial documentary photograph, 35mm lens. A small Lagos software team (three people, mixed ages) around a table with a large wall screen showing an abstract project timeline of coloured blocks (no legible text), a laptop and printed one-page notes in front of them. One person points to a block while another takes notes. Natural window light, focused and collaborative. A forest-green (#0D3D28) folder and a teal (#005A3C) mug appear naturally. Keep the left 40% of the frame calm. No visible logos, brand names or legible text.
+Path: /assets/images/insights/software-cost-thumb.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape
+Placement: Article hero image and source for the social share card.
+
+---
+
+## [insights/software-scope-to-price.jpg]
+Page Name: /insights/blog/custom-software-development-cost-nigeria/ (Inline figure)
+Prompt: Overhead editorial photograph, 50mm lens. A desk with a printed one-page scope document (lines and boxes only, no legible text), a calculator, a pen and a laptop showing a blurred project plan. Soft daylight, tidy and calm. A forest-green (#0D3D28) folder and a crimson (#8C0D0C) pen appear naturally. No logos or legible text.
+Path: /assets/images/insights/software-scope-to-price.jpg
+Dimensions: 1600 × 900 px minimum, 16:9 landscape
+Placement: Inline figure in "Why the same label can cost very different amounts", captioned "Illustrative image".
+
+---
+
+## [insights/mobile-app-cost-thumb.jpg]
+Page Name: /insights/blog/mobile-app-development-cost-nigeria/ (Article hero and social card)
+Prompt: Editorial documentary photograph, 50mm lens. A Nigerian founder (woman, 30s) in a bright Lagos workspace comparing three printed quotations laid side by side next to a smartphone showing an abstract app screen of coloured cards (no legible text). She holds a pen over one page, thoughtful rather than worried. Warm natural light, shallow depth of field. A forest-green (#0D3D28) notebook and a teal (#005A3C) phone case appear naturally. Keep the right 40% of the frame calm. No visible logos, brand names or legible text.
+Path: /assets/images/insights/mobile-app-cost-thumb.jpg
+Dimensions: 1200 × 630 px minimum, 1.91:1 landscape
+Placement: Article hero image and source for the social share card.
+
+---
+
+## [insights/mobile-quote-breakdown.jpg]
+Page Name: /insights/blog/mobile-app-development-cost-nigeria/ (Inline figure)
+Prompt: Clean explanatory illustration in a flat editorial style. A stack of six labelled-by-colour blocks forming one app quotation: design, mobile app, backend, admin dashboard, testing and store release, with a phone outline on one side and a small browser window on the other. Palette: forest green (#0D3D28), teal (#005A3C), warm off-white background, a crimson (#8C0D0C) accent on one block. No text, numbers, logos or labels.
+Path: /assets/images/insights/mobile-quote-breakdown.jpg
+Dimensions: 1600 × 900 px minimum, 16:9 landscape
+Placement: Inline figure in "What a quotation should cover", captioned "Illustrative image".

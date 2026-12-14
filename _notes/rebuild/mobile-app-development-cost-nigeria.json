@@ -1,0 +1,47 @@
+{
+ "title": "Mobile App Development Cost in Nigeria | GreaterHeight",
+ "h1": "Mobile App Development Costs in Nigeria: 2026 Pricing, Budgets and Total Cost of Ownership",
+ "description": "Planning ranges for mobile app development in Nigeria in 2026, what a quotation should cover, store fees, running costs and a three-year ownership example.",
+ "subtitle": "Why quotations range from ₦500,000 to over ₦50 million, what the build fee leaves out, and how to check a proposal before you sign.",
+ "published": "2026-12-14",
+ "hero": "/assets/images/insights/mobile-app-cost-thumb.jpg",
+ "hero_alt": "A founder in Lagos comparing app quotations on a phone and a printed budget",
+ "cat_slug": "engineering",
+ "cat_label": "Engineering",
+ "tags": [
+  "Mobile Apps",
+  "Pricing",
+  "Budgeting",
+  "Nigeria",
+  "App Stores"
+ ],
+ "cta_h": "Planning a Mobile App?",
+ "cta_p": "GreaterHeight Technologies builds mobile apps for Nigerian organisations. Talk to the team about scope, budget and a practical first release.",
+ "related": [
+  {
+   "url": "/insights/blog/custom-software-development-cost-nigeria/",
+   "img": "/assets/images/insights/software-cost-thumb.jpg",
+   "title": "Custom Software Development in Nigeria: 2026 Costs and Budget Planning",
+   "cat": "Engineering",
+   "blurb": "Planning bands, hidden costs, e-invoicing and data-protection checks for software projects.",
+   "date": "14 Dec 2026"
+  },
+  {
+   "url": "/insights/blog/mobile-first-low-bandwidth/",
+   "img": "/assets/images/blog/mobile-first-thumb.jpg",
+   "title": "Building Mobile-First for Low-Bandwidth Africa",
+   "cat": "Engineering",
+   "blurb": "What Nigerian developers need to know about weak connections and limited data budgets.",
+   "date": "1 Apr 2025"
+  },
+  {
+   "url": "/insights/blog/fintech-nigeria-software-teams/",
+   "img": "/assets/images/insights/fintech-nigeria-thumb.jpg",
+   "title": "Engineering Teams for Nigerian Fintech",
+   "cat": "Engineering Teams",
+   "blurb": "The team structures that can support AI-integrated fintech systems.",
+   "date": "1 May 2025"
+  }
+ ],
+ "methodology": "The build ranges and feature-effort figures in this guide are planning figures set by the author. They are not a market survey or a quotation. Fees and policies from Apple, Google and Paystack, platform and connectivity statistics, tax and data-protection details and the exchange rate (about ₦1,395 to US$1 on 10 December 2026) were checked against the sources listed on 14 December 2026 and change over time. The three-year ownership example is an illustrative model, not a client case. GreaterHeight Technologies builds mobile apps, so readers should weigh the guidance accordingly. This article is not legal, tax or financial advice."
+}

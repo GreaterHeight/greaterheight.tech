@@ -168,6 +168,8 @@ We would also avoid two specific inferences. First, we would not infer that anno
 
 If you are planning a platform, a migration or an AI deployment and want these constraints reflected in the architecture from the start, our [cloud migration practice](/what-we-do/data/cloud-migration/) and [cloud solutions team](/what-we-do/data/cloud-solutions/) work through exactly this assessment with clients, and our article on [why cloud migrations fail](/insights/blog/why-cloud-migrations-fail/) covers the related delivery traps.
 
+Unreliable power and connectivity also shape factory projects. Our guide to [industrial IoT for Nigerian manufacturing](/insights/blog/industrial-iot-nigerian-manufacturing/) shows how to design monitoring systems that keep collecting data through outages.
+
 ::meta-row
 
 ::faq

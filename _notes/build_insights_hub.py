@@ -159,7 +159,7 @@ out.append('''    <section class="section" aria-labelledby="latest-heading">
 ''')
 for a in latest:
     out.append(f'''          <article class="latest-card reveal">
-            <img src="{a['img']}" alt="{a['alt']}" width="420" height="210" loading="lazy">
+            <img src="{a['img']}" alt="{a['alt']}" width="420" height="210" loading="lazy" onerror="this.onerror=null;this.src='/assets/images/insights/insights-hero.jpg'">
             <div class="latest-body">
               <div class="latest-meta">{a['shown']} &middot; {a['topic']} &middot; {a['mins']} read</div>
               <h3><a href="{a['href']}">{a['title']}</a></h3>

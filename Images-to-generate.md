@@ -45,6 +45,19 @@ Generated 14 Dec 2026 by scanning every page for image files that do not exist y
 | `/assets/images/products/searchartisans/screens/search-results.png` | 1440 × 900 px minimum, 16:10 desktop browser capture | products/searchartisans/ | 4368 |
 | `/assets/images/products/searchartisans/screens/ussd.png` | 720 × 1560 px minimum, 9:19.5 portrait phone capture | products/searchartisans/ | 4431 |
 
+## Added 14 December 2026: images for the three new articles
+
+After you add the hero images, run `python3 tools/build_og_cards.py` then `python3 tools/sync_og_images.py` so each article gets its own social card. Until then the pages fall back to the Insights hero and the default share card. Prompts for all six are at the end of `Image-prompts.md`.
+
+| Path | Size | Used on |
+| --- | --- | --- |
+| `/assets/images/insights/iot-manufacturing-thumb.jpg` | 1200 × 630 px minimum | Industrial IoT article hero and card |
+| `/assets/images/insights/iot-packaging-line.jpg` | 1600 × 900 px minimum | Industrial IoT inline figure |
+| `/assets/images/insights/software-cost-thumb.jpg` | 1200 × 630 px minimum | Custom software cost article hero and card |
+| `/assets/images/insights/software-scope-to-price.jpg` | 1600 × 900 px minimum | Custom software cost inline figure |
+| `/assets/images/insights/mobile-app-cost-thumb.jpg` | 1200 × 630 px minimum | Mobile app cost article hero and card |
+| `/assets/images/insights/mobile-quote-breakdown.jpg` | 1600 × 900 px minimum | Mobile app cost inline figure |
+
 ## Notes
 
 - The 16 SearchArtisans screens are captures of the real prototype with sample data, not AI images. Until they exist, the page shows illustrative renderings.

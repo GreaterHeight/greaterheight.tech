@@ -98,11 +98,12 @@
       "image": "https://greaterheight.tech/assets/images/insights/african-infrastructure-thumb.jpg",
       "description": "Africa's digital infrastructure in 2026: connectivity, subsea cables, data centres, power and Nigeria's data rules, and what each means for your architecture.",
       "mainEntityOfPage": "https://greaterheight.tech/insights/blog/african-infrastructure/",
-      "wordCount": 4150
+      "wordCount": 4178
     }
   ]
 }
 </script>
+
   <style>
 
     /* ============================================================
@@ -1282,7 +1283,6 @@ blockquote cite{
     </nav>
   </div>
 </div>
-
   <!-- BREADCRUMB -->
   <nav class="breadcrumb" aria-label="Breadcrumb">
     <div class="container">
@@ -1320,6 +1320,7 @@ blockquote cite{
         height="600"
         loading="eager"
         class="article-hero-img"
+        onerror="this.onerror=null;this.src='/assets/images/insights/insights-hero.jpg'"
       >
     </div>
   </div>
@@ -1444,7 +1445,7 @@ blockquote cite{
 <p>Two cautions apply. First, headline capacity figures differ by source and by what they measure (per fibre pair, per system, design capacity versus lit capacity), so avoid quoting a single number without its definition. Second, more cables improve resilience only if your own traffic is not routed through a single landing, a single carrier or a single data-centre campus. Subsea redundancy does not protect an application whose entire stack sits in one building.</p>
 
 <figure class="inline-img">
-  <img src="/assets/images/enterprise/iot/iot-deployment.jpg" alt="Two technicians fitting a wireless network unit to an exterior wall at an industrial site" loading="lazy" width="800" height="450">
+  <img src="/assets/images/enterprise/iot/iot-deployment.jpg" alt="Two technicians fitting a wireless network unit to an exterior wall at an industrial site" loading="lazy" width="800" height="450" onerror="this.closest('figure').style.display='none'">
   <figcaption>Illustrative image: network equipment being installed on site. Capacity on the coast only helps users if the last kilometres of network are built and maintained.</figcaption>
 </figure>
 
@@ -1578,7 +1579,7 @@ blockquote cite{
 <p>GreaterHeight provides cloud, data and software engineering services, so we have an interest in the work this article describes. We have tried to separate what the published evidence shows from what we recommend, and you should test our suggestions against your own requirements and a second opinion.</p>
 
 <figure class="inline-img">
-  <img src="/assets/images/cloud-solutions/architect-review.jpg" alt="A technology architect sketching a cloud assessment diagram on paper at a desk" loading="lazy" width="800" height="450">
+  <img src="/assets/images/cloud-solutions/architect-review.jpg" alt="A technology architect sketching a cloud assessment diagram on paper at a desk" loading="lazy" width="800" height="450" onerror="this.closest('figure').style.display='none'">
   <figcaption>Illustrative image: an architecture review, where residency, latency and resilience choices are made.</figcaption>
 </figure>
 
@@ -1612,6 +1613,8 @@ blockquote cite{
 <blockquote></blockquote>
 
 <p>If you are planning a platform, a migration or an AI deployment and want these constraints reflected in the architecture from the start, our <a href="/what-we-do/data/cloud-migration/">cloud migration practice</a> and <a href="/what-we-do/data/cloud-solutions/">cloud solutions team</a> work through exactly this assessment with clients, and our article on <a href="/insights/blog/why-cloud-migrations-fail/">why cloud migrations fail</a> covers the related delivery traps.</p>
+
+<p>Unreliable power and connectivity also shape factory projects. Our guide to <a href="/insights/blog/industrial-iot-nigerian-manufacturing/">industrial IoT for Nigerian manufacturing</a> shows how to design monitoring systems that keep collecting data through outages.</p>
 
 <div class="article-meta-row">
   <div class="tags-row" id="article-tags"><span class="tag-label">Tagged:</span> <span class="tag-pill">Digital Infrastructure</span> <span class="tag-pill">Nigeria</span> <span class="tag-pill">Data Centres</span> <span class="tag-pill">Connectivity</span> <span class="tag-pill">Data Protection</span></div>
@@ -1771,6 +1774,7 @@ blockquote cite{
       </div>
     </div>
   </main>
+
 
 <footer>
 

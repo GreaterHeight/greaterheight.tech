@@ -161,6 +161,8 @@ If you take only four actions from this article, we suggest these. Calculate you
 
 If you are weighing these options for a project now, our [delivery models](/who-we-are/processes/delivery-models/) page explains how a dedicated team or augmented capacity could work alongside your own engineers, and our article on [engineering teams for Nigerian fintech](/insights/blog/fintech-nigeria-software-teams/) looks at team structures in a specific sector.
 
+If you are deciding between hiring and commissioning, our [custom software cost guide](/insights/blog/custom-software-development-cost-nigeria/) sets out planning budgets and what a quotation should cover.
+
 ::meta-row
 
 ::faq
