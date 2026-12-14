@@ -79,7 +79,7 @@
 - [DigitalSiWes](https://greaterheight.tech/products/digitalsiwes/): A digital management platform for the Nigerian SIWES (Student Industrial Work Experience Scheme) programme. Connects students, employers, institutions, and the Industrial Training Fund (ITF).
 - [SearchArtisans](https://greaterheight.tech/products/searchartisans/): A local business search and discovery platform connecting consumers with skilled artisans, tradespeople, and service providers in Nigeria.
 - [eCertMan](https://greaterheight.tech/products/ecertman/): A digital certificate management system for educational institutions, training providers, and credentialing bodies.
-- [GreaterHeight Academy](https://greaterheight.tech/products/greaterheight-academy/): Structured technology training programmes covering software development, cloud computing, data science, digital marketing, and IT fundamentals.
+- [GreaterHeight Academy](https://greaterheight.tech/products/greaterheight-academy/): Practitioner-led technology training in data, Python, Azure cloud, SQL, DevOps, AI and digital marketing, delivered in the classroom and online.
 
 ## About
 - [Company Overview](https://greaterheight.tech/who-we-are/company-overview/): Founded 2010 in Lagos by Segun Samuel. Serves clients in Nigeria and internationally.

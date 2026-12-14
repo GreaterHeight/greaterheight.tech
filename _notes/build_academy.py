@@ -30,7 +30,7 @@ def img(file, alt, w, h, lazy=True, wrapcls=''):
 
 A_SITE = 'https://greaterheight.academy'
 def ext(path, text):
-    return f'<a class="card-link" href="{A_SITE}{path}" target="_blank" rel="noopener">{esc(text)}</a>'
+    return f'<a class="card-link" href="{A_SITE}{path}" target="_blank" rel="noopener" aria-label="{esc(text)} (opens the Academy site in a new tab)">{esc(text)}</a>'
 
 audience = [
  ('user-check', 'Individuals', 'Career changers, graduates and working professionals build practical skills for the roles employers are hiring for. Recorded sessions and course materials let you study around a job.', '/Who-We-Serve/Individuals', 'For individuals'),
@@ -71,12 +71,12 @@ why = [
  ('Supported', 'Instructors follow up on questions, and admissions will help you choose the right track before you commit.'),
 ]
 resources = [
- ('Webinars', '/Webinars', 'Live and recorded sessions on tools, careers and technology practice.'),
- ('Blog', '/Blog', 'Articles on data science, SQL, database design, open-source language models and career growth.'),
- ('Tutorials', '/Tutorials', 'Short, practical walk-throughs you can follow along with.'),
- ('White papers', '/White-Papers', 'Longer reads for teams weighing a technology or training decision.'),
- ('Podcast', '/Podcast', 'Conversations about building a career in technology.'),
- ('Events', '/Events', 'Open sessions and community events run by the Academy.'),
+ ('Webinars', '/Webinars', 'Browse the webinars the Academy has published.'),
+ ('Blog', '/Blog', 'Articles on data science, SQL, database schemas and open-source language models.'),
+ ('Tutorials', '/Tutorials', 'Browse the Academy tutorials.'),
+ ('White papers', '/White-Papers', 'Browse the Academy white papers.'),
+ ('Podcast', '/Podcast', 'Listen to the Academy podcast.'),
+ ('Events', '/Events', 'See the events the Academy is running.'),
 ]
 azure_roles = [
  ('Fundamentals', 'Cloud and AI basics', ['AZ-900', 'AI-900']),
@@ -342,15 +342,15 @@ A('        </div>\n      </div>\n    </section>\n\n')
 A('''    <section class="audience-section" aria-labelledby="res-heading">
       <div class="wrap">
         <div class="section-label reveal">Keep Learning</div>
-        <h2 id="res-heading" class="section-title reveal" style="transition-delay:.08s;">Free resources from the Academy.</h2>
-        <p class="section-lead reveal" style="transition-delay:.16s;">Not ready to enrol? Start with what the Academy publishes for the technology community.</p>
+        <h2 id="res-heading" class="section-title reveal" style="transition-delay:.08s;">Resources from the Academy.</h2>
+        <p class="section-lead reveal" style="transition-delay:.16s;">Not ready to enrol? The Academy publishes a blog, tutorials, white papers, webinars, a podcast and events.</p>
         <div class="audience-grid">
 ''')
 for i, (t, path, p) in enumerate(resources):
     A(f'''          <div class="audience-card reveal"{delay(i % 3)}>
             <h3>{esc(t)}</h3>
             <p>{esc(p)}</p>
-            {ext(path, 'Open ' + t.lower())}
+            {ext(path, 'Visit ' + t.lower())}
           </div>
 ''')
 A('        </div>\n      </div>\n    </section>\n\n')

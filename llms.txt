@@ -53,7 +53,7 @@
 - [DigitalSiWes](https://greaterheight.tech/products/digitalsiwes/): Digital management platform for the Nigerian SIWES programme.
 - [SearchArtisans](https://greaterheight.tech/products/searchartisans/): Local business search and discovery platform.
 - [eCertMan](https://greaterheight.tech/products/ecertman/): Digital certificate management system.
-- [GreaterHeight Academy](https://greaterheight.tech/products/greaterheight-academy/): Technology training programmes.
+- [GreaterHeight Academy](https://greaterheight.tech/products/greaterheight-academy/): Practitioner-led technology training in data, Python, Azure cloud, SQL, DevOps and AI.
 
 ## Insights & Resources
 
