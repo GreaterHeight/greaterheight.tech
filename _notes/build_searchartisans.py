@@ -148,13 +148,13 @@ A('''<nav class="breadcrumb-bar" aria-label="Breadcrumb">
 ''')
 A(f'''    <section class="product-hero" aria-labelledby="hero-heading">
       <div class="product-hero-bg">
-        <img src="{IMG}searchartisans-hero.jpg" alt="A Nigerian electrician checking a job request on a phone at a client's home" width="1920" height="1080" loading="eager" onerror="this.onerror=function(){{this.style.visibility='hidden'}};this.src='{IMG}hero-bg.jpg'">
+        <img src="{IMG}searchartisans-hero.jpg" alt="A Nigerian tradesperson and a client discussing a job" width="1920" height="1080" loading="eager" onerror="this.onerror=function(){{this.style.visibility='hidden'}};this.src='{IMG}hero-bg.jpg'">
       </div>
       <div class="product-hero-overlay"></div>
       <div class="product-hero-content">
         <div class="hero-eyebrow">Products &amp; Solutions</div>
         <h1 id="hero-heading" class="reveal">Find, hire and grow with Nigeria's skilled tradespeople.</h1>
-        <p class="product-hero-lead reveal" style="transition-delay:.08s;">SearchArtisans is a Nigerian directory and business platform that connects skilled tradespeople with homes, businesses and organisations, and builds the trusted work records that help artisans get found, paid and financed.</p>
+        <p class="product-hero-lead reveal" style="transition-delay:.08s;">SearchArtisans is a Nigerian directory and business platform that connects skilled tradespeople with homes, businesses and organisations, and is building the trusted work records that help artisans get found, win work and reach finance.</p>
         <div class="hero-cta-row reveal" style="transition-delay:.16s;">
           {ext_btn('btn-hero-primary', 'Visit searchartisan.com')}
           <a href="#platform" class="btn-hero-ghost">See How It Works</a>
@@ -234,7 +234,7 @@ A('''    <section class="features-section" aria-labelledby="features-heading">
       <div class="wrap">
         <div class="section-label reveal">Capabilities</div>
         <h2 id="features-heading" class="section-title reveal" style="transition-delay:.08s;">Nine capability areas, built on shared identity, job and evidence records.</h2>
-        <p class="section-lead reveal" style="transition-delay:.16s;">Each capability draws on the same trusted records instead of keeping its own copy, which keeps profiles, jobs and payments consistent.</p>
+        <p class="section-lead reveal" style="transition-delay:.16s;">Each capability draws on the same trusted records instead of keeping its own copy, which keeps profiles, jobs and payments consistent. Some capabilities are live today, others are in design or pilot. See the delivery approach below for how each is introduced.</p>
         <div class="features-grid">
 ''')
 for i, (ic, t, p) in enumerate(caps):
@@ -286,8 +286,8 @@ A('''    <section class="stats-band" aria-label="Platform at a glance">
         <div class="stats-grid">
           <div class="stat-item reveal"><div class="stat-num">₦2,000</div><div class="stat-label">Annual artisan subscription for a profile and national visibility</div></div>
           <div class="stat-item reveal" style="transition-delay:.08s;"><div class="stat-num">₦333</div><div class="stat-label">Referral reward when a referred artisan subscribes</div></div>
-          <div class="stat-item reveal" style="transition-delay:.16s;"><div class="stat-num">6</div><div class="stat-label">Verification levels, shown separately and never merged</div></div>
-          <div class="stat-item reveal" style="transition-delay:.24s;"><div class="stat-num">6</div><div class="stat-label">Access channels, each with defined capabilities and limits</div></div>
+          <div class="stat-item reveal" style="transition-delay:.16s;"><div class="stat-num">6</div><div class="stat-label">Verification levels in the design, shown separately and never merged</div></div>
+          <div class="stat-item reveal" style="transition-delay:.24s;"><div class="stat-num">6</div><div class="stat-label">Access channels in the platform design, each with defined limits</div></div>
         </div>
       </div>
     </section>
