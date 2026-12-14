@@ -220,7 +220,7 @@
 - [Earn Media Coverage That Builds Authority](https://greaterheight.tech/what-we-do/marketing/pr/): Digital PR: media relations, press release distribution and programmes that build authority and earn high-quality backlinks. By GreaterHeight Technologies.
 - [Founded on Purpose. Built by Craft.](https://greaterheight.tech/who-we-are/): GreaterHeight Technologies is a Lagos-founded IT consultancy building software, AI solutions and digital products for individuals, businesses and organisations.
 - [Join a team that builds things.](https://greaterheight.tech/who-we-are/current-openings/): Open positions at GreaterHeight Technologies across AI and Automation, Product Engineering, Data and Cloud, Digital Marketing and Enterprise Advisory.
-- [Our Processes](https://greaterheight.tech/who-we-are/processes/): How GreaterHeight works: our development methodology, delivery models and pricing models for software engineering, consulting and digital transformation.
+- [How we work, from first conversation to live delivery.](https://greaterheight.tech/who-we-are/processes/): How GreaterHeight works: our development methodology, delivery models and pricing models for software engineering, consulting and digital transformation.
 - [Technology Built for Your Context](https://greaterheight.tech/who-we-serve/): GreaterHeight serves four client segments (Individuals, Businesses, Organisations and Nations) with technology tailored to each one's context and ambition.
 - [Nigeria: Africa's Technology Engineering Hub](https://greaterheight.tech/why-nigeria/): Why global companies build engineering teams in Nigeria: talent depth, English proficiency, time zone fit, cost-effectiveness and a maturing ecosystem.
 <!-- END MORE -->

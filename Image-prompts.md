@@ -4514,3 +4514,14 @@ Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A quiet re
 Path: /assets/images/insights/insights-hero.jpg
 Dimensions: 1920 × 1080 px minimum, 16:9 landscape
 Placement: Full-bleed hero background of the Insights hub, behind a forest-to-wine gradient overlay with the headline, subheadline and two call-to-action buttons on top. Decorative image (empty alt). The page loads this file first and falls back to /assets/images/insights/hero-bg.jpg until it exists.
+
+---
+
+## Page: /who-we-are/processes/ (hub)
+
+## [who-we-are/processes/processes-hero.jpg]
+Page Name: /who-we-are/processes/ (Hero)
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A delivery-planning session in a bright Lagos technology office. A Nigerian woman (30s, forest-green blazer, natural hair) stands at a glass wall placing sticky notes on a hand-drawn six-column board of project phases with no legible text, while a Nigerian man (40s, open-collar shirt) and a younger colleague sit at a table reviewing a printed plan and a laptop. Large windows with soft overcast daylight from the left, a leafy plant, open shelves. Calm, organised, collaborative mood. Place the people in the right 50% of the frame and keep the left 45% calm and uncluttered (soft wall and glass) because the headline sits there. A forest-green (#0D3D28) notebook, a teal (#005A3C) chair cushion and a crimson (#8C0D0C) marker appear naturally. Professional commercial photography, candid, natural colour, no colour grade, no lens flare. No visible logos, brand names or legible text on notes, screens or paper.
+Path: /assets/images/who-we-are/processes/processes-hero.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Full-bleed hero background of the Processes hub, behind a forest-to-wine gradient overlay with the headline, subheadline and two call-to-action buttons on top. Decorative image (empty alt). The page loads this file first and falls back to /assets/images/who-we-are/processes/hero-bg.jpg until it exists.
