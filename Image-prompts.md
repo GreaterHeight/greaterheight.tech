@@ -4264,3 +4264,91 @@ Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A group of
 Path: /assets/images/products/greaterheight-academy/academy-closing.jpg
 Dimensions: 1920 × 900 px minimum, roughly 2.1:1 wide landscape
 Placement: Faded background of the closing call-to-action band on the GreaterHeight Academy page.
+
+
+---
+
+## SearchArtisans Product Page: Section Images
+
+Images for the rebuilt /products/searchartisans/ page. Save each file at its Path and it appears on the page automatically; until then the page shows a branded gradient.
+
+---
+
+## [products/searchartisans/searchartisans-hero.jpg]
+Page Name: /products/searchartisans/ (Hero)
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A Nigerian electrician (man, 30s, plain work shirt and a tool belt) standing at a client's front door in a Lagos residential street, checking a job request on his phone while a homeowner (woman, 40s) points into the house. Overcast daylight, no direct sun, soft shadows. A worn doorstep, a coil of cable over his shoulder and a slightly dusty pair of boots. A forest-green (#0D3D28) work shirt and a teal (#005A3C) door frame appear naturally. Professional commercial photography, candid, natural colour, no colour grade, no lens flare. No visible logos, brand names or legible text on the phone. Keep the left 45% of the frame calm because the headline sits there.
+Path: /assets/images/products/searchartisans/searchartisans-hero.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Full-bleed hero of the SearchArtisans page, behind a forest-to-wine gradient overlay. The page loads this file first and falls back to hero-bg.jpg until it exists.
+
+---
+
+## [products/searchartisans/searchartisans-artisan.jpg]
+Page Name: /products/searchartisans/ (More than a directory section)
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A Nigerian carpenter (man, 40s, work apron with sawdust on it) standing beside a finished wooden wardrobe in a client's bedroom in Lagos, while the client (woman, 30s) looks at before-and-after photos on a phone. Window daylight from the left, overcast, with a plain ceiling light. Sawdust on the floor, masking tape on the wardrobe edge and a tape measure on the bed. A forest-green (#0D3D28) bedspread and a teal (#005A3C) plant pot appear naturally. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text.
+Path: /assets/images/products/searchartisans/searchartisans-artisan.jpg
+Dimensions: 800 × 600 px minimum, 4:3 landscape
+Placement: Left image of the "Skilled work is everywhere. Trusted records of it are not." section.
+
+---
+
+## [products/searchartisans/searchartisans-process.jpg]
+Page Name: /products/searchartisans/ (Job lifecycle section)
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A Nigerian plumber (man, 30s, overalls) kneeling under a kitchen sink photographing a completed pipe repair with his phone, a wrench and a bucket beside him. Daylight from a kitchen window and a single ceiling bulb. A damp patch on the cabinet floor, a roll of thread tape and a mismatched tile. A forest-green (#0D3D28) overall and a teal (#005A3C) bucket appear naturally. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text on the phone. Portrait composition with the subject in the middle two-thirds.
+Path: /assets/images/products/searchartisans/searchartisans-process.jpg
+Dimensions: 600 × 750 px minimum, 4:5 portrait
+Placement: Tall image beside the five-step job lifecycle section.
+
+---
+
+## [products/searchartisans/searchartisans-channels.jpg]
+Page Name: /products/searchartisans/ (Assisted access section)
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A field agent (Nigerian woman, 30s, plain polo shirt and lanyard) holding a tablet and helping a tailor (man, 50s) register outside his market stall, the tailor reading the details on the screen with a pair of glasses on. Open-air overcast daylight, no direct sun. Bolts of fabric in the background, a tape measure around the tailor's neck and a plastic stool. A forest-green (#0D3D28) polo and a teal (#005A3C) lanyard appear naturally. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text on the tablet.
+Path: /assets/images/products/searchartisans/searchartisans-channels.jpg
+Dimensions: 800 × 600 px minimum, 4:3 landscape
+Placement: Right image of the "Designed for people who cannot count on a smartphone" section.
+
+---
+
+## [products/searchartisans/searchartisans-trust.jpg]
+Page Name: /products/searchartisans/ (Trust and safeguarding section)
+Prompt: Editorial documentary photograph, 85mm lens, full-frame DSLR, shallow depth of field. A trust and support officer (Nigerian woman, 30s, smart-casual) at a desk in a Lagos office, reviewing a verification case on a monitor while speaking into a headset. Window light from the left, overcast, plus standard office overhead light. A notepad with handwritten notes, a mug and a slightly crooked monitor stand. A forest-green (#0D3D28) cardigan and a teal (#005A3C) plant appear naturally. Professional commercial photography, candid, natural colour, no colour grade, no glowing screens. No visible logos, brand names or legible text on the screen.
+Path: /assets/images/products/searchartisans/searchartisans-trust.jpg
+Dimensions: 800 × 600 px minimum, 4:3 landscape
+Placement: Right image of the "Trust is built from evidence and accountability" section.
+
+---
+
+## [products/searchartisans/searchartisans-finance.jpg]
+Page Name: /products/searchartisans/ (Capital and financial access section)
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A Nigerian artisan (woman, 40s, a seamstress in a plain blouse) sitting across a desk from a bank branch officer (man, 30s, shirt and tie), both looking at a printed work history and a folder of documents. Daylight from a branch window and standard fluorescent ceiling light. A rubber-banded stack of forms, a pen pot and a slightly worn desk edge. A forest-green (#0D3D28) blouse and a crimson (#8C0D0C) tie appear naturally. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text.
+Path: /assets/images/products/searchartisans/searchartisans-finance.jpg
+Dimensions: 800 × 600 px minimum, 4:3 landscape
+Placement: Left image of the "A work history that can open doors to finance" section.
+
+---
+
+## [products/searchartisans/searchartisans-insights.jpg]
+Page Name: /products/searchartisans/ (National artisan insights section)
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A workforce analyst (Nigerian man, 30s, shirt and lanyard) in an office reviewing a regional map and a table of trade registrations on a monitor, printed charts beside the keyboard and a highlighter in hand. Overcast window light and office overhead light. Sticky notes on the monitor edge, a coiled cable and a half-empty water bottle. A forest-green (#0D3D28) folder and a teal (#005A3C) mug appear naturally. Professional commercial photography, candid, natural colour, no colour grade, no glowing screens. No visible logos, brand names or legible text on the screen.
+Path: /assets/images/products/searchartisans/searchartisans-insights.jpg
+Dimensions: 800 × 600 px minimum, 4:3 landscape
+Placement: Right image of the "Workforce insight that says what it is, and what it is not" section.
+
+---
+
+## [products/searchartisans/searchartisans-community.jpg]
+Page Name: /products/searchartisans/ (Growth through community section)
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A trade association leader (Nigerian man, 50s, agbada or smart shirt) addressing a small meeting of artisans, a mix of men and women in work clothes, seated on plastic chairs in a community hall in Lagos. Daylight from open windows plus a ceiling fan and overhead tube light. Scuffed floor, a banner of plain cloth and a table with a jug of water. A forest-green (#0D3D28) shirt and a teal (#005A3C) head-tie appear naturally. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text.
+Path: /assets/images/products/searchartisans/searchartisans-community.jpg
+Dimensions: 800 × 600 px minimum, 4:3 landscape
+Placement: Left image of the "Every artisan can help the next one join" section.
+
+---
+
+## [products/searchartisans/searchartisans-closing.jpg]
+Page Name: /products/searchartisans/ (Closing CTA)
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A group of Nigerian artisans of different trades (a plumber, an electrician, a tailor, a carpenter and a mechanic, men and women, 25 to 55) standing together outside a workshop in Lagos, each holding a tool of their trade, relaxed and unposed. Overcast daylight, soft shadows. A parked motorbike, paint-flecked clothes and a corrugated metal wall behind them. A forest-green (#0D3D28) overall and a teal (#005A3C) apron appear naturally. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Wide composition with an uncluttered upper half because the image is shown at low opacity behind text.
+Path: /assets/images/products/searchartisans/searchartisans-closing.jpg
+Dimensions: 1920 × 900 px minimum, roughly 2.1:1 wide landscape
+Placement: Faded background of the closing call-to-action band on the SearchArtisans page.
