@@ -24,7 +24,7 @@ faq_items = [
  ('What is in GreaterHeight Insights?', 'Insights is the firm\'s library of articles, case studies, white papers, webinars, client reviews, answers to common questions and a company brochure. It covers technology, AI, cloud, digital transformation and the African digital economy.'),
  ('Where can I see examples of your work?', 'The Case Studies section covers client engagements we have delivered, and GreaterHeight Lab concept platforms that we have prototyped and are ready to build with a founding client.'),
  ('How do I follow new articles?', 'Each new article is published to the blog, and an RSS feed is available at greaterheight.tech/feed.xml for any feed reader.'),
- ('How do I talk to the team about an article or a project?', 'Use the contact page or the WhatsApp button on any page. Tell us what you are working on, and we will point you to the right person.'),
+ ('How do I talk to the team about an article or a project?', 'Use the contact page or the WhatsApp button on any page, and tell us what you are working on.'),
 ]
 rows = ''
 for i, (q, a) in enumerate(faq_items, 1):
@@ -61,6 +61,16 @@ paths = [
 
 CSS = """
     /* INSIGHTS HUB: cards, latest articles, Lab spotlight, paths */
+    .page-hero.ins-hero { position: relative; overflow: hidden; display: flex; align-items: center; min-height: clamp(460px, 62vh, 620px); padding: var(--sp-9) 0; background: var(--forest-deep); }
+    .page-hero.ins-hero::before { display: none; }
+    .ins-hero-bg { position: absolute; inset: 0; z-index: 0; }
+    .ins-hero-bg img { width: 100%; height: 100%; object-fit: cover; object-position: 70% center; display: block; }
+    .ins-hero-overlay { position: absolute; inset: 0; z-index: 1; background: linear-gradient(105deg, rgba(0,48,32,.94) 0%, rgba(13,61,40,.82) 46%, rgba(107,15,26,.6) 100%); }
+    .page-hero.ins-hero .container { position: relative; z-index: 2; width: 100%; }
+    .ins-hero .page-hero-content { max-width: 720px; }
+    .ins-hero h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 700; line-height: 1.1; letter-spacing: -.03em; margin-bottom: var(--sp-5); }
+    .ins-hero .page-hero-lead { max-width: 600px; color: rgba(255,255,255,.82); margin-bottom: var(--sp-6); }
+    @media (max-width: 640px) { .page-hero.ins-hero { min-height: 0; padding: var(--sp-8) 0; } .ins-hero-overlay { background: linear-gradient(180deg, rgba(0,48,32,.9) 0%, rgba(13,61,40,.82) 60%, rgba(107,15,26,.7) 100%); } }
     .hub-intro { padding: var(--sp-7) 0 0; }
     .hub-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: var(--sp-5); margin-top: var(--sp-7); }
     .hub-card { display: flex; flex-direction: column; background: var(--white); border: 1px solid var(--border); border-radius: var(--r); padding: var(--sp-6); box-shadow: var(--sh-sm); transition: transform var(--dur-fast), box-shadow var(--dur-fast), border-color var(--dur-fast); }
@@ -110,8 +120,11 @@ CSS = """
 ecm = open('products/ecertman/index.html', encoding='utf-8').read()
 AF = re.search(r'<style id="gh-answer-faq">.*?</style>', ecm, re.S).group(0)
 FAQ_CSS_PRESENT = '.ghfaq-q' in d
-if '</style>' in d and 'INSIGHTS HUB: cards' not in d:
-    d = d.replace('</style>', CSS + '  </style>', 1)
+mk = d.find('/* INSIGHTS HUB: cards')
+if mk >= 0:   # re-run: drop the previously injected block first
+    end = d.find('</style>', mk)
+    d = d[:mk].rstrip() + '\n  ' + d[end:]
+d = d.replace('</style>', CSS + '  </style>', 1)
 if 'id="gh-answer-faq"' not in d:
     d = d.replace('</head>', AF + '\n</head>', 1)
 
@@ -119,12 +132,17 @@ short = ('<section class="gh-answer-sec"><div class="gh-inner"><div class="answe
          '<p>GreaterHeight Insights is the firm\'s library of articles, case studies, white papers, webinars, client reviews and answers to common questions on technology, AI, cloud and the African digital economy.</p></div></div></section>')
 
 out = ['<main id="main-content">\n\n']
-out.append('''    <section class="page-hero" aria-labelledby="hero-heading">
+out.append('''    <section class="page-hero ins-hero" aria-labelledby="hero-heading">
+      <div class="ins-hero-bg">
+        <img src="/assets/images/insights/insights-hero.jpg" alt="" width="1920" height="1080" loading="eager" fetchpriority="high" decoding="async" onerror="this.onerror=function(){this.style.visibility='hidden'};this.src='/assets/images/insights/hero-bg.jpg'">
+      </div>
+      <div class="ins-hero-overlay" aria-hidden="true"></div>
       <div class="container">
         <div class="page-hero-inner" style="grid-template-columns:1fr;">
           <div class="page-hero-content">
-            <h1 id="hero-heading">Insights</h1>
-            <p class="page-hero-lead">Perspectives, research and practical knowledge from the GreaterHeight Technologies team, on technology, AI, cloud, digital transformation and the African tech ecosystem.</p>
+            <div class="hero-eyebrow">GreaterHeight Insights</div>
+            <h1 id="hero-heading">Practical technology thinking from people who build.</h1>
+            <p class="page-hero-lead">Articles, case studies, white papers and webinars on technology, AI, cloud, digital transformation and the African tech ecosystem, from the GreaterHeight Technologies team.</p>
             <div class="cta-pair"><a href="/insights/blog/" class="btn btn-primary">Read the latest articles</a><a href="/case-studies/" class="btn btn-outline-white">See our work</a></div>
           </div>
         </div>

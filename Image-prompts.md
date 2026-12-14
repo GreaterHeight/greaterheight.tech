@@ -4503,3 +4503,14 @@ Prompt: Capture the prototype screen for mandate at searchartisan.com/contributi
 Path: /assets/images/products/searchartisans/screens/mandate.png
 Dimensions: 720 × 1560 px minimum, 9:19.5 portrait phone capture
 Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## Page: /insights/ (hub)
+
+## [insights/insights-hero.jpg]
+Page Name: /insights/ (Hero)
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A quiet reading and working area in a modern Lagos technology office, late morning. A Nigerian woman (30s, smart-casual forest-green blouse, natural hair, glasses) sits at a long wooden table annotating a printed article draft with a marker, a laptop open beside her showing a simple system diagram with no legible text. Across from her a Nigerian man (40s, open-collar shirt, sleeves rolled) leans in reading a second printout, mid-discussion. Open bookshelves, a leafy plant and a tall window with soft overcast daylight from the left of frame. Shallow depth of field, calm and thoughtful mood. Place the two people in the right 50% of the frame and keep the left 45% calm and uncluttered (soft wall and shelves) because the headline sits there. A forest-green (#0D3D28) notebook, a teal (#005A3C) chair cushion and a crimson (#8C0D0C) marker appear naturally. Professional commercial photography, candid, natural colour, no colour grade, no lens flare. No visible logos, brand names or legible text on screens or paper.
+Path: /assets/images/insights/insights-hero.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Full-bleed hero background of the Insights hub, behind a forest-to-wine gradient overlay with the headline, subheadline and two call-to-action buttons on top. Decorative image (empty alt). The page loads this file first and falls back to /assets/images/insights/hero-bg.jpg until it exists.

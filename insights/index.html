@@ -19,14 +19,14 @@
   <meta property="og:image" content="https://greaterheight.tech/assets/images/og/pages/insights.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="GreaterHeight Technologies: Insights">
+  <meta property="og:image:alt" content="GreaterHeight Technologies: Practical technology thinking from people who build.">
   <meta property="og:site_name" content="GreaterHeight Technologies">
   <meta property="og:locale" content="en_GB">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Insights | GreaterHeight Technologies">
   <meta name="twitter:description" content="GreaterHeight insights: blog articles, case studies, white papers, webinars, testimonials and FAQs on technology, AI, cloud and the African digital economy.">
   <meta name="twitter:image" content="https://greaterheight.tech/assets/images/og/pages/insights.jpg">
-  <meta name="twitter:image:alt" content="GreaterHeight Technologies: Insights">
+  <meta name="twitter:image:alt" content="GreaterHeight Technologies: Practical technology thinking from people who build.">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="../../assets/images/logo/favicon.png">
@@ -1026,9 +1026,18 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 @media(max-width:900px){.footer-offices-inner{grid-template-columns:repeat(2,1fr);}.footer-grid{grid-template-columns:1fr 1fr;}.footer-lower-inner{grid-template-columns:1fr;}}
 @media(max-width:540px){.footer-offices-inner{grid-template-columns:1fr 1fr;}.footer-grid{grid-template-columns:1fr;}.footer-copyright-inner{flex-direction:column;text-align:center;}}
 footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-area-inset-left,0px));padding-right:max(1.5rem,env(safe-area-inset-right,0px));}
-
-    
+  
     /* INSIGHTS HUB: cards, latest articles, Lab spotlight, paths */
+    .page-hero.ins-hero { position: relative; overflow: hidden; display: flex; align-items: center; min-height: clamp(460px, 62vh, 620px); padding: var(--sp-9) 0; background: var(--forest-deep); }
+    .page-hero.ins-hero::before { display: none; }
+    .ins-hero-bg { position: absolute; inset: 0; z-index: 0; }
+    .ins-hero-bg img { width: 100%; height: 100%; object-fit: cover; object-position: 70% center; display: block; }
+    .ins-hero-overlay { position: absolute; inset: 0; z-index: 1; background: linear-gradient(105deg, rgba(0,48,32,.94) 0%, rgba(13,61,40,.82) 46%, rgba(107,15,26,.6) 100%); }
+    .page-hero.ins-hero .container { position: relative; z-index: 2; width: 100%; }
+    .ins-hero .page-hero-content { max-width: 720px; }
+    .ins-hero h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 700; line-height: 1.1; letter-spacing: -.03em; margin-bottom: var(--sp-5); }
+    .ins-hero .page-hero-lead { max-width: 600px; color: rgba(255,255,255,.82); margin-bottom: var(--sp-6); }
+    @media (max-width: 640px) { .page-hero.ins-hero { min-height: 0; padding: var(--sp-8) 0; } .ins-hero-overlay { background: linear-gradient(180deg, rgba(0,48,32,.9) 0%, rgba(13,61,40,.82) 60%, rgba(107,15,26,.7) 100%); } }
     .hub-intro { padding: var(--sp-7) 0 0; }
     .hub-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: var(--sp-5); margin-top: var(--sp-7); }
     .hub-card { display: flex; flex-direction: column; background: var(--white); border: 1px solid var(--border); border-radius: var(--r); padding: var(--sp-6); box-shadow: var(--sh-sm); transition: transform var(--dur-fast), box-shadow var(--dur-fast), border-color var(--dur-fast); }
@@ -1131,7 +1140,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
       "name": "How do I talk to the team about an article or a project?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Use the contact page or the WhatsApp button on any page. Tell us what you are working on, and we will point you to the right person."
+        "text": "Use the contact page or the WhatsApp button on any page, and tell us what you are working on."
       }
     }
   ]
@@ -1513,12 +1522,17 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
   ============================================================ -->
   <main id="main-content">
 
-    <section class="page-hero" aria-labelledby="hero-heading">
+    <section class="page-hero ins-hero" aria-labelledby="hero-heading">
+      <div class="ins-hero-bg">
+        <img src="/assets/images/insights/insights-hero.jpg" alt="" width="1920" height="1080" loading="eager" fetchpriority="high" decoding="async" onerror="this.onerror=function(){this.style.visibility='hidden'};this.src='/assets/images/insights/hero-bg.jpg'">
+      </div>
+      <div class="ins-hero-overlay" aria-hidden="true"></div>
       <div class="container">
         <div class="page-hero-inner" style="grid-template-columns:1fr;">
           <div class="page-hero-content">
-            <h1 id="hero-heading">Insights</h1>
-            <p class="page-hero-lead">Perspectives, research and practical knowledge from the GreaterHeight Technologies team, on technology, AI, cloud, digital transformation and the African tech ecosystem.</p>
+            <div class="hero-eyebrow">GreaterHeight Insights</div>
+            <h1 id="hero-heading">Practical technology thinking from people who build.</h1>
+            <p class="page-hero-lead">Articles, case studies, white papers and webinars on technology, AI, cloud, digital transformation and the African tech ecosystem, from the GreaterHeight Technologies team.</p>
             <div class="cta-pair"><a href="/insights/blog/" class="btn btn-primary">Read the latest articles</a><a href="/case-studies/" class="btn btn-outline-white">See our work</a></div>
           </div>
         </div>
@@ -1660,7 +1674,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
           </div>
           <div class="ghfaq-item">
             <button class="ghfaq-q" type="button" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4"><span>How do I talk to the team about an article or a project?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
-            <div class="ghfaq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4"><p>Use the contact page or the WhatsApp button on any page. Tell us what you are working on, and we will point you to the right person.</p></div>
+            <div class="ghfaq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4"><p>Use the contact page or the WhatsApp button on any page, and tell us what you are working on.</p></div>
           </div>
         </div>
       </div></div>
