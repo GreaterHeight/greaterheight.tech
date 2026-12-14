@@ -90,8 +90,10 @@ FOOTER = '''<footer>
       <div>
         <div class="footer-col-head">Clients We Serve</div>
         <ul class="footer-col-list">
-          <li><a href="/who-we-serve/businesses">For Startups</a></li>
-          <li><a href="/who-we-serve/businesses">For Enterprises</a></li>
+          <li><a href="/who-we-serve/individuals/">Individuals</a></li>
+          <li><a href="/who-we-serve/businesses/">Businesses</a></li>
+          <li><a href="/who-we-serve/organisations/">Organisations</a></li>
+          <li><a href="/who-we-serve/nations/">Nations</a></li>
         </ul>
         <div class="footer-col-subhead">Industries</div>
         <ul class="footer-col-list">
