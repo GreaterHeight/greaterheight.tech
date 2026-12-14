@@ -54,6 +54,8 @@ EXTRA2 = r"""
 .shot-url{margin-left:.6rem;font-size:.68rem;color:rgba(255,255,255,.75);background:rgba(255,255,255,.1);border-radius:6px;padding:.15rem .6rem;}
 .shot-screen{position:relative;background:#fff;overflow:hidden;}
 .shot-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top left;background:#fff;}
+.shot-screen.has-real .mk,.shot-screen.has-real .mk-ussd{display:none;}
+.shot-screen.has-real .shot-img{position:static;height:auto;display:block;}
 .shot-phone .shot-frame{max-width:270px;margin:0 auto;border:7px solid #1c1c1c;border-radius:32px;background:#1c1c1c;box-shadow:0 24px 60px rgba(0,0,0,.28);}
 .shot-phone .shot-screen{border-radius:22px;}
 .shot-phone-bar{display:flex;justify-content:space-between;padding:.35rem .9rem;font-size:.6rem;color:rgba(255,255,255,.75);background:#1c1c1c;}
@@ -261,8 +263,8 @@ def shot(name, w=None):
         bar_ = f'<div class="shot-chrome"><i></i><i></i><i></i><span class="shot-url">{esc(url)}</span></div>'
     else:
         bar_ = '<div class="shot-phone-bar"><span>9:41</span><span>●●●</span></div>'
-    simg = f'<img class="shot-img" src="{IMG}screens/{name}.png" alt="{esc(alt)}" loading="lazy" onerror="this.remove()">'
-    return (f'<figure class="shot shot-{kind} reveal"><div class="shot-frame">{bar_}<div class="shot-screen">{body}{simg}</div></div>'
+    simg = f'<img class="shot-img" src="{IMG}screens/{name}.png" alt="{esc(alt)}" loading="lazy" onload="this.parentNode.classList.add(\'has-real\')" onerror="this.remove()">'
+    return (f'<figure class="shot shot-{kind} reveal"><div class="shot-frame" role="img" aria-label="{esc(alt)}">{bar_}<div class="shot-screen" aria-hidden="true">{body}{simg}</div></div>'
             f'<figcaption>Illustrative screen, sample data</figcaption></figure>')
 def shot_block(name, label, h, paras, bullets, flip=False, alt=False):
     kind, url, body, a, title, text = SHOTS[name]
@@ -466,7 +468,7 @@ stages = [
 gates = ['Critical user journeys pass end-to-end testing', 'No unresolved critical security findings', 'Payment and ledger reconciliation is proven', 'Identity and verification errors have measured handling and appeal paths', 'Support meets agreed response targets', 'Dispute and safety escalation are staffed and tested', 'Backup restoration and incident response have been exercised', 'Load and failure tests meet agreed service objectives', 'Data protection notices, records and processor arrangements are approved', 'Partner integrations have production authority and operational support', 'Users can export or recover their records under approved policy', 'Pilot metrics show repeat usage, not only registrations']
 decisions = [
  ('Pilot scope', 'Which geography, trade mix and customer segment prove the transaction loop first.'),
- ('Transaction model', 'Whether the platform mediates the job and payment, or tracks the job while payment is made directly.'),
+ ('Transaction model', 'Whether the platform mediates the job and payment, or tracks the job while payment is made directly, and which fees each party sees.'),
  ('Verification minimums', 'The minimum assurance for publishing a profile and for each higher-risk trade.'),
  ('Channels and funding', 'Which channels are launch-critical, and who funds their running costs.'),
  ('Roles and authority', 'Who is controller, who operates the registry and who owns programme decisions and funds.'),
@@ -616,7 +618,7 @@ A(f'''    <section class="split-section bg-alt" aria-labelledby="access-heading"
 A('''    <section class="stats-band" aria-label="Platform scope">
       <div class="wrap">
         <div class="stats-grid">
-          <div class="stat-item reveal"><div class="stat-num">13</div><div class="stat-label">Bounded contexts, each with named ownership of its records</div></div>
+          <div class="stat-item reveal"><div class="stat-num">13</div><div class="stat-label">Bounded contexts in the proposed architecture, each owning its records</div></div>
           <div class="stat-item reveal" style="transition-delay:.08s;"><div class="stat-num">6</div><div class="stat-label">Verification levels, shown separately and never merged</div></div>
           <div class="stat-item reveal" style="transition-delay:.16s;"><div class="stat-num">17</div><div class="stat-label">Abuse cases in the threat-model scope</div></div>
           <div class="stat-item reveal" style="transition-delay:.24s;"><div class="stat-num">12</div><div class="stat-label">Exit gates before a pilot is widened</div></div>
@@ -629,8 +631,8 @@ A('''    <section class="stats-band" aria-label="Platform scope">
 A('''    <section class="features-section" id="features" aria-labelledby="fa-heading">
       <div class="wrap">
         <div class="section-label reveal">Platform Feature Architecture</div>
-        <h2 id="fa-heading" class="section-title reveal" style="transition-delay:.08s;">Twelve capability groups, specified end to end.</h2>
-        <p class="section-lead reveal" style="transition-delay:.16s;">The full scope of the platform, grouped by capability. Open a group to see what it covers.</p>
+        <h2 id="fa-heading" class="section-title reveal" style="transition-delay:.08s;">Twelve capability groups, defined for the pilot.</h2>
+        <p class="section-lead reveal" style="transition-delay:.16s;">The platform's specified scope, grouped by capability, including the controls each capability must meet before it goes live. Open a group to see what it covers.</p>
         <div class="fa-list">
 ''')
 for i, (ic, t, sub, items) in enumerate(FA):
@@ -640,7 +642,7 @@ for i, (ic, t, sub, items) in enumerate(FA):
             <ul>{li}</ul>
           </details>
 ''')
-A('        </div>\n      </div>\n    </section>\n\n')
+A('        </div>\n        <div class="note-box reveal">This section sets out the platform\'s specified scope and the controls it requires. It is not a statement that every control is already operating. Each capability is switched on in stages, after its owner, partner authority and evidence are in place.</div>\n      </div>\n    </section>\n\n')
 # trust photo + insights photo + finance photo (lighter, woven)
 A(f'''    <section class="split-section" aria-labelledby="fin-heading">
       <div class="wrap">
@@ -678,8 +680,8 @@ A(f'''    <section class="split-section" aria-labelledby="fin-heading">
 A('''    <section class="audience-section" aria-labelledby="arch-heading">
       <div class="wrap">
         <div class="section-label reveal">Architecture</div>
-        <h2 id="arch-heading" class="section-title reveal" style="transition-delay:.08s;">Thirteen bounded contexts, one owner for every record.</h2>
-        <p class="section-lead reveal" style="transition-delay:.16s;">Each context owns its records and exposes interfaces. A context can start as a module in one deployable application, and it keeps explicit ownership, interfaces and data rules from day one. Data is shared by reference and event, never by duplicate masters.</p>
+        <h2 id="arch-heading" class="section-title reveal" style="transition-delay:.08s;">A thirteen-context architecture, one owner for every record.</h2>
+        <p class="section-lead reveal" style="transition-delay:.16s;">The proposed architecture divides the platform into thirteen bounded contexts. Each owns its records and exposes interfaces. A context can start as a module in one deployable application, and it keeps explicit ownership, interfaces and data rules from day one. Data is shared by reference and event, never by duplicate masters.</p>
         <div class="ctx-grid">
 ''')
 for t, p in ctx:
