@@ -47,7 +47,7 @@ Generated 14 Dec 2026 by scanning every page for image files that do not exist y
 
 ## Added 14 December 2026: images for the three new articles
 
-After you add the hero images, run `python3 tools/build_og_cards.py` then `python3 tools/sync_og_images.py` so each article gets its own social card. Until then the pages fall back to the Insights hero and the default share card. Prompts for all six are at the end of `Image-prompts.md`.
+After you add the hero images, run `python3 tools/build_og_cards.py` then `python3 tools/sync_og_images.py` so each article gets its own social card. Until then the pages fall back to the Insights hero and the default share card. Each article has a hero and three inline images (12 in all). Prompts are at the end of `Image-prompts.md`.
 
 | Path | Size | Used on |
 | --- | --- | --- |
@@ -56,7 +56,13 @@ After you add the hero images, run `python3 tools/build_og_cards.py` then `pytho
 | `/assets/images/insights/software-cost-thumb.jpg` | 1200 × 630 px minimum | Custom software cost article hero and card |
 | `/assets/images/insights/software-scope-to-price.jpg` | 1600 × 900 px minimum | Custom software cost inline figure |
 | `/assets/images/insights/mobile-app-cost-thumb.jpg` | 1200 × 630 px minimum | Mobile app cost article hero and card |
-| `/assets/images/insights/mobile-quote-breakdown.jpg` | 1600 × 900 px minimum | Mobile app cost inline figure |
+| `/assets/images/insights/mobile-quote-breakdown.jpg` | 1600 × 900 px minimum | Mobile app cost inline figure 1 |
+| `/assets/images/insights/iot-retrofit-sensor.jpg` | 1600 × 900 px minimum | Industrial IoT inline figure 2 |
+| `/assets/images/insights/iot-pilot-review.jpg` | 1600 × 900 px minimum | Industrial IoT inline figure 3 |
+| `/assets/images/insights/software-requirements-workshop.jpg` | 1600 × 900 px minimum | Custom software cost inline figure 2 |
+| `/assets/images/insights/software-milestone-plan.jpg` | 1600 × 900 px minimum | Custom software cost inline figure 3 |
+| `/assets/images/insights/mobile-device-testing.jpg` | 1600 × 900 px minimum | Mobile app cost inline figure 2 |
+| `/assets/images/insights/mobile-release-path.jpg` | 1600 × 900 px minimum | Mobile app cost inline figure 3 |
 
 ## Notes
 
