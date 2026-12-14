@@ -66,7 +66,7 @@ Copy these from the reference template. The class names are the ones already sty
 3. **Hero:** category link (`article-category-link`), H1, subtitle (`article-subtitle`), byline with date and read time, then the hero image (`article-hero-img`, 1200 x 630).
 4. **Short version box:** `tldr-box` titled "The Short Version" with 4 to 5 bullets that carry the whole answer. The first sentence under the H1 should also answer the query directly (see decision 1 in section 13).
 5. Two-column layout: **sidebar** with the collapsible table of contents (`toc-card`) and the service call to action (`sidebar-cta`); **article body** (`article-body`).
-6. Body: H2 sections, tables, step lists (`step-item`), 2 to 3 inline images with descriptive alt text, callouts where they help.
+6. Body: H2 sections, tables, step lists (`step-item`), at least 3 inline images with descriptive alt text, callouts where they help.
 7. **FAQ:** `faq-list` accordion with 4 to 5 questions, each answered in 2 to 4 sentences. The same questions and answers (plain text) appear in the FAQPage JSON-LD.
 8. **Sources & Further Reading:** real, checkable sources.
 9. **Methodology note:** one short paragraph stating how the article was researched and what is our own experience.
@@ -96,7 +96,7 @@ Copy these from the reference template. The class names are the ones already sty
 
 ## 7. Imagery standard
 
-Every article needs a hero image, a share card and 2 to 3 body images.
+Every article needs a hero image, a share card and at least 3 inline images (the three articles of 14 December 2026 were brought to this standard; older articles have not been changed). A missing image file hides its figure, so an article shows no inline images until the files exist.
 
 **Prompt rules (every image prompt must follow these):**
 - Looks like editorial or corporate documentary photography by a professional photographer. Not cinematic, not an AI-movie scene.

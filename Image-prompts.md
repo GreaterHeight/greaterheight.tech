@@ -4620,3 +4620,57 @@ Prompt: Clean explanatory illustration in a flat editorial style. A stack of six
 Path: /assets/images/insights/mobile-quote-breakdown.jpg
 Dimensions: 1600 × 900 px minimum, 16:9 landscape
 Placement: Inline figure in "What a quotation should cover", captioned "Illustrative image".
+
+---
+
+## [insights/iot-retrofit-sensor.jpg]
+Page Name: /insights/blog/industrial-iot-nigerian-manufacturing/ (Inline figure)
+Prompt: Editorial documentary photograph, 50mm lens. Close three-quarter view of a maintenance technician (man, 30s, hard hat, work gloves) clamping a small sensor onto the housing of an older painted conveyor motor in a Nigerian factory. Standard overhead factory lighting plus daylight from a side door. A faded chalk mark and slightly worn paint on the motor show it is old equipment. A forest-green (#0D3D28) cable tie and a teal (#005A3C) tool bag appear naturally. No visible logos, brand names or legible text on equipment or clothing.
+Path: /assets/images/insights/iot-retrofit-sensor.jpg
+Dimensions: 1600 × 900 px minimum, 16:9 landscape
+Placement: Inline figure in "Can industrial IoT connect to the machines you already have?", captioned "Illustrative image".
+
+---
+
+## [insights/iot-pilot-review.jpg]
+Page Name: /insights/blog/industrial-iot-nigerian-manufacturing/ (Inline figure)
+Prompt: Editorial documentary photograph, 35mm lens. A plant manager (woman, 40s) and a maintenance lead (man, 30s) stand beside a packaging line reviewing a printed one-page results sheet (tables and lines only, no legible text), one pointing at a row. The line runs softly out of focus behind them. Natural light from high windows. A forest-green (#0D3D28) clipboard and a crimson (#8C0D0C) pen appear naturally. A coffee ring on the paper. No visible logos, brand names or legible text.
+Path: /assets/images/insights/iot-pilot-review.jpg
+Dimensions: 1600 × 900 px minimum, 16:9 landscape
+Placement: Inline figure in "A practical roadmap from problem to pilot", captioned "Illustrative image".
+
+---
+
+## [insights/software-requirements-workshop.jpg]
+Page Name: /insights/blog/custom-software-development-cost-nigeria/ (Inline figure)
+Prompt: Editorial documentary photograph, 35mm lens. A client (woman, 40s, business owner) and two developers (man and woman, 30s) at a table in a Lagos office, placing sticky notes on a large sheet of paper that maps boxes and arrows between a system and several external services (no legible text). Window light, laptops closed, focused discussion. A peeling sticky note and a forest-green (#0D3D28) folder appear naturally. No visible logos, brand names or legible text.
+Path: /assets/images/insights/software-requirements-workshop.jpg
+Dimensions: 1600 × 900 px minimum, 16:9 landscape
+Placement: Inline figure in "What makes custom software more expensive", captioned "Illustrative image".
+
+---
+
+## [insights/software-milestone-plan.jpg]
+Page Name: /insights/blog/custom-software-development-cost-nigeria/ (Inline figure)
+Prompt: Editorial documentary photograph, 50mm lens. A project manager (man, 30s) and a business owner (woman, 50s) standing at a whiteboard divided into four milestone columns with coloured cards (no legible text), the owner holding a notebook and a pen. Soft daylight, tidy Lagos office. A teal (#005A3C) marker and a crimson (#8C0D0C) sticky note appear naturally. No visible logos, brand names or legible text.
+Path: /assets/images/insights/software-milestone-plan.jpg
+Dimensions: 1600 × 900 px minimum, 16:9 landscape
+Placement: Inline figure in "Fixed price, time and materials, and milestones", captioned "Illustrative image".
+
+---
+
+## [insights/mobile-device-testing.jpg]
+Page Name: /insights/blog/mobile-app-development-cost-nigeria/ (Inline figure)
+Prompt: Overhead editorial photograph, 50mm lens. A desk in a Lagos office with six Android phones of different ages and screen sizes lined up in a row, all showing the same abstract app screen of coloured cards (no legible text), beside a tester's open notebook and a pen. Daylight from a window, a power strip and charging cables in view, one phone with a cracked corner. A teal (#005A3C) notebook cover appears naturally. No visible logos, brand names or legible text.
+Path: /assets/images/insights/mobile-device-testing.jpg
+Dimensions: 1600 × 900 px minimum, 16:9 landscape
+Placement: Inline figure in "Nigerian conditions to budget for", captioned "Illustrative image".
+
+---
+
+## [insights/mobile-release-path.jpg]
+Page Name: /insights/blog/mobile-app-development-cost-nigeria/ (Inline figure)
+Prompt: Clean explanatory illustration in a flat editorial style. A left-to-right path of four stops, build, testing, store review and release, joined by a line, with a phone outline at the end and a small tick on the final stop. Generic shapes only: no store logos or brand marks. Palette: forest green (#0D3D28), teal (#005A3C), warm off-white background, one crimson (#8C0D0C) accent on the review stop. No text, numbers or labels.
+Path: /assets/images/insights/mobile-release-path.jpg
+Dimensions: 1600 × 900 px minimum, 16:9 landscape
+Placement: Inline figure in "What it costs to publish an app from Nigeria", captioned "Illustrative image".
