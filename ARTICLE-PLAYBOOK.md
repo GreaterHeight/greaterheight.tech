@@ -19,7 +19,7 @@ An article ships only when it is useful to a named reader, grounded in the Niger
 | Listing page | `/insights/blog/` | `/what-we-do/digital-pr-communication/blog/` |
 | Hero image | `/assets/images/insights/<short-name>-thumb.jpg` | `/assets/images/digital-pr-blog/dpr-article-<n>.jpg` (next number: 24) |
 | Body images | `/assets/images/insights/` or the relevant service folder | `/assets/images/digital-pr-blog/dpr-article-<n>-body-<k>.jpg` |
-| Current size (measured, approximate) | 12 articles, about 3,600 to 4,500 words | 23 articles, about 3,500 to 4,750 words |
+| Current size (measured, approximate) | 15 articles, about 3,500 to 4,500 words | 23 articles, about 3,500 to 4,750 words |
 | Reference template | `insights/blog/rag-pipelines-production/` | `what-we-do/digital-pr-communication/blog/geo-ai-search-recommendations/` |
 
 Rule: always start a new article by copying the nearest reference template, never an older-template page (see section 12). Slugs are lowercase, hyphenated, 3 to 8 words, contain the main keyword, and never change after publishing.
@@ -278,6 +278,7 @@ For the 10 December 2026 rebuilds (the three Insights articles rebuilt from `/in
 2. Body syntax: `## id | Heading`, `- ` lists, `[text](url)`, `**bold**`, and blocks closed by `::end`: `::tldr`, `::table <caption>`, `::box ok|warn|note <Label>`, `::steps` (`Title :: text`), `::quote`, `::list`, `::faq` (`Q:`/`A:`), `::sources`; single-line `::img path | alt | caption` and `::meta-row`.
 3. Run `python3 _notes/rebuild/build.py <slug>` to produce the page from the RAG reference template (table of contents, word count, read time, schema, breadcrumbs, related cards).
 4. Replace the old URL with a redirect stub, update home and listing cards, then run the section 8 tool sequence.
+Builder behaviour added 14 December 2026: an inline figure whose image file is missing hides itself, and a missing hero image falls back to `/assets/images/insights/insights-hero.jpg`. Add the real images, then run `tools/build_og_cards.py` and `tools/sync_og_images.py`.
 Note: `_notes/` is excluded from the site build but visible in the public repository.
 
 ## 20. Legal and data-protection wording (12 Dec 2026)
@@ -287,3 +288,19 @@ Note: `_notes/` is excluded from the site build but visible in the public reposi
 - Client geography: write "clients in Nigeria and internationally" unless a country is confirmed in writing. Offices: Lagos and Sheridan, Wyoming only.
 - Named testimonials need the person's written permission, kept on file. Without it, describe the audience ("Fintech and technology startups") and do not use a quote, stars or a name.
 - Prices on Digital PR pages are guide prices in naira, confirmed in the quote before work starts.
+
+## 21. Published figures register (14 Dec 2026)
+
+Figures in the three articles published on 14 December 2026. Re-check on the review date, change the article first, then this table.
+
+| Article | Figure | Status | Review by |
+|---|---|---|---|
+| Custom software cost | Planning bands from about ₦1.8M to ₦65M+, the ₦10M worked example and feature-effort weeks | The author's planning figures, not a quote or a survey. Owner approval to publish under GreaterHeight: pending | June 2027 |
+| Custom software cost | 15 to 25% yearly maintenance | Common planning allowance, not a GreaterHeight commitment | June 2027 |
+| Mobile app cost | Planning bands and the three-year ownership example (₦18,871,000 total at ₦1,395 per US$) | Author's planning figures. Owner approval: pending. Exchange rate is the 10 Dec 2026 rate | June 2027 |
+| Mobile app cost | Android 86.58% and iOS 13.31% in Nigeria (October 2026) | Sourced, StatCounter | Quarterly |
+| Mobile app cost | Apple and Google 15% small-business fee rates; Google Play closed test of 12 testers for 14 days; Paystack local 1.5% + ₦100 | Sourced, store and provider pages | Quarterly |
+| Software and mobile | NRS e-invoicing phases, VAT 7.5%, NDPA and GAID thresholds and penalties | Sourced. "Not legal or tax advice" boxes need a lawyer's review of wording | When the rules change, and June 2027 |
+| Industrial IoT | NIST SP 800-82 Rev. 3, ISA/IEC 62443, OPC UA (IEC 62541), MQTT (ISO/IEC 20922) | Sourced standards | Yearly |
+| Industrial IoT | Ikeja packaging-line scenario | Hypothetical, labelled as illustrative | Not needed |
+| All three | Statements about how GreaterHeight delivers (code handover, store accounts in the client's name, design approval, real-device testing) | Removed or written as general advice. Add only after owner confirmation | On owner's reply |
