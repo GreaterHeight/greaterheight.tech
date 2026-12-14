@@ -77,7 +77,7 @@
 
 ## Products
 - [DigitalSiWes](https://greaterheight.tech/products/digitalsiwes/): A digital management platform for the Nigerian SIWES (Student Industrial Work Experience Scheme) programme. Connects students, employers, institutions, and the Industrial Training Fund (ITF).
-- [SearchArtisans](https://greaterheight.tech/products/searchartisans/): A local business search and discovery platform connecting consumers with skilled artisans, tradespeople, and service providers in Nigeria.
+- [SearchArtisans](https://greaterheight.tech/products/searchartisans/): A GreaterHeight Lab prototype (complete, seeking a founding client): a Nigerian artisan marketplace and business platform with scoped verification, assisted-access channels, safeguarding controls and pilot-led delivery.
 - [eCertMan](https://greaterheight.tech/products/ecertman/): A digital certificate management system for educational institutions, training providers, and credentialing bodies.
 - [GreaterHeight Academy](https://greaterheight.tech/products/greaterheight-academy/): Practitioner-led technology training in data, Python, Azure cloud, SQL, DevOps, AI and digital marketing, delivered in the classroom and online.
 
@@ -188,7 +188,7 @@
 - [Technology That Keeps Operations Running](https://greaterheight.tech/industries/oil-gas/): Operational technology, data engineering and enterprise software for oil and gas operators across Nigeria and Africa, delivered by GreaterHeight Technologies.
 - [Technology That Puts Citizens First](https://greaterheight.tech/industries/public-sector/): Citizen-facing digital services, e-government platforms and data systems for Nigerian and African public sector organisations, built by GreaterHeight.
 - [Engineering for the Networks That Connect Africa](https://greaterheight.tech/industries/telecoms/): GreaterHeight Technologies delivers BSS/OSS integration, subscriber management, network analytics, and digital transformation solutions for telecoms operators.
-- [Insights](https://greaterheight.tech/insights/): GreaterHeight insights: blog articles, case studies, white papers, webinars, testimonials and FAQs on technology, AI, cloud and the African digital economy.
+- [Practical technology thinking from people who build.](https://greaterheight.tech/insights/): GreaterHeight insights: blog articles, case studies, white papers, webinars, testimonials and FAQs on technology, AI, cloud and the African digital economy.
 - [Stay Informed. Stay Ahead.](https://greaterheight.tech/insights/events/): GreaterHeight Technologies events — upcoming webinars, workshops, and conference appearances focused on AI, engineering, and technology strategy in Africa.
 - [Learn From Our Engineers and Strategists](https://greaterheight.tech/insights/videos/): Video content from GreaterHeight Technologies — engineering practices, AI strategy, delivery methodology, and technology insights for African businesses.
 - [Legal Information](https://greaterheight.tech/legal/): Legal information for GreaterHeight Technologies: our privacy policy, terms of use, GDPR and data protection notice, cookie policy and website disclaimer.
@@ -220,7 +220,7 @@
 - [Earn Media Coverage That Builds Authority](https://greaterheight.tech/what-we-do/marketing/pr/): Digital PR: media relations, press release distribution and programmes that build authority and earn high-quality backlinks. By GreaterHeight Technologies.
 - [Founded on Purpose. Built by Craft.](https://greaterheight.tech/who-we-are/): GreaterHeight Technologies is a Lagos-founded IT consultancy building software, AI solutions and digital products for individuals, businesses and organisations.
 - [Join a team that builds things.](https://greaterheight.tech/who-we-are/current-openings/): Open positions at GreaterHeight Technologies across AI and Automation, Product Engineering, Data and Cloud, Digital Marketing and Enterprise Advisory.
-- [Our Processes](https://greaterheight.tech/who-we-are/processes/): How GreaterHeight works: our development methodology, delivery models and pricing models for software engineering, consulting and digital transformation.
+- [How we work, from first conversation to live delivery.](https://greaterheight.tech/who-we-are/processes/): How GreaterHeight works: our development methodology, delivery models and pricing models for software engineering, consulting and digital transformation.
 - [Technology Built for Your Context](https://greaterheight.tech/who-we-serve/): GreaterHeight serves four client segments (Individuals, Businesses, Organisations and Nations) with technology tailored to each one's context and ambition.
 - [Nigeria: Africa's Technology Engineering Hub](https://greaterheight.tech/why-nigeria/): Why global companies build engineering teams in Nigeria: talent depth, English proficiency, time zone fit, cost-effectiveness and a maturing ecosystem.
 <!-- END MORE -->

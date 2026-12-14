@@ -4352,3 +4352,214 @@ Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A group of
 Path: /assets/images/products/searchartisans/searchartisans-closing.jpg
 Dimensions: 1920 × 900 px minimum, roughly 2.1:1 wide landscape
 Placement: Faded background of the closing call-to-action band on the SearchArtisans page.
+
+
+---
+
+## SearchArtisans Prototype Screens: Capture List
+
+The SearchArtisans page shows illustrative renderings of these screens. Capture the real prototype screen, save it at the Path below, and it replaces the rendering automatically. Use sample data only: no real names, phone numbers, photos of real people, payment details or amount figures. Crop out browser bookmarks, tabs and the address bar of your own machine.
+
+---
+
+## [products/searchartisans/screens/search-results.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for search results at searchartisan.com/search. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/search-results.png
+Dimensions: 1440 × 900 px minimum, 16:10 desktop browser capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/artisan-profile.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for artisan profile at searchartisan.com/artisan/adewale-o. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/artisan-profile.png
+Dimensions: 1440 × 900 px minimum, 16:10 desktop browser capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/quote-compare.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for quote compare at searchartisan.com/requests/4821. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/quote-compare.png
+Dimensions: 1440 × 900 px minimum, 16:10 desktop browser capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/job-evidence.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for job evidence at searchartisan.com/jobs/4821. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/job-evidence.png
+Dimensions: 720 × 1560 px minimum, 9:19.5 portrait phone capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/artisan-workspace.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for artisan workspace at searchartisan.com/workspace. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/artisan-workspace.png
+Dimensions: 1440 × 900 px minimum, 16:10 desktop browser capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/payments-ledger.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for payments ledger at searchartisan.com/payments. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/payments-ledger.png
+Dimensions: 1440 × 900 px minimum, 16:10 desktop browser capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/dispute-case.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for dispute case at searchartisan.com/support/cases/219. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/dispute-case.png
+Dimensions: 1440 × 900 px minimum, 16:10 desktop browser capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/ussd.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for ussd at USSD session. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/ussd.png
+Dimensions: 720 × 1560 px minimum, 9:19.5 portrait phone capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/agent-console.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for agent console at Field agent app. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/agent-console.png
+Dimensions: 720 × 1560 px minimum, 9:19.5 portrait phone capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/safeguarding.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for safeguarding at searchartisan.com/admin/safeguarding (restricted). Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/safeguarding.png
+Dimensions: 1440 × 900 px minimum, 16:10 desktop browser capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/enterprise-maintenance.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for enterprise maintenance at searchartisan.com/enterprise/sites. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/enterprise-maintenance.png
+Dimensions: 1440 × 900 px minimum, 16:10 desktop browser capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/programme-console.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for programme console at searchartisan.com/programmes/cohort-1. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/programme-console.png
+Dimensions: 1440 × 900 px minimum, 16:10 desktop browser capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/credentials.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for credentials at searchartisan.com/learning/placements. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/credentials.png
+Dimensions: 1440 × 900 px minimum, 16:10 desktop browser capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/insights.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for insights at searchartisan.com/insights. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/insights.png
+Dimensions: 1440 × 900 px minimum, 16:10 desktop browser capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/identity-resolution.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for identity resolution at searchartisan.com/admin/registry. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/identity-resolution.png
+Dimensions: 1440 × 900 px minimum, 16:10 desktop browser capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## [products/searchartisans/screens/mandate.png]
+Page Name: /products/searchartisans/ (Prototype screens)
+Prompt: Capture the prototype screen for mandate at searchartisan.com/contributions. Use sample data. Show the state described in the on-page caption, with no browser chrome of your own and no real personal data.
+Path: /assets/images/products/searchartisans/screens/mandate.png
+Dimensions: 720 × 1560 px minimum, 9:19.5 portrait phone capture
+Placement: Replaces the illustrative rendering in the matching device frame on the page.
+
+---
+
+## Page: /insights/ (hub)
+
+## [insights/insights-hero.jpg]
+Page Name: /insights/ (Hero)
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A quiet reading and working area in a modern Lagos technology office, late morning. A Nigerian woman (30s, smart-casual forest-green blouse, natural hair, glasses) sits at a long wooden table annotating a printed article draft with a marker, a laptop open beside her showing a simple system diagram with no legible text. Across from her a Nigerian man (40s, open-collar shirt, sleeves rolled) leans in reading a second printout, mid-discussion. Open bookshelves, a leafy plant and a tall window with soft overcast daylight from the left of frame. Shallow depth of field, calm and thoughtful mood. Place the two people in the right 50% of the frame and keep the left 45% calm and uncluttered (soft wall and shelves) because the headline sits there. A forest-green (#0D3D28) notebook, a teal (#005A3C) chair cushion and a crimson (#8C0D0C) marker appear naturally. Professional commercial photography, candid, natural colour, no colour grade, no lens flare. No visible logos, brand names or legible text on screens or paper.
+Path: /assets/images/insights/insights-hero.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Full-bleed hero background of the Insights hub, behind a forest-to-wine gradient overlay with the headline, subheadline and two call-to-action buttons on top. Decorative image (empty alt). The page loads this file first and falls back to /assets/images/insights/hero-bg.jpg until it exists.
+
+---
+
+## Page: /who-we-are/processes/ (hub)
+
+## [who-we-are/processes/processes-hero.jpg]
+Page Name: /who-we-are/processes/ (Hero)
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A delivery-planning session in a bright Lagos technology office. A Nigerian woman (30s, forest-green blazer, natural hair) stands at a glass wall placing sticky notes on a hand-drawn six-column board of project phases with no legible text, while a Nigerian man (40s, open-collar shirt) and a younger colleague sit at a table reviewing a printed plan and a laptop. Large windows with soft overcast daylight from the left, a leafy plant, open shelves. Calm, organised, collaborative mood. Place the people in the right 50% of the frame and keep the left 45% calm and uncluttered (soft wall and glass) because the headline sits there. A forest-green (#0D3D28) notebook, a teal (#005A3C) chair cushion and a crimson (#8C0D0C) marker appear naturally. Professional commercial photography, candid, natural colour, no colour grade, no lens flare. No visible logos, brand names or legible text on notes, screens or paper.
+Path: /assets/images/who-we-are/processes/processes-hero.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Full-bleed hero background of the Processes hub, behind a forest-to-wine gradient overlay with the headline, subheadline and two call-to-action buttons on top. Decorative image (empty alt). The page loads this file first and falls back to /assets/images/who-we-are/processes/hero-bg.jpg until it exists.
+
+---
+
+## Page: Missing images found by the site scan (14 Dec 2026)
+
+## [hero/career-opportunities.jpg]
+Page Name: /who-we-are/current-openings/ (Story image)
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A welcoming, professional workspace in a Lagos software consultancy, mid-morning. Three colleagues of different ages (a Nigerian woman in her 30s, a Nigerian man in his 40s and a younger Nigerian graduate in his early 20s) stand around a standing desk looking at a laptop together and talking, one of them gesturing as they explain something. Open-plan office with large windows, soft overcast daylight, indoor plants and a plain whiteboard with no legible writing in the background. Friendly, relaxed, energetic mood. A forest-green (#0D3D28) notebook, a teal (#005A3C) plant pot and a crimson (#8C0D0C) mug appear naturally. Professional commercial photography, candid, natural colour, no colour grade, no lens flare. No visible logos, brand names or legible text.
+Path: /assets/images/hero/career-opportunities.jpg
+Dimensions: 1200 × 900 px minimum, 4:3 landscape
+Placement: Story image beside the careers copy, with a "Hiring" badge overlaid at the bottom.
+
+---
+
+## [pr/blog-network.jpg]
+Page Name: /what-we-do/digital-pr-communication/blog-network/ (Hero background)
+Prompt: Editorial photograph, 35mm lens. Overhead three-quarter view of a modern Lagos office desk where a Nigerian content strategist (woman, 30s) reviews several published articles across a laptop and a tablet, with a notebook of hand-drawn boxes and arrows connecting them (no legible text). A phone beside the laptop shows a blurred news feed. Warm window light, shallow depth of field, calm and organised. A forest-green (#0D3D28) notebook cover and a teal (#005A3C) mug appear naturally. Keep the right 40% of the frame darker and uncluttered because the page overlays a dark gradient there. No visible logos, brand names or legible text on screens or paper.
+Path: /assets/images/pr/blog-network.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Full-bleed hero background behind a dark-green gradient overlay (shown at about 60% opacity).
+
+---
+
+## [pr/quarterly-retainer.jpg]
+Page Name: /what-we-do/digital-pr-communication/quarterly-retainer/ (Hero background)
+Prompt: Editorial documentary photograph, 35mm lens. A small PR team of three Nigerian professionals (two women and one man, 30s and 40s, smart business attire) gathered in a Lagos meeting room, reviewing media coverage results on a large wall display showing abstract charts with no legible labels. One person points at the display while another takes notes. Large windows with soft daylight, a long table with laptops and printed one-page summaries. Focused, collaborative mood. A forest-green (#0D3D28) folder and a crimson (#8C0D0C) pen appear naturally. Keep the left 45% of the frame calm because a headline sits there. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text.
+Path: /assets/images/pr/quarterly-retainer.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Full-bleed hero background behind a dark-green gradient overlay (shown at about 60% opacity).
+
+---
+
+## [pr/thought-leadership.jpg]
+Page Name: /what-we-do/digital-pr-communication/thought-leadership/ (Hero background)
+Prompt: Editorial documentary photograph, 85mm lens, shallow depth of field. A confident Nigerian business executive (woman, 40s, tailored forest-green jacket) speaking at a lectern during a press briefing in a Lagos conference room, mid-sentence, with several journalists out of focus in the foreground holding notebooks and phones. Warm stage lighting, a plain backdrop with no logos or legible text. Composed, credible, calm mood. Place the speaker in the right 50% of the frame and keep the left 45% calm because a headline sits there. A teal (#005A3C) backdrop panel and a crimson (#8C0D0C) pen on the lectern appear naturally. Professional commercial photography, natural colour, no colour grade. No visible logos, brand names or legible text.
+Path: /assets/images/pr/thought-leadership.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Full-bleed hero background behind a dark-green gradient overlay (shown at about 60% opacity).

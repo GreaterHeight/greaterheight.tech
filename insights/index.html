@@ -19,14 +19,14 @@
   <meta property="og:image" content="https://greaterheight.tech/assets/images/og/pages/insights.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="GreaterHeight Technologies: Insights">
+  <meta property="og:image:alt" content="GreaterHeight Technologies: Practical technology thinking from people who build.">
   <meta property="og:site_name" content="GreaterHeight Technologies">
   <meta property="og:locale" content="en_GB">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Insights | GreaterHeight Technologies">
   <meta name="twitter:description" content="GreaterHeight insights: blog articles, case studies, white papers, webinars, testimonials and FAQs on technology, AI, cloud and the African digital economy.">
   <meta name="twitter:image" content="https://greaterheight.tech/assets/images/og/pages/insights.jpg">
-  <meta name="twitter:image:alt" content="GreaterHeight Technologies: Insights">
+  <meta name="twitter:image:alt" content="GreaterHeight Technologies: Practical technology thinking from people who build.">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="../../assets/images/logo/favicon.png">
@@ -1026,8 +1026,126 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 @media(max-width:900px){.footer-offices-inner{grid-template-columns:repeat(2,1fr);}.footer-grid{grid-template-columns:1fr 1fr;}.footer-lower-inner{grid-template-columns:1fr;}}
 @media(max-width:540px){.footer-offices-inner{grid-template-columns:1fr 1fr;}.footer-grid{grid-template-columns:1fr;}.footer-copyright-inner{flex-direction:column;text-align:center;}}
 footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-area-inset-left,0px));padding-right:max(1.5rem,env(safe-area-inset-right,0px));}
-
-    </style>
+  
+    /* INSIGHTS HUB: cards, latest articles, Lab spotlight, paths */
+    .page-hero.ins-hero { position: relative; overflow: hidden; display: flex; align-items: center; min-height: clamp(460px, 62vh, 620px); padding: var(--sp-9) 0; background: var(--forest-deep); }
+    .page-hero.ins-hero::before { display: none; }
+    .ins-hero-bg { position: absolute; inset: 0; z-index: 0; }
+    .ins-hero-bg img { width: 100%; height: 100%; object-fit: cover; object-position: 70% center; display: block; }
+    .ins-hero-overlay { position: absolute; inset: 0; z-index: 1; background: linear-gradient(105deg, rgba(0,48,32,.94) 0%, rgba(13,61,40,.82) 46%, rgba(107,15,26,.6) 100%); }
+    .page-hero.ins-hero .container { position: relative; z-index: 2; width: 100%; }
+    .ins-hero .page-hero-content { max-width: 720px; }
+    .ins-hero h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 700; line-height: 1.1; letter-spacing: -.03em; margin-bottom: var(--sp-5); }
+    .ins-hero .page-hero-lead { max-width: 600px; color: rgba(255,255,255,.82); margin-bottom: var(--sp-6); }
+    @media (max-width: 640px) { .page-hero.ins-hero { min-height: 0; padding: var(--sp-8) 0; } .ins-hero-overlay { background: linear-gradient(180deg, rgba(0,48,32,.9) 0%, rgba(13,61,40,.82) 60%, rgba(107,15,26,.7) 100%); } }
+    .hub-intro { padding: var(--sp-7) 0 0; }
+    .hub-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: var(--sp-5); margin-top: var(--sp-7); }
+    .hub-card { display: flex; flex-direction: column; background: var(--white); border: 1px solid var(--border); border-radius: var(--r); padding: var(--sp-6); box-shadow: var(--sh-sm); transition: transform var(--dur-fast), box-shadow var(--dur-fast), border-color var(--dur-fast); }
+    .hub-card:hover, .hub-card:focus-within { transform: translateY(-3px); box-shadow: var(--sh-md); border-color: rgba(140,13,12,.35); }
+    .hub-ic { width: 46px; height: 46px; border-radius: 12px; background: rgba(140,13,12,.08); color: var(--cr); display: flex; align-items: center; justify-content: center; margin-bottom: var(--sp-4); }
+    .hub-ic svg { width: 24px; height: 24px; }
+    .hub-card h3 { font-size: var(--ts-lg); font-weight: 700; line-height: 1.3; margin-bottom: var(--sp-2); }
+    .hub-card h3 a { color: var(--forest-deep); }
+    .hub-card h3 a::after { content: ''; position: absolute; inset: 0; }
+    .hub-card { position: relative; }
+    .hub-card p { font-size: var(--ts-sm); color: var(--txt-2); line-height: 1.7; margin-bottom: var(--sp-5); flex: 1; }
+    .hub-link { display: inline-flex; align-items: center; gap: 6px; font-size: var(--ts-sm); font-weight: 700; color: var(--cr); }
+    .hub-link svg { width: 16px; height: 16px; transition: transform var(--dur-fast); }
+    .hub-card:hover .hub-link svg { transform: translateX(3px); }
+    .latest-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sp-5); margin-top: var(--sp-7); }
+    .latest-card { position: relative; background: var(--white); border: 1px solid var(--border); border-radius: var(--r); overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--sh-sm); transition: transform var(--dur-fast), box-shadow var(--dur-fast); }
+    .latest-card:hover, .latest-card:focus-within { transform: translateY(-3px); box-shadow: var(--sh-md); }
+    .latest-card img { width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; display: block; background: var(--bg-alt); }
+    .latest-body { padding: var(--sp-5); display: flex; flex-direction: column; flex: 1; }
+    .latest-meta { font-size: var(--ts-xs); color: var(--txt-3); margin-bottom: var(--sp-2); }
+    .latest-card h3 { font-size: var(--ts-md); font-weight: 700; line-height: 1.35; margin-bottom: var(--sp-2); }
+    .latest-card h3 a { color: var(--forest-deep); }
+    .latest-card h3 a::after { content: ''; position: absolute; inset: 0; }
+    .latest-card p { font-size: var(--ts-sm); color: var(--txt-2); line-height: 1.65; flex: 1; }
+    .lab-split { display: grid; grid-template-columns: 1.1fr 1fr; gap: var(--sp-8); align-items: center; }
+    .lab-pill { display: inline-flex; align-items: center; gap: 7px; background: var(--cr); color: #fff; border-radius: 20px; padding: 4px 12px; font-size: .68rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; margin-bottom: var(--sp-4); }
+    .lab-split p { font-size: var(--ts-base); color: var(--txt-2); line-height: 1.75; margin-bottom: var(--sp-4); }
+    .lab-links { display: flex; flex-wrap: wrap; gap: var(--sp-3); margin-top: var(--sp-5); }
+    .btn-solid { display: inline-flex; align-items: center; padding: 14px 26px; background: var(--cr); color: #fff; border-radius: 8px; font-size: var(--ts-sm); font-weight: 700; }
+    .btn-solid:hover { background: var(--wine, #6b0a09); }
+    .btn-line { display: inline-flex; align-items: center; padding: 12px 24px; border: 2px solid var(--forest); color: var(--forest); border-radius: 8px; font-size: var(--ts-sm); font-weight: 700; }
+    .btn-line:hover { background: var(--forest); color: #fff; }
+    .lab-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--sp-3); }
+    .lab-list li { background: var(--white); border: 1px solid var(--border); border-left: 4px solid var(--teal-glow, #1EB496); border-radius: 10px; padding: var(--sp-4) var(--sp-5); font-size: var(--ts-sm); color: var(--txt-2); }
+    .lab-list b { display: block; color: var(--forest-deep); font-size: var(--ts-base); margin-bottom: 2px; }
+    .paths-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sp-5); margin-top: var(--sp-7); }
+    .path-card { background: var(--white); border: 1px solid var(--border); border-top: 4px solid var(--cr); border-radius: var(--r); padding: var(--sp-6); }
+    .path-card h3 { font-size: var(--ts-lg); color: var(--forest-deep); margin-bottom: var(--sp-2); }
+    .path-card p { font-size: var(--ts-sm); color: var(--txt-2); line-height: 1.7; margin-bottom: var(--sp-4); }
+    .path-card ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+    .path-card a { font-size: var(--ts-sm); font-weight: 700; color: var(--cr); }
+    .path-card a:hover { text-decoration: underline; }
+    @media (max-width: 960px) { .latest-grid, .paths-grid { grid-template-columns: 1fr 1fr; } .lab-split { grid-template-columns: 1fr; gap: var(--sp-6); } }
+    @media (max-width: 640px) { .latest-grid, .paths-grid { grid-template-columns: 1fr; } .hub-card, .path-card { padding: var(--sp-5); } .page-hero-inner { grid-template-columns: 1fr; } }
+    @media (prefers-reduced-motion: reduce) { .hub-card, .latest-card { transition: none; } .hub-card:hover, .latest-card:hover { transform: none; } }
+  </style>
+<style id="gh-answer-faq">
+.answer-box{max-width:820px;margin:0 auto;padding:1.25rem 1.5rem;background:#fff;border:1px solid var(--border,#E8E4DC);border-left:4px solid var(--cr,#8C0D0C);border-radius:8px;font-family:inherit;}
+.answer-box-label{font-size:.85rem;font-weight:700;color:var(--cr,#8C0D0C);margin:0 0 .4rem;}
+.answer-box p:last-child{font-size:1.05rem;line-height:1.7;color:var(--txt,#2E2E2C);margin:0;}
+.gh-inner{max-width:880px;margin:0 auto;padding:0 24px;}
+.gh-answer-sec{padding:2.5rem 0 0;}
+.gh-faq-sec{padding:4rem 0;background:var(--bg-alt,#F7F3EC);}
+.ghfaq-wrap{max-width:820px;margin:0 auto;}
+.ghfaq-wrap h2{font-size:clamp(1.6rem,2.8vw,2.1rem);font-weight:700;color:var(--txt,#2E2E2C);line-height:1.2;margin:0 0 8px;}
+.ghfaq-list{margin-top:1.5rem;border-top:1px solid var(--border,#E8E4DC);}
+.ghfaq-item{border-bottom:1px solid var(--border,#E8E4DC);}
+.ghfaq-q{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;width:100%;padding:1.25rem 0;background:none;border:none;cursor:pointer;text-align:left;font-family:inherit;font-size:1.1rem;font-weight:700;color:var(--txt,#2E2E2C);line-height:1.4;}
+.ghfaq-q:hover{color:var(--cr,#8C0D0C);}
+.ghfaq-icon{flex-shrink:0;width:22px;height:22px;position:relative;margin-top:2px;}
+.ghfaq-icon::before,.ghfaq-icon::after{content:'';position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:var(--cr,#8C0D0C);transition:transform .2s;}
+.ghfaq-icon::after{transform:rotate(90deg);}
+.ghfaq-q[aria-expanded="true"] .ghfaq-icon::after{transform:rotate(0deg);}
+.ghfaq-a{padding:0 2rem 1.25rem 0;}
+.ghfaq-a[hidden]{display:none;}
+.ghfaq-a p{font-size:1rem;color:var(--txt-2,#6A6A64);line-height:1.75;max-width:70ch;margin:0;}
+@media(max-width:640px){.ghfaq-a{padding-right:0;}.ghfaq-q{font-size:1rem;}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is in GreaterHeight Insights?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Insights is the firm's library of articles, case studies, white papers, webinars, client reviews, answers to common questions and a company brochure. It covers technology, AI, cloud, digital transformation and the African digital economy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where can I see examples of your work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Case Studies section covers client engagements we have delivered, and GreaterHeight Lab concept platforms that we have prototyped and are ready to build with a founding client."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I follow new articles?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Each new article is published to the blog, and an RSS feed is available at greaterheight.tech/feed.xml for any feed reader."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I talk to the team about an article or a project?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use the contact page or the WhatsApp button on any page, and tell us what you are working on."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -1404,55 +1522,172 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
   ============================================================ -->
   <main id="main-content">
 
-    <section class="page-hero" aria-labelledby="hero-heading">
+    <section class="page-hero ins-hero" aria-labelledby="hero-heading">
+      <div class="ins-hero-bg">
+        <img src="/assets/images/insights/insights-hero.jpg" alt="" width="1920" height="1080" loading="eager" fetchpriority="high" decoding="async" onerror="this.onerror=function(){this.style.visibility='hidden'};this.src='/assets/images/insights/hero-bg.jpg'">
+      </div>
+      <div class="ins-hero-overlay" aria-hidden="true"></div>
       <div class="container">
-        <div class="page-hero-inner">
+        <div class="page-hero-inner" style="grid-template-columns:1fr;">
           <div class="page-hero-content">
-            <h1 id="hero-heading">Insights</h1>
-            <p class="page-hero-lead">Perspectives, research, and practical knowledge from the GreaterHeight Technologies team — on technology, AI, cloud, digital transformation, and the African tech ecosystem.</p>
+            <div class="hero-eyebrow">GreaterHeight Insights</div>
+            <h1 id="hero-heading">Practical technology thinking from people who build.</h1>
+            <p class="page-hero-lead">Articles, case studies, white papers and webinars on technology, AI, cloud, digital transformation and the African tech ecosystem, from the GreaterHeight Technologies team.</p>
+            <div class="cta-pair"><a href="/insights/blog/" class="btn btn-primary">Read the latest articles</a><a href="/case-studies/" class="btn btn-outline-white">See our work</a></div>
           </div>
         </div>
       </div>
     </section>
-    <section class="service-grid-section">
+
+    <section class="gh-answer-sec"><div class="gh-inner"><div class="answer-box"><p class="answer-box-label">In short</p><p>GreaterHeight Insights is the firm's library of articles, case studies, white papers, webinars, client reviews and answers to common questions on technology, AI, cloud and the African digital economy.</p></div></div></section>
+
+    <section class="section" aria-labelledby="latest-heading">
       <div class="container">
-        <div class="service-cards-grid">
-        <article class="service-card">
-          <h3><a href="/insights/blog/">Blog &amp; Articles</a></h3>
-          <p>Practical technology perspectives from practitioners who build and deploy systems in real conditions.</p>
-          <a href="/insights/blog/" class="card-link">Learn more →</a>
-        </article>
-        <article class="service-card">
-          <h3><a href="/case-studies/">Case Studies</a></h3>
-          <p>Real client projects, real challenges, and the outcomes we delivered across software, cloud, and AI.</p>
-          <a href="/case-studies/" class="card-link">Learn more →</a>
-        </article>
-        <article class="service-card">
-          <h3><a href="/insights/white-papers/">White Papers</a></h3>
-          <p>In-depth technical and strategic research on the decisions that matter most to technology leaders.</p>
-          <a href="/insights/white-papers/" class="card-link">Learn more →</a>
-        </article>
-        <article class="service-card">
-          <h3><a href="/insights/webinars/">Webinars &amp; Events</a></h3>
-          <p>Live and recorded sessions on technology topics relevant to African businesses and builders.</p>
-          <a href="/insights/webinars/" class="card-link">Learn more →</a>
-        </article>
-        <article class="service-card">
-          <h3><a href="/insights/testimonials/">Client Reviews &amp; Testimonials</a></h3>
-          <p>What clients say about working with GreaterHeight Technologies.</p>
-          <a href="/insights/testimonials/" class="card-link">Learn more →</a>
-        </article>
-        <article class="service-card">
-          <h3><a href="/insights/faq/">FAQ</a></h3>
-          <p>Answers to common questions about working with us — engagement process, pricing, and delivery.</p>
-          <a href="/insights/faq/" class="card-link">Learn more →</a>
-        </article>
-        <article class="service-card">
-          <h3><a href="/insights/brochure/">Company Brochure</a></h3>
-          <p>A concise overview of who we are, what we build, and who we serve — ready to share.</p>
-          <a href="/insights/brochure/" class="card-link">Learn more →</a>
-        </article>
+        <div class="section-label reveal">Latest Articles</div>
+        <h2 id="latest-heading" class="section-title reveal">New from the team</h2>
+        <div class="latest-grid">
+          <article class="latest-card reveal">
+            <img src="/assets/images/insights/african-infrastructure-thumb.jpg" alt="A bridge in Lagos at dusk with city lights and traffic" width="420" height="210" loading="lazy">
+            <div class="latest-body">
+              <div class="latest-meta">10 Dec 2026 &middot; Cloud &amp; Infrastructure &middot; 18 min read</div>
+              <h3><a href="/insights/blog/african-infrastructure/">Africa's Digital Infrastructure in 2026: What Technology Leaders Should Plan Around</a></h3>
+              <p>Investment gaps, the shift from coverage to usage, data-centre capacity, power and Nigeria's data rules, with the evidence and where estimates disagree.</p>
+            </div>
+          </article>
+          <article class="latest-card reveal">
+            <img src="/assets/images/insights/ai-prototypes-thumb.jpg" alt="A whiteboard showing an AI prototype stalling before production" width="420" height="210" loading="lazy">
+            <div class="latest-body">
+              <div class="latest-meta">10 Dec 2026 &middot; AI &amp; ML &middot; 16 min read</div>
+              <h3><a href="/insights/blog/ai-prototypes-production/">From AI Prototype to Production: Why Most Stall and How to Ship</a></h3>
+              <p>Four widely quoted studies read critically, the root causes behind stalled pilots, and a production-readiness path shaped by Nigerian conditions.</p>
+            </div>
+          </article>
+          <article class="latest-card reveal">
+            <img src="/assets/images/insights/slow-hiring-thumb.jpg" alt="An empty desk in a busy office" width="420" height="210" loading="lazy">
+            <div class="latest-body">
+              <div class="latest-meta">10 Dec 2026 &middot; Engineering Teams &middot; 16 min read</div>
+              <h3><a href="/insights/blog/slow-hiring-cost/">The Hidden Cost of Slow Hiring in Nigerian Technology Teams</a></h3>
+              <p>What a vacant engineering role really costs, with an adjustable model, the evidence on hiring speed and five ways to add capacity.</p>
+            </div>
+          </article>
         </div>
+        <p style="margin-top:var(--sp-6);"><a class="hub-link" href="/insights/blog/">All 12 articles <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="explore-heading">
+      <div class="container">
+        <div class="section-label reveal">Explore</div>
+        <h2 id="explore-heading" class="section-title reveal">Everything in Insights</h2>
+        <div class="hub-grid">
+          <article class="hub-card reveal">
+            <span class="hub-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span>
+            <h3><a href="/insights/blog/">Blog &amp; Articles</a></h3>
+            <p>12 articles on AI in production, cloud migration, data engineering, hiring and the African digital economy.</p>
+            <span class="hub-link">Read the articles <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </article>
+          <article class="hub-card reveal">
+            <span class="hub-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></span>
+            <h3><a href="/case-studies/">Case Studies</a></h3>
+            <p>Client engagements we have delivered, plus GreaterHeight Lab concept platforms that are prototyped and ready for a founding client.</p>
+            <span class="hub-link">See the work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </article>
+          <article class="hub-card reveal">
+            <span class="hub-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg></span>
+            <h3><a href="/insights/white-papers/">White Papers</a></h3>
+            <p>In-depth research for technology leaders, including a playbook on engineering AI-ready teams in Africa.</p>
+            <span class="hub-link">Read the research <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </article>
+          <article class="hub-card reveal">
+            <span class="hub-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M10 9l5 2.5-5 2.5zM8 21h8"/></svg></span>
+            <h3><a href="/insights/webinars/">Webinars &amp; Events</a></h3>
+            <p>Recorded sessions and upcoming events on technology topics for African businesses and builders, such as AI governance in enterprises.</p>
+            <span class="hub-link">Watch and attend <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </article>
+          <article class="hub-card reveal">
+            <span class="hub-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17c0-4 1-7 4-9M13 17c0-4 1-7 4-9"/><path d="M4 17h5v-5H4zM12 17h5v-5h-5z"/></svg></span>
+            <h3><a href="/insights/testimonials/">Client Reviews &amp; Testimonials</a></h3>
+            <p>What clients say about working with GreaterHeight Technologies.</p>
+            <span class="hub-link">Hear from clients <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </article>
+          <article class="hub-card reveal">
+            <span class="hub-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></span>
+            <h3><a href="/insights/faq/">FAQ</a></h3>
+            <p>How an engagement works, from first call to live delivery, including scoping, pricing and support.</p>
+            <span class="hub-link">Get answers <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </article>
+          <article class="hub-card reveal">
+            <span class="hub-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2z"/><path d="M9 3v16M15 5v16"/></svg></span>
+            <h3><a href="/insights/brochure/">Company Brochure</a></h3>
+            <p>A concise overview of who we are, what we build and who we serve, with sections for different readers.</p>
+            <span class="hub-link">Open the brochure <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="lab-heading">
+      <div class="container">
+        <div class="lab-split">
+          <div class="reveal">
+            <span class="lab-pill">GreaterHeight Lab</span>
+            <h2 id="lab-heading" class="section-title">Platforms we have prototyped and are ready to build.</h2>
+            <p>Alongside client work, our Lab team designs and prototypes whole platforms. Each concept is complete as a prototype and is looking for a founding client to shape the first pilot.</p>
+            <div class="lab-links"><a class="btn-solid" href="/case-studies/">See Lab concepts</a><a class="btn-line" href="/products/searchartisans/">SearchArtisans prototype</a></div>
+          </div>
+          <ul class="lab-list reveal">
+            <li><b>Case Studies</b>Client engagements and Lab concept briefs, side by side.</li>
+            <li><b>SearchArtisans</b>An artisan marketplace and business platform, with prototype screens and the full feature architecture.</li>
+            <li><b>Founding client</b>A partner who shapes the first pilot with us.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="paths-heading">
+      <div class="container">
+        <div class="section-label reveal">Start Here</div>
+        <h2 id="paths-heading" class="section-title reveal">Where to begin, depending on your role</h2>
+        <div class="paths-grid">
+          <div class="path-card reveal"><h3>For technology leaders</h3><p>Deciding how to build, govern and scale technology teams and platforms.</p><ul><li><a href="/insights/white-papers/">White papers &rarr;</a></li><li><a href="/insights/blog/">Latest articles &rarr;</a></li></ul></div>
+          <div class="path-card reveal"><h3>For founders and business owners</h3><p>Working out what to build, what it costs and how an engagement runs.</p><ul><li><a href="/insights/faq/">How an engagement works &rarr;</a></li><li><a href="/case-studies/">Case studies &rarr;</a></li></ul></div>
+          <div class="path-card reveal"><h3>For programme sponsors and partners</h3><p>Looking for a delivery partner or a platform to pilot with.</p><ul><li><a href="/case-studies/">GreaterHeight Lab concepts &rarr;</a></li><li><a href="/insights/brochure/">Company brochure &rarr;</a></li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gh-faq-sec" id="faq" aria-labelledby="faq-heading">
+      <div class="gh-inner"><div class="ghfaq-wrap">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="ghfaq-list">
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-1" aria-expanded="false" aria-controls="faq-a-1"><span>What is in GreaterHeight Insights?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1"><p>Insights is the firm&#x27;s library of articles, case studies, white papers, webinars, client reviews, answers to common questions and a company brochure. It covers technology, AI, cloud, digital transformation and the African digital economy.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2"><span>Where can I see examples of your work?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2"><p>The Case Studies section covers client engagements we have delivered, and GreaterHeight Lab concept platforms that we have prototyped and are ready to build with a founding client.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3"><span>How do I follow new articles?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3"><p>Each new article is published to the blog, and an RSS feed is available at greaterheight.tech/feed.xml for any feed reader.</p></div>
+          </div>
+          <div class="ghfaq-item">
+            <button class="ghfaq-q" type="button" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4"><span>How do I talk to the team about an article or a project?</span><span class="ghfaq-icon" aria-hidden="true"></span></button>
+            <div class="ghfaq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4"><p>Use the contact page or the WhatsApp button on any page, and tell us what you are working on.</p></div>
+          </div>
+        </div>
+      </div></div>
+      <script>document.querySelectorAll('.ghfaq-q').forEach(function(b){var a=document.getElementById(b.getAttribute('aria-controls'));a.hidden=true;b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));a.hidden=o;});});</script>
+    </section>
+
+    <section class="cta-band">
+      <div class="cta-band-inner">
+        <div>
+          <h2>Have a technology challenge in mind?</h2>
+          <p>Tell us what you are working on, and we will point you to the right people and the right reading.</p>
+        </div>
+        <div class="cta-pair"><a href="/contact/" class="btn btn-primary">Talk to us</a><a href="/insights/faq/" class="btn btn-outline-white">How we work</a></div>
       </div>
     </section>
   </main>
@@ -1549,13 +1784,14 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
       <div>
         <div class="footer-col-head">Clients We Serve</div>
         <ul class="footer-col-list">
-          <li><a href="/who-we-serve/businesses/">For Startups</a></li>
-          <li><a href="/who-we-serve/businesses/">For Enterprises</a></li>
+          <li><a href="/who-we-serve/individuals/">Individuals</a></li>
+          <li><a href="/who-we-serve/businesses/">Businesses</a></li>
+          <li><a href="/who-we-serve/organisations/">Organisations</a></li>
+          <li><a href="/who-we-serve/nations/">Nations</a></li>
         </ul>
         <div class="footer-col-subhead">Industries</div>
         <ul class="footer-col-list">
-          <li><a href="/industries/financial-technology/">Fintech</a></li>
-          <li><a href="/industries/financial-technology/">Banking</a></li>
+          <li><a href="/industries/financial-technology/">Financial Technology</a></li>
           <li><a href="/industries/healthcare/">Healthcare</a></li>
           <li><a href="/industries/telecoms/">Telecommunications</a></li>
           <li><a href="/industries/oil-gas/">Oil &amp; Gas</a></li>
