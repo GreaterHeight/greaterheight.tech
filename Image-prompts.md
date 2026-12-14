@@ -4194,3 +4194,73 @@ Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A SIWES co
 Path: /assets/images/products/digitalsiwes/digitalsiwes-closing.jpg
 Dimensions: 1920 × 900 px minimum, roughly 2.1:1 wide landscape
 Placement: Faded background of the closing call-to-action band on the DigitalSIWES page.
+
+
+---
+
+## GreaterHeight Academy Product Page: Section Images
+
+Images for the rebuilt /products/greaterheight-academy/ page. Save each file at its Path and it appears on the page automatically; until then the page shows a branded gradient.
+
+---
+
+## [products/greaterheight-academy/academy-hero.jpg]
+Page Name: /products/greaterheight-academy/ (Hero)
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A Nigerian instructor (man, 40s, rolled-up shirt sleeves) crouching beside a learner's desk in a Lagos training room, pointing at a laptop screen while the learner (young woman, 20s) types. Two other learners work at laptops in the background. Overcast daylight from a large window on the left plus standard office overhead light. A tangle of laptop chargers on the table, a half-drunk bottle of water and a scuffed whiteboard behind. A forest-green (#0D3D28) shirt and a teal (#005A3C) lanyard appear naturally. Professional commercial photography, candid, natural colour, no colour grade, no lens flare. No visible logos, brand names or legible text on screens. Keep the left 45% of the frame calm because the headline sits there.
+Path: /assets/images/products/greaterheight-academy/academy-hero.jpg
+Dimensions: 1920 × 1080 px minimum, 16:9 landscape
+Placement: Full-bleed hero of the GreaterHeight Academy page, behind a forest-to-wine gradient overlay. The page loads this file first and falls back to hero-bg.jpg until it exists.
+
+---
+
+## [products/greaterheight-academy/academy-practitioners.jpg]
+Page Name: /products/greaterheight-academy/ (Our approach section)
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A senior Nigerian software engineer (woman, 40s) sitting beside two learners at a shared desk, reviewing their code on a laptop and gesturing at a line on the screen, a notebook with handwritten notes open in front of her. Window light from the right plus fluorescent ceiling light. A mug with a chipped rim, a coiled charging cable and a sticky note on the monitor edge. A forest-green (#0D3D28) blazer and a crimson (#8C0D0C) notebook cover appear naturally. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text on screens.
+Path: /assets/images/products/greaterheight-academy/academy-practitioners.jpg
+Dimensions: 800 × 600 px minimum, 4:3 landscape
+Placement: Left image of the "Built by practitioners, for the workforce" section.
+
+---
+
+## [products/greaterheight-academy/academy-process.jpg]
+Page Name: /products/greaterheight-academy/ (How it works section)
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A young Nigerian woman (20s, casual shirt) at a home dining table in Lagos, watching a recorded lesson on a laptop with earphones in, a paper notebook and pen beside her, pausing to write a note. Daylight from a window to her left, overcast, and a ceiling light behind. A phone propped against a fruit bowl, a plain tablecloth with a small stain and a stack of printed notes. A forest-green (#0D3D28) top and a teal (#005A3C) plant on the windowsill appear naturally. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text on screens. Portrait composition with the subject in the middle two-thirds.
+Path: /assets/images/products/greaterheight-academy/academy-process.jpg
+Dimensions: 600 × 750 px minimum, 4:5 portrait
+Placement: Tall image beside the four-step "From first conversation to a certificate" section.
+
+---
+
+## [products/greaterheight-academy/academy-classroom.jpg]
+Page Name: /products/greaterheight-academy/ (Delivery section)
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A small cohort of adult learners in a Lagos training room, each at a laptop, while the instructor (Nigerian man, 40s) stands at the front pointing to a projected lab exercise. Overcast window light from the side and standard office overhead light. A power strip with extension cables on the floor, a stack of spare chairs in the corner and a whiteboard with smudged marker residue. A forest-green (#0D3D28) folder and a teal (#005A3C) plant appear naturally. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text on screens.
+Path: /assets/images/products/greaterheight-academy/academy-classroom.jpg
+Dimensions: 800 × 600 px minimum, 4:3 landscape
+Placement: Right image of the "Learn in the classroom, online or on your own schedule" section.
+
+---
+
+## [products/greaterheight-academy/academy-certificate.jpg]
+Page Name: /products/greaterheight-academy/ (What learners leave with section)
+Prompt: Editorial documentary photograph, 50mm lens, full-frame DSLR. A recent Nigerian graduate (young man, 20s, collared shirt) at a desk in a bright room, looking at a digital course certificate on a laptop, a printed portfolio of project work and a notebook beside him. Window daylight from the left, overcast, with office overhead light. A phone face-down, a pen without its cap and a slightly bent folder corner. A forest-green (#0D3D28) shirt and a crimson (#8C0D0C) pen appear naturally. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text on screens or pages.
+Path: /assets/images/products/greaterheight-academy/academy-certificate.jpg
+Dimensions: 800 × 600 px minimum, 4:3 landscape
+Placement: Right image of the "Proof of skill, not only a record of attendance" section.
+
+---
+
+## [products/greaterheight-academy/academy-corporate.jpg]
+Page Name: /products/greaterheight-academy/ (Corporate and university training section)
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A group of company staff (Nigerian men and women, 25 to 45, office clothing) in a meeting room doing a hands-on training session on laptops, a trainer at the whiteboard drawing a system diagram with a marker. Daylight from a window plus fluorescent ceiling light. Mismatched office chairs, a half-erased whiteboard and takeaway coffee cups on the table. A forest-green (#0D3D28) cardigan and a teal (#005A3C) lanyard appear naturally. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text.
+Path: /assets/images/products/greaterheight-academy/academy-corporate.jpg
+Dimensions: 800 × 600 px minimum, 4:3 landscape
+Placement: Left image of the "Programmes designed around your stack and your gaps" section.
+
+---
+
+## [products/greaterheight-academy/academy-closing.jpg]
+Page Name: /products/greaterheight-academy/ (Closing CTA)
+Prompt: Editorial documentary photograph, 35mm lens, full-frame DSLR. A group of learners and an instructor chatting in a bright Lagos training room after a session, some holding laptops, one learner showing something on a phone. Daylight from large windows plus standard office overhead light. Backpacks on chair backs, a tray of plastic cups and a slightly crooked wall clock. A forest-green (#0D3D28) shirt and a teal (#005A3C) tote bag appear naturally. Professional commercial photography, candid, natural colour, no colour grade. No visible logos, brand names or legible text. Wide composition with an uncluttered upper half because the image is shown at low opacity behind text.
+Path: /assets/images/products/greaterheight-academy/academy-closing.jpg
+Dimensions: 1920 × 900 px minimum, roughly 2.1:1 wide landscape
+Placement: Faded background of the closing call-to-action band on the GreaterHeight Academy page.
