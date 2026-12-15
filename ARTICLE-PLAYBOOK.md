@@ -237,6 +237,7 @@ Run all from the repo root. Each script that changes files also has `--check` (c
 | `sync_footer.py` | One standard footer on every page (canonical = the Culture page footer) | After any footer change; `--check` in review |
 | `build_search_index.py`, `sync_search.py` | The shared site search index and its wiring | After adding, renaming or removing a page |
 | `sync_discovery_files.py` | Adds new pages to `sitemap.xml`, `llms.txt`, `llms-full.txt` (redirect stubs are skipped) | After adding a page |
+| `build_article_illustrations.py` | Draws six flat illustrations (connection routes, pilot decision, cost drivers, milestone plan, device testing, release path) for the 14 December articles. Never writes the owner's own images | Only to redraw those six |
 | `apply_meta.py` | Applies a {path: {title, description}} map | Bulk metadata edits |
 
 **Page share cards (12 Dec 2026; logo badge removed 13 Dec 2026, cards carry no logo):** `build_page_og_cards.py` now also uses the first existing image a page references with `hero` in its file name, and the home page's `assets/images/home/hero-bg.jpg`. 64 of 133 page cards show a photo; the rest are plain brand fields. `Image-prompts.md` ends with a section of 47 prompts for pages that have no hero photo yet (save each at its `Path:` and re-run the card builder). Pages whose own hero prompts already exist (AI, Data, Marketing, About) need only their image generated. Legal pages keep the plain card.

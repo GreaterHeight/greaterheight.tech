@@ -118,7 +118,7 @@ No-code platforms work well for testing an idea, and some organisations keep usi
 
 The fees are small next to the build. The ownership and eligibility rules matter more.
 
-::img /assets/images/insights/mobile-release-path.jpg | A four-step path from build to testing, store review and release, shown with a phone outline | Illustrative image: the route from a finished build to a published app.
+::img /assets/images/insights/mobile-release-path.jpg | Four steps from build and testing to store review and release, ending at a phone showing a tick | Illustrative image: the route from a finished build to a published app.
 
 **Apple.** The Apple Developer Program costs US$99 a year. A company enrolling as an organisation needs a D-U-N-S Number, which is free but can take time, so start early. If the membership lapses, the app can disappear from the App Store, so treat the account as a running cost, not a one-off.
 
@@ -183,7 +183,7 @@ Currency adds a second variable. If the naira cost of the dollar-priced items (h
 
 Ignore these during development and they come back after launch as poor performance, abandoned installs or rework.
 
-::img /assets/images/insights/mobile-device-testing.jpg | Several older and newer Android phones on a desk running the same app, beside a tester's notebook | Illustrative image: the same app tested on a mix of older and newer Android phones.
+::img /assets/images/insights/mobile-device-testing.jpg | Four phones showing the same app screen: older, mid-range, recent and offline, with different signal strength | Illustrative image: the same app tested on different phones and signal conditions.
 
 **A wide range of Android devices.** Many users rely on older phones with limited memory. An app that only runs well on a recent flagship excludes part of its audience, so include efficient engineering and testing on representative devices in the scope.
 

@@ -178,7 +178,7 @@ Often, yes, if the equipment is compatible with the approach. You do not have to
 | Add an industrial gateway | Equipment and protocols differ and need a common route to the platform |
 ::end
 
-::img /assets/images/insights/iot-retrofit-sensor.jpg | Technician clamping a small vibration sensor onto the housing of an older conveyor motor | Illustrative image: sensors can be added to equipment that is already running.
+::img /assets/images/insights/iot-connection-routes.jpg | Three routes to a monitoring platform: the machine's own interface, a retrofit sensor, and a gateway for mixed protocols | Illustrative image: three ways to connect equipment you already own.
 
 Check compatibility machine by machine before the scope is confirmed. A site survey is cheaper than a change order.
 
@@ -186,7 +186,7 @@ Check compatibility machine by machine before the scope is confirmed. A site sur
 
 Move from a defined operational problem to a measured pilot, then to a decision about expansion.
 
-::img /assets/images/insights/iot-pilot-review.jpg | Plant manager and maintenance lead reviewing a printed pilot results sheet beside a packaging line | Illustrative image: a pilot is judged against the measures agreed before it began.
+::img /assets/images/insights/iot-pilot-decision.jpg | Pilot checks on accuracy, alerts and usefulness leading to three outcomes: extend, redesign or add use cases | Illustrative image: a pilot is judged against the measures agreed before it began.
 
 ::steps
 Define the operational problem :: Pick an issue that matters and can be measured, such as recurring stoppages, unexplained energy use, poor production visibility or temperature excursions in storage. A clear problem decides what to collect and which machines to include.

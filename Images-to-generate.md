@@ -45,24 +45,9 @@ Generated 14 Dec 2026 by scanning every page for image files that do not exist y
 | `/assets/images/products/searchartisans/screens/search-results.png` | 1440 × 900 px minimum, 16:10 desktop browser capture | products/searchartisans/ | 4368 |
 | `/assets/images/products/searchartisans/screens/ussd.png` | 720 × 1560 px minimum, 9:19.5 portrait phone capture | products/searchartisans/ | 4431 |
 
-## Added 14 December 2026: images for the three new articles
+## Status of the three 14 December 2026 articles
 
-After you add the hero images, run `python3 tools/build_og_cards.py` then `python3 tools/sync_og_images.py` so each article gets its own social card. Until then the pages fall back to the Insights hero and the default share card. Each article has a hero and three inline images (12 in all). Prompts are at the end of `Image-prompts.md`.
-
-| Path | Size | Used on |
-| --- | --- | --- |
-| `/assets/images/insights/iot-manufacturing-thumb.jpg` | 1200 × 630 px minimum | Industrial IoT article hero and card |
-| `/assets/images/insights/iot-packaging-line.jpg` | 1600 × 900 px minimum | Industrial IoT inline figure |
-| `/assets/images/insights/software-cost-thumb.jpg` | 1200 × 630 px minimum | Custom software cost article hero and card |
-| `/assets/images/insights/software-scope-to-price.jpg` | 1600 × 900 px minimum | Custom software cost inline figure |
-| `/assets/images/insights/mobile-app-cost-thumb.jpg` | 1200 × 630 px minimum | Mobile app cost article hero and card |
-| `/assets/images/insights/mobile-quote-breakdown.jpg` | 1600 × 900 px minimum | Mobile app cost inline figure 1 |
-| `/assets/images/insights/iot-retrofit-sensor.jpg` | 1600 × 900 px minimum | Industrial IoT inline figure 2 |
-| `/assets/images/insights/iot-pilot-review.jpg` | 1600 × 900 px minimum | Industrial IoT inline figure 3 |
-| `/assets/images/insights/software-requirements-workshop.jpg` | 1600 × 900 px minimum | Custom software cost inline figure 2 |
-| `/assets/images/insights/software-milestone-plan.jpg` | 1600 × 900 px minimum | Custom software cost inline figure 3 |
-| `/assets/images/insights/mobile-device-testing.jpg` | 1600 × 900 px minimum | Mobile app cost inline figure 2 |
-| `/assets/images/insights/mobile-release-path.jpg` | 1600 × 900 px minimum | Mobile app cost inline figure 3 |
+All 12 images are now in `/assets/images/insights/`: the three heroes and three inline images supplied by the owner, and six inline illustrations drawn by `tools/build_article_illustrations.py`. Each article shows three inline images. Photographs can replace the six drawn images later (same file names), and the three heroes feed the social cards through `tools/build_og_cards.py` and `tools/sync_og_images.py`.
 
 ## Notes
 

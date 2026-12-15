@@ -75,7 +75,7 @@ Then there is tax. If the ₦10 million fee excludes VAT and the 7.5% rate appli
 
 A project costs more when it has more work to do, harder operating conditions or more risk to manage. Look at these during discovery, before development is underway.
 
-::img /assets/images/insights/software-requirements-workshop.jpg | Client and developer at a table mapping system integrations on sticky notes during a discovery session | Illustrative image: integrations and edge cases are settled in discovery, before they appear in a bill.
+::img /assets/images/insights/software-cost-drivers.jpg | A system at the centre with five cost drivers: integrations, offline operation, data migration, security and AI | Illustrative image: five things that raise the price of custom software.
 
 **Integrations.** Each external service the system talks to, whether Paystack, Flutterwave, accounting software, an SMS provider, WhatsApp Business Platform or a logistics company, needs its own integration. The work includes configuration, authentication, development, testing, error handling and sometimes approval from the provider. A standard payment-gateway integration is not the same thing as a direct connection to a bank's systems, which brings extra access requirements, security reviews and testing. Before pricing any integration, settle what data moves each way, how failures are handled, who does the provider onboarding and whether the service charges setup or usage fees.
 
@@ -161,7 +161,7 @@ A good maintenance agreement names what is covered: defect correction, security 
 
 **Fixed price** sets a total fee for an agreed scope. It works best when requirements, deliverables and acceptance criteria are clear. Extra features after approval go through a change process that adjusts cost or schedule.
 
-::img /assets/images/insights/software-milestone-plan.jpg | A whiteboard with a project split into milestones, with a business owner and a project manager discussing it | Illustrative image: milestones tie each payment to something you can review.
+::img /assets/images/insights/software-milestone-plan.jpg | Four project milestones, each followed by your review and then a payment | Illustrative image: milestones tie each payment to something you can review.
 
 **Time and materials** charges for work performed at agreed hourly or daily rates. It suits products still being explored or requirements that will change. Even so, agree progress reporting, approval steps and a budget ceiling.
 
