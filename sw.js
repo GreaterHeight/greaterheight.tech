@@ -4,7 +4,7 @@
    Navigation misses (offline) fall back to /offline.html.
    Update: bump CACHE_NAME to invalidate on next deploy. */
 
-const CACHE_NAME = 'gh-v4';
+const CACHE_NAME = 'gh-v5';
 
 const CORE_ASSETS = [
   '/',

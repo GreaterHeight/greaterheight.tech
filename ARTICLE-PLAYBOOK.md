@@ -246,6 +246,7 @@ Run all from the repo root. Each script that changes files also has `--check` (c
 | `build_dark_overrides.py` | Regenerates the dark-mode colour overrides inside `enhancements.css` by scanning every page's own CSS | After adding a page with new hard-coded colours |
 | `build_responsive_images.py` | `--measure` renders pages at 390 and 1366 wide and records each image's displayed size (add `--only <page>` for new pages); `--build` writes WebP width variants to `assets/images/r/` and adds `srcset` and `sizes`; `--check` lists large images still without `srcset`. Never touches the original image | After adding images or pages |
 | `build_french_pages.py` | Builds the French pages under `/fr/` from the English pages and `_notes/fr/strings.json`, adds hreflang to both, updates the sitemap, then runs `sync_faq_schema.py`. `--check` lists strings still untranslated (exit 1). Run it last, after every other sync tool | After editing any of the six French pages' English source |
+| `build_pwa_icons.py` | Builds the app and home-screen icons (opaque cream background, safe margins; separate maskable set) from the emblem and never touches the emblem | If the logo emblem changes |
 | `add_video.py` | Turns a Videos-page card into a click-to-load player (YouTube or MP4). Needs a real YouTube ID or file; add `--poster` and `--date` to also write VideoObject JSON-LD | When a real video is ready |
 | `apply_meta.py` | Applies a {path: {title, description}} map | Bulk metadata edits |
 
