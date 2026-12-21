@@ -16,7 +16,7 @@ HEAD_MARK = '<!-- gh-enhancements:head -->'
 BODY_MARK = '<!-- gh-enhancements:body -->'
 HEAD_BLOCK = (
     HEAD_MARK + '\n'
-    '<script>try{var t=localStorage.getItem("gh_theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>\n'
+    '<script>try{var t=localStorage.getItem("gh_theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>\n'
     '<link rel="stylesheet" href="/assets/css/enhancements.css">\n'
     '<!-- /gh-enhancements:head -->\n'
 )

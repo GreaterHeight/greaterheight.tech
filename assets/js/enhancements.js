@@ -12,7 +12,7 @@
   function currentTheme(){
     var t=root.getAttribute('data-theme');
     if(t==='dark'||t==='light')return t;
-    return (window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';
+    return 'light'; /* light is the default; dark only when the visitor chooses it */
   }
   function applyTheme(t){root.setAttribute('data-theme',t);}
 
@@ -65,13 +65,6 @@
       var links=drawer.querySelector('.drawer-links');
       if(links&&links.parentNode===drawer)drawer.insertBefore(wrap,links);else drawer.appendChild(wrap);
     }
-  }
-
-  /* Follow the device setting while the visitor has made no choice */
-  if(window.matchMedia){
-    var mq=matchMedia('(prefers-color-scheme: dark)');
-    var onChange=function(){if(!read(KEY)){applyTheme(mq.matches?'dark':'light');syncAll();}};
-    if(mq.addEventListener)mq.addEventListener('change',onChange);else if(mq.addListener)mq.addListener(onChange);
   }
 
   /* Click-to-load map: nothing from the map provider loads until the visitor asks */
