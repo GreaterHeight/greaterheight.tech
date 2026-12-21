@@ -9,6 +9,8 @@ const CACHE_NAME = 'gh-v3';
 const CORE_ASSETS = [
   '/',
   '/offline.html',
+  '/assets/css/enhancements.css',
+  '/assets/js/enhancements.js',
   '/site.webmanifest',
   '/assets/images/logo/favicon.png',
   '/assets/images/logo/greaterheight-logo.png',
