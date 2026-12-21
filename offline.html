@@ -88,6 +88,10 @@
     color:var(--txt-2);
   }
 </style>
+<!-- gh-enhancements:head -->
+<script>try{var t=localStorage.getItem("gh_theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/enhancements.css">
+<!-- /gh-enhancements:head -->
 </head>
 <body>
   <a href="/" class="logo" aria-label="GreaterHeight Technologies home">
@@ -114,5 +118,8 @@ if ('serviceWorker' in navigator) {
   });
 }
 </script>
+<!-- gh-enhancements:body -->
+<script src="/assets/js/enhancements.js"></script>
+<!-- /gh-enhancements:body -->
 </body>
 </html>

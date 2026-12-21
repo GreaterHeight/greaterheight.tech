@@ -143,7 +143,7 @@ for p, kind in info.items():
             errors.append(f'{p}: JSON-LD text contains an HTML entity (write the plain character)')
         if re.search(r'\bdocument\.|function\s*\(|=>\s*\{|addEventListener', m.group(1)):
             errors.append(f'{p}: JavaScript inside a JSON-LD block')
-    if p not in ('index.html', '404.html', 'offline.html') and 'BreadcrumbList' not in types:
+    if p not in ('index.html', 'fr/index.html', '404.html', 'offline.html') and 'BreadcrumbList' not in types:
         errors.append(f'{p}: no BreadcrumbList')
     if '#org"' in read(p):
         errors.append(f'{p}: old Organization @id #org (use #organization)')

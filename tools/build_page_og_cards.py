@@ -16,7 +16,7 @@ from PIL import Image, ImageDraw, ImageFont
 W, H = 1200, 630
 CREAM, FOREST, MINT = (253, 250, 244), (13, 61, 40), (151, 239, 201)
 CR, TEAL, DEEP = (140, 13, 12), (30, 180, 150), (0, 90, 60)
-SKIP_PREFIX = ('node_modules', '_')
+SKIP_PREFIX = ('node_modules', '_', 'fr/')
 ARTICLE = re.compile(r'(insights/blog|what-we-do/digital-pr-communication/blog)/[^/]+/index\.html$')  # articles use tools/build_og_cards.py
 SKIP_FILES = {'offline.html', '404.html'}
 SECTIONS = {

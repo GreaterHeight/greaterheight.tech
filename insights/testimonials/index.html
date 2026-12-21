@@ -424,6 +424,10 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   ]
 }
 </script>
+<!-- gh-enhancements:head -->
+<script>try{var t=localStorage.getItem("gh_theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/enhancements.css">
+<!-- /gh-enhancements:head -->
 </head>
 <body>
 
@@ -731,7 +735,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 
 <section class="page-hero" aria-labelledby="test-h1">
   <div class="page-hero-bg">
-    <img src="/assets/images/insights/testimonials/hero-bg.jpg" alt="" loading="eager" aria-hidden="true">
+    <img src="/assets/images/insights/testimonials/hero-bg.jpg" srcset="/assets/images/r/insights/testimonials/hero-bg-400.webp 400w, /assets/images/r/insights/testimonials/hero-bg-640.webp 640w, /assets/images/r/insights/testimonials/hero-bg-960.webp 960w, /assets/images/r/insights/testimonials/hero-bg-1280.webp 1280w, /assets/images/r/insights/testimonials/hero-bg-1600.webp 1600w, /assets/images/insights/testimonials/hero-bg.jpg 1920w" sizes="100vw" alt="" loading="eager" aria-hidden="true">
   </div>
   <div class="page-hero-overlay" style="background:linear-gradient(105deg,rgba(0,25,16,.92) 0%,rgba(0,40,30,.75) 55%,rgba(0,80,60,.4) 100%);"></div>
   <div class="wrap page-hero-inner">
@@ -776,7 +780,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
       </div>
     </div>
     <div class="testi-featured-img reveal">
-      <img src="/assets/images/insights/testimonials/client-team.jpg" alt="GreaterHeight team with the FinEdge client team" loading="lazy">
+      <img src="/assets/images/insights/testimonials/client-team.jpg" srcset="/assets/images/r/insights/testimonials/client-team-400.webp 400w, /assets/images/r/insights/testimonials/client-team-640.webp 640w, /assets/images/r/insights/testimonials/client-team-960.webp 960w, /assets/images/insights/testimonials/client-team.jpg 1200w" sizes="(max-width: 700px) 342px, 564px" alt="GreaterHeight team with the FinEdge client team" loading="lazy">
     </div>
   </div>
 </section>
@@ -845,7 +849,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
     </div>
 
     <figure class="inline-img reveal">
-      <img src="/assets/images/insights/testimonials/team-handshake.jpg" alt="GreaterHeight team member and client at project completion handshake" loading="lazy" width="1200" height="480">
+      <img src="/assets/images/insights/testimonials/team-handshake.jpg" srcset="/assets/images/r/insights/testimonials/team-handshake-400.webp 400w, /assets/images/r/insights/testimonials/team-handshake-640.webp 640w, /assets/images/r/insights/testimonials/team-handshake-960.webp 960w, /assets/images/insights/testimonials/team-handshake.jpg 1200w" sizes="(max-width: 700px) 340px, 1190px" alt="GreaterHeight team member and client at project completion handshake" loading="lazy" width="1200" height="480">
       <figcaption>Project completion moments like this one are what we work towards: a client team that ships with confidence and a partnership built on delivery.</figcaption>
     </figure>
 
@@ -1391,5 +1395,8 @@ document.querySelectorAll('.testi-filter-btn').forEach(function(btn){
 
 <script src="/assets/js/search-index.js" defer></script>
 <script src="/assets/js/site-search.js" defer></script>
+<!-- gh-enhancements:body -->
+<script src="/assets/js/enhancements.js"></script>
+<!-- /gh-enhancements:body -->
 </body>
 </html>

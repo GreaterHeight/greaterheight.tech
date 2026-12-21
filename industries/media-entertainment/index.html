@@ -1246,6 +1246,10 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
   ]
 }
 </script>
+<!-- gh-enhancements:head -->
+<script>try{var t=localStorage.getItem("gh_theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/enhancements.css">
+<!-- /gh-enhancements:head -->
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -1666,7 +1670,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
       <div class="container">
         <div class="story-grid">
           <div class="story-image">
-            <img src="/assets/images/industries/media-entertainment/media-team.jpg" alt="Diverse Nigerian media production team working in a modern studio" onerror="this.style.display='none'">
+            <img src="/assets/images/industries/media-entertainment/media-team.jpg" srcset="/assets/images/r/industries/media-entertainment/media-team-400.webp 400w, /assets/images/r/industries/media-entertainment/media-team-640.webp 640w, /assets/images/r/industries/media-entertainment/media-team-960.webp 960w, /assets/images/r/industries/media-entertainment/media-team-1280.webp 1280w, /assets/images/industries/media-entertainment/media-team.jpg 1672w" sizes="(max-width: 700px) 326px, 603px" alt="Diverse Nigerian media production team working in a modern studio" onerror="this.style.display='none'">
             <div class="img-overlay"></div>
             <div class="story-badge"><span class="badge-num" style="font-size:1.4rem;">Mobile-first</span><span class="badge-label">Audiences</span></div>
           </div>
@@ -1726,7 +1730,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
       <div class="container">
         <div class="story-grid reverse">
           <div class="story-image">
-            <img src="/assets/images/industries/media-entertainment/streaming-platform.jpg" alt="Streaming platform interface displayed on multiple screens in a Lagos tech office" onerror="this.style.display='none'">
+            <img src="/assets/images/industries/media-entertainment/streaming-platform.jpg" srcset="/assets/images/r/industries/media-entertainment/streaming-platform-400.webp 400w, /assets/images/r/industries/media-entertainment/streaming-platform-640.webp 640w, /assets/images/r/industries/media-entertainment/streaming-platform-960.webp 960w, /assets/images/r/industries/media-entertainment/streaming-platform-1280.webp 1280w, /assets/images/industries/media-entertainment/streaming-platform.jpg 1672w" sizes="(max-width: 700px) 326px, 603px" alt="Streaming platform interface displayed on multiple screens in a Lagos tech office" onerror="this.style.display='none'">
             <div class="img-overlay"></div>
           </div>
           <div class="story-content">
@@ -2233,5 +2237,8 @@ if ('serviceWorker' in navigator) {
 </script>
 <script src="/assets/js/search-index.js" defer></script>
 <script src="/assets/js/site-search.js" defer></script>
+<!-- gh-enhancements:body -->
+<script src="/assets/js/enhancements.js"></script>
+<!-- /gh-enhancements:body -->
 </body>
 </html>

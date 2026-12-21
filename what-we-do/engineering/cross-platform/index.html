@@ -489,6 +489,10 @@
 .ghfaq-a p{font-size:1rem;color:var(--txt-2,#6A6A64);line-height:1.75;max-width:70ch;margin:0;}
 @media(max-width:640px){.ghfaq-a{padding-right:0;}.ghfaq-q{font-size:1rem;}}
 </style>
+<!-- gh-enhancements:head -->
+<script>try{var t=localStorage.getItem("gh_theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/enhancements.css">
+<!-- /gh-enhancements:head -->
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -541,7 +545,7 @@
   <!-- HERO — bottom-rise layout, different from custom software -->
   <section class="hero" aria-labelledby="hero-h1">
     <div class="hero-bg">
-      <img src="/assets/images/engineering/cross-platform/hero.jpg" alt="A Nigerian professional holding a smartphone and a tablet that both show the same mobile app, in an open modern office" loading="eager" onerror="this.style.opacity='0'">
+      <img src="/assets/images/engineering/cross-platform/hero.jpg" srcset="/assets/images/r/engineering/cross-platform/hero-400.webp 400w, /assets/images/r/engineering/cross-platform/hero-640.webp 640w, /assets/images/r/engineering/cross-platform/hero-960.webp 960w, /assets/images/r/engineering/cross-platform/hero-1280.webp 1280w, /assets/images/r/engineering/cross-platform/hero-1600.webp 1600w, /assets/images/engineering/cross-platform/hero.jpg 1920w" sizes="100vw" alt="A Nigerian professional holding a smartphone and a tablet that both show the same mobile app, in an open modern office" loading="eager" onerror="this.style.opacity='0'">
     </div>
     <div class="hero-overlay" aria-hidden="true"></div>
     <div class="hero-content">
@@ -608,7 +612,7 @@
   <!-- ONE CODEBASE SPLIT — dark, inverted from previous page -->
   <div class="codebase-split">
     <div class="codebase-visual">
-      <img src="/assets/images/engineering/cross-platform/codebase.jpg" alt="A developer at a standing desk with a code editor on an ultrawide monitor and mobile simulators showing the same app" loading="lazy" onerror="this.style.opacity='0'">
+      <img src="/assets/images/engineering/cross-platform/codebase.jpg" srcset="/assets/images/r/engineering/cross-platform/codebase-400.webp 400w, /assets/images/r/engineering/cross-platform/codebase-640.webp 640w, /assets/images/r/engineering/cross-platform/codebase-960.webp 960w, /assets/images/engineering/cross-platform/codebase.jpg 1200w" sizes="(max-width: 700px) 100vw, 683px" alt="A developer at a standing desk with a code editor on an ultrawide monitor and mobile simulators showing the same app" loading="lazy" onerror="this.style.opacity='0'">
     </div>
     <div class="codebase-content">
       <span class="eyebrow eyebrow-lt">The Architecture</span>
@@ -767,7 +771,7 @@
       </div>
     </div>
     <div class="proof-split-visual">
-      <img src="/assets/images/engineering/cross-platform/testing.jpg" alt="A QA engineer at a device testing station with phones and tablets on stands, each running the same app at a different size" loading="lazy" onerror="this.style.opacity='0'">
+      <img src="/assets/images/engineering/cross-platform/testing.jpg" srcset="/assets/images/r/engineering/cross-platform/testing-400.webp 400w, /assets/images/r/engineering/cross-platform/testing-640.webp 640w, /assets/images/r/engineering/cross-platform/testing-960.webp 960w, /assets/images/engineering/cross-platform/testing.jpg 1200w" sizes="(max-width: 700px) 100vw, 683px" alt="A QA engineer at a device testing station with phones and tablets on stands, each running the same app at a different size" loading="lazy" onerror="this.style.opacity='0'">
     </div>
   </div>
 
@@ -1133,5 +1137,8 @@ var CATEGORY_ICONS={
 </script>
 <script src="/assets/js/search-index.js" defer></script>
 <script src="/assets/js/site-search.js" defer></script>
+<!-- gh-enhancements:body -->
+<script src="/assets/js/enhancements.js"></script>
+<!-- /gh-enhancements:body -->
 </body>
 </html>

@@ -40,7 +40,7 @@ def fill(n, img):
 
 changed = []
 for f in sorted(glob.glob('**/*.html', recursive=True)):
-    if f.startswith(('_', 'tools/', 'node_modules/', 'assets/')) or f in ('offline.html', '404.html') or ARTICLE.match(f):
+    if f.startswith(('_', 'tools/', 'node_modules/', 'assets/', 'fr/')) or f in ('offline.html', '404.html') or ARTICLE.match(f):
         continue
     h = open(f, encoding='utf-8').read()
     if len(h) < 2500 and 'http-equiv="refresh"' in h.lower(): continue
@@ -82,7 +82,7 @@ for f in sorted(glob.glob('**/*.html', recursive=True)):
 
 # Second pass: page-level nodes that already existed (hand-written or added earlier) get the missing image/author.
 for f in sorted(glob.glob('**/*.html', recursive=True)):
-    if f.startswith(('_', 'tools/', 'node_modules/', 'assets/')) or f in ('offline.html', '404.html') or ARTICLE.match(f):
+    if f.startswith(('_', 'tools/', 'node_modules/', 'assets/', 'fr/')) or f in ('offline.html', '404.html') or ARTICLE.match(f):
         continue
     h = open(f, encoding='utf-8').read()
     if len(h) < 2500 and 'http-equiv="refresh"' in h.lower(): continue

@@ -419,6 +419,10 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   ]
 }
 </script>
+<!-- gh-enhancements:head -->
+<script>try{var t=localStorage.getItem("gh_theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/enhancements.css">
+<!-- /gh-enhancements:head -->
 </head>
 <body>
 
@@ -726,7 +730,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 
 <section class="page-hero" aria-labelledby="bro-h1">
   <div class="page-hero-bg">
-    <img src="/assets/images/insights/brochure/hero-bg.jpg" alt="" loading="eager" aria-hidden="true">
+    <img src="/assets/images/insights/brochure/hero-bg.jpg" srcset="/assets/images/r/insights/brochure/hero-bg-400.webp 400w, /assets/images/r/insights/brochure/hero-bg-640.webp 640w, /assets/images/r/insights/brochure/hero-bg-960.webp 960w, /assets/images/r/insights/brochure/hero-bg-1280.webp 1280w, /assets/images/r/insights/brochure/hero-bg-1600.webp 1600w, /assets/images/insights/brochure/hero-bg.jpg 1920w" sizes="100vw" alt="" loading="eager" aria-hidden="true">
   </div>
   <div class="page-hero-overlay" style="background:linear-gradient(110deg,rgba(70,5,5,.88) 0%,rgba(50,0,30,.7) 50%,rgba(0,30,25,.5) 100%);"></div>
   <div class="wrap page-hero-inner">
@@ -1291,5 +1295,8 @@ window.handleBrochureSubmit = function(e){
 
 <script src="/assets/js/search-index.js" defer></script>
 <script src="/assets/js/site-search.js" defer></script>
+<!-- gh-enhancements:body -->
+<script src="/assets/js/enhancements.js"></script>
+<!-- /gh-enhancements:body -->
 </body>
 </html>

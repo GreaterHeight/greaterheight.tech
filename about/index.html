@@ -704,6 +704,15 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   ]
 }
 </script>
+<!-- gh-enhancements:head -->
+<script>try{var t=localStorage.getItem("gh_theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/enhancements.css">
+<!-- /gh-enhancements:head -->
+<!-- gh-hreflang -->
+<link rel="alternate" hreflang="en-GB" href="https://greaterheight.tech/about/">
+<link rel="alternate" hreflang="fr" href="https://greaterheight.tech/fr/about/">
+<link rel="alternate" hreflang="x-default" href="https://greaterheight.tech/about/">
+<!-- /gh-hreflang -->
 </head>
 <body>
 <div id="scroll-progress" aria-hidden="true"></div>
@@ -1057,7 +1066,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 <main>
   <!-- HERO — Full-bleed image -->
   <section class="hero-about">
-    <img src="/assets/images/about/hero-bg.jpg" alt="" class="hero-about-bg" aria-hidden="true" width="1920" height="1080" loading="eager">
+    <img src="/assets/images/about/hero-bg.jpg" srcset="/assets/images/r/about/hero-bg-400.webp 400w, /assets/images/r/about/hero-bg-640.webp 640w, /assets/images/r/about/hero-bg-960.webp 960w, /assets/images/r/about/hero-bg-1280.webp 1280w, /assets/images/r/about/hero-bg-1600.webp 1600w, /assets/images/about/hero-bg.jpg 1920w" sizes="100vw" alt="" class="hero-about-bg" aria-hidden="true" width="1920" height="1080" loading="eager">
     <div class="hero-about-overlay" aria-hidden="true"></div>
     <div class="wrap">
       <div class="hero-about-inner">
@@ -1750,5 +1759,8 @@ if ('serviceWorker' in navigator) {
 </script>
 <script src="/assets/js/search-index.js" defer></script>
 <script src="/assets/js/site-search.js" defer></script>
+<!-- gh-enhancements:body -->
+<script src="/assets/js/enhancements.js"></script>
+<!-- /gh-enhancements:body -->
 </body>
 </html>

@@ -22,7 +22,7 @@ def title_of(p):
     t = html.unescape(m.group(1)).strip() if m else ''
     return re.split(r'\s+\|\s+', t)[0].strip()
 
-pages = [f for f in sorted(glob.glob('**/index.html', recursive=True)) if not f.startswith(('node_modules', '_')) and real(f)]
+pages = [f for f in sorted(glob.glob('**/index.html', recursive=True)) if not f.startswith(('node_modules', '_', 'fr/')) and real(f)]
 # short names for top-level sections whose page titles are long
 known = {BASE + '/about/': 'About', BASE + '/contact/': 'Contact', BASE + '/how-we-do-it/': 'How We Do It',
          BASE + '/products/': 'Products', BASE + '/services/': 'Services', BASE + '/why-nigeria/': 'Why Nigeria',

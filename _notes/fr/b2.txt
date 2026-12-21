@@ -1,0 +1,240 @@
+520|En combien de temps GreaterHeight peut-elle intégrer des ingénieurs à mon équipe ?
+521|Notre vivier d’ingénieurs présélectionnés vous évite de repartir de zéro à chaque fois : nous pouvons donc transmettre rapidement des profils présélectionnés. Le délai d’intégration dépend du poste et de vos besoins, et nous le convenons avec vous dès le départ.
+522|Que se passe-t-il si un ingénieur ne convient pas ?
+523|Si un ingénieur ne convient pas, nous organisons son remplacement, selon les conditions convenues dans votre contrat. Prévenez-nous tôt pour que nous puissions agir rapidement.
+524|Comment garantissez-vous la qualité du code et les normes de sécurité ?
+525|Tous les ingénieurs respectent une revue de code obligatoire, des seuils de couverture de tests automatisés et des analyses de sécurité avant toute fusion de PR. Nous nous alignons sur vos politiques de sécurité et vos référentiels de conformité.
+526|Travaillez-vous avec des start-up en phase de démarrage ou seulement avec de grandes entreprises ?
+527|Avec les deux. Nous travaillons avec des start-up financées, de la série A jusqu’au changement d’échelle, et avec des entreprises qui mènent des programmes complexes de modernisation ou d’IA.
+528|Dans quels fuseaux horaires travaillent vos ingénieurs ?
+529|Notre principal centre de livraison est à Lagos (WAT, UTC+1), avec des horaires de travail qui recoupent ceux de l’Europe et de l’Amérique du Nord.
+530|Contactez-nous
+531|Construisons ensemble quelque chose de
+532|remarquable
+533|ensemble
+534|Parlez-nous de votre projet. Nous répondons sous deux heures ouvrées et pouvons organiser un appel de cadrage avec vous dans les 24 heures.
+535|17B Debo Aina Street, Omole Phase 1, Ikeja, Lagos, Nigéria
+536|Remplissez le formulaire et nous vous répondrons sous deux heures ouvrées.
+537|Nom complet *
+538|E-mail professionnel *
+539|Je suis intéressé(e) par
+540|Choisir un service
+541|Ingénierie logicielle sur mesure
+542|Livraison externalisée
+543|Co-développement
+544|Autre chose
+545|Parlez-nous de votre projet
+546|✓ Message envoyé ! Nous répondrons sous deux heures ouvrées.
+547|En envoyant ce formulaire, vous acceptez notre
+548|Publications de GreaterHeight Technologies
+549|Discutez avec nous sur WhatsApp
+550|Organisations partenaires
+551|MTN
+552|Zenith Bank
+553|FCMB
+554|Glo
+555|GE
+556|NIBSS
+557|CoralPay
+558|Unity Bank
+559|PayU
+560|WAEC
+561|Ministère de l’Intérieur du Nigéria
+562|Federal Polytechnic Offa
+563|Kwara State College of Education
+564|Yinka Folawiyo Group
+565|Awimax Group
+566|Abbfem
+567|Natony Limited
+568|Yishog
+569|God's Love Home Care
+570|eCertMan : portail de demande de certificats du WAEC sur certrequest.waec.ng
+571|Plateforme de marque personnelle et d’autorité numérique de Julius Olugbade
+572|Femi Orimoloye, stratégie des ressources humaines et performance organisationnelle
+573|Plateforme de réservation et de caisse en temps réel pour salons
+574|Plateforme fintech de nouvelle génération
+575|Secteurs précédents
+576|Secteurs suivants
+577|Tableau blanc montrant un prototype d’IA qui cale avant la mise en production
+578|Un bureau vide dans un open space animé, illustrant un poste d’ingénieur vacant
+579|Un pont de Lagos au crépuscule, illustrant l’infrastructure numérique du Nigéria
+580|Votre adresse e-mail professionnelle
+581|Adresse e-mail
+582|Témoignage précédent
+583|Diapositives de témoignages
+584|Témoignage suivant
+585|Marie Dupont
+586|marie@entreprise.com
+587|Entreprise SA
+588|Décrivez votre projet, son calendrier et la taille de votre équipe…
+589|GreaterHeight est une entreprise basée à Lagos où technologie et stratégie d’entreprise ne font qu’un : ingénierie logicielle et des données, IA, cloud, conseil et autorité numérique.
+590|GreaterHeight Technologies : nous concevons la technologie derrière des entreprises durables.
+591|À propos de GreaterHeight Technologies
+592|Construire le
+593|premier
+594|partenaire technologique de l’Afrique
+595|Fondée à Lagos en juin 2010, GreaterHeight Technologies est passée d’un cabinet de conseil à taille humaine à une entreprise d’ingénierie complète augmentée par l’IA. Nous servons des clients au Nigéria et à l’international, en livrant des systèmes logiciels qui fonctionnent en production, à grande échelle, sans excuses.
+596|Travailler avec nous
+597|GreaterHeight Technologies est une entreprise d’ingénierie logicielle et de conseil informatique fondée à Lagos en juin 2010 par Segun Samuel, avec des bureaux à Lagos et à Sheridan, dans le Wyoming. Nous construisons des systèmes logiciels, de données et cloud ainsi que des produits augmentés par l’IA, et nous conseillons entreprises, organisations et gouvernements en matière de technologie.
+598|Années d’excellence
+599|Priorité à la production
+600|Des logiciels qui tournent en usage réel
+601|Convenues
+602|Dates de livraison fixées dans chaque cahier des charges
+603|Bureaux : Lagos et Sheridan, Wyoming
+604|Multisectoriel
+605|Des secteurs servis, de la fintech au secteur public
+606|Découvrir qui nous sommes
+607|De notre histoire fondatrice à la culture de notre équipe, tout ce qui façonne GreaterHeight est documenté ici.
+608|Fondations
+609|Notre histoire, notre mission et ce qui nous pousse à viser l’excellence dans chaque mission.
+610|Cap
+611|La conviction fondamentale et l’intention stratégique qui guident chacune de nos décisions.
+612|Principes
+613|Les règles non négociables qui guident notre façon de travailler avec nos clients et entre nous.
+614|Équipe
+615|Rencontrez les stratèges, architectes et ingénieurs qui dirigent nos domaines de pratique.
+616|Différenciation
+617|Pourquoi GreaterHeight ?
+618|Ce qui nous distingue des autres partenaires technologiques en Afrique et au-delà.
+619|Environnement
+620|La vie chez GreaterHeight : notre culture de travail, nos programmes de développement et nos postes ouverts.
+621|Fondée en juin 2010
+622|Notre histoire fondatrice
+623|Tout a commencé par une conviction. Éprouvée par 15 ans de livraisons.
+624|En juin 2010, Segun Samuel a enregistré GreaterHeight Technologies à Lagos avec une conviction unique : une ingénierie logicielle de classe mondiale pouvait être conçue, livrée et pérennisée depuis l’Afrique. Pas adaptée. Pas externalisée. Réellement construite ici, aux normes internationales, par des Africains qui connaissaient le terrain.
+625|Cette conviction n’avait rien d’abstrait. Elle a été mise à l’épreuve immédiatement : par les contraintes de connectivité, les lacunes d’infrastructure, des clients déjà échaudés et un marché qui ne faisait pas encore confiance aux partenaires technologiques locaux pour des développements complexes et critiques.
+626|Quinze ans plus tard, la conviction a fait ses preuves en production : dans des systèmes de fintech, de santé et d’administration publique en service. Le nom est passé de cabinet de conseil à partenaire technologique complet. La conviction, elle, n’a pas bougé d’un pouce.
+627|Lire toute l’histoire
+628|Accélérer la transformation numérique de l’Afrique en concevant des systèmes logiciels qui fonctionnent : de façon fiable, sûre et à grande échelle.
+629|Nous croyons que les meilleures solutions pour les institutions africaines seront construites par des personnes qui comprennent l’Afrique. Pas adaptées de modèles conçus ailleurs, mais pensées dès le départ pour le contexte, les contraintes et l’opportunité.
+630|De l’intégrité dans chaque développement
+631|Nous rédigeons des estimations honnêtes, signalons tôt les constats difficiles et documentons chaque décision. Ce que nous disons correspond à ce que nous livrons.
+632|L’excellence plutôt que le suffisant
+633|Nous fixons un plancher de qualité, puis nous allons au-delà. Un code qui passe la revue n’est pas le critère. Un code qui dure en production et que l’ingénieur suivant peut maintenir sans nous appeler, voilà le critère.
+634|Un partenariat, pas de la vente de prestations
+635|Nous nous intégrons aux équipes clientes, transférons les connaissances et repartons avec une documentation qui nous rend réellement remplaçables. La dépendance à notre égard est une condition d’échec, pas un modèle économique.
+636|Enracinés. Compétitifs à l’échelle mondiale.
+637|Nous sommes fièrement nigérians par nos origines et mondiaux par nos standards. Les deux ne s’opposent pas. Ils sont la proposition.
+638|La franchise par défaut
+639|Nous disons ce que nous voyons. Si le cahier des charges est erroné, nous le disons. Si le calendrier est irréaliste, nous le disons tôt. Le silence confortable sur les vérités difficiles a fait échouer plus de projets que les défaillances techniques.
+640|Une progression continue
+641|Nous investissons dans nos ingénieurs, nos méthodes et nos outils. Ce que nous savions construire en 2015 est aujourd’hui le minimum requis. Nous gardons de l’avance parce que nos clients ne peuvent pas se permettre que nous n’en ayons pas.
+642|Devenir le partenaire technologique le plus fiable pour les institutions qui écrivent le prochain chapitre de l’économie numérique africaine, et démontrer, de façon concluante, que des talents d’ingénierie d’élite vivent ici.
+643|Enracinés au Nigéria.
+644|Actifs à l’international.
+645|GreaterHeight Technologies est née à Lagos d’une conviction unique : une ingénierie logicielle de classe mondiale pouvait être conçue, livrée et pérennisée depuis l’Afrique. Plus de 15 ans plus tard, cette conviction a été prouvée par des systèmes en production dans la fintech, la santé, les télécoms et le secteur public.
+646|Nous ne sommes pas un prestataire d’externalisation. Nous sommes un partenaire technologique qui s’intègre à votre équipe, apporte une méthodologie structurée et ne se retire que lorsque vous n’avez plus besoin de nous.
+647|Lire notre histoire
+648|Des équipes augmentées par l’IA
+649|Chaque mission est désormais renforcée par l’IA : de la revue de code et de la génération de tests à la documentation et aux rétrospectives de sprint.
+650|Une livraison structurée
+651|Agile au niveau de l’équipe, piloté en mode programme au niveau de la mission. Points de contrôle qualité, revues de sprint et reporting aux parties prenantes sont intégrés.
+652|Expertise sectorielle
+653|Une spécialisation approfondie en fintech, santé, secteur public et télécoms, les secteurs qui exigent les normes les plus élevées.
+654|Pas ce que nous disons. Ce que le travail dit.
+655|Quinze ans de projets livrés dans les secteurs les plus exigeants d’Afrique et au-delà. Voici ce que ce parcours nous a appris, et ce que cela signifie pour notre façon de travailler avec vous.
+656|Plus de 15 ans de pratique
+657|Dans les services financiers, la santé, l’administration, l’éducation et les télécoms : nous avons vu les cas limites, les intégrations qui échouent en production et les échéances qui ne peuvent pas glisser.
+658|Une connaissance approfondie du marché africain
+659|Des solutions conçues pour l’infrastructure locale, les conditions de connectivité et les réalités réglementaires, et non adaptées de modèles construits pour un autre contexte.
+660|Transfert de connaissances
+661|Chaque mission s’achève par une documentation complète, une passation structurée et la formation de l’équipe cliente. Vous possédez et exploitez ce qui a été construit, sans dépendre de nous pour le maintenir en service.
+662|Une franchise sans détour
+663|Nous remettons en question les cahiers des charges et les calendriers, et nous soulevons tôt les difficultés plutôt que de vous dire ce que vous voulez entendre. Cette franchise permet de garder les projets sur la bonne voie.
+664|Une couverture technique complète
+665|Ingénierie logicielle, IA et automatisation, données et cloud, marketing numérique, conseil et formation : un seul partenaire qui voit l’ensemble et sait agir.
+666|Des standards mondiaux, une origine africaine
+667|Des pratiques d’ingénierie, des cadres de gestion de projet et des politiques qualité internationaux, appliqués avec l’intelligence du contexte qui ne vient que de l’ancrage local.
+668|Expérience sectorielle
+669|Plus de douze secteurs. Un seul standard de livraison.
+670|Des transactions financières à fort volume aux infrastructures numériques du secteur public, nous avons livré dans des environnements où l’échec a des conséquences réelles.
+671|Secteur public et administration
+672|Une méthodologie fondée sur quinze ans de livraison.
+673|Chaque mission suit une structure cohérente en quatre phases qui garde les projets sur la bonne voie, tient les clients informés et maintient la qualité non négociable de bout en bout.
+674|Nous partons du problème, pas de la solution. Entretiens avec les parties prenantes, cartographie des processus et audit technique produisent un cahier des charges que chacun valide avant qu’une seule ligne de code ne soit écrite.
+675|Les décisions d’architecture, le choix de la pile, la conception de la sécurité et la stratégie d’intégration sont documentés et revus. Nous dressons les plans avant de construire.
+676|Livrer
+677|Sprints agiles. Démonstrations hebdomadaires. Tests automatisés dès le premier jour. Vous voyez un logiciel fonctionnel en continu, et non lors d’une unique remise à la fin d’un contrat de six mois.
+678|Pérenniser
+679|Documentation complète, formation et passation structurée. Nous ne partons que lorsque votre équipe peut exploiter et faire évoluer le système de façon autonome. Le transfert de compétences n’est pas optionnel : il figure au contrat.
+680|La direction
+681|Des praticiens qui dirigent des praticiens.
+682|GreaterHeight est dirigée par des ingénieurs et des stratèges qui ont travaillé dans les mêmes environnements que nos clients. Les dirigeants de l’entreprise ont occupé des postes en développement logiciel, architecture d’entreprise, ingénierie des données et conseil informatique dans les services financiers, le secteur public et les télécoms.
+683|Ce parcours de praticiens façonne la façon dont chaque mission est dotée en équipe, structurée et livrée. Nous savons ce qui peut mal tourner au troisième point d’intégration d’un système gouvernemental, parce que nous avons été dans cette réunion.
+684|Rencontrer l’équipe
+685|Engagements envers les clients
+686|Ce que vous pouvez attendre de chaque mission
+687|Voici les standards auxquels nous travaillons, énoncés dans les conditions de chaque mission.
+688|Rapidité et réactivité
+689|Profils d’ingénieurs transmis rapidement.
+690|De votre premier brief aux candidats présélectionnés, sans longs délais.
+691|Remplacement si le profil ne convient pas.
+692|Si un ingénieur ne convient pas, nous organisons son remplacement, selon les conditions convenues dans votre contrat.
+693|Qualité et livraison
+694|Dates de livraison convenues.
+695|Les dates de livraison sont fixées dans chaque cahier des charges.
+696|Démonstrations de sprint hebdomadaires.
+697|Vous voyez un logiciel fonctionnel à chaque sprint, sans développement en boîte noire.
+698|Propriété et transparence
+699|Propriété intellectuelle intégrale.
+700|Tout ce qui est construit dans le cadre de votre mission vous appartient entièrement, sans dépendance de licence.
+701|Politique de non-partage.
+702|Les données clients, l’architecture et les détails des produits ne sont jamais partagés entre missions ni utilisés pour entraîner des modèles internes.
+703|Questions fréquentes
+704|Qui a fondé GreaterHeight Technologies, et quand ?
+705|Segun Samuel a fondé GreaterHeight Technologies à Lagos en juin 2010. L’entreprise a débuté comme cabinet de conseil et est devenue un partenaire technologique qui conçoit, construit et assure le support de logiciels.
+706|Où est basée GreaterHeight ?
+707|Nous avons des bureaux à Lagos, au Nigéria, et à Sheridan, dans le Wyoming. Notre ingénierie est pilotée depuis Lagos, et la page Où nous trouver indique adresses et coordonnées.
+708|Que fait GreaterHeight ?
+709|Nous construisons des logiciels sur mesure, des applications mobiles et web, des plateformes de données et de cloud et des produits augmentés par l’IA. Nous proposons aussi du conseil informatique, du marketing numérique et des services de relations publiques, et nous exploitons nos propres produits, comme DigitalSIWES et SearchArtisans.
+710|Comment commencer à travailler avec GreaterHeight ?
+711|Dites-nous ce dont vous avez besoin via la page Lancer un projet, ou écrivez-nous sur WhatsApp. Nous organiserons un échange pour comprendre le problème, puis nous vous recommanderons comment le cadrer et le livrer.
+712|Prêt à construire quelque chose qui dure ?
+713|Dites-nous ce que vous cherchez à accomplir. Nous vous dirons comment nous nous y prendrions.
+714|Accueil de GreaterHeight Technologies
+715|Histoire fondatrice de GreaterHeight Technologies, bureau de Lagos, premières années
+716|Équipe de direction de GreaterHeight Technologies
+717|Découvrez GreaterHeight Technologies, une entreprise d’ingénierie de Lagos augmentée par l’IA, qui sert des clients en Afrique, en Europe et en Amérique du Nord depuis 2010.
+718|GreaterHeight Technologies : le premier partenaire technologique de l’Afrique
+719|Où nous trouver | Contacter GreaterHeight Technologies
+720|Nos bureaux
+721|Deux bureaux.
+722|Une seule équipe.
+723|Nous sommes un cabinet de conseil technologique dont le siège est à Lagos, avec une présence mondiale. Que vous soyez une entreprise aux États-Unis ou en Afrique, un bureau GreaterHeight est prêt à vous servir.
+724|Lagos, Nigéria : siège
+725|Sheridan, Wyoming : États-Unis
+726|Nos implantations
+727|Nous sommes là où vous êtes
+728|Chacun de nos bureaux est une véritable base de travail, et non une adresse virtuelle. Lorsque vous appelez ou écrivez, vous joignez une équipe qui travaille dans votre région et comprend votre marché.
+729|Nigéria
+730|Siège
+731|Lagos
+732|Là où nous avons été fondés, et là où travaille notre plus grande équipe.
+733|Adresse
+734|17B Debo Aina Street
+735|Omole Phase 1, Ikeja
+736|Lagos, Nigéria
+737|Téléphone
+738|E-mail
+739|Horaires de travail
+740|Lun – Ven : 8h00 – 18h00 WAT
+741|Sam : 9h00 – 13h00
+742|Afficher la carte
+743|Charge une carte Google. Rien ne se charge tant que vous n’avez pas cliqué.
+744|Ouvrir dans Google Maps
+745|Ouvrir dans OpenStreetMap
+746|Appeler le Nigéria
+747|Envoyer un e-mail
+748|États-Unis
+749|Sheridan, Wyoming
+750|Notre bureau américain, au service de clients aux États-Unis et à l’international.
+751|1309 Coffeen Avenue STE 1200
+752|Sheridan, Wyoming 82801
+753|USA
+754|Lun – Ven : 9h00 – 17h00 EST
+755|Appeler les États-Unis
+756|Parlez-nous de votre projet. Nous examinons chaque demande et répondons sous un jour ouvré. Si votre besoin est urgent, appelez directement le bureau de Lagos.
+757|Nous ne vous ferons aucun discours commercial tant que nous n’aurons pas compris ce que vous construisez, quel problème cela résout et où vous en êtes. Le premier échange est simplement un échange.
+758|Appelez-nous (Lagos)
+759|Envoyez-nous un message sur WhatsApp

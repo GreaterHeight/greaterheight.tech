@@ -1,0 +1,4754 @@
+{
+"404.html": {
+"assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"about/index.html": {
+"../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/about/hero-bg.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/about/founding-story.jpg": {
+"390": 342,
+"1366": 554
+},
+"/assets/images/about/leadership-team.jpg": {
+"390": 342,
+"1366": 558
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"case-studies/ai-telehealth/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"case-studies/ecertman-by-greaterheight/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/case-studies/ecertman-by-greaterheight/waec-hero.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/case-studies/ecertman-by-greaterheight/waec-platform.jpg": {
+"390": 342,
+"1366": 562
+},
+"/assets/images/case-studies/ecertman-by-greaterheight/waec-cta-bg.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"case-studies/femi-orimoloye-by-greaterheight/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/case-studies/femi-orimoloye/portrait-hero.jpg": {
+"390": 326,
+"1366": 480
+},
+"/assets/images/case-studies/femi-orimoloye/portrait-secondary.jpg": {
+"390": 326,
+"1366": 520
+},
+"/assets/images/case-studies/femi-orimoloye/screenshots/screen-homepage-hero.jpg": {
+"390": 324,
+"1366": 1134
+},
+"/assets/images/case-studies/femi-orimoloye/screenshots/screen-about.jpg": {
+"390": 324,
+"1366": 550
+},
+"/assets/images/case-studies/femi-orimoloye/screenshots/screen-insights.jpg": {
+"390": 324,
+"1366": 550
+},
+"/assets/images/case-studies/femi-orimoloye/screenshots/screen-article.jpg": {
+"390": 324,
+"1366": 550
+},
+"/assets/images/case-studies/femi-orimoloye/screenshots/screen-contact.jpg": {
+"390": 324,
+"1366": 550
+},
+"/assets/images/case-studies/femi-orimoloye/screenshots/screen-mobile-hero.jpg": {
+"390": 268,
+"1366": 268
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"case-studies/fintech-platform/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"case-studies/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/case-studies/waec-certrequest-screenshot.jpg": {
+"390": 324,
+"1366": 639
+},
+"/assets/images/case-studies/julius-olugbade-screenshot.jpg": {
+"390": 324,
+"1366": 639
+},
+"/assets/images/case-studies/femi-orimoloye/portrait-hero.jpg": {
+"390": 324,
+"1366": 380
+},
+"/assets/images/case-studies/ai-telehealth.jpg": {
+"390": 77,
+"1366": 639
+},
+"/assets/images/case-studies/salon-booking.jpg": {
+"390": 225,
+"1366": 639
+},
+"/assets/images/case-studies/fintech-platform.jpg": {
+"390": 324,
+"1366": 380
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"case-studies/julius-olugbade/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/case-studies/julius-olugbade/screenshots/screen-homepage-hero.jpg": {
+"390": 326,
+"1366": 1134
+},
+"/assets/images/case-studies/julius-olugbade/screenshots/screen-about.jpg": {
+"390": 324,
+"1366": 550
+},
+"/assets/images/case-studies/julius-olugbade/screenshots/screen-discourse.jpg": {
+"390": 324,
+"1366": 550
+},
+"/assets/images/case-studies/julius-olugbade/screenshots/screen-services.jpg": {
+"390": 324,
+"1366": 550
+},
+"/assets/images/case-studies/julius-olugbade/screenshots/screen-contact.jpg": {
+"390": 324,
+"1366": 550
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"case-studies/salon-booking/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"contact/index.html": {
+"../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"culture/career-opportunities/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/culture/career-opportunities/story.jpg": {
+"390": 326,
+"1366": 520
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"culture/career-overview/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/culture/career-overview/story.jpg": {
+"390": 326,
+"1366": 520
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"culture/csr/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/culture/csr/story.jpg": {
+"390": 326,
+"1366": 520
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"culture/index.html": {
+"../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"how-we-do-it/index.html": {
+"../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"index.html": {
+"assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 39
+},
+"assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logos/mtn.png": {
+"390": 90,
+"1366": 90
+},
+"/assets/images/logos/zenith-bank.png": {
+"390": 89,
+"1366": 89
+},
+"/assets/images/logos/fcmb.png": {
+"390": 89,
+"1366": 89
+},
+"/assets/images/logos/glo.png": {
+"390": 90,
+"1366": 90
+},
+"/assets/images/logos/ge.png": {
+"390": 90,
+"1366": 90
+},
+"/assets/images/logos/nibss.png": {
+"390": 90,
+"1366": 90
+},
+"/assets/images/logos/coralpay.png": {
+"390": 90,
+"1366": 90
+},
+"/assets/images/logos/unity-bank.png": {
+"390": 90,
+"1366": 90
+},
+"/assets/images/logos/payu.png": {
+"390": 89,
+"1366": 89
+},
+"/assets/images/logos/waec.png": {
+"390": 86,
+"1366": 86
+},
+"/assets/images/logos/ministry-interior-nigeria.png": {
+"390": 94,
+"1366": 94
+},
+"/assets/images/logos/federal-poly-offa.png": {
+"390": 89,
+"1366": 89
+},
+"/assets/images/logos/kwara-college-education.png": {
+"390": 90,
+"1366": 90
+},
+"/assets/images/logos/yinka-folawiyo-group.png": {
+"390": 89,
+"1366": 89
+},
+"/assets/images/logos/awimax-group.png": {
+"390": 89,
+"1366": 89
+},
+"/assets/images/logos/abbfem.png": {
+"390": 89,
+"1366": 89
+},
+"/assets/images/logos/natony-limited.png": {
+"390": 90,
+"1366": 90
+},
+"/assets/images/logos/yishog.png": {
+"390": 89,
+"1366": 89
+},
+"/assets/images/logos/gods-love-home-care.png": {
+"390": 53,
+"1366": 53
+},
+"assets/images/capabilities/ai-data-engineering.jpg": {
+"390": 340,
+"1366": 420
+},
+"assets/images/capabilities/it-consulting.jpg": {
+"390": 340,
+"1366": 420
+},
+"assets/images/capabilities/software-development.jpg": {
+"390": 340,
+"1366": 420
+},
+"assets/images/capabilities/application-development.jpg": {
+"390": 340,
+"1366": 420
+},
+"assets/images/capabilities/cloud-devops.jpg": {
+"390": 340,
+"1366": 420
+},
+"assets/images/capabilities/enterprise-integration.jpg": {
+"390": 340,
+"1366": 420
+},
+"assets/images/capabilities/digital-marketing.jpg": {
+"390": 340,
+"1366": 420
+},
+"assets/images/capabilities/digital-authority.jpg": {
+"390": 340,
+"1366": 420
+},
+"assets/images/case-studies/waec-certrequest-screenshot.jpg": {
+"390": 340,
+"1366": 584
+},
+"assets/images/case-studies/julius-olugbade-site-preview.jpg": {
+"390": 340,
+"1366": 584
+},
+"assets/images/case-studies/femi-orimoloye/portrait-hero.jpg": {
+"390": 340,
+"1366": 584
+},
+"assets/images/case-studies/ai-telehealth.jpg": {
+"390": 340,
+"1366": 584
+},
+"assets/images/case-studies/salon-booking.jpg": {
+"390": 340,
+"1366": 584
+},
+"assets/images/case-studies/fintech-platform.jpg": {
+"390": 340,
+"1366": 584
+},
+"assets/images/industries/fintech.jpg": {
+"390": 153,
+"1366": 280
+},
+"assets/images/industries/banking.jpg": {
+"390": 153,
+"1366": 280
+},
+"assets/images/industries/healthcare.jpg": {
+"390": 153,
+"1366": 280
+},
+"assets/images/industries/telecommunications.jpg": {
+"390": 153,
+"1366": 280
+},
+"assets/images/industries/oil-gas.jpg": {
+"390": 153,
+"1366": 280
+},
+"assets/images/industries/public-sector.jpg": {
+"390": 153,
+"1366": 280
+},
+"assets/images/industries/e-commerce.jpg": {
+"390": 153,
+"1366": 280
+},
+"assets/images/industries/education.jpg": {
+"390": 153,
+"1366": 280
+},
+"assets/images/industries/logistics.jpg": {
+"390": 153,
+"1366": 280
+},
+"assets/images/industries/insurance.jpg": {
+"390": 153,
+"1366": 280
+},
+"assets/images/industries/enterprise.jpg": {
+"390": 153,
+"1366": 280
+},
+"assets/images/industries/non-profit.jpg": {
+"390": 153,
+"1366": 280
+},
+"assets/images/insights/ai-prototypes.jpg": {
+"390": 340,
+"1366": 379
+},
+"assets/images/insights/slow-hiring.jpg": {
+"390": 340,
+"1366": 379
+},
+"assets/images/insights/african-infrastructure.jpg": {
+"390": 340,
+"1366": 379
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"industries/agriculture/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/industries/agriculture/farmers-tablet.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/industries/agriculture/agritech-dashboard.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"industries/automotive/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/industries/automotive/car-dealership.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"industries/digital-marketing-agencies/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/industries/digital-marketing-agencies/agency-team.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"industries/education-elearning/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/industries/education-elearning/students-learning.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"industries/financial-technology/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/industries/financial-technology/fintech-team.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"industries/healthcare/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/industries/healthcare/healthcare-team.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"industries/index.html": {
+"../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"industries/isvs-product-companies/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/industries/isvs-product-companies/product-team.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"industries/logistics/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/industries/logistics/warehouse-team.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/industries/logistics/dispatch-centre.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"industries/media-entertainment/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/industries/media-entertainment/media-team.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/industries/media-entertainment/streaming-platform.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"industries/oil-gas/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/industries/oil-gas/oil-operations.jpg": {
+"390": 350,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"industries/public-sector/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/industries/public-sector/story.jpg": {
+"390": 350,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"industries/real-estate/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/industries/real-estate/property-team.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/industries/real-estate/property-development.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"industries/retail-ecommerce/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/industries/retail-ecommerce/marketplace-team.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"industries/telecoms/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/industries/telecoms/story.jpg": {
+"390": 350,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"industries/travel-hospitality/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/industries/travel-hospitality/hotel-lobby.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/industries/travel-hospitality/booking-platform.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"insights/blog/15-years-it-consulting-lagos/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/insights/15-years-lagos-thumb.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/enterprise/consulting/team-discussion.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/who-we-are/approach/discovery-session.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/insights/cloud-migration-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/insights/legacy-systems-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/insights/fintech-nigeria-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"insights/blog/african-infrastructure/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/insights/african-infrastructure-thumb.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/enterprise/iot/iot-deployment.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/cloud-solutions/architect-review.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/insights/cloud-migration-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/insights/mobile-first-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/insights/data-engineering-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"insights/blog/ai-prototypes-production/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/insights/ai-prototypes-thumb.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/ai/consulting/assessment.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/ai/production-assurance/monitoring.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/insights/rag-pipelines-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/insights/data-engineering-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/insights/african-infrastructure-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"insights/blog/ai-transforming-african-tech/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/blog/ai-africa-featured.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/enterprise/consulting/team-discussion.jpg": {
+"390": 358,
+"1366": 800
+},
+"/assets/images/insights/african-infrastructure.jpg": {
+"390": 358,
+"1366": 800
+},
+"/assets/images/blog/rag-pipelines-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/blog/mobile-first-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/blog/fintech-nigeria-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"insights/blog/custom-software-development-cost-nigeria/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/insights/software-cost-thumb.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/insights/software-scope-to-price.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/insights/software-cost-drivers.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/insights/software-milestone-plan.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/blog/legacy-systems-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/insights/slow-hiring-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/insights/fintech-nigeria-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"insights/blog/data-engineering-african-enterprises/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/insights/data-engineering-thumb.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/data-engineering/team-review.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/analytics/analytics-bi-hero.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/insights/rag-pipelines-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/insights/cloud-migration-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/insights/legacy-systems-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"insights/blog/fintech-nigeria-software-teams/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/insights/fintech-nigeria-thumb.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/industries/financial-technology/fintech-team.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/who-we-are/processes/delivery-models/team-environment.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/insights/mobile-first-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/insights/microservices-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/insights/15-years-lagos-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"insights/blog/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/blog/blog-hero-bg.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/blog/ai-africa-featured.jpg": {
+"390": 324,
+"1366": 701
+},
+"/assets/images/blog/cloud-migration-thumb.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/blog/mobile-first-thumb.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/blog/fintech-nigeria-thumb.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/blog/rag-pipelines-thumb.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/insights/iot-manufacturing-thumb.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/insights/software-cost-thumb.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/insights/mobile-app-cost-thumb.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/insights/african-infrastructure-thumb.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/insights/ai-prototypes-thumb.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/insights/slow-hiring-thumb.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/blog/15-years-lagos-thumb.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/blog/microservices-thumb.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/blog/legacy-systems-thumb.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/blog/data-engineering-thumb.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"insights/blog/industrial-iot-nigerian-manufacturing/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/insights/iot-manufacturing-thumb.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/insights/iot-packaging-line.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/insights/iot-connection-routes.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/insights/iot-pilot-decision.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/insights/african-infrastructure-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/blog/legacy-systems-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/blog/data-engineering-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"insights/blog/legacy-systems-nigerian-enterprises/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/insights/legacy-systems-thumb.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/enterprise/legacy-modernisation/team-review.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/enterprise/legacy-modernisation/stakeholder-meeting.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/insights/cloud-migration-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/insights/microservices-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/insights/data-engineering-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"insights/blog/microservices-vs-monolith/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/insights/microservices-thumb.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/who-we-are/processes/methodology/team-planning.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/who-we-are/processes/delivery-models/team-environment.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/insights/fintech-nigeria-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/insights/legacy-systems-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/insights/cloud-migration-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"insights/blog/mobile-app-development-cost-nigeria/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/insights/mobile-app-cost-thumb.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/insights/mobile-quote-breakdown.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/insights/mobile-release-path.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/insights/mobile-device-testing.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/insights/software-cost-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/blog/mobile-first-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/insights/fintech-nigeria-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"insights/blog/mobile-first-low-bandwidth/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/insights/mobile-first-thumb.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/engineering/mobile-app/hero.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/engineering/mobile-app/standards.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/insights/cloud-migration-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/insights/fintech-nigeria-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/insights/microservices-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"insights/blog/rag-pipelines-production/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/insights/rag-pipelines-thumb.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/ai/consulting/assessment.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/ai/production-assurance/monitoring.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/insights/data-engineering-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/insights/cloud-migration-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/insights/fintech-nigeria-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"insights/blog/slow-hiring-cost/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/insights/slow-hiring-thumb.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/culture/career-overview/team-at-work.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/culture/career-overview/mentorship-session.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/insights/fintech-nigeria-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/insights/15-years-lagos-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/insights/ai-prototypes-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"insights/blog/why-cloud-migrations-fail/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/insights/cloud-migration-thumb.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/cloud-migration/cloud-migration-team.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/who-we-are/approach/discovery-session.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/insights/mobile-first-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/insights/legacy-systems-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/insights/data-engineering-thumb.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"insights/brochure/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/insights/brochure/hero-bg.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/insights/brochure/cover.jpg": {
+"390": 342,
+"1366": 400
+},
+"/assets/images/insights/brochure/inside-spread.jpg": {
+"390": 340,
+"1366": 554
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"insights/events/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"insights/faq/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/insights/faq/hero-bg.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/insights/faq/team-discussion.jpg": {
+"390": 388,
+"1366": 922
+},
+"/assets/images/insights/faq/delivery-process.jpg": {
+"390": 388,
+"1366": 922
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"insights/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/insights/insights-hero.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/insights/iot-manufacturing-thumb.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/insights/software-cost-thumb.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/insights/mobile-app-cost-thumb.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"insights/testimonials/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/insights/testimonials/hero-bg.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/insights/testimonials/client-featured.jpg": {
+"390": 62,
+"1366": 62
+},
+"/assets/images/insights/testimonials/client-team.jpg": {
+"390": 342,
+"1366": 564
+},
+"/assets/images/insights/testimonials/team-handshake.jpg": {
+"390": 340,
+"1366": 1190
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"insights/videos/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"insights/webinars/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/insights/webinars/hero-bg.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/insights/webinars/featured-webinar.jpg": {
+"390": 342,
+"1366": 564
+},
+"/assets/images/insights/webinars/speaker-cto.jpg": {
+"390": 46,
+"1366": 46
+},
+"/assets/images/insights/webinars/speaker-guest.jpg": {
+"390": 46,
+"1366": 46
+},
+"/assets/images/insights/webinars/presenter-panel.jpg": {
+"390": 340,
+"1366": 1190
+},
+"/assets/images/insights/webinars/webinar-mobile-first.jpg": {
+"390": 340,
+"1366": 382
+},
+"/assets/images/insights/webinars/webinar-data-stack.jpg": {
+"390": 340,
+"1366": 382
+},
+"/assets/images/insights/webinars/webinar-ai-agents.jpg": {
+"390": 340,
+"1366": 382
+},
+"/assets/images/insights/webinars/webinar-cloud-migration.jpg": {
+"390": 0,
+"1366": 0
+},
+"/assets/images/insights/webinars/webinar-legacy.jpg": {
+"390": 0,
+"1366": 0
+},
+"/assets/images/insights/webinars/webinar-fintech-teams.jpg": {
+"390": 0,
+"1366": 0
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"insights/white-papers/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/insights/white-papers/hero-bg.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/insights/white-papers/featured-paper-cover.jpg": {
+"390": 342,
+"1366": 564
+},
+"/assets/images/insights/white-papers/research-team.jpg": {
+"390": 340,
+"1366": 1190
+},
+"/assets/images/insights/white-papers/wp-rag-production.jpg": {
+"390": 340,
+"1366": 379
+},
+"/assets/images/insights/white-papers/wp-microservices.jpg": {
+"390": 340,
+"1366": 379
+},
+"/assets/images/insights/white-papers/wp-data-engineering.jpg": {
+"390": 340,
+"1366": 379
+},
+"/assets/images/insights/white-papers/wp-cloud-migration.jpg": {
+"390": 340,
+"1366": 379
+},
+"/assets/images/insights/white-papers/wp-fintech-nigeria.jpg": {
+"390": 340,
+"1366": 379
+},
+"/assets/images/insights/white-papers/wp-legacy-modernisation.jpg": {
+"390": 340,
+"1366": 379
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"legal/cookies/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"legal/disclaimer/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"legal/gdpr/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"legal/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"legal/privacy-policy/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"legal/terms/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"partners/affiliate/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/partners/affiliate/story.jpg": {
+"390": 326,
+"1366": 520
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"partners/index.html": {
+"../assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logos/mtn.png": {
+"390": 76,
+"1366": 76
+},
+"/assets/images/logos/glo.png": {
+"390": 76,
+"1366": 76
+},
+"/assets/images/logos/ge.png": {
+"390": 76,
+"1366": 76
+},
+"/assets/images/logos/zenith-bank.png": {
+"390": 75,
+"1366": 75
+},
+"/assets/images/logos/fcmb.png": {
+"390": 76,
+"1366": 76
+},
+"/assets/images/logos/unity-bank.png": {
+"390": 76,
+"1366": 76
+},
+"/assets/images/logos/nibss.png": {
+"390": 76,
+"1366": 76
+},
+"/assets/images/logos/coralpay.png": {
+"390": 76,
+"1366": 76
+},
+"/assets/images/logos/payu.png": {
+"390": 75,
+"1366": 75
+},
+"/assets/images/logos/waec.png": {
+"390": 73,
+"1366": 73
+},
+"/assets/images/logos/ministry-interior-nigeria.png": {
+"390": 79,
+"1366": 79
+},
+"/assets/images/logos/federal-poly-offa.png": {
+"390": 75,
+"1366": 75
+},
+"/assets/images/logos/kwara-college-education.png": {
+"390": 76,
+"1366": 76
+},
+"/assets/images/logos/yinka-folawiyo-group.png": {
+"390": 76,
+"1366": 76
+},
+"/assets/images/logos/awimax-group.png": {
+"390": 75,
+"1366": 75
+},
+"/assets/images/logos/abbfem.png": {
+"390": 75,
+"1366": 75
+},
+"/assets/images/logos/natony-limited.png": {
+"390": 76,
+"1366": 76
+},
+"/assets/images/logos/yishog.png": {
+"390": 75,
+"1366": 75
+},
+"/assets/images/logos/gods-love-home-care.png": {
+"390": 45,
+"1366": 45
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"partners/referral/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/partners/referral/story.jpg": {
+"390": 326,
+"1366": 520
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"partners/strategic/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/partners/strategic/story.jpg": {
+"390": 326,
+"1366": 520
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"products/digitalsiwes/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"../../assets/images/products/digitalsiwes/digitalsiwes-hero.jpg": {
+"390": 390,
+"1366": 1366
+},
+"../../assets/images/products/digitalsiwes/digitalsiwes-problem.jpg": {
+"390": 342,
+"1366": 556
+},
+"../../assets/images/products/digitalsiwes/digitalsiwes-process.jpg": {
+"390": 342,
+"1366": 556
+},
+"../../assets/images/products/digitalsiwes/digitalsiwes-offline.jpg": {
+"390": 342,
+"1366": 556
+},
+"../../assets/images/products/digitalsiwes/digitalsiwes-institution.jpg": {
+"390": 342,
+"1366": 556
+},
+"../../assets/images/products/digitalsiwes/digitalsiwes-security.jpg": {
+"390": 342,
+"1366": 564
+},
+"../../assets/images/products/digitalsiwes/digitalsiwes-closing.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"products/ecertman/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 37
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"../../assets/images/products/ecertman/ecertman-hero.jpg": {
+"390": 390,
+"1366": 1366
+},
+"../../assets/images/products/ecertman/ecertman-institutions.jpg": {
+"390": 342,
+"1366": 556
+},
+"../../assets/images/products/ecertman/ecertman-process.jpg": {
+"390": 342,
+"1366": 556
+},
+"../../assets/images/products/ecertman/ecertman-proxy.jpg": {
+"390": 342,
+"1366": 556
+},
+"../../assets/images/products/ecertman/ecertman-security.jpg": {
+"390": 342,
+"1366": 564
+},
+"../../assets/images/products/ecertman/ecertman-graduation.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"products/greaterheight-academy/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"../../assets/images/products/greaterheight-academy/academy-hero.jpg": {
+"390": 390,
+"1366": 1366
+},
+"../../assets/images/products/greaterheight-academy/academy-practitioners.jpg": {
+"390": 342,
+"1366": 556
+},
+"../../assets/images/products/greaterheight-academy/academy-process.jpg": {
+"390": 342,
+"1366": 556
+},
+"../../assets/images/products/greaterheight-academy/academy-classroom.jpg": {
+"390": 342,
+"1366": 556
+},
+"../../assets/images/products/greaterheight-academy/academy-certificate.jpg": {
+"390": 342,
+"1366": 564
+},
+"../../assets/images/products/greaterheight-academy/academy-corporate.jpg": {
+"390": 342,
+"1366": 556
+},
+"../../assets/images/products/greaterheight-academy/academy-closing.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"products/index.html": {
+"../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"products/matrimonyroll/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/products/matrimonyroll/matrimonyroll-hero.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/products/matrimonyroll/matrimonyroll-registry.jpg": {
+"390": 342,
+"1366": 556
+},
+"/assets/images/products/matrimonyroll/matrimonyroll-ceremony.jpg": {
+"390": 342,
+"1366": 556
+},
+"/assets/images/products/matrimonyroll/matrimonyroll-embassy.jpg": {
+"390": 342,
+"1366": 556
+},
+"/assets/images/products/matrimonyroll/matrimonyroll-dashboard.jpg": {
+"390": 342,
+"1366": 582
+},
+"/assets/images/products/matrimonyroll/matrimonyroll-service.jpg": {
+"390": 342,
+"1366": 582
+},
+"/assets/images/products/matrimonyroll/matrimonyroll-verify.jpg": {
+"390": 342,
+"1366": 582
+},
+"/assets/images/products/matrimonyroll/matrimonyroll-portal.jpg": {
+"390": 342,
+"1366": 582
+},
+"/assets/images/products/matrimonyroll/matrimonyroll-closing.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"products/searchartisans/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"../../assets/images/products/searchartisans/searchartisans-hero.jpg": {
+"390": 390,
+"1366": 1366
+},
+"../../assets/images/products/searchartisans/searchartisans-artisan.jpg": {
+"390": 342,
+"1366": 556
+},
+"../../assets/images/products/searchartisans/screens/search-results.png": {
+"390": 340,
+"1366": 606
+},
+"../../assets/images/products/searchartisans/screens/artisan-profile.png": {
+"390": 340,
+"1366": 606
+},
+"../../assets/images/products/searchartisans/screens/quote-compare.png": {
+"390": 340,
+"1366": 606
+},
+"../../assets/images/products/searchartisans/screens/job-evidence.png": {
+"390": 256,
+"1366": 256
+},
+"../../assets/images/products/searchartisans/screens/artisan-workspace.png": {
+"390": 340,
+"1366": 606
+},
+"../../assets/images/products/searchartisans/screens/payments-ledger.png": {
+"390": 340,
+"1366": 606
+},
+"../../assets/images/products/searchartisans/screens/dispute-case.png": {
+"390": 340,
+"1366": 606
+},
+"../../assets/images/products/searchartisans/screens/ussd.png": {
+"390": 256,
+"1366": 256
+},
+"../../assets/images/products/searchartisans/screens/agent-console.png": {
+"390": 256,
+"1366": 256
+},
+"../../assets/images/products/searchartisans/screens/mandate.png": {
+"390": 256,
+"1366": 256
+},
+"../../assets/images/products/searchartisans/screens/safeguarding.png": {
+"390": 340,
+"1366": 377
+},
+"../../assets/images/products/searchartisans/screens/enterprise-maintenance.png": {
+"390": 340,
+"1366": 377
+},
+"../../assets/images/products/searchartisans/screens/programme-console.png": {
+"390": 340,
+"1366": 377
+},
+"../../assets/images/products/searchartisans/screens/credentials.png": {
+"390": 340,
+"1366": 377
+},
+"../../assets/images/products/searchartisans/screens/insights.png": {
+"390": 340,
+"1366": 377
+},
+"../../assets/images/products/searchartisans/screens/identity-resolution.png": {
+"390": 340,
+"1366": 377
+},
+"../../assets/images/products/searchartisans/searchartisans-channels.jpg": {
+"390": 342,
+"1366": 556
+},
+"../../assets/images/products/searchartisans/searchartisans-finance.jpg": {
+"390": 342,
+"1366": 556
+},
+"../../assets/images/products/searchartisans/searchartisans-trust.jpg": {
+"390": 342,
+"1366": 556
+},
+"../../assets/images/products/searchartisans/searchartisans-insights.jpg": {
+"390": 342,
+"1366": 556
+},
+"../../assets/images/products/searchartisans/searchartisans-community.jpg": {
+"390": 342,
+"1366": 556
+},
+"../../assets/images/products/searchartisans/searchartisans-process.jpg": {
+"390": 342,
+"1366": 556
+},
+"../../assets/images/products/searchartisans/searchartisans-closing.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"services/ai-engineering/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"services/index.html": {
+"../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"services/it-consulting/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"what-we-do/ai/agents-automation/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/what-we-do/ai/agents-automation/story.jpg": {
+"390": 326,
+"1366": 520
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/ai/augmented-development/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/what-we-do/ai/augmented-development/story.jpg": {
+"390": 326,
+"1366": 520
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/ai/consulting/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/what-we-do/ai/consulting/story.jpg": {
+"390": 326,
+"1366": 520
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/ai/generative-ai-llms/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/what-we-do/ai/generative-ai-llms/story.jpg": {
+"390": 326,
+"1366": 520
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/ai/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"what-we-do/ai/production-assurance/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/what-we-do/ai/production-assurance/story.jpg": {
+"390": 326,
+"1366": 520
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/data/analytics-bi/index.html": {
+"../../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logos/mtn.png": {
+"390": 90,
+"1366": 90
+},
+"/assets/images/logos/zenith-bank.png": {
+"390": 89,
+"1366": 89
+},
+"/assets/images/logos/fcmb.png": {
+"390": 89,
+"1366": 89
+},
+"/assets/images/logos/glo.png": {
+"390": 90,
+"1366": 90
+},
+"/assets/images/logos/ge.png": {
+"390": 90,
+"1366": 90
+},
+"/assets/images/logos/nibss.png": {
+"390": 90,
+"1366": 90
+},
+"/assets/images/logos/coralpay.png": {
+"390": 90,
+"1366": 90
+},
+"/assets/images/logos/unity-bank.png": {
+"390": 90,
+"1366": 90
+},
+"/assets/images/logos/payu.png": {
+"390": 89,
+"1366": 89
+},
+"/assets/images/logos/waec.png": {
+"390": 86,
+"1366": 86
+},
+"/assets/images/logos/ministry-interior-nigeria.png": {
+"390": 94,
+"1366": 94
+},
+"/assets/images/logos/federal-poly-offa.png": {
+"390": 89,
+"1366": 89
+},
+"/assets/images/logos/kwara-college-education.png": {
+"390": 90,
+"1366": 90
+},
+"/assets/images/logos/yinka-folawiyo-group.png": {
+"390": 89,
+"1366": 89
+},
+"/assets/images/logos/awimax-group.png": {
+"390": 89,
+"1366": 89
+},
+"/assets/images/logos/abbfem.png": {
+"390": 89,
+"1366": 89
+},
+"/assets/images/logos/natony-limited.png": {
+"390": 90,
+"1366": 90
+},
+"/assets/images/logos/yishog.png": {
+"390": 89,
+"1366": 89
+},
+"/assets/images/logos/gods-love-home-care.png": {
+"390": 53,
+"1366": 53
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"what-we-do/data/cloud-devops/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/what-we-do/data/cloud-devops/story.jpg": {
+"390": 326,
+"1366": 520
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/data/cloud-migration/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/what-we-do/data/cloud-migration/story.jpg": {
+"390": 326,
+"1366": 520
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/data/cloud-solutions/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/what-we-do/data/cloud-solutions/story.jpg": {
+"390": 326,
+"1366": 520
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/data/devops-solutions/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/what-we-do/data/devops-solutions/story.jpg": {
+"390": 326,
+"1366": 520
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/data/engineering/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/what-we-do/data/engineering/story.jpg": {
+"390": 326,
+"1366": 520
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/data/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"what-we-do/data/warehouse/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/what-we-do/data/warehouse/story.jpg": {
+"390": 326,
+"1366": 520
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/digital-pr-communication/blog-network/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/pr/blog-network.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/digital-pr-communication/blog/crisis-reputation-72-hour/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/digital-pr-blog/dpr-article-7.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/digital-pr-blog/dpr-article-7-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-4.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-17.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-18.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"what-we-do/digital-pr-communication/blog/crisis-reputation-first-24-hours/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/digital-pr-blog/dpr-article-4.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/digital-pr-blog/dpr-article-4-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-7.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-17.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-18.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"what-we-do/digital-pr-communication/blog/delete-false-google-reviews/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/digital-pr-blog/dpr-article-16.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/digital-pr-blog/dpr-article-16-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-7-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-17.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-18.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-7.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"what-we-do/digital-pr-communication/blog/digital-pr-vs-traditional-pr-search-authority/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/digital-pr-blog/dpr-article-3.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/digital-pr-blog/dpr-article-3-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-8.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-14.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-11.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"what-we-do/digital-pr-communication/blog/digital-pr-vs-traditional-pr/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/digital-pr-blog/dpr-article-8.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/digital-pr-blog/dpr-article-8-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-3.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-14.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-11.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"what-we-do/digital-pr-communication/blog/diy-reputation-monitoring-tools/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/digital-pr-blog/dpr-article-18.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/digital-pr-blog/dpr-article-18-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-9-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-17.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-16.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-7.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"what-we-do/digital-pr-communication/blog/does-pr-help-google-ranking/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/digital-pr-blog/dpr-article-19.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/digital-pr-blog/dpr-article-3-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-9-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-17.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-9.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-23.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"what-we-do/digital-pr-communication/blog/executive-search-audit-investors-boards/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/digital-pr-blog/dpr-article-2.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/digital-pr-blog/dpr-article-2-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-10.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-15.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-5.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"what-we-do/digital-pr-communication/blog/executive-search-audit-valuation/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/digital-pr-blog/dpr-article-10.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/digital-pr-blog/dpr-article-10-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-2.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-15.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-5.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"what-we-do/digital-pr-communication/blog/generative-engine-optimization-founders/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/digital-pr-blog/dpr-article-1.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/digital-pr-blog/dpr-article-1-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-9.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-13.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-6.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"what-we-do/digital-pr-communication/blog/geo-ai-search-recommendations/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/digital-pr-blog/dpr-article-9.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/digital-pr-blog/dpr-article-9-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-1.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-13.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-6.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"what-we-do/digital-pr-communication/blog/google-knowledge-panels-african-founders/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/digital-pr-blog/dpr-article-5.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/digital-pr-blog/dpr-article-5-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-6.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-2.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-15.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"what-we-do/digital-pr-communication/blog/how-long-does-it-take-to-get-published/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/digital-pr-blog/dpr-article-20.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/digital-pr-blog/dpr-article-4-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-10-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-21.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-22.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-23.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"what-we-do/digital-pr-communication/blog/how-much-does-press-release-distribution-cost-in-nigeria/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/digital-pr-blog/dpr-article-21.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/digital-pr-blog/dpr-article-5-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-11-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-23.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-20.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-22.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"what-we-do/digital-pr-communication/blog/how-to-get-featured-in-nigerian-news-outlets/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/digital-pr-blog/dpr-article-22.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/digital-pr-blog/dpr-article-6-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-12-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-23.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-20.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-21.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"what-we-do/digital-pr-communication/blog/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/digital-pr-blog/dpr-hero-bg.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/digital-pr-blog/dpr-featured.jpg": {
+"390": 324,
+"1366": 701
+},
+"/assets/images/digital-pr-blog/dpr-article-2.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/digital-pr-blog/dpr-article-3.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/digital-pr-blog/dpr-article-4.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/digital-pr-blog/dpr-article-5.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/digital-pr-blog/dpr-article-1.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/digital-pr-blog/dpr-article-6.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/digital-pr-blog/dpr-recent-3.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/digital-pr-blog/dpr-article-7.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/digital-pr-blog/dpr-article-8.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/digital-pr-blog/dpr-recent-2.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/digital-pr-blog/dpr-article-9.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/digital-pr-blog/dpr-article-10.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/digital-pr-blog/dpr-recent-5.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/digital-pr-blog/dpr-article-11.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/digital-pr-blog/dpr-article-12.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/digital-pr-blog/dpr-recent-4.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/digital-pr-blog/dpr-article-13.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/digital-pr-blog/dpr-article-14.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/digital-pr-blog/dpr-article-15.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/digital-pr-blog/dpr-article-16.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/digital-pr-blog/dpr-article-17.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/digital-pr-blog/dpr-article-18.jpg": {
+"390": 324,
+"1366": 416
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"what-we-do/digital-pr-communication/blog/international-pr-nigerian-businesses/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/digital-pr-blog/dpr-article-12.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/digital-pr-blog/dpr-article-12-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-11.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-14.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-8.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"what-we-do/digital-pr-communication/blog/knowledge-panel-executives/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/digital-pr-blog/dpr-article-6.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/digital-pr-blog/dpr-article-6-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-13-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-5.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-2.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-15.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"what-we-do/digital-pr-communication/blog/nigerian-tech-brands-ai-search/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/digital-pr-blog/dpr-article-13.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/digital-pr-blog/dpr-article-13-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-1.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-9.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-17.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"what-we-do/digital-pr-communication/blog/personal-branding-nigerian-ceos/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/digital-pr-blog/dpr-article-15.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/digital-pr-blog/dpr-article-15-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-10.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-2.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-6.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"what-we-do/digital-pr-communication/blog/press-release-vs-sponsored-post-vs-oped/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/digital-pr-blog/dpr-article-23.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/digital-pr-blog/dpr-article-13-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-7-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-22.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-21.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-15.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"what-we-do/digital-pr-communication/blog/product-launch-pr-nigeria/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/digital-pr-blog/dpr-article-11.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/digital-pr-blog/dpr-article-11-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-14.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-12.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-8.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"what-we-do/digital-pr-communication/blog/seo-vs-reputation-management/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/digital-pr-blog/dpr-article-17.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/digital-pr-blog/dpr-article-17-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-5-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-18.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-16.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-13.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"what-we-do/digital-pr-communication/blog/tech-startup-pr-nigeria/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/digital-pr-blog/dpr-article-14.jpg": {
+"390": 358,
+"1366": 1302
+},
+"/assets/images/digital-pr-blog/dpr-article-14-body-1.jpg": {
+"390": 356,
+"1366": 982
+},
+"/assets/images/digital-pr-blog/dpr-article-11.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-12.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/digital-pr-blog/dpr-article-8.jpg": {
+"390": 356,
+"1366": 310
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"what-we-do/digital-pr-communication/bundles/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/digital-pr-communication/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/pr/hero.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/pr/logos/vanguard.png": {
+"390": 160,
+"1366": 160
+},
+"/assets/images/pr/logos/thisday.jpg": {
+"390": 69,
+"1366": 69
+},
+"/assets/images/pr/logos/the-nation.png": {
+"390": 114,
+"1366": 114
+},
+"/assets/images/pr/logos/techcabal.png": {
+"390": 160,
+"1366": 160
+},
+"/assets/images/pr/logos/sun-news.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/pr/logos/pulse.png": {
+"390": 71,
+"1366": 71
+},
+"/assets/images/pr/logos/yahoo-finance.jpg": {
+"390": 67,
+"1366": 67
+},
+"/assets/images/pr/logos/business-insider-africa.png": {
+"390": 80,
+"1366": 80
+},
+"/assets/images/pr/logos/benzinga.png": {
+"390": 71,
+"1366": 71
+},
+"/assets/images/pr/logos/bellanaija.png": {
+"390": 150,
+"1366": 150
+},
+"/assets/images/pr/logos/nairametrics.png": {
+"390": 147,
+"1366": 147
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/digital-pr-communication/media-placement/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/digital-pr-communication/quarterly-retainer/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/pr/quarterly-retainer.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/digital-pr-communication/thought-leadership/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/pr/thought-leadership.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/engineering/cross-platform/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/engineering/cross-platform/hero.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/engineering/cross-platform/codebase.jpg": {
+"390": 390,
+"1366": 683
+},
+"/assets/images/engineering/cross-platform/testing.jpg": {
+"390": 390,
+"1366": 683
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/engineering/custom-software/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/engineering/custom-software/hero.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/engineering/custom-software/discovery.jpg": {
+"390": 390,
+"1366": 683
+},
+"/assets/images/engineering/custom-software/clients-established.jpg": {
+"390": 324,
+"1366": 361
+},
+"/assets/images/engineering/custom-software/clients-startup.jpg": {
+"390": 324,
+"1366": 361
+},
+"/assets/images/engineering/custom-software/clients-enterprise.jpg": {
+"390": 324,
+"1366": 361
+},
+"/assets/images/engineering/custom-software/team.jpg": {
+"390": 390,
+"1366": 624
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/engineering/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"what-we-do/engineering/maintenance/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/what-we-do/engineering/maintenance/story.jpg": {
+"390": 390,
+"1366": 635
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/engineering/mobile-app/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/engineering/mobile-app/hero.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/engineering/mobile-app/proof.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/engineering/mobile-app/standards.jpg": {
+"390": 390,
+"1366": 683
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/engineering/mvp/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/what-we-do/engineering/mvp/story.jpg": {
+"390": 390,
+"1366": 635
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/engineering/prototyping/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/what-we-do/engineering/prototyping/story.jpg": {
+"390": 390,
+"1366": 635
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/engineering/qa/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/what-we-do/engineering/qa/story.jpg": {
+"390": 390,
+"1366": 635
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/engineering/saas/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/what-we-do/engineering/saas/story.jpg": {
+"390": 390,
+"1366": 635
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/engineering/support/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/what-we-do/engineering/support/story.jpg": {
+"390": 390,
+"1366": 635
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/engineering/web-application/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/engineering/web-application/hero.jpg": {
+"390": 0,
+"1366": 683
+},
+"/assets/images/engineering/web-application/portals.jpg": {
+"390": 324,
+"1366": 361
+},
+"/assets/images/engineering/web-application/dashboard.jpg": {
+"390": 324,
+"1366": 361
+},
+"/assets/images/engineering/web-application/workflow.jpg": {
+"390": 324,
+"1366": 361
+},
+"/assets/images/engineering/web-application/security.jpg": {
+"390": 390,
+"1366": 683
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/enterprise/blockchain/index.html": {
+"../../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"what-we-do/enterprise/consulting/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/enterprise/consulting/hero-consulting.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/enterprise/consulting/advisory-session.jpg": {
+"390": 390,
+"1366": 683
+},
+"/assets/images/enterprise/consulting/team-discussion.jpg": {
+"390": 326,
+"1366": 770
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/enterprise/digital-transformation/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/enterprise/digital-transformation/hero-digital.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/enterprise/digital-transformation/strategy-session.jpg": {
+"390": 390,
+"1366": 683
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/enterprise/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"what-we-do/enterprise/iot/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/enterprise/iot/hero-iot.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/enterprise/iot/iot-oil-gas.jpg": {
+"390": 324,
+"1366": 554
+},
+"/assets/images/enterprise/iot/iot-manufacturing.jpg": {
+"390": 324,
+"1366": 554
+},
+"/assets/images/enterprise/iot/iot-healthcare.jpg": {
+"390": 324,
+"1366": 554
+},
+"/assets/images/enterprise/iot/iot-logistics.jpg": {
+"390": 324,
+"1366": 554
+},
+"/assets/images/enterprise/iot/iot-deployment.jpg": {
+"390": 390,
+"1366": 683
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/enterprise/it-strategy/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/enterprise/it-strategy/hero-it-strategy.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/enterprise/it-strategy/strategy-workshop.jpg": {
+"390": 390,
+"1366": 683
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/enterprise/legacy-modernisation/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 107,
+"1366": 107
+},
+"/assets/images/enterprise/legacy-modernisation/hero-legacy.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/enterprise/legacy-modernisation/team-review.jpg": {
+"390": 390,
+"1366": 683
+},
+"/assets/images/enterprise/legacy-modernisation/stakeholder-meeting.jpg": {
+"390": 131,
+"1366": 536
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 107,
+"1366": 107
+}
+},
+"what-we-do/index.html": {
+"../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../assets/images/logo/greaterheight-logo.png": {
+"390": 101,
+"1366": 101
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 101,
+"1366": 101
+}
+},
+"what-we-do/marketing/content/index.html": {
+"../../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/content/strategy-session.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/content/writing-team.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"what-we-do/marketing/cro/index.html": {
+"../../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"what-we-do/marketing/digital-reputation-services/index.html": {
+"../../../assets/images/logo/favicon.png": {
+"390": 41,
+"1366": 40
+},
+"../../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"what-we-do/marketing/display/index.html": {
+"../../../assets/images/logo/favicon.png": {
+"390": 37,
+"1366": 38
+},
+"../../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"what-we-do/marketing/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"what-we-do/marketing/lead-gen/index.html": {
+"../../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"what-we-do/marketing/link-building/index.html": {
+"../../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/link-building/outreach-team.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"what-we-do/marketing/online-reputation/index.html": {
+"../../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"what-we-do/marketing/personal-branding/index.html": {
+"../../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/personal-branding/linkedin-profile.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/personal-branding/speaking-event.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"what-we-do/marketing/ppc/index.html": {
+"../../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/ppc/campaign-setup.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"what-we-do/marketing/pr/index.html": {
+"../../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"what-we-do/marketing/reputation/index.html": {
+"../../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"what-we-do/marketing/seo/index.html": {
+"../../../assets/images/logo/favicon.png": {
+"390": 37,
+"1366": 38
+},
+"../../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/seo/technical-audit.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"what-we-do/marketing/social-media/index.html": {
+"../../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/social-media/linkedin-strategy.jpg": {
+"390": 324,
+"1366": 637
+},
+"/assets/images/social-media/instagram-content.jpg": {
+"390": 324,
+"1366": 637
+},
+"/assets/images/social-media/twitter-engagement.jpg": {
+"390": 324,
+"1366": 637
+},
+"/assets/images/social-media/meta-ads.jpg": {
+"390": 324,
+"1366": 637
+},
+"/assets/images/social-media/content-creation.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"who-we-are/company-overview/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"../../assets/images/hero/company-overview-story.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"who-we-are/core-purpose-mission/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"who-we-are/current-openings/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"../../../assets/images/hero/career-opportunities.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"who-we-are/index.html": {
+"../assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"who-we-are/our-approach/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"../../assets/images/who-we-are/approach/hero-bg.jpg": {
+"390": 390,
+"1366": 1366
+},
+"../../assets/images/who-we-are/approach/discovery-session.jpg": {
+"390": 390,
+"1366": 1366
+},
+"../../assets/images/who-we-are/approach/handover-session.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"who-we-are/our-culture/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/who-we-are/our-culture/story.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"who-we-are/our-infrastructure/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"who-we-are/our-team/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"who-we-are/our-values/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/who-we-are/our-values/team-at-work.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/who-we-are/our-values/value-excellence.jpg": {
+"390": 262,
+"1366": 688
+},
+"/assets/images/who-we-are/our-values/value-mentoring.jpg": {
+"390": 262,
+"1366": 688
+},
+"/assets/images/who-we-are/our-values/value-respect.jpg": {
+"390": 262,
+"1366": 688
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"who-we-are/processes/delivery-models/index.html": {
+"../../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/who-we-are/processes/delivery-models/client-meeting.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/who-we-are/processes/delivery-models/team-environment.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"who-we-are/processes/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/who-we-are/processes/processes-hero.jpg": {
+"390": 390,
+"1366": 1366
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"who-we-are/processes/methodology/index.html": {
+"../../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/who-we-are/processes/methodology/team-planning.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/who-we-are/processes/methodology/delivery-cycle.jpg": {
+"390": 326,
+"1366": 480
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"who-we-are/processes/pricing-models/index.html": {
+"../../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/who-we-are/processes/pricing-models/proposal-review.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/who-we-are/processes/pricing-models/transparency-culture.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"who-we-are/why-greaterheight/index.html": {
+"/assets/images/logo/favicon.png": {
+"390": 40,
+"1366": 40
+},
+"/assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/who-we-are/why-greaterheight/client-consultation.jpg": {
+"390": 326,
+"1366": 627
+},
+"/assets/images/who-we-are/why-greaterheight/team-collaboration.jpg": {
+"390": 326,
+"1366": 627
+},
+"/assets/images/who-we-are/why-greaterheight/track-record-team.jpg": {
+"390": 326,
+"1366": 1302
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"who-we-serve/businesses/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/who-we-serve/businesses/team-working.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/who-we-serve/businesses/delivery-approach.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"who-we-serve/index.html": {
+"../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"who-we-serve/individuals/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/who-we-serve/individuals/professional-working.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/who-we-serve/individuals/digital-authority.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"who-we-serve/nations/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/who-we-serve/nations/government-digital.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/who-we-serve/nations/public-servants.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"who-we-serve/organisations/index.html": {
+"../../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/who-we-serve/organisations/mission-team.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/who-we-serve/organisations/community-impact.jpg": {
+"390": 326,
+"1366": 603
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+},
+"why-nigeria/index.html": {
+"../assets/images/logo/favicon.png": {
+"390": 38,
+"1366": 38
+},
+"../assets/images/logo/greaterheight-logo.png": {
+"390": 112,
+"1366": 112
+},
+"/assets/images/logo/greaterheight-logo-white.png": {
+"390": 112,
+"1366": 112
+}
+}
+}

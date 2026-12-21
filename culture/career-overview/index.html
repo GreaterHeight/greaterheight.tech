@@ -212,6 +212,10 @@
   ]
 }
 </script>
+<!-- gh-enhancements:head -->
+<script>try{var t=localStorage.getItem("gh_theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/enhancements.css">
+<!-- /gh-enhancements:head -->
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -282,7 +286,7 @@
     <div class="container">
       <div class="story-grid">
         <div class="story-image">
-          <img src="/assets/images/culture/career-overview/story.jpg" alt="Technology professionals collaborating at a Lagos office, reviewing project work on screens with a whiteboard behind" loading="lazy" onerror="this.style.opacity='0'">
+          <img src="/assets/images/culture/career-overview/story.jpg" srcset="/assets/images/r/culture/career-overview/story-400.webp 400w, /assets/images/r/culture/career-overview/story-640.webp 640w, /assets/images/r/culture/career-overview/story-960.webp 960w, /assets/images/culture/career-overview/story.jpg 1200w" sizes="(max-width: 700px) 326px, 520px" alt="Technology professionals collaborating at a Lagos office, reviewing project work on screens with a whiteboard behind" loading="lazy" onerror="this.style.opacity='0'">
           <div class="img-overlay"></div>
           <div class="story-badge"><div class="badge-label">Culture / Growth / Impact</div></div>
         </div>
@@ -663,5 +667,8 @@ var CATEGORY_ICONS={company:'<circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.
   </script>
 <script src="/assets/js/search-index.js" defer></script>
 <script src="/assets/js/site-search.js" defer></script>
+<!-- gh-enhancements:body -->
+<script src="/assets/js/enhancements.js"></script>
+<!-- /gh-enhancements:body -->
 </body>
 </html>

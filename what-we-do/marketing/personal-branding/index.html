@@ -1180,6 +1180,10 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
   ]
 }
 </script>
+<!-- gh-enhancements:head -->
+<script>try{var t=localStorage.getItem("gh_theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/enhancements.css">
+<!-- /gh-enhancements:head -->
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -1626,7 +1630,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
       <div class="container">
         <div class="story-grid">
           <div class="story-image reveal">
-            <img src="/assets/images/personal-branding/linkedin-profile.jpg" alt="LinkedIn profile optimisation session" loading="lazy" onerror="this.style.display='none'">
+            <img src="/assets/images/personal-branding/linkedin-profile.jpg" srcset="/assets/images/r/personal-branding/linkedin-profile-400.webp 400w, /assets/images/r/personal-branding/linkedin-profile-640.webp 640w, /assets/images/r/personal-branding/linkedin-profile-960.webp 960w, /assets/images/personal-branding/linkedin-profile.jpg 1200w" sizes="(max-width: 700px) 326px, 603px" alt="LinkedIn profile optimisation session" loading="lazy" onerror="this.style.display='none'">
             <div class="img-overlay"></div>
             <div class="story-badge">
               <div class="badge-num" style="font-size:1.6rem;">LinkedIn</div>
@@ -1747,7 +1751,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
             </div>
           </div>
           <div class="story-image reveal">
-            <img src="/assets/images/personal-branding/speaking-event.jpg" alt="Executive speaking at industry conference" loading="lazy" onerror="this.style.display='none'">
+            <img src="/assets/images/personal-branding/speaking-event.jpg" srcset="/assets/images/r/personal-branding/speaking-event-400.webp 400w, /assets/images/r/personal-branding/speaking-event-640.webp 640w, /assets/images/r/personal-branding/speaking-event-960.webp 960w, /assets/images/personal-branding/speaking-event.jpg 1200w" sizes="(max-width: 700px) 326px, 603px" alt="Executive speaking at industry conference" loading="lazy" onerror="this.style.display='none'">
             <div class="img-overlay"></div>
           </div>
         </div>
@@ -2227,5 +2231,8 @@ if ('serviceWorker' in navigator) {
 </script>
 <script src="/assets/js/search-index.js" defer></script>
 <script src="/assets/js/site-search.js" defer></script>
+<!-- gh-enhancements:body -->
+<script src="/assets/js/enhancements.js"></script>
+<!-- /gh-enhancements:body -->
 </body>
 </html>

@@ -1,0 +1,109 @@
+1000|Ce ne sont pas des aspirations : ce sont les principes de travail qui guident chacune de nos missions au quotidien.
+1001|L’intégrité sans exception
+1002|Nous disons ce que nous pensons, livrons ce que nous promettons et disons aux clients ce qu’ils ont besoin d’entendre, pas seulement ce qu’ils veulent entendre.
+1003|Le savoir-faire plutôt que la banalité
+1004|Nous construisons pour durer. Chaque ligne de code, chaque choix de conception et chaque modèle de données reflète un souci de qualité qui survit au projet.
+1005|La croissance du client d’abord
+1006|Notre réussite se mesure aux progrès mesurables de nos clients, et non aux heures facturables ni au nombre de livrables.
+1007|L’apprentissage continu
+1008|La technologie évolue vite. Nous entretenons une culture d’apprentissage rigoureuse pour que notre équipe apporte à chaque mission une réflexion actuelle et pertinente.
+1009|L’excellence inclusive
+1010|Les bonnes idées viennent de partout. Nous constituons des équipes diversifiées et créons des environnements où le jugement de chaque contributeur est respecté.
+1011|La pensée à long terme
+1012|Les gains rapides qui créent une dette à long terme ne nous intéressent pas. Chaque recommandation que nous faisons tient compte des conséquences à trois ans, et pas seulement du résultat immédiat.
+1013|Ce qui fait la différence
+1014|Les entreprises technologiques sont nombreuses. Voici ce qui distingue notre façon de travailler.
+1015|Un contexte africain, des standards mondiaux
+1016|Nous comprenons les réalités d’infrastructure, le paysage réglementaire et la dynamique de marché des affaires en Afrique, et nous construisons pour elles sans transiger sur les références internationales de qualité.
+1017|Une capacité complète
+1018|De la stratégie à la mise sur le marché, en passant par l’ingénierie, nous couvrons toute la chaîne de valeur technologique. Les clients n’ont pas besoin de gérer quatre agences pour obtenir un seul résultat.
+1019|La certitude de livraison
+1020|Notre méthodologie de livraison structurée, nos modèles à jalons fixes et notre reporting transparent permettent aux clients de toujours savoir où en est leur projet, et pourquoi.
+1021|Des produits que nous avons construits nous-mêmes
+1022|Nous ne sommes pas que des consultants : nous construisons des produits. DigitalSIWES, SearchArtisans et GreaterHeight Academy nous permettent d’apporter la discipline de la propriété produit dans chaque mission client.
+1023|La relation plutôt que la transaction
+1024|L’essentiel de notre activité provient de clients existants qui prolongent leurs missions et nous recommandent à leurs pairs. Ce taux de fidélisation est le signal le plus honnête de la qualité que nous livrons.
+1025|Quinze ans sans changer de cap
+1026|Depuis 2010, nous restons concentrés sur la technologie au service de la croissance. Cette constance offre aux clients un partenaire à l’expertise profonde et accumulée, et non une entreprise qui se réinvente chaque année.
+1027|Avec vous
+1028|Chaque mission suit une séquence rigoureuse qui garde l’attention sur votre croissance, et non sur notre processus.
+1029|Nous prenons le temps de comprendre le contexte de votre entreprise, vos contraintes et vos objectifs de croissance avant toute discussion technique.
+1030|Nous concevons des solutions adaptées à votre environnement précis : techniquement solides, commercialement sensées et évolutives dès le départ.
+1031|Construire
+1032|Nos équipes d’ingénierie livrent de façon itérative, avec des revues régulières avec le client intégrées au processus, pour que la direction puisse être ajustée sans reprise coûteuse.
+1033|Faire croître
+1034|Après le lancement, nous restons engagés : nous supervisons, optimisons et étendons ce que nous avons construit à mesure que vos besoins évoluent.
+1035|Voir toute la méthodologie
+1036|Les personnes derrière le travail
+1037|GreaterHeight est dirigée par des praticiens, des personnes qui ont construit, livré et maintenu de vrais systèmes.
+1038|Fondateur et PDG
+1039|Plus de 15 ans en ingénierie logicielle, analyse de données, conseil informatique et stratégie d’entreprise. Fondateur de GreaterHeight Technologies et de GreaterHeight Academy.
+1040|TL
+1041|Direction technologique
+1042|Ingénierie et architecture
+1043|Des ingénieurs et architectes seniors qui ont travaillé sur des plateformes de fintech, d’edtech, de logistique et du secteur public au Nigéria et à l’international.
+1044|PM
+1045|Gestion de produit
+1046|Livraison et réussite client
+1047|Des chefs de projet et de produit expérimentés qui garantissent la certitude de livraison et tiennent les clients informés à chaque étape d’une mission.
+1048|DS
+1049|Spécialistes des données et de l’IA
+1050|Ingénierie des données et IA
+1051|Des ingénieurs de données, analystes et praticiens de l’IA qui construisent des infrastructures de données modernes et une automatisation intelligente pour des clients à grande échelle.
+1052|Rencontrer toute l’équipe
+1053|Regards du terrain
+1054|Recherches, études de cas et réflexions de nos praticiens, ancrées dans le travail réel avec nos clients.
+1055|Étude de cas
+1056|DigitalSIWES : numériser le Fonds de formation industrielle du Nigéria
+1057|Comment nous avons construit une plateforme d’échelle nationale pour gérer les stages d’expérience professionnelle des étudiants dans des milliers d’établissements.
+1058|Lire l’étude de cas
+1059|Livre blanc
+1060|La préparation à l’IA dans les entreprises nigérianes : bilan 2024
+1061|Un regard honnête sur la position des entreprises nigérianes face à l’adoption de l’IA, et sur ce à quoi ressemble le chemin concret vers une IA de niveau production.
+1062|Télécharger le document
+1063|Blog
+1064|Pourquoi la plupart des projets de logiciels sur mesure échouent à l’étape de découverte
+1065|Le schéma que nous observons dans les projets qui échouent est presque toujours le même, et il n’a rien à voir avec la technologie.
+1066|Lire l’article
+1067|Toutes les études de cas
+1068|Partenariat
+1069|Construisez avec nous
+1070|Nous travaillons avec des partenaires qui partagent notre engagement envers les résultats clients et la réflexion à long terme.
+1071|Pour les entreprises technologiques, cabinets de conseil et leaders du marché qui veulent co-livrer des solutions complexes avec un partenaire d’exécution de confiance.
+1072|En savoir plus
+1073|Pour les agences, indépendants et réseaux qui souhaitent proposer les services de GreaterHeight à leur audience avec un dispositif de commission structuré.
+1074|Pour les professionnels et chefs d’entreprise qui nous recommandent des clients en échange d’une commission de recommandation simple et transparente.
+1075|Un lieu pour les
+1076|bâtisseurs
+1077|GreaterHeight est bâtie par des personnes qui se soucient du savoir-faire. Nous ne convenons pas à tout le monde, mais pour celles et ceux qui veulent faire un travail sérieux sur des problèmes difficiles, nous offrons un environnement qui vaut le choix.
+1078|Télétravail possible avec une collaboration d’équipe structurée
+1079|Budget de formation continue pour chaque membre de l’équipe
+1080|Accès direct à des projets réels et stimulants
+1081|Développement de carrière fondé sur le mentorat
+1082|Un travail à l’impact visible dans tous les secteurs
+1083|Voir les postes ouverts
+1084|Taux de rétention de l’équipe
+1085|Satisfaction client moyenne
+1086|Postes en télétravail possible
+1087|Jours de formation par an
+1088|Responsabilité d’entreprise
+1089|La technologie au service de la
+1090|société
+1091|Nous croyons que les entreprises technologiques ont une responsabilité qui dépasse le rendement pour les actionnaires. GreaterHeight investit activement dans les communautés et les écosystèmes qui rendent notre travail possible.
+1092|Nos engagements RSE
+1093|Culture numérique
+1094|Partenariats avec des établissements secondaires et des ONG pour apporter des compétences technologiques de base aux communautés défavorisées du Nigéria.
+1095|Vivier de talents technologiques
+1096|Soutien aux ingénieurs émergents grâce aux programmes de bourses et de stages de GreaterHeight Academy.
+1097|Les femmes dans la technologie
+1098|Des initiatives structurées de mentorat et de recrutement pour réduire l’écart entre les genres dans notre équipe et notre secteur.
+1099|Contribution à l’open source
+1100|Contribution d’outils, de bibliothèques et de connaissances à la communauté des développeurs africains, en construisant des biens publics aux côtés des produits commerciaux.
+1101|Prêt à commencer ?
+1102|Construisons
+1103|quelque chose qui en vaut la peine
+1104|Dites-nous vers quoi vous tendez. Nous vous dirons honnêtement si nous sommes le bon partenaire et, si c’est le cas, à quoi ressemble le chemin.
+1105|Découvrir ce que nous faisons
+1106|Chiffres clés
+1107|GreaterHeight Technologies est un cabinet de conseil informatique fondé à Lagos, qui construit des logiciels, des solutions d’IA et des produits numériques pour les particuliers, les entreprises et les organisations.
+1108|GreaterHeight Technologies : fondée sur un objectif, bâtie par le savoir-faire.

@@ -1180,6 +1180,10 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
   ]
 }
 </script>
+<!-- gh-enhancements:head -->
+<script>try{var t=localStorage.getItem("gh_theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/enhancements.css">
+<!-- /gh-enhancements:head -->
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -1737,7 +1741,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
             </div>
           </div>
           <div class="story-image reveal">
-            <img src="/assets/images/seo/technical-audit.jpg" alt="SEO technical audit in progress" loading="lazy" onerror="this.style.display='none'">
+            <img src="/assets/images/seo/technical-audit.jpg" srcset="/assets/images/r/seo/technical-audit-400.webp 400w, /assets/images/r/seo/technical-audit-640.webp 640w, /assets/images/r/seo/technical-audit-960.webp 960w, /assets/images/seo/technical-audit.jpg 1200w" sizes="(max-width: 700px) 326px, 603px" alt="SEO technical audit in progress" loading="lazy" onerror="this.style.display='none'">
             <div class="img-overlay"></div>
           </div>
         </div>
@@ -2270,5 +2274,8 @@ if ('serviceWorker' in navigator) {
 </script>
 <script src="/assets/js/search-index.js" defer></script>
 <script src="/assets/js/site-search.js" defer></script>
+<!-- gh-enhancements:body -->
+<script src="/assets/js/enhancements.js"></script>
+<!-- /gh-enhancements:body -->
 </body>
 </html>

@@ -1146,6 +1146,10 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
   ]
 }
 </script>
+<!-- gh-enhancements:head -->
+<script>try{var t=localStorage.getItem("gh_theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/enhancements.css">
+<!-- /gh-enhancements:head -->
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -1524,7 +1528,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
 
     <section class="page-hero ins-hero" aria-labelledby="hero-heading">
       <div class="ins-hero-bg">
-        <img src="/assets/images/insights/insights-hero.jpg" alt="" width="1920" height="1080" loading="eager" fetchpriority="high" decoding="async" onerror="this.onerror=function(){this.style.visibility='hidden'};this.src='/assets/images/insights/hero-bg.jpg'">
+        <img src="/assets/images/insights/insights-hero.jpg" srcset="/assets/images/r/insights/insights-hero-400.webp 400w, /assets/images/r/insights/insights-hero-640.webp 640w, /assets/images/r/insights/insights-hero-960.webp 960w, /assets/images/r/insights/insights-hero-1280.webp 1280w, /assets/images/r/insights/insights-hero-1600.webp 1600w, /assets/images/insights/insights-hero.jpg 1920w" sizes="100vw" alt="" width="1920" height="1080" loading="eager" fetchpriority="high" decoding="async" onerror="this.onerror=function(){this.style.visibility='hidden'};this.src='/assets/images/insights/hero-bg.jpg'">
       </div>
       <div class="ins-hero-overlay" aria-hidden="true"></div>
       <div class="container">
@@ -1547,7 +1551,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
         <h2 id="latest-heading" class="section-title reveal">New from the team</h2>
         <div class="latest-grid">
           <article class="latest-card reveal">
-            <img src="/assets/images/insights/iot-manufacturing-thumb.jpg" alt="A factory floor in Lagos with a sensor on a motor and a tablet showing machine status" width="420" height="210" loading="lazy" onerror="this.onerror=null;this.src='/assets/images/insights/insights-hero.jpg'">
+            <img src="/assets/images/insights/iot-manufacturing-thumb.jpg" srcset="/assets/images/r/insights/iot-manufacturing-thumb-400.webp 400w, /assets/images/r/insights/iot-manufacturing-thumb-640.webp 640w, /assets/images/r/insights/iot-manufacturing-thumb-960.webp 960w, /assets/images/insights/iot-manufacturing-thumb.jpg 1200w" sizes="(max-width: 700px) 324px, 416px" alt="A factory floor in Lagos with a sensor on a motor and a tablet showing machine status" width="420" height="210" loading="lazy" onerror="this.onerror=null;this.src='/assets/images/insights/insights-hero.jpg'">
             <div class="latest-body">
               <div class="latest-meta">14 Dec 2026 &middot; Digital Transformation &middot; 17 min read</div>
               <h3><a href="/insights/blog/industrial-iot-nigerian-manufacturing/">Industrial IoT for Nigerian Manufacturing: Applications, Challenges and a Pilot Plan</a></h3>
@@ -1555,7 +1559,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
             </div>
           </article>
           <article class="latest-card reveal">
-            <img src="/assets/images/insights/software-cost-thumb.jpg" alt="A Lagos office team reviewing a software scope and budget on a shared screen" width="420" height="210" loading="lazy" onerror="this.onerror=null;this.src='/assets/images/insights/insights-hero.jpg'">
+            <img src="/assets/images/insights/software-cost-thumb.jpg" srcset="/assets/images/r/insights/software-cost-thumb-400.webp 400w, /assets/images/r/insights/software-cost-thumb-640.webp 640w, /assets/images/r/insights/software-cost-thumb-960.webp 960w, /assets/images/insights/software-cost-thumb.jpg 1200w" sizes="(max-width: 700px) 324px, 416px" alt="A Lagos office team reviewing a software scope and budget on a shared screen" width="420" height="210" loading="lazy" onerror="this.onerror=null;this.src='/assets/images/insights/insights-hero.jpg'">
             <div class="latest-body">
               <div class="latest-meta">14 Dec 2026 &middot; Engineering &middot; 16 min read</div>
               <h3><a href="/insights/blog/custom-software-development-cost-nigeria/">Custom Software Development in Nigeria: 2026 Costs, Pricing and Budget Planning</a></h3>
@@ -1563,7 +1567,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
             </div>
           </article>
           <article class="latest-card reveal">
-            <img src="/assets/images/insights/mobile-app-cost-thumb.jpg" alt="A founder in Lagos comparing app quotations on a phone and a printed budget" width="420" height="210" loading="lazy" onerror="this.onerror=null;this.src='/assets/images/insights/insights-hero.jpg'">
+            <img src="/assets/images/insights/mobile-app-cost-thumb.jpg" srcset="/assets/images/r/insights/mobile-app-cost-thumb-400.webp 400w, /assets/images/r/insights/mobile-app-cost-thumb-640.webp 640w, /assets/images/r/insights/mobile-app-cost-thumb-960.webp 960w, /assets/images/insights/mobile-app-cost-thumb.jpg 1200w" sizes="(max-width: 700px) 324px, 416px" alt="A founder in Lagos comparing app quotations on a phone and a printed budget" width="420" height="210" loading="lazy" onerror="this.onerror=null;this.src='/assets/images/insights/insights-hero.jpg'">
             <div class="latest-body">
               <div class="latest-meta">14 Dec 2026 &middot; Engineering &middot; 17 min read</div>
               <h3><a href="/insights/blog/mobile-app-development-cost-nigeria/">Mobile App Development Costs in Nigeria: 2026 Pricing, Budgets and Total Cost of Ownership</a></h3>
@@ -2123,5 +2127,8 @@ if ('serviceWorker' in navigator) {
 </script>
 <script src="/assets/js/search-index.js" defer></script>
 <script src="/assets/js/site-search.js" defer></script>
+<!-- gh-enhancements:body -->
+<script src="/assets/js/enhancements.js"></script>
+<!-- /gh-enhancements:body -->
 </body>
 </html>

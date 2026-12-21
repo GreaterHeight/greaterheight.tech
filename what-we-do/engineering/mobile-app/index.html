@@ -473,6 +473,10 @@
 .ghfaq-a p{font-size:1rem;color:var(--txt-2,#6A6A64);line-height:1.75;max-width:70ch;margin:0;}
 @media(max-width:640px){.ghfaq-a{padding-right:0;}.ghfaq-q{font-size:1rem;}}
 </style>
+<!-- gh-enhancements:head -->
+<script>try{var t=localStorage.getItem("gh_theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/enhancements.css">
+<!-- /gh-enhancements:head -->
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -525,7 +529,7 @@
   <!-- HERO — dark, full-bleed, centred -->
   <section class="hero" aria-labelledby="hero-h1">
     <div class="hero-bg">
-      <img src="/assets/images/engineering/mobile-app/hero.jpg" alt="A developer and a designer reviewing mobile app screens on a tablet in a studio, with phones and devices on the table" loading="eager" onerror="this.style.opacity='0'">
+      <img src="/assets/images/engineering/mobile-app/hero.jpg" srcset="/assets/images/r/engineering/mobile-app/hero-400.webp 400w, /assets/images/r/engineering/mobile-app/hero-640.webp 640w, /assets/images/r/engineering/mobile-app/hero-960.webp 960w, /assets/images/r/engineering/mobile-app/hero-1280.webp 1280w, /assets/images/r/engineering/mobile-app/hero-1600.webp 1600w, /assets/images/engineering/mobile-app/hero.jpg 1920w" sizes="100vw" alt="A developer and a designer reviewing mobile app screens on a tablet in a studio, with phones and devices on the table" loading="eager" onerror="this.style.opacity='0'">
     </div>
     <div class="hero-content">
       <div class="hero-label reveal">Product Engineering — Mobile</div>
@@ -627,7 +631,7 @@
 
   <!-- PROOF BAND -->
   <div class="proof-band" aria-label="Proof metrics">
-    <div class="proof-band-img"><img src="/assets/images/engineering/mobile-app/proof.jpg" alt="" loading="lazy" onerror="this.style.opacity='0'" aria-hidden="true"></div>
+    <div class="proof-band-img"><img src="/assets/images/engineering/mobile-app/proof.jpg" srcset="/assets/images/r/engineering/mobile-app/proof-400.webp 400w, /assets/images/r/engineering/mobile-app/proof-640.webp 640w, /assets/images/r/engineering/mobile-app/proof-960.webp 960w, /assets/images/r/engineering/mobile-app/proof-1280.webp 1280w, /assets/images/engineering/mobile-app/proof.jpg 1600w" sizes="100vw" alt="" loading="lazy" onerror="this.style.opacity='0'" aria-hidden="true"></div>
     <div class="proof-band-overlay"></div>
     <div class="proof-band-inner">
       <div class="wrap">
@@ -655,7 +659,7 @@
       </div>
     </div>
     <div class="content-img-panel">
-      <img src="/assets/images/engineering/mobile-app/standards.jpg" alt="A mobile developer reviewing app performance metrics on a laptop while holding a test phone with the app open" loading="lazy" onerror="this.style.opacity='0'">
+      <img src="/assets/images/engineering/mobile-app/standards.jpg" srcset="/assets/images/r/engineering/mobile-app/standards-400.webp 400w, /assets/images/r/engineering/mobile-app/standards-640.webp 640w, /assets/images/r/engineering/mobile-app/standards-960.webp 960w, /assets/images/engineering/mobile-app/standards.jpg 1200w" sizes="(max-width: 700px) 100vw, 683px" alt="A mobile developer reviewing app performance metrics on a laptop while holding a test phone with the app open" loading="lazy" onerror="this.style.opacity='0'">
     </div>
   </div>
 
@@ -1021,5 +1025,8 @@ var CATEGORY_ICONS={
 </script>
 <script src="/assets/js/search-index.js" defer></script>
 <script src="/assets/js/site-search.js" defer></script>
+<!-- gh-enhancements:body -->
+<script src="/assets/js/enhancements.js"></script>
+<!-- /gh-enhancements:body -->
 </body>
 </html>

@@ -20,7 +20,7 @@ HOLD = set()
 
 pages = {}
 for f in sorted(glob.glob('**/index.html', recursive=True) + ['index.html']):
-    if f.startswith(('node_modules', '_')): continue
+    if f.startswith(('node_modules', '_', 'fr/')): continue  # French pages are listed by build_french_pages.py
     s = read(f)
     if 'http-equiv="refresh"' in s: continue
     url = '/' if f == 'index.html' else '/' + f[:-len('index.html')]

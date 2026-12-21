@@ -33,7 +33,7 @@ def meta(s, pat):
 
 items = []
 for f in sorted(glob.glob('**/index.html', recursive=True)):
-    if f.startswith(('node_modules', '_')): continue
+    if f.startswith(('node_modules', '_', 'fr/')): continue
     s = open(f, encoding='utf-8', errors='ignore').read()
     if 'http-equiv="refresh"' in s[:4000]: continue
     folder = f[:-len('index.html')].strip('/')

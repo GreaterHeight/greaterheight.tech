@@ -1,10 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://greaterheight.tech/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://greaterheight.tech/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://greaterheight.tech/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://greaterheight.tech/"/>
   </url>
   <url>
     <loc>https://greaterheight.tech/case-studies/</loc>
@@ -17,6 +20,9 @@
     <lastmod>2026-10-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://greaterheight.tech/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://greaterheight.tech/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://greaterheight.tech/contact/"/>
   </url>
   <url>
     <loc>https://greaterheight.tech/culture/career-opportunities/</loc>
@@ -233,6 +239,9 @@
     <lastmod>2026-10-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://greaterheight.tech/what-we-do/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://greaterheight.tech/fr/what-we-do/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://greaterheight.tech/what-we-do/"/>
   </url>
   <url>
     <loc>https://greaterheight.tech/what-we-do/ai/</loc>
@@ -497,6 +506,9 @@
     <lastmod>2026-10-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://greaterheight.tech/who-we-are/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://greaterheight.tech/fr/who-we-are/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://greaterheight.tech/who-we-are/"/>
   </url>
   <url>
     <loc>https://greaterheight.tech/who-we-are/company-overview/</loc>
@@ -587,12 +599,18 @@
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://greaterheight.tech/about/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://greaterheight.tech/fr/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://greaterheight.tech/about/"/>
   </url>
   <url>
     <loc>https://greaterheight.tech/services/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://greaterheight.tech/services/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://greaterheight.tech/fr/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://greaterheight.tech/services/"/>
   </url>
   <url>
     <loc>https://greaterheight.tech/services/ai-engineering/</loc>
@@ -1049,5 +1067,59 @@
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://greaterheight.tech/fr/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://greaterheight.tech/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://greaterheight.tech/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://greaterheight.tech/"/>
+  </url>
+  <url>
+    <loc>https://greaterheight.tech/fr/about/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://greaterheight.tech/about/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://greaterheight.tech/fr/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://greaterheight.tech/about/"/>
+  </url>
+  <url>
+    <loc>https://greaterheight.tech/fr/contact/</loc>
+    <lastmod>2026-10-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://greaterheight.tech/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://greaterheight.tech/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://greaterheight.tech/contact/"/>
+  </url>
+  <url>
+    <loc>https://greaterheight.tech/fr/what-we-do/</loc>
+    <lastmod>2026-10-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://greaterheight.tech/what-we-do/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://greaterheight.tech/fr/what-we-do/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://greaterheight.tech/what-we-do/"/>
+  </url>
+  <url>
+    <loc>https://greaterheight.tech/fr/services/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://greaterheight.tech/services/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://greaterheight.tech/fr/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://greaterheight.tech/services/"/>
+  </url>
+  <url>
+    <loc>https://greaterheight.tech/fr/who-we-are/</loc>
+    <lastmod>2026-10-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://greaterheight.tech/who-we-are/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://greaterheight.tech/fr/who-we-are/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://greaterheight.tech/who-we-are/"/>
   </url>
 </urlset>

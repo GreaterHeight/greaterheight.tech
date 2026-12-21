@@ -1148,6 +1148,10 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
   ]
 }
 </script>
+<!-- gh-enhancements:head -->
+<script>try{var t=localStorage.getItem("gh_theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/enhancements.css">
+<!-- /gh-enhancements:head -->
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -1570,7 +1574,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
       <div class="container">
         <div class="story-grid">
           <div class="story-image reveal">
-            <img src="/assets/images/who-we-serve/nations/government-digital.jpg"
+            <img src="/assets/images/who-we-serve/nations/government-digital.jpg" srcset="/assets/images/r/who-we-serve/nations/government-digital-400.webp 400w, /assets/images/r/who-we-serve/nations/government-digital-640.webp 640w, /assets/images/r/who-we-serve/nations/government-digital-960.webp 960w, /assets/images/who-we-serve/nations/government-digital.jpg 1200w" sizes="(max-width: 700px) 326px, 603px"
                  onerror="this.style.display='none'"
                  alt="Government officials reviewing digital service deployment on screens" loading="lazy">
             <div class="img-overlay"></div>
@@ -1648,7 +1652,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
       <div class="container">
         <div class="story-grid reverse">
           <div class="story-image reveal">
-            <img src="/assets/images/who-we-serve/nations/public-servants.jpg"
+            <img src="/assets/images/who-we-serve/nations/public-servants.jpg" srcset="/assets/images/r/who-we-serve/nations/public-servants-400.webp 400w, /assets/images/r/who-we-serve/nations/public-servants-640.webp 640w, /assets/images/r/who-we-serve/nations/public-servants-960.webp 960w, /assets/images/who-we-serve/nations/public-servants.jpg 1200w" sizes="(max-width: 700px) 326px, 603px"
                  onerror="this.style.display='none'"
                  alt="Public sector officials in a modern government office environment" loading="lazy">
             <div class="img-overlay"></div>
@@ -2172,5 +2176,8 @@ if ('serviceWorker' in navigator) {
 </script>
 <script src="/assets/js/search-index.js" defer></script>
 <script src="/assets/js/site-search.js" defer></script>
+<!-- gh-enhancements:body -->
+<script src="/assets/js/enhancements.js"></script>
+<!-- /gh-enhancements:body -->
 </body>
 </html>

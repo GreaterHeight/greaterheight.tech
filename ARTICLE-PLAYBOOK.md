@@ -139,6 +139,10 @@ Write the prompt entry before generating, and check there is not already an entr
    python3 tools/sync_og_images.py
    python3 tools/sync_faq_schema.py
    python3 tools/sync_footer.py
+   python3 tools/sync_enhancements.py
+   python3 tools/build_responsive_images.py --measure --only insights/blog/<slug>/index.html
+   python3 tools/build_responsive_images.py --build
+   python3 tools/build_dark_overrides.py
    python3 tools/build_search_index.py
    python3 tools/sync_discovery_files.py
    python3 tools/validate_articles.py
@@ -238,6 +242,11 @@ Run all from the repo root. Each script that changes files also has `--check` (c
 | `build_search_index.py`, `sync_search.py` | The shared site search index and its wiring | After adding, renaming or removing a page |
 | `sync_discovery_files.py` | Adds new pages to `sitemap.xml`, `llms.txt`, `llms-full.txt` (redirect stubs are skipped) | After adding a page |
 | `build_article_illustrations.py` | Draws six flat illustrations (connection routes, pilot decision, cost drivers, milestone plan, device testing, release path) for the 14 December articles. Never writes the owner's own images | Only to redraw those six |
+| `sync_enhancements.py` | Injects the shared dark-mode script, `assets/css/enhancements.css` and `assets/js/enhancements.js` (theme toggle, language switch, click-to-load maps and videos) into every real page. The article builder template does not include them, so run this after every article build | After building or rebuilding any page; `--check` in review |
+| `build_dark_overrides.py` | Regenerates the dark-mode colour overrides inside `enhancements.css` by scanning every page's own CSS | After adding a page with new hard-coded colours |
+| `build_responsive_images.py` | `--measure` renders pages at 390 and 1366 wide and records each image's displayed size (add `--only <page>` for new pages); `--build` writes WebP width variants to `assets/images/r/` and adds `srcset` and `sizes`; `--check` lists large images still without `srcset`. Never touches the original image | After adding images or pages |
+| `build_french_pages.py` | Builds the French pages under `/fr/` from the English pages and `_notes/fr/strings.json`, adds hreflang to both, updates the sitemap, then runs `sync_faq_schema.py`. `--check` lists strings still untranslated (exit 1). Run it last, after every other sync tool | After editing any of the six French pages' English source |
+| `add_video.py` | Turns a Videos-page card into a click-to-load player (YouTube or MP4). Needs a real YouTube ID or file; add `--poster` and `--date` to also write VideoObject JSON-LD | When a real video is ready |
 | `apply_meta.py` | Applies a {path: {title, description}} map | Bulk metadata edits |
 
 **Page share cards (12 Dec 2026; logo badge removed 13 Dec 2026, cards carry no logo):** `build_page_og_cards.py` now also uses the first existing image a page references with `hero` in its file name, and the home page's `assets/images/home/hero-bg.jpg`. 64 of 133 page cards show a photo; the rest are plain brand fields. `Image-prompts.md` ends with a section of 47 prompts for pages that have no hero photo yet (save each at its `Path:` and re-run the card builder). Pages whose own hero prompts already exist (AI, Data, Marketing, About) need only their image generated. Legal pages keep the plain card.

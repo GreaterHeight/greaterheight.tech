@@ -1247,6 +1247,10 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
   ]
 }
 </script>
+<!-- gh-enhancements:head -->
+<script>try{var t=localStorage.getItem("gh_theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/enhancements.css">
+<!-- /gh-enhancements:head -->
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -1667,7 +1671,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
       <div class="container">
         <div class="story-grid">
           <div class="story-image">
-            <img src="/assets/images/industries/agriculture/farmers-tablet.jpg" alt="Nigerian farmers reviewing data on a tablet in the field" onerror="this.style.display='none'">
+            <img src="/assets/images/industries/agriculture/farmers-tablet.jpg" srcset="/assets/images/r/industries/agriculture/farmers-tablet-400.webp 400w, /assets/images/r/industries/agriculture/farmers-tablet-640.webp 640w, /assets/images/r/industries/agriculture/farmers-tablet-960.webp 960w, /assets/images/r/industries/agriculture/farmers-tablet-1280.webp 1280w, /assets/images/industries/agriculture/farmers-tablet.jpg 1536w" sizes="(max-width: 700px) 326px, 603px" alt="Nigerian farmers reviewing data on a tablet in the field" onerror="this.style.display='none'">
             <div class="img-overlay"></div>
             <div class="story-badge"><span class="badge-num" style="font-size:1.4rem;">Smallholder</span><span class="badge-label">Farmers at the centre</span></div>
           </div>
@@ -1727,7 +1731,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
       <div class="container">
         <div class="story-grid reverse">
           <div class="story-image">
-            <img src="/assets/images/industries/agriculture/agritech-dashboard.jpg" alt="Agricultural analytics dashboard on a laptop in a Lagos office" onerror="this.style.display='none'">
+            <img src="/assets/images/industries/agriculture/agritech-dashboard.jpg" srcset="/assets/images/r/industries/agriculture/agritech-dashboard-400.webp 400w, /assets/images/r/industries/agriculture/agritech-dashboard-640.webp 640w, /assets/images/r/industries/agriculture/agritech-dashboard-960.webp 960w, /assets/images/r/industries/agriculture/agritech-dashboard-1280.webp 1280w, /assets/images/industries/agriculture/agritech-dashboard.jpg 1536w" sizes="(max-width: 700px) 326px, 603px" alt="Agricultural analytics dashboard on a laptop in a Lagos office" onerror="this.style.display='none'">
             <div class="img-overlay"></div>
           </div>
           <div class="story-content">
@@ -2234,5 +2238,8 @@ if ('serviceWorker' in navigator) {
 </script>
 <script src="/assets/js/search-index.js" defer></script>
 <script src="/assets/js/site-search.js" defer></script>
+<!-- gh-enhancements:body -->
+<script src="/assets/js/enhancements.js"></script>
+<!-- /gh-enhancements:body -->
 </body>
 </html>

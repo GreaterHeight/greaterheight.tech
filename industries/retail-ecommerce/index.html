@@ -1246,6 +1246,10 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
   ]
 }
 </script>
+<!-- gh-enhancements:head -->
+<script>try{var t=localStorage.getItem("gh_theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/enhancements.css">
+<!-- /gh-enhancements:head -->
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -1666,7 +1670,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
       <div class="container">
         <div class="story-grid">
           <div class="story-image">
-            <img src="/assets/images/industries/retail-ecommerce/marketplace-team.jpg" alt="Retail business owners reviewing eCommerce analytics on a laptop in a modern Nigerian store" onerror="this.style.display='none'">
+            <img src="/assets/images/industries/retail-ecommerce/marketplace-team.jpg" srcset="/assets/images/r/industries/retail-ecommerce/marketplace-team-400.webp 400w, /assets/images/r/industries/retail-ecommerce/marketplace-team-640.webp 640w, /assets/images/r/industries/retail-ecommerce/marketplace-team-960.webp 960w, /assets/images/r/industries/retail-ecommerce/marketplace-team-1280.webp 1280w, /assets/images/industries/retail-ecommerce/marketplace-team.jpg 1536w" sizes="(max-width: 700px) 326px, 603px" alt="Retail business owners reviewing eCommerce analytics on a laptop in a modern Nigerian store" onerror="this.style.display='none'">
             <div class="img-overlay"></div>
             <div class="story-badge"><span class="badge-num" style="font-size:1.4rem;">Omnichannel</span><span class="badge-label">Shoppers</span></div>
           </div>
@@ -2222,5 +2226,8 @@ if ('serviceWorker' in navigator) {
 </script>
 <script src="/assets/js/search-index.js" defer></script>
 <script src="/assets/js/site-search.js" defer></script>
+<!-- gh-enhancements:body -->
+<script src="/assets/js/enhancements.js"></script>
+<!-- /gh-enhancements:body -->
 </body>
 </html>

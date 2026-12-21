@@ -1223,6 +1223,10 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
 .ghfaq-a p{font-size:1rem;color:var(--txt-2,#6A6A64);line-height:1.75;max-width:70ch;margin:0;}
 @media(max-width:640px){.ghfaq-a{padding-right:0;}.ghfaq-q{font-size:1rem;}}
 </style>
+<!-- gh-enhancements:head -->
+<script>try{var t=localStorage.getItem("gh_theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/enhancements.css">
+<!-- /gh-enhancements:head -->
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -1645,7 +1649,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
       <div class="container">
         <div class="story-grid">
           <div class="story-image reveal">
-            <img src="/assets/images/who-we-are/processes/methodology/team-planning.jpg" alt="Software engineers collaborating on sprint planning with sticky notes and a whiteboard" onerror="this.style.display='none'" loading="lazy">
+            <img src="/assets/images/who-we-are/processes/methodology/team-planning.jpg" srcset="/assets/images/r/who-we-are/processes/methodology/team-planning-400.webp 400w, /assets/images/r/who-we-are/processes/methodology/team-planning-640.webp 640w, /assets/images/r/who-we-are/processes/methodology/team-planning-960.webp 960w, /assets/images/who-we-are/processes/methodology/team-planning.jpg 1200w" sizes="(max-width: 700px) 326px, 603px" alt="Software engineers collaborating on sprint planning with sticky notes and a whiteboard" onerror="this.style.display='none'" loading="lazy">
             <div class="img-overlay"></div>
             <div class="story-badge">
               <div class="badge-num">Agile</div>
@@ -1751,7 +1755,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
           </div>
           <div style="position:sticky;top:100px;">
             <div class="story-image reveal" style="min-height:520px;">
-              <img src="/assets/images/who-we-are/processes/methodology/delivery-cycle.jpg" alt="Two Nigerian software engineers reviewing code on a large monitor during a sprint review session" onerror="this.style.display='none'" loading="lazy">
+              <img src="/assets/images/who-we-are/processes/methodology/delivery-cycle.jpg" srcset="/assets/images/r/who-we-are/processes/methodology/delivery-cycle-400.webp 400w, /assets/images/r/who-we-are/processes/methodology/delivery-cycle-640.webp 640w, /assets/images/r/who-we-are/processes/methodology/delivery-cycle-960.webp 960w, /assets/images/who-we-are/processes/methodology/delivery-cycle.jpg 1200w" sizes="(max-width: 700px) 326px, 480px" alt="Two Nigerian software engineers reviewing code on a large monitor during a sprint review session" onerror="this.style.display='none'" loading="lazy">
               <div class="img-overlay"></div>
               <div class="story-badge">
                 <div class="badge-num">CI/CD</div>
@@ -2267,5 +2271,8 @@ if ('serviceWorker' in navigator) {
 </script>
 <script src="/assets/js/search-index.js" defer></script>
 <script src="/assets/js/site-search.js" defer></script>
+<!-- gh-enhancements:body -->
+<script src="/assets/js/enhancements.js"></script>
+<!-- /gh-enhancements:body -->
 </body>
 </html>

@@ -1,0 +1,240 @@
+760|Envoyez-nous un message
+761|Nous répondons généralement sous un jour ouvré.
+762|Prénom
+763|Nom
+764|Adresse e-mail
+765|Numéro de téléphone
+766|Entreprise / organisation
+767|Service concerné
+768|Choisir un domaine de service
+769|Ingénierie produit / développement logiciel
+770|Services de données et de cloud
+771|Visibilité sur Google et dans l’IA
+772|Gestion de la réputation numérique
+773|Relations presse et médias
+774|Gestion des avis et des notes
+775|Visibilité des fondateurs et dirigeants
+776|RP événementielles / couverture télévisée
+777|Panneau de connaissances Google
+778|RP et marketing sur les réseaux sociaux
+779|Analyse et clarté
+780|Gestion de crise
+781|Autre
+782|Autre / Je ne sais pas encore
+783|Votre rôle
+784|Choisir votre rôle
+785|Fondateur / fondatrice
+786|PDG / dirigeant
+787|Professionnel
+788|Personnalité publique
+789|Marketing / communication
+790|Calendrier
+791|Choisir un calendrier
+792|Immédiatement
+793|Sous 30 jours
+794|1 à 3 mois
+795|3 à 6 mois
+796|Simple exploration
+797|Budget
+798|Choisir une fourchette de budget
+799|Moins de ₦250 000
+800|₦10 000 000 et plus
+801|Pas encore décidé
+802|Parlez-nous de votre projet
+803|J’accepte que GreaterHeight Technologies traite mes informations conformément à la
+804|Vos informations restent confidentielles et ne sont jamais partagées avec des tiers.
+805|Message reçu
+806|Merci de nous avoir contactés. Un membre de notre équipe vous répondra sous un jour ouvré.
+807|Autres moyens de nous joindre
+808|Chaque canal. Une seule équipe.
+809|Utilisez le moyen qui vous convient. Tous les canaux aboutissent à la même équipe : nous ne vous dirigeons pas vers un robot tant qu’un humain n’est pas disponible.
+810|Pour les urgences. Nos lignes de Lagos sont prises en charge pendant les heures ouvrables et le premier appel est toujours gratuit.
+811|Envoyez un message à tout moment. Nous répondons pendant les heures de travail et visons une réponse à chaque message en quelques heures.
+812|Écrire sur WhatsApp
+813|Pour les demandes détaillées, les propositions de partenariat, ou si vous préférez tout mettre par écrit avant un appel.
+814|Suivez la page de notre entreprise pour les actualités, les études de cas et les contenus d’expertise de l’équipe GreaterHeight.
+815|Se connecter sur LinkedIn
+816|Carte de notre bureau de Lagos
+817|Carte de notre bureau de Sheridan
+818|Prénom
+819|Nom
+820|vous@entreprise.com
+821|Votre entreprise
+822|Décrivez ce que vous construisez, le problème que vous résolvez et où vous en êtes. Plus vous partagez de contexte, plus notre premier échange sera utile.
+823|GreaterHeight Technologies a des bureaux à Lagos (Nigéria) et à Sheridan, dans le Wyoming (États-Unis). Contactez-nous pour lancer un projet ou discuter de vos besoins technologiques.
+824|Deux bureaux. Une seule équipe. Lagos et Sheridan, Wyoming : nous sommes là où sont nos clients.
+825|GreaterHeight Technologies : deux bureaux, une seule équipe.
+826|Ce que nous faisons : services informatiques et solutions numériques | GreaterHeight
+827|Nos capacités de service
+828|Ingénierie et solutions numériques
+829|Conçues pour la performance
+830|De l’ingénierie produit propulsée par l’IA au marketing numérique complet, GreaterHeight Technologies fournit des services technologiques de bout en bout autour de cinq piliers de compétences, forts de plus de 15 ans de livraison en entreprise.
+831|Discuter de votre projet
+832|Voir les études de cas
+833|Années de livraison en entreprise
+834|Ingénieurs actifs dans le vivier
+835|Projets livrés dans le monde
+836|Pays servis
+837|GreaterHeight fournit des services technologiques dans cinq domaines : IA et automatisation, ingénierie produit, données et cloud, marketing numérique et conseil aux entreprises. Nous apportons plus de 15 ans d’expérience de livraison depuis Lagos, afin que vous puissiez travailler avec une seule équipe sur l’ensemble de ces domaines, du premier conseil jusqu’à un système en production.
+838|Pilier 01
+839|Nous intégrons l’intelligence artificielle à votre cycle de vie produit, de la stratégie à la production, en utilisant des modèles de langage, des agents autonomes et des pipelines intelligents pour réduire l’effort manuel et améliorer la qualité de la production.
+840|Notre pratique de l’IA couvre le conseil, la mise en œuvre et l’assurance à long terme, afin que vos investissements en IA restent fiables et maîtrisables à mesure qu’ils prennent de l’ampleur.
+841|Commencer par le conseil en IA
+842|Feuille de route, faisabilité et stratégie pour intégrer l’IA à vos opérations et à vos produits.
+843|Des équipes d’ingénierie accélérées par des outils d’IA : un rendu plus rapide, une qualité constante.
+844|Intégrations de LLM sur mesure, ingénierie des instructions et pipelines RAG pour un usage en entreprise.
+845|Des flux d’agents autonomes qui traitent de bout en bout les processus répétitifs.
+846|Supervision, évaluation et gouvernance pour que les modèles d’IA déployés continuent de fonctionner correctement.
+847|Pilier 02
+848|Des MVP aux plateformes d’envergure entreprise, nous concevons, construisons et maintenons des produits logiciels sur le web, le mobile et les cibles multiplateformes. Notre pratique d’ingénierie suit une livraison agile avec des points de contrôle qualité rigoureux à chaque jalon.
+849|Nous nous associons à des éditeurs de logiciels, des start-up et des entreprises établies pour transformer une vision produit en logiciel fonctionnel et évolutif.
+850|Découvrir le logiciel sur mesure
+851|Des logiciels sur mesure, conçus selon votre flux de travail et vos exigences techniques exactes.
+852|Des applications web performantes et accessibles, de la simple application monopage aux portails d’entreprise complexes.
+853|Des applications iOS et Android natives offrant une excellente expérience utilisateur et conformes aux exigences des boutiques d’applications.
+854|Développement multiplateforme
+855|Des applications à code unique qui fonctionnent sur iOS, Android et le web sans compromis.
+856|Des prototypes validés rapidement pour tester les hypothèses de marché avant un investissement complet.
+857|Des logiciels cloud multi-locataires avec facturation par abonnement, intégration des utilisateurs et analytique.
+858|Des tests qualité automatisés et manuels pour détecter les défauts tôt et garantir la confiance à la mise en production.
+859|Des prototypes interactifs pour valider l’expérience utilisateur avant d’engager des ressources d’ingénierie.
+860|Mises à jour continues, corrections de bugs et optimisation des performances pour les applications en production.
+861|Des niveaux de support dédiés pour les logiciels critiques, avec des SLA convenus.
+862|Pilier 03
+863|Nous concevons, migrons et exploitons des plateformes de données et des infrastructures cloud qui réduisent les coûts, augmentent l’agilité et font émerger les informations qui éclairent les décisions à tous les niveaux de votre organisation.
+864|Des pipelines de données et entrepôts jusqu’au DevOps cloud natif complet, nous modernisons votre infrastructure avec une approche centrée sur le client et un retour sur investissement mesurable.
+865|Découvrir les solutions cloud
+866|Des pipelines robustes, des cadres d’ingestion et des couches de transformation pour un flux de données fiable.
+867|Des tableaux de bord, rapports et analyses en libre-service qui transforment les données en décisions.
+868|Des référentiels de données centralisés et structurés, optimisés pour l’analyse et le reporting.
+869|Des programmes structurés de migration à l’identique et de refonte d’architecture avec un minimum d’interruption.
+870|Pipelines CI/CD, orchestration de conteneurs et gestion d’infrastructure cloud native.
+871|Automatisation, outillage et évolutions culturelles qui accélèrent les cycles de livraison en toute sécurité.
+872|Architecture cloud de bout en bout, optimisation des coûts et exploitation cloud managée.
+873|Pilier 04
+874|Un marketing numérique axé sur les résultats et bâti autour d’objectifs d’affaires réels, pas d’indicateurs de façade. Nous combinons recherche, contenu, réseaux sociaux et médias payants au sein de campagnes intégrées qui génèrent une demande qualifiée pour votre entreprise.
+875|Notre pratique marketing est indépendante des canaux et centrée sur la mesure, chaque campagne devant rendre compte de la conversion et du chiffre d’affaires.
+876|Commencer par le SEO
+877|SEO technique, stratégie de contenu et autorité des liens pour améliorer le classement naturel.
+878|Stratégie éditoriale, rédaction et contenus multimédias qui attirent et convertissent.
+879|Constitution d’audience, animation de communauté et publicité payante sur toutes les plateformes.
+880|Publicité au clic (PPC)
+881|Campagnes Google Ads et de recherche payante gérées pour un retour maximal sur les dépenses publicitaires.
+882|Surveillez, protégez et améliorez la présence numérique de votre marque et son profil d’avis.
+883|Création de liens
+884|Obtention de liens entrants de haute autorité grâce à des démarches éditoriales et des partenariats de contenu.
+885|Valorisation du profil et programmes de leadership d’opinion pour dirigeants et fondateurs.
+886|Pilier 05
+887|Un conseil technologique stratégique pour les organisations confrontées à des défis complexes de modernisation, de transformation ou de croissance. Nous travaillons à l’intersection de la stratégie d’entreprise et de la livraison technologique, en traduisant les opportunités émergentes en plans exécutables.
+888|Forts d’une longue expérience des systèmes existants, de l’IoT, de la blockchain et de la transformation numérique, nous accompagnons les clients de l’analyse de l’existant jusqu’à la livraison de l’état cible.
+889|Découvrir la transformation numérique
+890|Des programmes de transformation de bout en bout qui modernisent la culture, les processus et la technologie.
+891|Des missions de conseil qui alignent les décisions technologiques sur la stratégie d’entreprise.
+892|Audits de sécurité, référentiels de conformité, choix technologiques et conseil DevOps.
+893|Des parcours structurés pour migrer et refondre les systèmes existants sans interruption.
+894|Plateformes d’objets connectés, réseaux de capteurs et intégration de données IoT pour l’industrie.
+895|Contrats intelligents, registres distribués et solutions de tokenisation pour des cas d’usage en entreprise.
+896|Produits propriétaires
+897|Produits et solutions que nous avons conçus
+898|Au-delà de la livraison pour nos clients, GreaterHeight a développé sa propre propriété intellectuelle : des produits logiciels en production qui résolvent des défis sectoriels précis.
+899|Une plateforme numérique de gestion du programme d’expérience professionnelle des étudiants (SIWES) pour coordonner, suivre et certifier les stages.
+900|En savoir plus
+901|Un prototype du GreaterHeight Lab : un annuaire d’artisans et une plateforme d’affaires qui met en relation les clients avec des artisans qualifiés partout au Nigéria.
+902|Un système électronique de gestion et de vérification des certificats pour les institutions, organisations et organismes professionnels.
+903|Une plateforme d’apprentissage en ligne proposant des cours de développement logiciel, de marketing numérique et de compétences technologiques pour les professionnels et les diplômés.
+904|Notre fonctionnement
+905|Des cadres de livraison qui suppriment les risques
+906|Des méthodologies transparentes, des modèles d’engagement flexibles et une tarification prévisible, conçus pour que les clients sachent toujours ce qu’ils obtiennent et ce que cela coûtera.
+907|Notre cadre de livraison agile associe planification des sprints, intégration continue et points de revue réguliers avec le client pour garder les projets dans les délais et conformes au brief.
+908|Voir la méthodologie
+909|Choisissez entre équipe dédiée, renfort de personnel, projet au forfait ou engagement axé sur les résultats, chaque modèle étant structuré pour correspondre à votre contexte opérationnel.
+910|Découvrir les modèles de livraison
+911|Missions à prix fixe, en régie ou au forfait récurrent, avec des cahiers des charges transparents, une facturation par jalons et aucun frais caché à aucun stade.
+912|Voir les options tarifaires
+913|Prêt à construire quelque chose d’important ?
+914|Dites-nous sur quoi vous travaillez. Nous réunirons la bonne équipe, les bons outils et la bonne expérience pour y parvenir, de la première discussion à la mise en production.
+915|La gamme complète de services de GreaterHeight : IA et automatisation, ingénierie produit, données et cloud, marketing numérique et conseil aux entreprises, livrés depuis Lagos.
+916|GreaterHeight Technologies : ingénierie et solutions numériques conçues pour la performance
+917|Services et modèles d’engagement | GreaterHeight Technologies
+918|Nos services
+919|Comment nous collaborons :
+920|Six structures d’engagement
+921|Chaque organisation a des besoins, des délais et des budgets différents. GreaterHeight Technologies travaille selon six structures d’engagement (équipe dédiée, projet à périmètre fixe, renfort de personnel, services managés, forfait de conseil et sprint de découverte), livrées à travers les lignes de service ci-dessous, afin que vous disposiez de la capacité dont vous avez besoin, au moment voulu.
+922|Voir tous les modèles de livraison
+923|GreaterHeight travaille selon six modèles d’engagement : équipe dédiée, projet à périmètre fixe, renfort de personnel, services managés, forfait de conseil et sprint de découverte. Chaque ligne de service peut être livrée via l’un ou plusieurs d’entre eux. Choisissez le modèle qui correspond à votre calendrier et à votre budget, et nous confirmerons la structure avec vous lors du cadrage.
+924|Quatre lignes de service
+925|Chaque ligne de service est livrée via une ou plusieurs des six structures d’engagement ci-dessus.
+926|Service d’ingénierie de l’IA
+927|Des ingénieurs en IA et des data scientists dédiés qui construisent, déploient et maintiennent des systèmes de ML en production au sein de votre équipe technologique existante.
+928|Conseil technologique stratégique : revue d’architecture, modernisation des systèmes existants, feuilles de route de transformation numérique et conseil en stratégie informatique.
+929|Renfort de personnel
+930|Des ingénieurs ou spécialistes intégrés à votre équipe existante, pour combler un manque de compétences ou ajouter de la capacité sans effectif permanent.
+931|Conseil technologique stratégique : revue d’architecture, choix technologiques, feuilles de route de transformation numérique et direction technique à la demande.
+932|Choisir le bon modèle
+933|Vous ne savez pas quel modèle d’engagement convient à votre situation ? Voici un guide rapide :
+934|Besoin de cadrer avant de construire ?
+935|Sprint de découverte : une mission à tarif fixe de deux à quatre semaines produisant besoins, architecture, estimations et feuille de route de livraison avant tout engagement.
+936|Un projet au périmètre clair et défini ?
+937|Projet à périmètre fixe : un livrable défini, un calendrier convenu et un prix fixe. Nous absorbons le risque de périmètre ; vous avez une visibilité totale sur les coûts dès le premier jour.
+938|Besoin d’une capacité d’ingénierie continue ?
+939|Équipe dédiée : une équipe pluridisciplinaire complète travaillant exclusivement sur votre produit, gérée par GreaterHeight et intégrée à votre feuille de route.
+940|Besoin d’une compétence précise au sein de votre équipe ?
+941|Renfort de personnel : des ingénieurs ou spécialistes intégrés à votre équipe, pour combler un manque de compétences sans effectif permanent.
+942|Besoin que vos systèmes en production fonctionnent de façon fiable ?
+943|Services managés : exploitation, maintenance, supervision et support continus pour les systèmes déjà en production, avec des SLA définis et une gestion structurée des incidents.
+944|Besoin d’un regard extérieur senior ?
+945|Forfait de conseil : un nombre d’heures défini chaque mois avec notre équipe senior d’ingénierie, d’architecture ou de stratégie pour des seconds avis, des orientations d’architecture et des revues de code.
+946|Vous ne savez pas quel modèle convient ?
+947|Dites-nous ce que vous cherchez à accomplir. Nous vous recommanderons la structure d’engagement adaptée à votre situation.
+948|Notre méthodologie
+949|Modèles d’engagement informatique : six façons de travailler avec GreaterHeight, de l’équipe dédiée et du projet à périmètre fixe au renfort de personnel, aux services managés et plus encore.
+950|GreaterHeight Technologies : comment nous collaborons, six structures d’engagement
+951|Qui sommes-nous | GreaterHeight Technologies
+952|Greater
+953|Height
+954|Fondée sur
+955|un objectif.
+956|Bâtie par
+957|le savoir-faire.
+958|Depuis 2010, GreaterHeight Technologies conçoit et livre des logiciels, des solutions d’IA et des produits numériques qui aident les particuliers, les entreprises, les organisations et les États à grandir avec intention.
+959|Fondation
+960|Lagos, Nigéria · 2010
+961|Clients
+962|Particuliers · Entreprises · Organisations
+963|Bureaux
+964|Lagos · Sheridan, Wyoming
+965|Spécialisations
+966|Logiciel · IA · Données · Numérique
+967|GreaterHeight Technologies est un cabinet de conseil informatique fondé à Lagos en 2010, qui construit des logiciels, des solutions d’IA et des produits numériques pour les particuliers, les entreprises, les organisations et les États. Son travail couvre le logiciel, l’IA, les données et les services numériques, et son but est d’aider ses clients à grandir avec intention, et non par hasard.
+968|Années d’activité
+969|Groupes de clients
+970|Domaines de compétences
+971|Bureaux : Lagos, Wyoming
+972|Secteurs d’activité
+973|Une entreprise bâtie dans une
+974|vision à long terme
+975|GreaterHeight Technologies a été constituée à Lagos, au Nigéria, en juin 2010, avec la conviction que les entreprises africaines méritaient des solutions logicielles aussi sophistiquées que partout dans le monde, construites localement, avec des standards mondiaux.
+976|Ce qui a commencé comme un petit cabinet de conseil est devenu une entreprise technologique complète : conception de produits, ingénierie de plateformes, analyse de données, déploiement d’IA et promotion des résultats pour des clients au Nigéria et à l’international.
+977|Notre nom exprime la direction dans laquelle nous avançons toujours, pour nos clients, notre équipe et les communautés dont nous faisons partie.
+978|Présentation complète de l’entreprise
+979|Fondation à Lagos
+980|Constituée comme société de conseil informatique et de développement logiciel, au service du marché technologique en croissance du Nigéria.
+981|Pôle de développement de produits
+982|Lancement du développement de produits en interne, qui a donné DigitalSIWES, SearchArtisans et eCertMan.
+983|Expansion internationale
+984|Ouverture d’un bureau aux États-Unis, rapprochant la capacité de livraison de la diaspora et des clients internationaux.
+985|2023 à aujourd’hui
+986|Pratique IA et données
+987|Montée en puissance d’une pratique de conseil en IA et d’ingénierie des données pour aider les clients à tirer parti de l’IA générative et des infrastructures de données modernes.
+988|Raison d’être
+989|Pourquoi nous
+990|existons
+991|La technologie n’est pas notre produit : la croissance l’est. Chaque mission chez GreaterHeight s’articule autour d’une question : comment cette solution rapproche-t-elle notre client de la hauteur qu’il était fait pour atteindre ?
+992|« Nous construisons une technologie qui rend la croissance tangible, pour les particuliers, les entreprises, les organisations et les États. »
+993|Cette conviction façonne chaque séance de cadrage, chaque décision d’architecture et chaque jalon de livraison.
+994|Mission et vision
+995|Concevoir et livrer des solutions technologiques qui aident les particuliers, les entreprises, les organisations et les États à atteindre une croissance mesurable et durable.
+996|Être le partenaire technologique le plus fiable des organisations tournées vers la croissance, en Afrique et dans la diaspora mondiale.
+997|Notre promesse
+998|La clarté avant le code. Nous prenons le temps de comprendre votre contexte avant de construire, afin que ce que nous livrons vous convienne réellement.
+999|Les standards que nous nous imposons

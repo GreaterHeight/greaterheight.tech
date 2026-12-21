@@ -1182,6 +1182,10 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
   ]
 }
 </script>
+<!-- gh-enhancements:head -->
+<script>try{var t=localStorage.getItem("gh_theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/enhancements.css">
+<!-- /gh-enhancements:head -->
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -1560,7 +1564,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
 
     <section class="page-hero ins-hero" aria-labelledby="hero-heading">
       <div class="ins-hero-bg">
-        <img src="/assets/images/who-we-are/processes/processes-hero.jpg" alt="" width="1920" height="1080" loading="eager" fetchpriority="high" decoding="async" onerror="this.onerror=function(){this.style.visibility='hidden'};this.src='/assets/images/who-we-are/processes/hero-bg.jpg'">
+        <img src="/assets/images/who-we-are/processes/processes-hero.jpg" srcset="/assets/images/r/who-we-are/processes/processes-hero-400.webp 400w, /assets/images/r/who-we-are/processes/processes-hero-640.webp 640w, /assets/images/r/who-we-are/processes/processes-hero-960.webp 960w, /assets/images/r/who-we-are/processes/processes-hero-1280.webp 1280w, /assets/images/r/who-we-are/processes/processes-hero-1600.webp 1600w, /assets/images/who-we-are/processes/processes-hero.jpg 1920w" sizes="100vw" alt="" width="1920" height="1080" loading="eager" fetchpriority="high" decoding="async" onerror="this.onerror=function(){this.style.visibility='hidden'};this.src='/assets/images/who-we-are/processes/hero-bg.jpg'">
       </div>
       <div class="ins-hero-overlay" aria-hidden="true"></div>
       <div class="container">
@@ -2093,5 +2097,8 @@ if ('serviceWorker' in navigator) {
 </script>
 <script src="/assets/js/search-index.js" defer></script>
 <script src="/assets/js/site-search.js" defer></script>
+<!-- gh-enhancements:body -->
+<script src="/assets/js/enhancements.js"></script>
+<!-- /gh-enhancements:body -->
 </body>
 </html>

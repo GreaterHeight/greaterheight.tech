@@ -1246,6 +1246,10 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
   ]
 }
 </script>
+<!-- gh-enhancements:head -->
+<script>try{var t=localStorage.getItem("gh_theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/enhancements.css">
+<!-- /gh-enhancements:head -->
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -1666,7 +1670,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
       <div class="container">
         <div class="story-grid">
           <div class="story-image">
-            <img src="/assets/images/industries/travel-hospitality/hotel-lobby.jpg" alt="Modern Nigerian hotel lobby with diverse guests checking in on a digital kiosk" onerror="this.style.display='none'">
+            <img src="/assets/images/industries/travel-hospitality/hotel-lobby.jpg" srcset="/assets/images/r/industries/travel-hospitality/hotel-lobby-400.webp 400w, /assets/images/r/industries/travel-hospitality/hotel-lobby-640.webp 640w, /assets/images/r/industries/travel-hospitality/hotel-lobby-960.webp 960w, /assets/images/r/industries/travel-hospitality/hotel-lobby-1280.webp 1280w, /assets/images/industries/travel-hospitality/hotel-lobby.jpg 1536w" sizes="(max-width: 700px) 326px, 603px" alt="Modern Nigerian hotel lobby with diverse guests checking in on a digital kiosk" onerror="this.style.display='none'">
             <div class="img-overlay"></div>
             <div class="story-badge"><span class="badge-num" style="font-size:1.4rem;">Online</span><span class="badge-label">Guests book digitally</span></div>
           </div>
@@ -1710,7 +1714,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
       <div class="container">
         <div class="story-grid reverse">
           <div class="story-image">
-            <img src="/assets/images/industries/travel-hospitality/booking-platform.jpg" alt="Hotel management dashboard on a tablet held by a hotel manager in a Nigerian property" onerror="this.style.display='none'">
+            <img src="/assets/images/industries/travel-hospitality/booking-platform.jpg" srcset="/assets/images/r/industries/travel-hospitality/booking-platform-400.webp 400w, /assets/images/r/industries/travel-hospitality/booking-platform-640.webp 640w, /assets/images/r/industries/travel-hospitality/booking-platform-960.webp 960w, /assets/images/r/industries/travel-hospitality/booking-platform-1280.webp 1280w, /assets/images/industries/travel-hospitality/booking-platform.jpg 1536w" sizes="(max-width: 700px) 326px, 603px" alt="Hotel management dashboard on a tablet held by a hotel manager in a Nigerian property" onerror="this.style.display='none'">
             <div class="img-overlay"></div>
           </div>
           <div class="story-content">
@@ -2225,5 +2229,8 @@ if ('serviceWorker' in navigator) {
 </script>
 <script src="/assets/js/search-index.js" defer></script>
 <script src="/assets/js/site-search.js" defer></script>
+<!-- gh-enhancements:body -->
+<script src="/assets/js/enhancements.js"></script>
+<!-- /gh-enhancements:body -->
 </body>
 </html>

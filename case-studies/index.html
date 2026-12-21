@@ -1095,6 +1095,10 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
 
     @media(max-width:600px){.story-card,.stories-grid{min-width:0;overflow-wrap:anywhere;}}@media(max-width:380px){.stories-grid{grid-template-columns:minmax(0,1fr);}}
 </style>
+<!-- gh-enhancements:head -->
+<script>try{var t=localStorage.getItem("gh_theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/enhancements.css">
+<!-- /gh-enhancements:head -->
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -1527,7 +1531,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
           <!-- FEATURED: eCertMan / WAEC -->
           <div class="story-card story-card--featured">
             <div class="story-img" style="background:linear-gradient(135deg,#0D3D28 0%,#003020 50%,#8C0D0C 100%);">
-              <img src="/assets/images/case-studies/waec-certrequest-screenshot.jpg" alt="eCertMan — WAEC Certificate Request Portal at certrequest.waec.ng" loading="lazy" onerror="this.style.display='none'">
+              <img src="/assets/images/case-studies/waec-certrequest-screenshot.jpg" srcset="/assets/images/r/case-studies/waec-certrequest-screenshot-400.webp 400w, /assets/images/r/case-studies/waec-certrequest-screenshot-640.webp 640w, /assets/images/r/case-studies/waec-certrequest-screenshot-960.webp 960w, /assets/images/r/case-studies/waec-certrequest-screenshot-1280.webp 1280w, /assets/images/case-studies/waec-certrequest-screenshot.jpg 1568w" sizes="(max-width: 700px) 324px, 639px" alt="eCertMan — WAEC Certificate Request Portal at certrequest.waec.ng" loading="lazy" onerror="this.style.display='none'">
             </div>
             <div class="story-body">
               <div class="story-meta">
@@ -1550,7 +1554,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
           <!-- Julius Olugbade — 2nd Featured -->
           <div class="story-card story-card--featured">
             <div class="story-img" style="background:linear-gradient(135deg,#090C9B 0%,#3066BE 60%,#1EB496 100%);position:relative;">
-              <img src="/assets/images/case-studies/julius-olugbade-screenshot.jpg" alt="Dr. Julius Olugbade — Professional Knowledge & Advisory Platform at juliusolugbade.com" loading="lazy" onerror="this.style.display='none'" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;display:block;">
+              <img src="/assets/images/case-studies/julius-olugbade-screenshot.jpg" srcset="/assets/images/r/case-studies/julius-olugbade-screenshot-400.webp 400w, /assets/images/r/case-studies/julius-olugbade-screenshot-640.webp 640w, /assets/images/case-studies/julius-olugbade-screenshot.jpg 963w" sizes="(max-width: 700px) 324px, 639px" alt="Dr. Julius Olugbade — Professional Knowledge & Advisory Platform at juliusolugbade.com" loading="lazy" onerror="this.style.display='none'" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;display:block;">
             </div>
             <div class="story-body">
               <div class="story-meta">
@@ -1570,7 +1574,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
 
           <div class="story-card story-card--wide">
             <div class="story-img" style="background:linear-gradient(135deg,#0d1a3a 0%,#1B2230 50%,#1749B8 100%);overflow:hidden;position:relative;">
-              <img src="/assets/images/case-studies/femi-orimoloye/portrait-hero.jpg" alt="Femi Orimoloye — People Strategy, Organisational Performance, Lasting Impact" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:top center;">
+              <img src="/assets/images/case-studies/femi-orimoloye/portrait-hero.jpg" srcset="/assets/images/r/case-studies/femi-orimoloye/portrait-hero-400.webp 400w, /assets/images/r/case-studies/femi-orimoloye/portrait-hero-640.webp 640w, /assets/images/r/case-studies/femi-orimoloye/portrait-hero-960.webp 960w, /assets/images/case-studies/femi-orimoloye/portrait-hero.jpg 1672w" sizes="(max-width: 700px) 324px, 380px" alt="Femi Orimoloye — People Strategy, Organisational Performance, Lasting Impact" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:top center;">
             </div>
             <div class="story-body">
               <div class="story-meta">
@@ -2141,5 +2145,8 @@ if ('serviceWorker' in navigator) {
 </script>
 <script src="/assets/js/search-index.js" defer></script>
 <script src="/assets/js/site-search.js" defer></script>
+<!-- gh-enhancements:body -->
+<script src="/assets/js/enhancements.js"></script>
+<!-- /gh-enhancements:body -->
 </body>
 </html>

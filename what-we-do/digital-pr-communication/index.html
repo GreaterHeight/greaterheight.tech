@@ -474,6 +474,10 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 .ghfaq-a p{font-size:1rem;color:var(--txt-2,#6A6A64);line-height:1.75;max-width:70ch;margin:0;}
 @media(max-width:640px){.ghfaq-a{padding-right:0;}.ghfaq-q{font-size:1rem;}}
 </style>
+<!-- gh-enhancements:head -->
+<script>try{var t=localStorage.getItem("gh_theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/enhancements.css">
+<!-- /gh-enhancements:head -->
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -530,7 +534,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         <a href="/what-we-do/digital-pr-communication/bundles/" class="btn-outline">View Pricing Bundles</a>
       </div>
     </div>
-    <div class="hero-img"><img src="/assets/images/pr/hero.jpg" alt="A professional executive being interviewed in a modern newsroom setting" loading="eager" onerror="this.style.opacity='0'"></div>
+    <div class="hero-img"><img src="/assets/images/pr/hero.jpg" srcset="/assets/images/r/pr/hero-400.webp 400w, /assets/images/r/pr/hero-640.webp 640w, /assets/images/r/pr/hero-960.webp 960w, /assets/images/pr/hero.jpg 1200w" sizes="100vw" alt="A professional executive being interviewed in a modern newsroom setting" loading="eager" onerror="this.style.opacity='0'"></div>
   </div>
 
   <section class="gh-answer-sec" style="padding-bottom:2.5rem;">
@@ -557,7 +561,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
     <div class="logo-carousel-label">As Featured In</div>
     <div class="logo-carousel">
       <div class="logo-track">
-        <div class="logo-item"><img src="/assets/images/pr/logos/vanguard.png" alt="Vanguard" loading="lazy"></div>
+        <div class="logo-item"><img src="/assets/images/pr/logos/vanguard.png" srcset="/assets/images/r/pr/logos/vanguard-400.webp 400w, /assets/images/pr/logos/vanguard.png 3840w" sizes="160px" alt="Vanguard" loading="lazy"></div>
         <div class="logo-item"><img src="/assets/images/pr/logos/thisday.jpg" alt="THISDAY" loading="lazy"></div>
         <div class="logo-item"><img src="/assets/images/pr/logos/the-nation.png" alt="The Nation" loading="lazy"></div>
         <div class="logo-item"><img src="/assets/images/pr/logos/techcabal.png" alt="TechCabal" loading="lazy"></div>
@@ -569,7 +573,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         <div class="logo-item"><img src="/assets/images/pr/logos/bellanaija.png" alt="BellaNaija" loading="lazy"></div>
         <div class="logo-item"><img src="/assets/images/pr/logos/nairametrics.png" alt="Nairametrics" loading="lazy"></div>
         <!-- duplicate for seamless loop -->
-        <div class="logo-item" aria-hidden="true"><img src="/assets/images/pr/logos/vanguard.png" alt="" loading="lazy"></div>
+        <div class="logo-item" aria-hidden="true"><img src="/assets/images/pr/logos/vanguard.png" srcset="/assets/images/r/pr/logos/vanguard-400.webp 400w, /assets/images/pr/logos/vanguard.png 3840w" sizes="160px" alt="" loading="lazy"></div>
         <div class="logo-item" aria-hidden="true"><img src="/assets/images/pr/logos/thisday.jpg" alt="" loading="lazy"></div>
         <div class="logo-item" aria-hidden="true"><img src="/assets/images/pr/logos/the-nation.png" alt="" loading="lazy"></div>
         <div class="logo-item" aria-hidden="true"><img src="/assets/images/pr/logos/techcabal.png" alt="" loading="lazy"></div>
@@ -1226,5 +1230,8 @@ if ('serviceWorker' in navigator) {
 </script>
 <script src="/assets/js/search-index.js" defer></script>
 <script src="/assets/js/site-search.js" defer></script>
+<!-- gh-enhancements:body -->
+<script src="/assets/js/enhancements.js"></script>
+<!-- /gh-enhancements:body -->
 </body>
 </html>

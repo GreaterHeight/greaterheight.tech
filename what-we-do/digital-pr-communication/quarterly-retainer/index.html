@@ -436,6 +436,10 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   ]
 }
 </script>
+<!-- gh-enhancements:head -->
+<script>try{var t=localStorage.getItem("gh_theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/enhancements.css">
+<!-- /gh-enhancements:head -->
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -497,7 +501,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
         <a href="/what-we-do/digital-pr-communication/bundles/" class="btn-outline">Prefer One-Off? View Bundles</a>
       </div>
     </div>
-    <div class="hero-img"><img src="/assets/images/pr/quarterly-retainer.jpg" alt="A PR team reviewing media coverage analytics on a large display" loading="eager" onerror="this.style.opacity='0'"></div>
+    <div class="hero-img"><img src="/assets/images/pr/quarterly-retainer.jpg" srcset="/assets/images/r/pr/quarterly-retainer-400.webp 400w, /assets/images/r/pr/quarterly-retainer-640.webp 640w, /assets/images/r/pr/quarterly-retainer-960.webp 960w, /assets/images/r/pr/quarterly-retainer-1280.webp 1280w, /assets/images/r/pr/quarterly-retainer-1600.webp 1600w, /assets/images/pr/quarterly-retainer.jpg 1920w" sizes="100vw" alt="A PR team reviewing media coverage analytics on a large display" loading="eager" onerror="this.style.opacity='0'"></div>
   </div>
 
   <div class="problem-solution">
@@ -903,5 +907,8 @@ if ('serviceWorker' in navigator) {
 </script>
 <script src="/assets/js/search-index.js" defer></script>
 <script src="/assets/js/site-search.js" defer></script>
+<!-- gh-enhancements:body -->
+<script src="/assets/js/enhancements.js"></script>
+<!-- /gh-enhancements:body -->
 </body>
 </html>

@@ -46,7 +46,7 @@ def walk(x):
 
 changed = []
 for f in sorted(glob.glob('**/*.html', recursive=True)):
-    if f.startswith(('node_modules', '_')): continue
+    if f.startswith(('node_modules', '_', 'fr/')): continue
     s = open(f, encoding='utf-8', errors='ignore').read(); touched = False
     def sub(m):
         global touched

@@ -564,6 +564,10 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
   ]
 }
 </script>
+<!-- gh-enhancements:head -->
+<script>try{var t=localStorage.getItem("gh_theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/enhancements.css">
+<!-- /gh-enhancements:head -->
 </head>
 <body>
 
@@ -871,7 +875,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 
 <section class="page-hero" aria-labelledby="faq-h1">
   <div class="page-hero-bg">
-    <img src="/assets/images/insights/faq/hero-bg.jpg" alt="" loading="eager" aria-hidden="true">
+    <img src="/assets/images/insights/faq/hero-bg.jpg" srcset="/assets/images/r/insights/faq/hero-bg-400.webp 400w, /assets/images/r/insights/faq/hero-bg-640.webp 640w, /assets/images/r/insights/faq/hero-bg-960.webp 960w, /assets/images/r/insights/faq/hero-bg-1280.webp 1280w, /assets/images/r/insights/faq/hero-bg-1600.webp 1600w, /assets/images/insights/faq/hero-bg.jpg 1920w" sizes="100vw" alt="" loading="eager" aria-hidden="true">
   </div>
   <div class="page-hero-overlay" style="background:linear-gradient(105deg,rgba(0,25,16,.92) 0%,rgba(0,40,30,.78) 55%,rgba(0,80,60,.4) 100%);"></div>
   <div class="wrap page-hero-inner">
@@ -982,7 +986,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
       </div>
 
       <figure class="inline-img reveal">
-        <img src="/assets/images/insights/faq/team-discussion.jpg" alt="GreaterHeight team in a client onboarding discussion" loading="lazy" width="900" height="400">
+        <img src="/assets/images/insights/faq/team-discussion.jpg" srcset="/assets/images/r/insights/faq/team-discussion-400.webp 400w, /assets/images/r/insights/faq/team-discussion-640.webp 640w, /assets/images/insights/faq/team-discussion.jpg 900w" sizes="(max-width: 700px) 100vw, 922px" alt="GreaterHeight team in a client onboarding discussion" loading="lazy" width="900" height="400">
         <figcaption>Our Lagos team in a typical client onboarding session: collaborative, structured, and focused on your goals from day one.</figcaption>
       </figure>
 
@@ -1082,7 +1086,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
       </div>
 
       <figure class="inline-img reveal">
-        <img src="/assets/images/insights/faq/delivery-process.jpg" alt="GreaterHeight engineers reviewing a sprint delivery board" loading="lazy" width="900" height="400">
+        <img src="/assets/images/insights/faq/delivery-process.jpg" srcset="/assets/images/r/insights/faq/delivery-process-400.webp 400w, /assets/images/r/insights/faq/delivery-process-640.webp 640w, /assets/images/insights/faq/delivery-process.jpg 900w" sizes="(max-width: 700px) 100vw, 922px" alt="GreaterHeight engineers reviewing a sprint delivery board" loading="lazy" width="900" height="400">
         <figcaption>Sprint review sessions are structured, documented, and client-facing: so you always know exactly where your project stands.</figcaption>
       </figure>
 
@@ -1570,5 +1574,8 @@ document.querySelectorAll('.faq-cat-btn').forEach(function(btn){
 
 <script src="/assets/js/search-index.js" defer></script>
 <script src="/assets/js/site-search.js" defer></script>
+<!-- gh-enhancements:body -->
+<script src="/assets/js/enhancements.js"></script>
+<!-- /gh-enhancements:body -->
 </body>
 </html>

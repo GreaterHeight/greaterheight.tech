@@ -737,6 +737,10 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
 @media(max-width:768px){.pillar-grid,.persona-grid,.persona-grid.cols-3,.persona-grid.cols-4,.mission-grid,.principles-grid{grid-template-columns:minmax(0,1fr);}.process-grid{grid-template-columns:1fr 1fr;}}
 @media(max-width:540px){.process-grid{grid-template-columns:1fr;}}
 </style>
+<!-- gh-enhancements:head -->
+<script>try{var t=localStorage.getItem("gh_theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/enhancements.css">
+<!-- /gh-enhancements:head -->
 </head>
 <body>
 <div id="scroll-progress" aria-hidden="true"></div>
@@ -1130,7 +1134,7 @@ footer{background:var(--wine);color:rgba(255,255,255,.88);}
     <div class="container">
       <div class="story-grid">
         <div class="story-image">
-          <img src="/assets/images/industries/telecoms/story.jpg" alt="Telecoms infrastructure and operations centre" loading="lazy">
+          <img src="/assets/images/industries/telecoms/story.jpg" srcset="/assets/images/r/industries/telecoms/story-400.webp 400w, /assets/images/r/industries/telecoms/story-640.webp 640w, /assets/images/r/industries/telecoms/story-960.webp 960w, /assets/images/r/industries/telecoms/story-1280.webp 1280w, /assets/images/industries/telecoms/story.jpg 1448w" sizes="(max-width: 700px) 100vw, 603px" alt="Telecoms infrastructure and operations centre" loading="lazy">
           <div class="img-overlay"></div>
           <div class="story-badge">
             <div class="badge-num" style="font-size:1.4rem;">Operators</div>
@@ -1620,5 +1624,8 @@ if ('serviceWorker' in navigator) {
 </script>
 <script src="/assets/js/search-index.js" defer></script>
 <script src="/assets/js/site-search.js" defer></script>
+<!-- gh-enhancements:body -->
+<script src="/assets/js/enhancements.js"></script>
+<!-- /gh-enhancements:body -->
 </body>
 </html>

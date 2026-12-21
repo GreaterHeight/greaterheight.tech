@@ -630,6 +630,10 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
 .ghfaq-a p{font-size:1rem;color:var(--txt-2,#6A6A64);line-height:1.75;max-width:70ch;margin:0;}
 @media(max-width:640px){.ghfaq-a{padding-right:0;}.ghfaq-q{font-size:1rem;}}
 </style>
+<!-- gh-enhancements:head -->
+<script>try{var t=localStorage.getItem("gh_theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/enhancements.css">
+<!-- /gh-enhancements:head -->
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -1003,7 +1007,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
 
     <!-- HERO -->
     <section class="page-hero" aria-labelledby="hero-heading">
-      <img class="hero-bg" src="../../assets/images/who-we-are/approach/hero-bg.jpg" alt="" aria-hidden="true" width="1440" height="810" loading="eager" fetchpriority="high">
+      <img class="hero-bg" src="../../assets/images/who-we-are/approach/hero-bg.jpg" srcset="/assets/images/r/who-we-are/approach/hero-bg-400.webp 400w, /assets/images/r/who-we-are/approach/hero-bg-640.webp 640w, /assets/images/r/who-we-are/approach/hero-bg-960.webp 960w, /assets/images/r/who-we-are/approach/hero-bg-1280.webp 1280w, /assets/images/who-we-are/approach/hero-bg.jpg 1440w" sizes="100vw" alt="" aria-hidden="true" width="1440" height="810" loading="eager" fetchpriority="high">
       <div class="hero-overlay" aria-hidden="true"></div>
       <div class="hero-inner">
         <p class="hero-eyebrow">Our Approach</p>
@@ -1093,7 +1097,7 @@ footer .wrap{max-width:1240px;margin:0 auto;padding-left:max(1.5rem,env(safe-are
 
     <!-- IMAGE BREAK: DISCOVERY SESSION -->
     <div class="img-reveal">
-      <img src="../../assets/images/who-we-are/approach/discovery-session.jpg" alt="GreaterHeight discovery session with client stakeholders" width="1440" height="460" loading="lazy">
+      <img src="../../assets/images/who-we-are/approach/discovery-session.jpg" srcset="/assets/images/r/who-we-are/approach/discovery-session-400.webp 400w, /assets/images/r/who-we-are/approach/discovery-session-640.webp 640w, /assets/images/r/who-we-are/approach/discovery-session-960.webp 960w, /assets/images/r/who-we-are/approach/discovery-session-1280.webp 1280w, /assets/images/who-we-are/approach/discovery-session.jpg 1440w" sizes="100vw" alt="GreaterHeight discovery session with client stakeholders" width="1440" height="460" loading="lazy">
       <div class="img-reveal-overlay" aria-hidden="true"></div>
       <div class="img-reveal-quote">
         <blockquote>"The best solutions come from the deepest understanding. We invest in discovery because it protects everyone: us, the client, and the people who will use what we build."</blockquote>
@@ -1908,5 +1912,8 @@ if ('serviceWorker' in navigator) {
 </script>
 <script src="/assets/js/search-index.js" defer></script>
 <script src="/assets/js/site-search.js" defer></script>
+<!-- gh-enhancements:body -->
+<script src="/assets/js/enhancements.js"></script>
+<!-- /gh-enhancements:body -->
 </body>
 </html>
